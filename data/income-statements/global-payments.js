@@ -315,6 +315,256 @@
           },
         },
       },
+    },
+    {
+      "key": "global-payments-q3-fy26",
+      "company": "Global Payments",
+      "period": "Q3 FY26",
+      "periodNote": "Ending Sep. 2026",
+      "currency": "$",
+      "unit": "B",
+      "decimals": 1,
+      "sourceImage": "input/processed/global-payments-q3-fy26.png",
+      "roundingTolerance": 2e-06,
+      "revenue": {
+        "total": 3.306284,
+        "notes": [
+          "+64% Y/Y"
+        ],
+        "items": [
+          {
+            "id": "enterprise",
+            "label": "Enterprise",
+            "value": 0.836277,
+            "notes": [
+              "+435% Y/Y"
+            ]
+          },
+          {
+            "id": "platforms",
+            "label": "Platforms",
+            "value": 0.633566,
+            "notes": [
+              "+123% Y/Y"
+            ]
+          },
+          {
+            "id": "smb",
+            "label": "SBM",
+            "value": 1.663924,
+            "notes": [
+              "+21% Y/Y",
+              "The infographic prints SBM. The 10-Q segment name is SMB."
+            ]
+          },
+          {
+            "id": "other",
+            "label": "Other",
+            "value": 0.172517,
+            "notes": [
+              "(17%) Y/Y"
+            ]
+          }
+        ]
+      },
+      "costs": {
+        "costOfRevenue": {
+          "label": "Cost of revenue not separately shown",
+          "value": 0
+        },
+        "operatingExpenses": {
+          "total": 3.060053,
+          "items": [
+            {
+              "id": "sga",
+              "label": "SG&A",
+              "value": 1.763352,
+              "notes": [
+                "53% of revenue",
+                "+2pp Y/Y"
+              ]
+            },
+            {
+              "id": "cost_of_service",
+              "label": "Cost of service",
+              "value": 1.296701,
+              "notes": [
+                "39% of revenue",
+                "+12pp Y/Y"
+              ]
+            }
+          ]
+        },
+        "tax": {
+          "label": "Income tax expense",
+          "value": 0
+        }
+      },
+      "otherIncome": {
+        "total": 0.066749,
+        "items": [
+          {
+            "id": "tax_benefit",
+            "label": "Tax",
+            "value": 0.066749,
+            "notes": [
+              "The source depicts the income tax benefit as an inflow."
+            ]
+          }
+        ]
+      },
+      "otherExpenses": {
+        "total": 0.242168,
+        "items": [
+          {
+            "id": "interest",
+            "label": "Interest",
+            "value": 0.242168,
+            "notes": [
+              "The amount matches total nonoperating expense, net of interest and other income."
+            ]
+          }
+        ]
+      },
+      "profit": {
+        "gross": {
+          "label": "Gross profit not separately shown",
+          "value": 3.306284
+        },
+        "operating": {
+          "id": "operating_profit",
+          "label": "Operating profit",
+          "value": 0.246231,
+          "notes": [
+            "7% margin",
+            "(31pp) Y/Y"
+          ]
+        },
+        "net": {
+          "id": "net_profit",
+          "label": "Net profit",
+          "value": 0.070812,
+          "notes": [
+            "2% margin",
+            "(20pp) Y/Y",
+            "This amount matches income from continuing operations after tax and before equity-method income."
+          ]
+        }
+      },
+      "i18n": {
+        "zh": {
+          "period": "2026 财年第三季度",
+          "periodNote": "截至 2026 年 9 月",
+          "revenue": {
+            "notes": [
+              "同比 +64%"
+            ],
+            "items": [
+              {
+                "id": "enterprise",
+                "label": "企业客户",
+                "notes": [
+                  "同比 +435%"
+                ]
+              },
+              {
+                "id": "platforms",
+                "label": "平台",
+                "notes": [
+                  "同比 +123%"
+                ]
+              },
+              {
+                "id": "smb",
+                "label": "中小企业",
+                "notes": [
+                  "同比 +21%",
+                  "原图写作 SBM，10-Q 的分部名称为 SMB。"
+                ]
+              },
+              {
+                "id": "other",
+                "label": "其他",
+                "notes": [
+                  "同比下降 17%"
+                ]
+              }
+            ]
+          },
+          "costs": {
+            "costOfRevenue": {
+              "label": "未单列收入成本"
+            },
+            "operatingExpenses": {
+              "items": [
+                {
+                  "id": "sga",
+                  "label": "销售、一般及行政费用",
+                  "notes": [
+                    "占收入 53%",
+                    "同比 +2 个百分点"
+                  ]
+                },
+                {
+                  "id": "cost_of_service",
+                  "label": "服务成本",
+                  "notes": [
+                    "占收入 39%",
+                    "同比 +12 个百分点"
+                  ]
+                }
+              ]
+            },
+            "tax": {
+              "label": "所得税费用"
+            }
+          },
+          "otherIncome": {
+            "items": [
+              {
+                "id": "tax_benefit",
+                "label": "所得税收益",
+                "notes": [
+                  "原图将所得税收益画作流入。"
+                ]
+              }
+            ]
+          },
+          "otherExpenses": {
+            "items": [
+              {
+                "id": "interest",
+                "label": "利息",
+                "notes": [
+                  "该金额对应扣除利息及其他收入后的非经营净费用。"
+                ]
+              }
+            ]
+          },
+          "profit": {
+            "gross": {
+              "label": "未单列毛利润"
+            },
+            "operating": {
+              "id": "operating_profit",
+              "label": "营业利润",
+              "notes": [
+                "利润率 7%",
+                "同比下降 31 个百分点"
+              ]
+            },
+            "net": {
+              "id": "net_profit",
+              "label": "净利润",
+              "notes": [
+                "利润率 2%",
+                "同比下降 20 个百分点",
+                "该金额对应扣税后、计入权益法收益前的持续经营利润。"
+              ]
+            }
+          }
+        }
+      }
     }
   );
 })(window);

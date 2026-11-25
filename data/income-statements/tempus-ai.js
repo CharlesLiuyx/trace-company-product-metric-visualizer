@@ -398,6 +398,297 @@
           },
         },
       },
-    }
+    },
+    {
+      "key": "tempus-ai-q3-fy26",
+      "company": "Tempus AI",
+      "period": "Q3 FY26",
+      "periodNote": "Ending Sep. 2026",
+      "currency": "$",
+      "unit": "M",
+      "decimals": 0,
+      "sourceImage": "input/processed/tempus-ai-q3-fy26.png",
+      "roundingTolerance": 0.001,
+      "revenue": {
+        "total": 411.537,
+        "notes": [
+          "+23% Y/Y"
+        ],
+        "items": [
+          {
+            "id": "diagnostics",
+            "label": "Diagnostics",
+            "value": 303.47,
+            "notes": [
+              "+20% Y/Y",
+              "Oncology & Hereditary",
+              "62% gross margin",
+              "+1pp Y/Y"
+            ]
+          },
+          {
+            "id": "data_applications",
+            "label": "Data & Applications",
+            "value": 108.067,
+            "notes": [
+              "+33% Y/Y",
+              "72% gross margin",
+              "+3pp Y/Y"
+            ]
+          }
+        ]
+      },
+      "costs": {
+        "costOfRevenue": {
+          "id": "cost_of_revenue",
+          "label": "Cost of revenue",
+          "value": 144.836,
+          "items": [
+            {
+              "id": "diagnostics_cost",
+              "label": "Diagnostics",
+              "value": 114.042
+            },
+            {
+              "id": "data_services_cost",
+              "label": "Data & Services",
+              "value": 30.794
+            }
+          ]
+        },
+        "operatingExpenses": {
+          "total": 323.565,
+          "items": [
+            {
+              "id": "rnd",
+              "label": "R&D",
+              "value": 46,
+              "notes": [
+                "11% of revenue",
+                "(0pp) Y/Y"
+              ]
+            },
+            {
+              "id": "technology_rnd",
+              "label": "Technology R&D",
+              "value": 45.708,
+              "notes": [
+                "11% of revenue",
+                "(2pp) Y/Y"
+              ]
+            },
+            {
+              "id": "sga",
+              "label": "SG&A",
+              "value": 231.857,
+              "notes": [
+                "56% of revenue",
+                "+0pp Y/Y"
+              ]
+            }
+          ]
+        }
+      },
+      "otherIncome": {
+        "total": 0,
+        "items": []
+      },
+      "otherExpenses": {
+        "total": 0,
+        "items": []
+      },
+      "profit": {
+        "gross": {
+          "id": "gross_profit",
+          "label": "Gross profit",
+          "value": 266.701,
+          "notes": [
+            "65% margin",
+            "+2pp Y/Y"
+          ]
+        },
+        "operating": {
+          "id": "operating_loss",
+          "label": "Operating loss",
+          "value": -56.864,
+          "notes": [
+            "(14%) margin",
+            "+4pp Y/Y"
+          ]
+        },
+        "net": {
+          "availability": "not-reported",
+          "value": null,
+          "label": "Net result not reported",
+          "notes": [
+            "Source ends at operating loss."
+          ]
+        }
+      },
+      "operatingMetrics": [
+        {
+          "id": "oncology_tests",
+          "label": "Oncology tests",
+          "literal": "101,500",
+          "value": "101500",
+          "unit": "count",
+          "currency": null,
+          "comparison": "eq",
+          "basis": "unspecified",
+          "notes": [
+            "+32% Y/Y"
+          ],
+          "quote": "Oncology tests\n101,500\n+32% Y/Y",
+          "anchor": {
+            "type": "image-box",
+            "box": [
+              38,
+              1192,
+              420,
+              158
+            ]
+          }
+        },
+        {
+          "id": "hereditary_tests",
+          "label": "Hereditary tests",
+          "literal": "143,000",
+          "value": "143000",
+          "unit": "count",
+          "currency": null,
+          "comparison": "eq",
+          "basis": "unspecified",
+          "notes": [
+            "+3% Y/Y"
+          ],
+          "quote": "Hereditary tests\n143,000\n+3% Y/Y",
+          "anchor": {
+            "type": "image-box",
+            "box": [
+              466,
+              1190,
+              380,
+              163
+            ]
+          }
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "period": "2026 财年第三季度",
+          "periodNote": "截至 2026 年 9 月",
+          "revenue": {
+            "notes": [
+              "同比 +23%"
+            ],
+            "items": [
+              {
+                "id": "diagnostics",
+                "label": "诊断业务",
+                "notes": [
+                  "同比 +20%",
+                  "肿瘤与遗传病",
+                  "毛利率 62%",
+                  "同比 +1 个百分点"
+                ]
+              },
+              {
+                "id": "data_applications",
+                "label": "数据与应用",
+                "notes": [
+                  "同比 +33%",
+                  "毛利率 72%",
+                  "同比 +3 个百分点"
+                ]
+              }
+            ]
+          },
+          "costs": {
+            "costOfRevenue": {
+              "id": "cost_of_revenue",
+              "label": "收入成本",
+              "items": [
+                {
+                  "id": "diagnostics_cost",
+                  "label": "诊断业务"
+                },
+                {
+                  "id": "data_services_cost",
+                  "label": "数据与服务"
+                }
+              ]
+            },
+            "operatingExpenses": {
+              "items": [
+                {
+                  "id": "rnd",
+                  "label": "研发",
+                  "notes": [
+                    "占收入 11%",
+                    "同比 (0 个百分点)"
+                  ]
+                },
+                {
+                  "id": "technology_rnd",
+                  "label": "技术研发",
+                  "notes": [
+                    "占收入 11%",
+                    "同比 (2 个百分点)"
+                  ]
+                },
+                {
+                  "id": "sga",
+                  "label": "销售、一般及行政费用",
+                  "notes": [
+                    "占收入 56%",
+                    "同比 +0 个百分点"
+                  ]
+                }
+              ]
+            }
+          },
+          "profit": {
+            "gross": {
+              "id": "gross_profit",
+              "label": "毛利润",
+              "notes": [
+                "利润率 65%",
+                "同比 +2 个百分点"
+              ]
+            },
+            "operating": {
+              "id": "operating_loss",
+              "label": "营业亏损",
+              "notes": [
+                "利润率 (14%)",
+                "同比 +4 个百分点"
+              ]
+            },
+            "net": {
+              "label": "原图未披露净损益",
+              "notes": [
+                "原图仅列至营业亏损。"
+              ]
+            }
+          },
+          "operatingMetrics": [
+            {
+              "id": "oncology_tests",
+              "label": "肿瘤检测",
+              "notes": [
+                "同比 +32%"
+              ]
+            },
+            {
+              "id": "hereditary_tests",
+              "label": "遗传病检测",
+              "notes": [
+                "同比 +3%"
+              ]
+            }
+          ]
+        }
+      }
+    },
   );
 })(window);

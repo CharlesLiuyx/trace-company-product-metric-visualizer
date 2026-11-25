@@ -1,0 +1,468 @@
+{
+  "source": "input/processed/home-depot-q3-fy26.png",
+  "spec": "input/icon-crop-specs/home-depot-q3-fy26.json",
+  "background": [
+    242,
+    242,
+    242
+  ],
+  "generatedAt": "2026-11-25T20:47:38.350256+00:00",
+  "compression": {
+    "enabled": true,
+    "paletteColors": [
+      256,
+      192,
+      128,
+      96,
+      64,
+      48,
+      32,
+      24,
+      16
+    ],
+    "limits": {
+      "maxMeanAbsoluteError": 1.2,
+      "maxRootMeanSquareError": 3.0,
+      "maxP99AbsoluteError": 12.0,
+      "maxMaxChannelDiff": 72
+    }
+  },
+  "backgroundRemoval": {
+    "enabled": true,
+    "mode": "edge-connected",
+    "tolerance": 8
+  },
+  "runtimeOutputDir": "data/assets/raster-annotations/home-depot",
+  "crops": [
+    {
+      "key": "home-depot-company-logo",
+      "output": "data/assets/icon-references/home-depot/crops/company-logo-q3-fy26.png",
+      "compression": {
+        "enabled": true,
+        "mode": "palette",
+        "colors": 24,
+        "bytes": 5270,
+        "losslessBytes": 28920,
+        "savingsVsLossless": 0.8178,
+        "metrics": {
+          "meanAbsoluteError": 0.6645,
+          "rootMeanSquareError": 1.7257,
+          "p99AbsoluteError": 9.0,
+          "maxChannelDiff": 47,
+          "changedPixelRatio": 0.941
+        }
+      },
+      "backgroundRemoval": {
+        "enabled": true,
+        "mode": "edge-connected",
+        "tolerance": 8,
+        "background": [
+          242,
+          242,
+          242
+        ],
+        "transparentPixels": 4274,
+        "transparentPixelRatio": 0.0582
+      },
+      "searchBox": {
+        "x": 791,
+        "y": 248,
+        "width": 271,
+        "height": 271
+      },
+      "componentCount": 1,
+      "subjectBox": {
+        "x0": 795,
+        "y0": 252,
+        "x1": 1058,
+        "y1": 514
+      },
+      "cropBox": {
+        "x0": 791,
+        "y0": 248,
+        "x1": 1062,
+        "y1": 519
+      },
+      "validation": {
+        "width": 271,
+        "height": 271,
+        "foregroundPixels": 45682,
+        "edgeForegroundPixels": 0,
+        "forbiddenForegroundPixels": 0,
+        "sourceIsolationBands": [],
+        "margins": {
+          "left": 4,
+          "right": 4,
+          "top": 4,
+          "bottom": 5
+        },
+        "centerOffset": {
+          "x": 0.0,
+          "y": -0.0018
+        },
+        "passes": true
+      },
+      "note": "The Home Depot square wordmark only; excludes the Net Sales label, all Sankey nodes, and publisher attribution.",
+      "runtimeOutput": "data/assets/raster-annotations/home-depot/company-logo-q3-fy26.png",
+      "runtimeCompression": {
+        "enabled": true,
+        "mode": "palette",
+        "colors": 24,
+        "bytes": 5270,
+        "losslessBytes": 28920,
+        "savingsVsLossless": 0.8178,
+        "metrics": {
+          "meanAbsoluteError": 0.6645,
+          "rootMeanSquareError": 1.7257,
+          "p99AbsoluteError": 9.0,
+          "maxChannelDiff": 47,
+          "changedPixelRatio": 0.941
+        }
+      }
+    },
+    {
+      "key": "home-depot-building-materials-icons",
+      "output": "data/assets/icon-references/home-depot/crops/building-materials-icons-q3-fy26.png",
+      "compression": {
+        "enabled": true,
+        "mode": "palette",
+        "colors": 24,
+        "bytes": 2918,
+        "losslessBytes": 12166,
+        "savingsVsLossless": 0.7602,
+        "metrics": {
+          "meanAbsoluteError": 0.5466,
+          "rootMeanSquareError": 2.0921,
+          "p99AbsoluteError": 10.0,
+          "maxChannelDiff": 36,
+          "changedPixelRatio": 0.2271
+        }
+      },
+      "backgroundRemoval": {
+        "enabled": true,
+        "mode": "edge-connected",
+        "tolerance": 8,
+        "background": [
+          242,
+          242,
+          242
+        ],
+        "transparentPixels": 28958,
+        "transparentPixelRatio": 0.7778
+      },
+      "searchBox": {
+        "x": 45,
+        "y": 330,
+        "width": 358,
+        "height": 104
+      },
+      "componentCount": 3,
+      "subjectBox": {
+        "x0": 50,
+        "y0": 333,
+        "x1": 401,
+        "y1": 431
+      },
+      "cropBox": {
+        "x0": 45,
+        "y0": 330,
+        "x1": 403,
+        "y1": 434
+      },
+      "validation": {
+        "width": 358,
+        "height": 104,
+        "foregroundPixels": 4397,
+        "edgeForegroundPixels": 0,
+        "forbiddenForegroundPixels": 0,
+        "sourceIsolationBands": [],
+        "margins": {
+          "left": 5,
+          "right": 2,
+          "top": 3,
+          "bottom": 3
+        },
+        "centerOffset": {
+          "x": 0.0042,
+          "y": 0.0
+        },
+        "passes": true
+      },
+      "note": "Building Materials' orange line-art business-icon cluster only; excludes all labels, values, notes, and source bar.",
+      "runtimeOutput": "data/assets/raster-annotations/home-depot/building-materials-icons-q3-fy26.png",
+      "runtimeCompression": {
+        "enabled": true,
+        "mode": "palette",
+        "colors": 24,
+        "bytes": 2918,
+        "losslessBytes": 12166,
+        "savingsVsLossless": 0.7602,
+        "metrics": {
+          "meanAbsoluteError": 0.5466,
+          "rootMeanSquareError": 2.0921,
+          "p99AbsoluteError": 10.0,
+          "maxChannelDiff": 36,
+          "changedPixelRatio": 0.2271
+        }
+      }
+    },
+    {
+      "key": "home-depot-decor-icons",
+      "output": "data/assets/icon-references/home-depot/crops/decor-icons-q3-fy26.png",
+      "compression": {
+        "enabled": true,
+        "mode": "palette",
+        "colors": 32,
+        "bytes": 3029,
+        "losslessBytes": 11901,
+        "savingsVsLossless": 0.7455,
+        "metrics": {
+          "meanAbsoluteError": 0.9967,
+          "rootMeanSquareError": 2.3675,
+          "p99AbsoluteError": 11.0,
+          "maxChannelDiff": 39,
+          "changedPixelRatio": 0.5552
+        }
+      },
+      "backgroundRemoval": {
+        "enabled": true,
+        "mode": "edge-connected",
+        "tolerance": 8,
+        "background": [
+          242,
+          242,
+          242
+        ],
+        "transparentPixels": 12417,
+        "transparentPixelRatio": 0.4492
+      },
+      "searchBox": {
+        "x": 94,
+        "y": 601,
+        "width": 285,
+        "height": 97
+      },
+      "componentCount": 6,
+      "subjectBox": {
+        "x0": 99,
+        "y0": 606,
+        "x1": 374,
+        "y1": 694
+      },
+      "cropBox": {
+        "x0": 94,
+        "y0": 601,
+        "x1": 379,
+        "y1": 698
+      },
+      "validation": {
+        "width": 285,
+        "height": 97,
+        "foregroundPixels": 8296,
+        "edgeForegroundPixels": 0,
+        "forbiddenForegroundPixels": 0,
+        "sourceIsolationBands": [],
+        "margins": {
+          "left": 5,
+          "right": 5,
+          "top": 5,
+          "bottom": 4
+        },
+        "centerOffset": {
+          "x": 0.0,
+          "y": 0.0052
+        },
+        "passes": true
+      },
+      "note": "Decor's orange line-art furnishing cluster only; excludes all labels, values, notes, and source bar.",
+      "runtimeOutput": "data/assets/raster-annotations/home-depot/decor-icons-q3-fy26.png",
+      "runtimeCompression": {
+        "enabled": true,
+        "mode": "palette",
+        "colors": 32,
+        "bytes": 3029,
+        "losslessBytes": 11901,
+        "savingsVsLossless": 0.7455,
+        "metrics": {
+          "meanAbsoluteError": 0.9967,
+          "rootMeanSquareError": 2.3675,
+          "p99AbsoluteError": 11.0,
+          "maxChannelDiff": 39,
+          "changedPixelRatio": 0.5552
+        }
+      }
+    },
+    {
+      "key": "home-depot-hardlines-icons",
+      "output": "data/assets/icon-references/home-depot/crops/hardlines-icons-q3-fy26.png",
+      "compression": {
+        "enabled": true,
+        "mode": "palette",
+        "colors": 24,
+        "bytes": 2086,
+        "losslessBytes": 9006,
+        "savingsVsLossless": 0.7684,
+        "metrics": {
+          "meanAbsoluteError": 0.589,
+          "rootMeanSquareError": 2.0715,
+          "p99AbsoluteError": 10.0,
+          "maxChannelDiff": 29,
+          "changedPixelRatio": 0.2502
+        }
+      },
+      "backgroundRemoval": {
+        "enabled": true,
+        "mode": "edge-connected",
+        "tolerance": 8,
+        "background": [
+          242,
+          242,
+          242
+        ],
+        "transparentPixels": 16419,
+        "transparentPixelRatio": 0.7534
+      },
+      "searchBox": {
+        "x": 131,
+        "y": 851,
+        "width": 227,
+        "height": 96
+      },
+      "componentCount": 6,
+      "subjectBox": {
+        "x0": 136,
+        "y0": 856,
+        "x1": 352,
+        "y1": 944
+      },
+      "cropBox": {
+        "x0": 131,
+        "y0": 851,
+        "x1": 358,
+        "y1": 947
+      },
+      "validation": {
+        "width": 227,
+        "height": 96,
+        "foregroundPixels": 3140,
+        "edgeForegroundPixels": 0,
+        "forbiddenForegroundPixels": 0,
+        "sourceIsolationBands": [],
+        "margins": {
+          "left": 5,
+          "right": 6,
+          "top": 5,
+          "bottom": 3
+        },
+        "centerOffset": {
+          "x": -0.0022,
+          "y": 0.0104
+        },
+        "passes": true
+      },
+      "note": "Hardlines' orange line-art vehicle and power-tool cluster only; excludes all labels, values, notes, and source bar.",
+      "runtimeOutput": "data/assets/raster-annotations/home-depot/hardlines-icons-q3-fy26.png",
+      "runtimeCompression": {
+        "enabled": true,
+        "mode": "palette",
+        "colors": 24,
+        "bytes": 2086,
+        "losslessBytes": 9006,
+        "savingsVsLossless": 0.7684,
+        "metrics": {
+          "meanAbsoluteError": 0.589,
+          "rootMeanSquareError": 2.0715,
+          "p99AbsoluteError": 10.0,
+          "maxChannelDiff": 29,
+          "changedPixelRatio": 0.2502
+        }
+      }
+    },
+    {
+      "key": "home-depot-other-distributor-logos",
+      "output": "data/assets/icon-references/home-depot/crops/other-distributor-logos-q3-fy26.png",
+      "compression": {
+        "enabled": true,
+        "mode": "palette",
+        "colors": 48,
+        "bytes": 2042,
+        "losslessBytes": 8287,
+        "savingsVsLossless": 0.7536,
+        "metrics": {
+          "meanAbsoluteError": 0.693,
+          "rootMeanSquareError": 1.9196,
+          "p99AbsoluteError": 9.0,
+          "maxChannelDiff": 41,
+          "changedPixelRatio": 0.3257
+        }
+      },
+      "backgroundRemoval": {
+        "enabled": true,
+        "mode": "edge-connected",
+        "tolerance": 8,
+        "background": [
+          242,
+          242,
+          242
+        ],
+        "transparentPixels": 8441,
+        "transparentPixelRatio": 0.6876
+      },
+      "searchBox": {
+        "x": 145,
+        "y": 1074,
+        "width": 198,
+        "height": 62
+      },
+      "componentCount": 16,
+      "subjectBox": {
+        "x0": 150,
+        "y0": 1078,
+        "x1": 337,
+        "y1": 1132
+      },
+      "cropBox": {
+        "x0": 145,
+        "y0": 1074,
+        "x1": 343,
+        "y1": 1136
+      },
+      "validation": {
+        "width": 198,
+        "height": 62,
+        "foregroundPixels": 3176,
+        "edgeForegroundPixels": 0,
+        "forbiddenForegroundPixels": 0,
+        "sourceIsolationBands": [],
+        "margins": {
+          "left": 5,
+          "right": 6,
+          "top": 4,
+          "bottom": 4
+        },
+        "centerOffset": {
+          "x": -0.0025,
+          "y": 0.0
+        },
+        "passes": true
+      },
+      "note": "Other segment's SRS Distribution and GMS company-logo cluster only; excludes its label, value, note, source bar, and publisher footer.",
+      "runtimeOutput": "data/assets/raster-annotations/home-depot/other-distributor-logos-q3-fy26.png",
+      "runtimeCompression": {
+        "enabled": true,
+        "mode": "palette",
+        "colors": 48,
+        "bytes": 2042,
+        "losslessBytes": 8287,
+        "savingsVsLossless": 0.7536,
+        "metrics": {
+          "meanAbsoluteError": 0.693,
+          "rootMeanSquareError": 1.9196,
+          "p99AbsoluteError": 9.0,
+          "maxChannelDiff": 41,
+          "changedPixelRatio": 0.3257
+        }
+      }
+    }
+  ]
+}

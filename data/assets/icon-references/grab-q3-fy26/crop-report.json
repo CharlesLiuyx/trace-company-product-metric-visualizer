@@ -1,0 +1,418 @@
+{
+  "source": "input/processed/grab-q3-fy26.png",
+  "spec": "input/icon-crop-specs/grab-q3-fy26.json",
+  "background": [
+    242,
+    242,
+    242
+  ],
+  "generatedAt": "2026-11-25T20:46:57.796734+00:00",
+  "compression": {
+    "enabled": true,
+    "paletteColors": [
+      256,
+      192,
+      128,
+      96,
+      64,
+      48,
+      32,
+      24,
+      16
+    ],
+    "limits": {
+      "maxMeanAbsoluteError": 1.2,
+      "maxRootMeanSquareError": 3.0,
+      "maxP99AbsoluteError": 12.0,
+      "maxMaxChannelDiff": 72
+    }
+  },
+  "backgroundRemoval": {
+    "enabled": true,
+    "mode": "edge-connected",
+    "tolerance": 6
+  },
+  "runtimeOutputDir": "data/assets/raster-annotations/grab-q3-fy26",
+  "crops": [
+    {
+      "key": "logo",
+      "output": "data/assets/icon-references/grab-q3-fy26/crops/logo.png",
+      "compression": {
+        "enabled": true,
+        "mode": "palette",
+        "colors": 24,
+        "bytes": 5895,
+        "losslessBytes": 33540,
+        "savingsVsLossless": 0.8242,
+        "metrics": {
+          "meanAbsoluteError": 0.2222,
+          "rootMeanSquareError": 1.2723,
+          "p99AbsoluteError": 6.0,
+          "maxChannelDiff": 26,
+          "changedPixelRatio": 0.0944
+        }
+      },
+      "backgroundRemoval": {
+        "enabled": true,
+        "mode": "edge-connected",
+        "tolerance": 6,
+        "background": [
+          242,
+          242,
+          242
+        ],
+        "transparentPixels": 62943,
+        "transparentPixelRatio": 0.6736
+      },
+      "searchBox": {
+        "x": 695,
+        "y": 247,
+        "width": 497,
+        "height": 188
+      },
+      "componentCount": 10,
+      "subjectBox": {
+        "x0": 709,
+        "y0": 256,
+        "x1": 1179,
+        "y1": 424
+      },
+      "cropBox": {
+        "x0": 695,
+        "y0": 247,
+        "x1": 1192,
+        "y1": 435
+      },
+      "validation": {
+        "width": 497,
+        "height": 188,
+        "foregroundPixels": 29845,
+        "edgeForegroundPixels": 0,
+        "forbiddenForegroundPixels": 0,
+        "sourceIsolationBands": [],
+        "margins": {
+          "left": 14,
+          "right": 13,
+          "top": 9,
+          "bottom": 11
+        },
+        "centerOffset": {
+          "x": 0.001,
+          "y": -0.0053
+        },
+        "passes": true
+      },
+      "note": "",
+      "runtimeOutput": "data/assets/raster-annotations/grab-q3-fy26/logo.png",
+      "runtimeCompression": {
+        "enabled": true,
+        "mode": "palette",
+        "colors": 24,
+        "bytes": 5895,
+        "losslessBytes": 33540,
+        "savingsVsLossless": 0.8242,
+        "metrics": {
+          "meanAbsoluteError": 0.2222,
+          "rootMeanSquareError": 1.2723,
+          "p99AbsoluteError": 6.0,
+          "maxChannelDiff": 26,
+          "changedPixelRatio": 0.0944
+        }
+      },
+      "validationSheet": "data/assets/icon-references/grab-q3-fy26/validation-sheets/logo.png",
+      "validationSheetCompression": {
+        "enabled": true,
+        "mode": "rgb-lossless",
+        "colors": null,
+        "bytes": 299757,
+        "losslessBytes": 299757,
+        "savingsVsLossless": 0.0
+      }
+    },
+    {
+      "key": "deliveries",
+      "output": "data/assets/icon-references/grab-q3-fy26/crops/deliveries.png",
+      "compression": {
+        "enabled": true,
+        "mode": "palette",
+        "colors": 128,
+        "bytes": 3651,
+        "losslessBytes": 15823,
+        "savingsVsLossless": 0.7693,
+        "metrics": {
+          "meanAbsoluteError": 0.973,
+          "rootMeanSquareError": 2.4623,
+          "p99AbsoluteError": 11.0,
+          "maxChannelDiff": 36,
+          "changedPixelRatio": 0.5599
+        }
+      },
+      "backgroundRemoval": {
+        "enabled": true,
+        "mode": "edge-connected",
+        "tolerance": 6,
+        "background": [
+          242,
+          242,
+          242
+        ],
+        "transparentPixels": 10491,
+        "transparentPixelRatio": 0.4395
+      },
+      "searchBox": {
+        "x": 142,
+        "y": 388,
+        "width": 219,
+        "height": 109
+      },
+      "componentCount": 3,
+      "subjectBox": {
+        "x0": 154,
+        "y0": 398,
+        "x1": 349,
+        "y1": 491
+      },
+      "cropBox": {
+        "x0": 142,
+        "y0": 388,
+        "x1": 361,
+        "y1": 497
+      },
+      "validation": {
+        "width": 219,
+        "height": 109,
+        "foregroundPixels": 12224,
+        "edgeForegroundPixels": 0,
+        "forbiddenForegroundPixels": 0,
+        "sourceIsolationBands": [],
+        "margins": {
+          "left": 12,
+          "right": 12,
+          "top": 10,
+          "bottom": 6
+        },
+        "centerOffset": {
+          "x": 0.0,
+          "y": 0.0183
+        },
+        "passes": true
+      },
+      "note": "",
+      "runtimeOutput": "data/assets/raster-annotations/grab-q3-fy26/deliveries.png",
+      "runtimeCompression": {
+        "enabled": true,
+        "mode": "palette",
+        "colors": 128,
+        "bytes": 3651,
+        "losslessBytes": 15823,
+        "savingsVsLossless": 0.7693,
+        "metrics": {
+          "meanAbsoluteError": 0.973,
+          "rootMeanSquareError": 2.4623,
+          "p99AbsoluteError": 11.0,
+          "maxChannelDiff": 36,
+          "changedPixelRatio": 0.5599
+        }
+      },
+      "validationSheet": "data/assets/icon-references/grab-q3-fy26/validation-sheets/deliveries.png",
+      "validationSheetCompression": {
+        "enabled": true,
+        "mode": "rgb-lossless",
+        "colors": null,
+        "bytes": 306330,
+        "losslessBytes": 306330,
+        "savingsVsLossless": 0.0
+      }
+    },
+    {
+      "key": "mobility",
+      "output": "data/assets/icon-references/grab-q3-fy26/crops/mobility.png",
+      "compression": {
+        "enabled": true,
+        "mode": "palette",
+        "colors": 64,
+        "bytes": 3297,
+        "losslessBytes": 15431,
+        "savingsVsLossless": 0.7863,
+        "metrics": {
+          "meanAbsoluteError": 0.7943,
+          "rootMeanSquareError": 2.3295,
+          "p99AbsoluteError": 11.0,
+          "maxChannelDiff": 44,
+          "changedPixelRatio": 0.5492
+        }
+      },
+      "backgroundRemoval": {
+        "enabled": true,
+        "mode": "edge-connected",
+        "tolerance": 6,
+        "background": [
+          242,
+          242,
+          242
+        ],
+        "transparentPixels": 11589,
+        "transparentPixelRatio": 0.4439
+      },
+      "searchBox": {
+        "x": 133,
+        "y": 641,
+        "width": 227,
+        "height": 115
+      },
+      "componentCount": 2,
+      "subjectBox": {
+        "x0": 145,
+        "y0": 651,
+        "x1": 347,
+        "y1": 746
+      },
+      "cropBox": {
+        "x0": 133,
+        "y0": 641,
+        "x1": 360,
+        "y1": 756
+      },
+      "validation": {
+        "width": 227,
+        "height": 115,
+        "foregroundPixels": 13859,
+        "edgeForegroundPixels": 0,
+        "forbiddenForegroundPixels": 0,
+        "sourceIsolationBands": [],
+        "margins": {
+          "left": 12,
+          "right": 13,
+          "top": 10,
+          "bottom": 10
+        },
+        "centerOffset": {
+          "x": -0.0022,
+          "y": 0.0
+        },
+        "passes": true
+      },
+      "note": "",
+      "runtimeOutput": "data/assets/raster-annotations/grab-q3-fy26/mobility.png",
+      "runtimeCompression": {
+        "enabled": true,
+        "mode": "palette",
+        "colors": 64,
+        "bytes": 3297,
+        "losslessBytes": 15431,
+        "savingsVsLossless": 0.7863,
+        "metrics": {
+          "meanAbsoluteError": 0.7943,
+          "rootMeanSquareError": 2.3295,
+          "p99AbsoluteError": 11.0,
+          "maxChannelDiff": 44,
+          "changedPixelRatio": 0.5492
+        }
+      },
+      "validationSheet": "data/assets/icon-references/grab-q3-fy26/validation-sheets/mobility.png",
+      "validationSheetCompression": {
+        "enabled": true,
+        "mode": "rgb-lossless",
+        "colors": null,
+        "bytes": 304738,
+        "losslessBytes": 304738,
+        "savingsVsLossless": 0.0
+      }
+    },
+    {
+      "key": "financial_services",
+      "output": "data/assets/icon-references/grab-q3-fy26/crops/financial_services.png",
+      "compression": {
+        "enabled": true,
+        "mode": "palette",
+        "colors": 64,
+        "bytes": 2460,
+        "losslessBytes": 9676,
+        "savingsVsLossless": 0.7458,
+        "metrics": {
+          "meanAbsoluteError": 0.5456,
+          "rootMeanSquareError": 1.9396,
+          "p99AbsoluteError": 9.0,
+          "maxChannelDiff": 39,
+          "changedPixelRatio": 0.4879
+        }
+      },
+      "backgroundRemoval": {
+        "enabled": true,
+        "mode": "edge-connected",
+        "tolerance": 6,
+        "background": [
+          242,
+          242,
+          242
+        ],
+        "transparentPixels": 11236,
+        "transparentPixelRatio": 0.4602
+      },
+      "searchBox": {
+        "x": 135,
+        "y": 887,
+        "width": 224,
+        "height": 109
+      },
+      "componentCount": 2,
+      "subjectBox": {
+        "x0": 150,
+        "y0": 896,
+        "x1": 345,
+        "y1": 988
+      },
+      "cropBox": {
+        "x0": 135,
+        "y0": 887,
+        "x1": 359,
+        "y1": 996
+      },
+      "validation": {
+        "width": 224,
+        "height": 109,
+        "foregroundPixels": 13052,
+        "edgeForegroundPixels": 0,
+        "forbiddenForegroundPixels": 0,
+        "sourceIsolationBands": [],
+        "margins": {
+          "left": 15,
+          "right": 14,
+          "top": 9,
+          "bottom": 8
+        },
+        "centerOffset": {
+          "x": 0.0022,
+          "y": 0.0046
+        },
+        "passes": true
+      },
+      "note": "",
+      "runtimeOutput": "data/assets/raster-annotations/grab-q3-fy26/financial_services.png",
+      "runtimeCompression": {
+        "enabled": true,
+        "mode": "palette",
+        "colors": 64,
+        "bytes": 2460,
+        "losslessBytes": 9676,
+        "savingsVsLossless": 0.7458,
+        "metrics": {
+          "meanAbsoluteError": 0.5456,
+          "rootMeanSquareError": 1.9396,
+          "p99AbsoluteError": 9.0,
+          "maxChannelDiff": 39,
+          "changedPixelRatio": 0.4879
+        }
+      },
+      "validationSheet": "data/assets/icon-references/grab-q3-fy26/validation-sheets/financial_services.png",
+      "validationSheetCompression": {
+        "enabled": true,
+        "mode": "rgb-lossless",
+        "colors": null,
+        "bytes": 295905,
+        "losslessBytes": 295905,
+        "savingsVsLossless": 0.0
+      }
+    }
+  ]
+}

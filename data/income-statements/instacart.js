@@ -1039,3 +1039,309 @@ window.INCOME_STATEMENT_SSOT.records.push({
     }
   ]
 });
+window.INCOME_STATEMENT_SSOT.records.push({
+  "key": "instacart-q3-fy26",
+  "company": "Instacart",
+  "period": "Q3 FY26",
+  "periodNote": "Ending Sep. 2026",
+  "currency": "$",
+  "unit": "M",
+  "decimals": 0,
+  "sourceImage": "input/processed/instacart-q3-fy26.png",
+  "roundingTolerance": 0.5,
+  "revenue": {
+    "total": 1095,
+    "notes": [
+      "+17% Y/Y"
+    ],
+    "items": [
+      {
+        "id": "transaction",
+        "label": "Transaction",
+        "value": 764,
+        "notes": [
+          "+14% Y/Y",
+          "Retailer Fees",
+          "Customer Fees"
+        ]
+      },
+      {
+        "id": "advertising_other",
+        "label": "Advertising & Other",
+        "value": 331,
+        "notes": [
+          "+23% Y/Y",
+          "Per Click & Fixed Fee"
+        ]
+      }
+    ]
+  },
+  "costs": {
+    "costOfRevenue": {
+      "id": "cost_of_revenue",
+      "label": "Cost of revenue",
+      "value": 309
+    },
+    "operatingExpenses": {
+      "total": 612,
+      "items": [
+        {
+          "id": "sm",
+          "label": "S&M",
+          "value": 242,
+          "notes": [
+            "22% of revenue",
+            "+0pp Y/Y"
+          ]
+        },
+        {
+          "id": "rnd",
+          "label": "R&D",
+          "value": 194,
+          "notes": [
+            "18% of revenue",
+            "(0pp) Y/Y"
+          ]
+        },
+        {
+          "id": "ga",
+          "label": "G&A",
+          "value": 106,
+          "notes": [
+            "10% of revenue",
+            "+0pp Y/Y"
+          ]
+        },
+        {
+          "id": "operations",
+          "label": "Operations",
+          "value": 70,
+          "notes": [
+            "6% of revenue",
+            "(0pp) Y/Y"
+          ]
+        }
+      ]
+    },
+    "tax": {
+      "id": "tax",
+      "label": "Tax",
+      "value": 34
+    }
+  },
+  "otherIncome": {
+    "total": 7,
+    "items": [
+      {
+        "id": "other",
+        "label": "Other",
+        "value": 7
+      }
+    ]
+  },
+  "otherExpenses": {
+    "total": 0,
+    "items": []
+  },
+  "profit": {
+    "gross": {
+      "id": "gross_profit",
+      "label": "Gross profit",
+      "value": 786,
+      "notes": [
+        "72% margin",
+        "(2pp) Y/Y"
+      ]
+    },
+    "operating": {
+      "id": "operating_profit",
+      "label": "Operating profit",
+      "value": 174,
+      "notes": [
+        "16% margin",
+        "(2pp) Y/Y"
+      ]
+    },
+    "net": {
+      "id": "net_profit",
+      "label": "Net profit",
+      "value": 147,
+      "notes": [
+        "13% margin",
+        "(2pp) Y/Y"
+      ]
+    }
+  },
+  "operatingMetrics": [
+    {
+      "id": "gtv",
+      "label": "GTV",
+      "value": "10.5",
+      "unit": "B",
+      "currency": "USD",
+      "comparison": "eq",
+      "literal": "$10.5B",
+      "basis": "unspecified",
+      "notes": [
+        "+15% Y/Y"
+      ],
+      "quote": "GTV\n$10.5B\n+15% Y/Y",
+      "anchor": {
+        "type": "image-box",
+        "box": [
+          130,
+          1165,
+          172,
+          151
+        ]
+      }
+    },
+    {
+      "id": "orders",
+      "label": "Orders",
+      "value": "91400000",
+      "unit": "count",
+      "currency": null,
+      "comparison": "eq",
+      "literal": "91.4M",
+      "basis": "unspecified",
+      "notes": [
+        "+10% Y/Y"
+      ],
+      "quote": "Orders\n91.4M\n+10% Y/Y",
+      "anchor": {
+        "type": "image-box",
+        "box": [
+          314,
+          1165,
+          159,
+          151
+        ]
+      }
+    }
+  ],
+  "i18n": {
+    "zh": {
+      "period": "2026 财年第三季度",
+      "periodNote": "截至 2026 年 9 月",
+      "revenue": {
+        "notes": [
+          "同比 +17%"
+        ],
+        "items": [
+          {
+            "id": "transaction",
+            "label": "交易",
+            "notes": [
+              "同比 +14%",
+              "零售商费用",
+              "客户费用"
+            ]
+          },
+          {
+            "id": "advertising_other",
+            "label": "广告及其他",
+            "notes": [
+              "同比 +23%",
+              "按点击与固定费用"
+            ]
+          }
+        ]
+      },
+      "costs": {
+        "costOfRevenue": {
+          "label": "收入成本"
+        },
+        "operatingExpenses": {
+          "items": [
+            {
+              "id": "sm",
+              "label": "销售与市场",
+              "notes": [
+                "占收入 22%",
+                "同比 +0 个百分点"
+              ]
+            },
+            {
+              "id": "rnd",
+              "label": "研发",
+              "notes": [
+                "占收入 18%",
+                "同比 (0 个百分点)"
+              ]
+            },
+            {
+              "id": "ga",
+              "label": "管理费用",
+              "notes": [
+                "占收入 10%",
+                "同比 +0 个百分点"
+              ]
+            },
+            {
+              "id": "operations",
+              "label": "运营",
+              "notes": [
+                "占收入 6%",
+                "同比 (0 个百分点)"
+              ]
+            }
+          ]
+        },
+        "tax": {
+          "label": "税费"
+        }
+      },
+      "otherIncome": {
+        "items": [
+          {
+            "id": "other",
+            "label": "其他收入"
+          }
+        ]
+      },
+      "profit": {
+        "gross": {
+          "id": "gross_profit",
+          "label": "毛利润",
+          "notes": [
+            "利润率 72%",
+            "同比 (2 个百分点)"
+          ]
+        },
+        "operating": {
+          "id": "operating_profit",
+          "label": "营业利润",
+          "notes": [
+            "利润率 16%",
+            "同比 (2 个百分点)"
+          ]
+        },
+        "net": {
+          "id": "net_profit",
+          "label": "净利润",
+          "notes": [
+            "利润率 13%",
+            "同比 (2 个百分点)"
+          ]
+        }
+      },
+      "operatingMetrics": [
+        {
+          "id": "gtv",
+          "label": "GTV",
+          "notes": [
+            "同比 +15%"
+          ]
+        },
+        {
+          "id": "orders",
+          "label": "订单",
+          "notes": [
+            "同比 +10%"
+          ]
+        }
+      ]
+    }
+  }
+});

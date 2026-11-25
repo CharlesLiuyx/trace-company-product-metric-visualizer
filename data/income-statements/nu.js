@@ -1,5 +1,349 @@
 /* Pure income-statement SSOT; Source-rounded values. */
 (function(global){const ssot=global.INCOME_STATEMENT_SSOT=global.INCOME_STATEMENT_SSOT||{schemaVersion:1,records:[]};ssot.records.push({
+  "key": "nu-q3-fy26",
+  "company": "Nu",
+  "period": "Q3 FY26",
+  "periodNote": "Ending Sep. 2026",
+  "currency": "$",
+  "unit": "B",
+  "decimals": 1,
+  "sourceImage": "input/processed/nu-q3-fy26.png",
+  "roundingTolerance": 0.101,
+  "revenue": {
+    "notes": [
+      "+39% Y/Y"
+    ],
+    "items": [
+      {
+        "label": "Interest income",
+        "id": "interest_income",
+        "value": 5.0,
+        "notes": [
+          "+40% Y/Y"
+        ],
+        "children": [
+          {
+            "label": "Credit card",
+            "id": "credit_card",
+            "value": 1.9,
+            "notes": [
+              "+56% Y/Y"
+            ]
+          },
+          {
+            "label": "Lending",
+            "id": "lending",
+            "value": 1.8,
+            "notes": [
+              "+41% Y/Y"
+            ]
+          },
+          {
+            "label": "Other",
+            "id": "other_interest",
+            "value": 1.3,
+            "notes": [
+              "+20% Y/Y"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Fee & commission income",
+        "id": "fee_commission_income",
+        "value": 0.8,
+        "notes": [
+          "+37% Y/Y"
+        ]
+      }
+    ],
+    "total": 5.8
+  },
+  "costs": {
+    "costOfRevenue": {
+      "label": "Interest, credit loss, and transactional costs",
+      "items": [
+        {
+          "label": "Interest & other",
+          "id": "interest_other",
+          "value": 1.6
+        },
+        {
+          "label": "Credit loss allowance",
+          "id": "credit_loss_allowance",
+          "value": 1.7
+        },
+        {
+          "label": "Transactional",
+          "id": "transactional",
+          "value": 0.1
+        }
+      ],
+      "value": 3.4
+    },
+    "operatingExpenses": {
+      "items": [
+        {
+          "label": "G&A",
+          "id": "ga",
+          "value": 0.6,
+          "notes": [
+            "10% of revenue",
+            "+2pp Y/Y"
+          ]
+        },
+        {
+          "label": "Customer Support",
+          "id": "customer_support",
+          "value": 0.2,
+          "notes": [
+            "4% of revenue",
+            "(0pp) Y/Y"
+          ]
+        },
+        {
+          "label": "Other expenses",
+          "id": "other_expenses",
+          "value": 0.1,
+          "notes": [
+            "2% of revenue",
+            "(0pp) Y/Y",
+            "The Source amount matches other expenses net of other income in the IFRS statement."
+          ]
+        },
+        {
+          "label": "Marketing",
+          "id": "marketing",
+          "value": 0.1,
+          "notes": [
+            "2% of revenue",
+            "+0pp Y/Y"
+          ]
+        }
+      ],
+      "total": 1.1
+    },
+    "tax": {
+      "label": "Tax",
+      "id": "tax",
+      "value": 0.3
+    }
+  },
+  "profit": {
+    "gross": {
+      "label": "Gross profit",
+      "id": "gross_profit",
+      "value": 2.4,
+      "notes": [
+        "42% margin",
+        "(2pp) Y/Y"
+      ]
+    },
+    "operating": {
+      "label": "Pretax income",
+      "id": "pretax_income",
+      "value": 1.4,
+      "notes": [
+        "23% margin",
+        "(3pp) Y/Y",
+        "Source amounts are independently rounded. Nu separately reports a share of loss in associates ($8.341M), which the graphic does not show."
+      ]
+    },
+    "net": {
+      "label": "Net income",
+      "id": "net_income",
+      "value": 1.1,
+      "notes": [
+        "19% margin",
+        "(0pp) Y/Y"
+      ]
+    }
+  },
+  "operatingMetrics": [
+    {
+      "id": "customers",
+      "label": "Customers",
+      "value": "143000000",
+      "unit": "count",
+      "currency": null,
+      "comparison": "eq",
+      "literal": "143M",
+      "basis": "unspecified",
+      "notes": [
+        "+12% Y/Y"
+      ],
+      "anchor": {
+        "type": "image-box",
+        "box": [
+          71,
+          1202,
+          211,
+          150
+        ]
+      },
+      "quote": "Customers\n143M\n+12% Y/Y"
+    },
+    {
+      "id": "deposits",
+      "label": "Deposits",
+      "value": "47.5",
+      "unit": "B",
+      "currency": "USD",
+      "comparison": "eq",
+      "literal": "$47.5B",
+      "basis": "unspecified",
+      "notes": [
+        "+19% Y/Y"
+      ],
+      "anchor": {
+        "type": "image-box",
+        "box": [
+          292,
+          1202,
+          211,
+          150
+        ]
+      },
+      "quote": "Deposits\n$47.5B\n+19% Y/Y"
+    }
+  ],
+  "i18n": {
+    "zh": {
+      "period": "2026 财年第三季度",
+      "periodNote": "截至 2026 年 9 月",
+      "revenue": {
+        "notes": [
+          "同比 +39%"
+        ],
+        "items": [
+          {
+            "label": "利息收入",
+            "notes": [
+              "同比 +40%"
+            ],
+            "children": [
+              {
+                "label": "信用卡",
+                "notes": [
+                  "同比 +56%"
+                ]
+              },
+              {
+                "label": "贷款",
+                "notes": [
+                  "同比 +41%"
+                ]
+              },
+              {
+                "label": "其他",
+                "notes": [
+                  "同比 +20%"
+                ]
+              }
+            ]
+          },
+          {
+            "label": "手续费及佣金收入",
+            "notes": [
+              "同比 +37%"
+            ]
+          }
+        ]
+      },
+      "costs": {
+        "costOfRevenue": {
+          "label": "利息、信用损失及交易成本",
+          "items": [
+            {
+              "label": "利息及其他费用"
+            },
+            {
+              "label": "信用损失拨备"
+            },
+            {
+              "label": "交易费用"
+            }
+          ]
+        },
+        "operatingExpenses": {
+          "items": [
+            {
+              "label": "一般及行政费用",
+              "notes": [
+                "占收入 10%",
+                "同比 +2 个百分点"
+              ]
+            },
+            {
+              "label": "客户支持",
+              "notes": [
+                "占收入 4%",
+                "同比 (0 个百分点)"
+              ]
+            },
+            {
+              "label": "其他费用",
+              "notes": [
+                "占收入 2%",
+                "同比 (0 个百分点)",
+                "原图金额对应 IFRS 财报中其他费用扣除其他收入后的净额。"
+              ]
+            },
+            {
+              "label": "营销费用",
+              "notes": [
+                "占收入 2%",
+                "同比 +0 个百分点"
+              ]
+            }
+          ]
+        },
+        "tax": {
+          "label": "所得税"
+        }
+      },
+      "profit": {
+        "gross": {
+          "label": "毛利润",
+          "notes": [
+            "利润率 42%",
+            "同比 (2 个百分点)"
+          ]
+        },
+        "operating": {
+          "label": "税前利润",
+          "notes": [
+            "利润率 23%",
+            "同比 (3 个百分点)",
+            "原图金额各自四舍五入。Nu 的 IFRS 财报另列联营公司亏损 ($8.341M)，原图未单列。"
+          ]
+        },
+        "net": {
+          "label": "净利润",
+          "notes": [
+            "利润率 19%",
+            "同比 (0 个百分点)"
+          ]
+        }
+      },
+      "operatingMetrics": [
+        {
+          "label": "客户",
+          "notes": [
+            "同比 +12%"
+          ]
+        },
+        {
+          "label": "存款",
+          "notes": [
+            "同比 +19%"
+          ]
+        }
+      ]
+    }
+  }
+});
+ssot.records.push({
   "key": "nu-q2-fy26",
   "company": "Nu",
   "period": "Q2 FY26",

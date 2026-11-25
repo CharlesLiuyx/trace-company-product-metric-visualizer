@@ -458,4 +458,256 @@
     }
   ]
 });
+ssot.records.push({
+  "key": "nutanix-q1-fy27",
+  "company": "Nutanix",
+  "period": "Q1 FY27",
+  "periodNote": "Ending Oct. 2026",
+  "currency": "$",
+  "unit": "M",
+  "decimals": 0,
+  "sourceImage": "input/processed/nutanix-q1-fy27.png",
+  "roundingTolerance": 1,
+  "revenue": {
+    "notes": [
+      "+15% Y/Y"
+    ],
+    "items": [
+      {
+        "id": "subscription",
+        "label": "Subscription",
+        "value": 735,
+        "notes": [
+          "+15% Y/Y"
+        ]
+      },
+      {
+        "id": "professional_services",
+        "label": "Professional services & Other",
+        "value": 37,
+        "notes": [
+          "+13% Y/Y"
+        ]
+      }
+    ],
+    "total": 772
+  },
+  "costs": {
+    "costOfRevenue": {
+      "id": "cost_of_revenue",
+      "label": "Cost of revenue",
+      "value": 96,
+      "notes": []
+    },
+    "operatingExpenses": {
+      "items": [
+        {
+          "id": "sm",
+          "label": "S&M",
+          "value": 278,
+          "notes": [
+            "36% of revenue",
+            "(7pp) Y/Y"
+          ]
+        },
+        {
+          "id": "rnd",
+          "label": "R&D",
+          "value": 180,
+          "notes": [
+            "23% of revenue",
+            "(5pp) Y/Y"
+          ]
+        },
+        {
+          "id": "ga",
+          "label": "G&A",
+          "value": 76,
+          "notes": [
+            "10% of revenue",
+            "+1pp Y/Y"
+          ]
+        }
+      ],
+      "total": 533
+    },
+    "tax": {
+      "id": "tax",
+      "label": "Tax",
+      "value": 18,
+      "notes": []
+    }
+  },
+  "otherIncome": {
+    "items": [
+      {
+        "id": "interest",
+        "label": "Interest",
+        "value": 19,
+        "notes": []
+      }
+    ],
+    "total": 19
+  },
+  "profit": {
+    "gross": {
+      "id": "gross_profit",
+      "label": "Gross profit",
+      "value": 676,
+      "notes": [
+        "88% margin",
+        "+1pp Y/Y"
+      ]
+    },
+    "operating": {
+      "id": "operating_profit",
+      "label": "Operating profit",
+      "value": 143,
+      "notes": [
+        "18% margin",
+        "+11pp Y/Y"
+      ]
+    },
+    "net": {
+      "id": "net_profit",
+      "label": "Net profit",
+      "value": 144,
+      "notes": [
+        "19% margin",
+        "+9pp Y/Y"
+      ]
+    }
+  },
+  "otherExpenses": {
+    "total": 0,
+    "items": []
+  },
+  "operatingMetrics": [
+    {
+      "id": "arr",
+      "label": "ARR",
+      "value": "2.54",
+      "unit": "B",
+      "currency": "USD",
+      "comparison": "eq",
+      "literal": "$2.54B",
+      "basis": "unspecified",
+      "quote": "ARR $2.54B +16% Y/Y",
+      "notes": [
+        "+16% Y/Y"
+      ],
+      "anchor": {
+        "type": "image-box",
+        "box": [
+          194,
+          1169,
+          164,
+          164
+        ]
+      }
+    }
+  ],
+  "i18n": {
+    "zh": {
+      "period": "2027 财年第一季度",
+      "periodNote": "截至 2026 年 10 月",
+      "revenue": {
+        "notes": [
+          "同比 +15%"
+        ],
+        "items": [
+          {
+            "id": "subscription",
+            "label": "订阅",
+            "notes": [
+              "同比 +15%"
+            ]
+          },
+          {
+            "id": "professional_services",
+            "label": "专业服务及其他",
+            "notes": [
+              "同比 +13%"
+            ]
+          }
+        ]
+      },
+      "costs": {
+        "costOfRevenue": {
+          "id": "cost_of_revenue",
+          "label": "收入成本",
+          "notes": []
+        },
+        "operatingExpenses": {
+          "items": [
+            {
+              "id": "sm",
+              "label": "销售与营销",
+              "notes": [
+                "占收入 36%",
+                "同比 (7 个百分点)"
+              ]
+            },
+            {
+              "id": "rnd",
+              "label": "研发",
+              "notes": [
+                "占收入 23%",
+                "同比 (5 个百分点)"
+              ]
+            },
+            {
+              "id": "ga",
+              "label": "一般及行政",
+              "notes": [
+                "占收入 10%",
+                "同比 +1 个百分点"
+              ]
+            }
+          ]
+        },
+        "tax": {
+          "id": "tax",
+          "label": "所得税",
+          "notes": []
+        }
+      },
+      "otherIncome": {
+        "items": [
+          {
+            "id": "interest",
+            "label": "利息",
+            "notes": []
+          }
+        ]
+      },
+      "profit": {
+        "gross": {
+          "id": "gross_profit",
+          "label": "毛利润",
+          "notes": [
+            "毛利率 88%",
+            "同比 +1 个百分点"
+          ]
+        },
+        "operating": {
+          "id": "operating_profit",
+          "label": "营业利润",
+          "notes": [
+            "营业利润率 18%",
+            "同比 +11 个百分点"
+          ]
+        },
+        "net": {
+          "id": "net_profit",
+          "label": "净利润",
+          "notes": [
+            "净利率 19%",
+            "同比 +9 个百分点"
+          ]
+        }
+      }
+    }
+  }
+});
 })(window);

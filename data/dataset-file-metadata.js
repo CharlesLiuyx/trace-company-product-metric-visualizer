@@ -4,7 +4,7 @@
  */
 (function () {
   window.DATASET_FILE_METADATA = {
-  "generatedAt": "2026-11-06T16:34:00.000Z",
+  "generatedAt": "2026-11-25T21:13:40.857Z",
   "source": "git author times of dataset view and metric source files (fs mtime until first commit)",
   "files": {
     "alphabet-q1-fy26": {
@@ -13091,6 +13091,666 @@
       "path": "data/datasets/veeva-q4-fy25.js",
       "updatedAtMs": 1793978810918,
       "updatedAt": "2026-11-06T15:26:50.918Z",
+      "timeSource": "publication"
+    },
+    "affirm-q1-fy27": {
+      "path": "data/datasets/affirm-q1-fy27.js",
+      "updatedAtMs": 1795640222608,
+      "updatedAt": "2026-11-25T20:57:02.608Z",
+      "timeSource": "publication"
+    },
+    "airbnb-q3-fy26": {
+      "path": "data/datasets/airbnb-q3-fy26.js",
+      "updatedAtMs": 1795640319172,
+      "updatedAt": "2026-11-25T20:58:39.172Z",
+      "timeSource": "publication"
+    },
+    "alibaba-q2-fy27": {
+      "path": "data/datasets/alibaba-q2-fy27.js",
+      "updatedAtMs": 1795639575880,
+      "updatedAt": "2026-11-25T20:46:15.880Z",
+      "timeSource": "publication"
+    },
+    "amc-q3-fy26": {
+      "path": "data/datasets/amc-q3-fy26.js",
+      "updatedAtMs": 1795639694040,
+      "updatedAt": "2026-11-25T20:48:14.040Z",
+      "timeSource": "publication"
+    },
+    "amd-q3-fy26": {
+      "path": "data/datasets/amd-q3-fy26.js",
+      "updatedAtMs": 1795639476032,
+      "updatedAt": "2026-11-25T20:44:36.032Z",
+      "timeSource": "publication"
+    },
+    "amer-sports-q3-fy26": {
+      "path": "data/datasets/amer-sports-q3-fy26.js",
+      "updatedAtMs": 1795640863834,
+      "updatedAt": "2026-11-25T21:07:43.834Z",
+      "timeSource": "publication"
+    },
+    "amgen-q3-fy26": {
+      "path": "data/datasets/amgen-q3-fy26.js",
+      "updatedAtMs": 1795640277468,
+      "updatedAt": "2026-11-25T20:57:57.468Z",
+      "timeSource": "publication"
+    },
+    "analog-devices-q4-fy26": {
+      "path": "data/datasets/analog-devices-q4-fy26.js",
+      "updatedAtMs": 1795639492950,
+      "updatedAt": "2026-11-25T20:44:52.950Z",
+      "timeSource": "publication"
+    },
+    "anthropic-q3-fy26": {
+      "path": "data/datasets/anthropic-q3-fy26.js",
+      "updatedAtMs": 1795639460270,
+      "updatedAt": "2026-11-25T20:44:20.270Z",
+      "timeSource": "publication"
+    },
+    "apple-q4-fy26": {
+      "path": "data/datasets/apple-q4-fy26.js",
+      "updatedAtMs": 1795639456618,
+      "updatedAt": "2026-11-25T20:44:16.618Z",
+      "timeSource": "publication"
+    },
+    "applied-materials-q4-fy26": {
+      "path": "data/datasets/applied-materials-q4-fy26.js",
+      "updatedAtMs": 1795639500296,
+      "updatedAt": "2026-11-25T20:45:00.296Z",
+      "timeSource": "publication"
+    },
+    "applovin-q3-fy26": {
+      "path": "data/datasets/applovin-q3-fy26.js",
+      "updatedAtMs": 1795640604474,
+      "updatedAt": "2026-11-25T21:03:24.474Z",
+      "timeSource": "publication"
+    },
+    "aramco-q3-fy26": {
+      "path": "data/datasets/aramco-q3-fy26.js",
+      "updatedAtMs": 1795641217832,
+      "updatedAt": "2026-11-25T21:13:37.832Z",
+      "timeSource": "publication"
+    },
+    "arista-q3-fy26": {
+      "path": "data/datasets/arista-q3-fy26.js",
+      "updatedAtMs": 1795640461587,
+      "updatedAt": "2026-11-25T21:01:01.587Z",
+      "timeSource": "publication"
+    },
+    "arm-q2-fy27": {
+      "path": "data/datasets/arm-q2-fy27.js",
+      "updatedAtMs": 1795639475346,
+      "updatedAt": "2026-11-25T20:44:35.346Z",
+      "timeSource": "publication"
+    },
+    "astera-labs-q3-fy26": {
+      "path": "data/datasets/astera-labs-q3-fy26.js",
+      "updatedAtMs": 1795639512306,
+      "updatedAt": "2026-11-25T20:45:12.306Z",
+      "timeSource": "publication"
+    },
+    "atlassian-q1-fy27": {
+      "path": "data/datasets/atlassian-q1-fy27.js",
+      "updatedAtMs": 1795640122756,
+      "updatedAt": "2026-11-25T20:55:22.756Z",
+      "timeSource": "publication"
+    },
+    "autodesk-q3-fy27": {
+      "path": "data/datasets/autodesk-q3-fy27.js",
+      "updatedAtMs": 1795640966251,
+      "updatedAt": "2026-11-25T21:09:26.251Z",
+      "timeSource": "publication"
+    },
+    "axon-q3-fy26": {
+      "path": "data/datasets/axon-q3-fy26.js",
+      "updatedAtMs": 1795640581909,
+      "updatedAt": "2026-11-25T21:03:01.909Z",
+      "timeSource": "publication"
+    },
+    "bending-spoons-q3-fy26": {
+      "path": "data/datasets/bending-spoons-q3-fy26.js",
+      "updatedAtMs": 1795641220857,
+      "updatedAt": "2026-11-25T21:13:40.857Z",
+      "timeSource": "publication"
+    },
+    "best-buy-q3-fy27": {
+      "path": "data/datasets/best-buy-q3-fy27.js",
+      "updatedAtMs": 1795639548318,
+      "updatedAt": "2026-11-25T20:45:48.318Z",
+      "timeSource": "publication"
+    },
+    "block-q3-fy26": {
+      "path": "data/datasets/block-q3-fy26.js",
+      "updatedAtMs": 1795640103276,
+      "updatedAt": "2026-11-25T20:55:03.276Z",
+      "timeSource": "publication"
+    },
+    "booking-q3-fy26": {
+      "path": "data/datasets/booking-q3-fy26.js",
+      "updatedAtMs": 1795640336876,
+      "updatedAt": "2026-11-25T20:58:56.876Z",
+      "timeSource": "publication"
+    },
+    "celsius-q3-fy26": {
+      "path": "data/datasets/celsius-q3-fy26.js",
+      "updatedAtMs": 1795641180730,
+      "updatedAt": "2026-11-25T21:13:00.730Z",
+      "timeSource": "publication"
+    },
+    "cerebras-q3-fy26": {
+      "path": "data/datasets/cerebras-q3-fy26.js",
+      "updatedAtMs": 1795639485256,
+      "updatedAt": "2026-11-25T20:44:45.256Z",
+      "timeSource": "publication"
+    },
+    "chime-q3-fy26": {
+      "path": "data/datasets/chime-q3-fy26.js",
+      "updatedAtMs": 1795641121211,
+      "updatedAt": "2026-11-25T21:12:01.211Z",
+      "timeSource": "publication"
+    },
+    "circle-q3-fy26": {
+      "path": "data/datasets/circle-q3-fy26.js",
+      "updatedAtMs": 1795641093318,
+      "updatedAt": "2026-11-25T21:11:33.318Z",
+      "timeSource": "publication"
+    },
+    "cisco-q1-fy27": {
+      "path": "data/datasets/cisco-q1-fy27.js",
+      "updatedAtMs": 1795640469029,
+      "updatedAt": "2026-11-25T21:01:09.029Z",
+      "timeSource": "publication"
+    },
+    "cloudflare-q3-fy26": {
+      "path": "data/datasets/cloudflare-q3-fy26.js",
+      "updatedAtMs": 1795640892581,
+      "updatedAt": "2026-11-25T21:08:12.581Z",
+      "timeSource": "publication"
+    },
+    "coreweave-q3-fy26": {
+      "path": "data/datasets/coreweave-q3-fy26.js",
+      "updatedAtMs": 1795639507377,
+      "updatedAt": "2026-11-25T20:45:07.377Z",
+      "timeSource": "publication"
+    },
+    "coupang-q3-fy26": {
+      "path": "data/datasets/coupang-q3-fy26.js",
+      "updatedAtMs": 1795640045981,
+      "updatedAt": "2026-11-25T20:54:05.981Z",
+      "timeSource": "publication"
+    },
+    "crowdstrike-q3-fy27": {
+      "path": "data/datasets/crowdstrike-q3-fy27.js",
+      "updatedAtMs": 1795640721324,
+      "updatedAt": "2026-11-25T21:05:21.324Z",
+      "timeSource": "publication"
+    },
+    "datadog-q3-fy26": {
+      "path": "data/datasets/datadog-q3-fy26.js",
+      "updatedAtMs": 1795640673608,
+      "updatedAt": "2026-11-25T21:04:33.608Z",
+      "timeSource": "publication"
+    },
+    "dell-q3-fy27": {
+      "path": "data/datasets/dell-q3-fy27.js",
+      "updatedAtMs": 1795639511074,
+      "updatedAt": "2026-11-25T20:45:11.074Z",
+      "timeSource": "publication"
+    },
+    "digital-ocean-q3-fy26": {
+      "path": "data/datasets/digital-ocean-q3-fy26.js",
+      "updatedAtMs": 1795641064168,
+      "updatedAt": "2026-11-25T21:11:04.168Z",
+      "timeSource": "publication"
+    },
+    "dlocal-q3-fy26": {
+      "path": "data/datasets/dlocal-q3-fy26.js",
+      "updatedAtMs": 1795640064460,
+      "updatedAt": "2026-11-25T20:54:24.460Z",
+      "timeSource": "publication"
+    },
+    "docebo-q3-fy26": {
+      "path": "data/datasets/docebo-q3-fy26.js",
+      "updatedAtMs": 1795641081178,
+      "updatedAt": "2026-11-25T21:11:21.178Z",
+      "timeSource": "publication"
+    },
+    "doordash-q3-fy26": {
+      "path": "data/datasets/doordash-q3-fy26.js",
+      "updatedAtMs": 1795639555105,
+      "updatedAt": "2026-11-25T20:45:55.105Z",
+      "timeSource": "publication"
+    },
+    "draftkings-q3-fy26": {
+      "path": "data/datasets/draftkings-q3-fy26.js",
+      "updatedAtMs": 1795640819467,
+      "updatedAt": "2026-11-25T21:06:59.467Z",
+      "timeSource": "publication"
+    },
+    "duolingo-q3-fy26": {
+      "path": "data/datasets/duolingo-q3-fy26.js",
+      "updatedAtMs": 1795640017645,
+      "updatedAt": "2026-11-25T20:53:37.645Z",
+      "timeSource": "publication"
+    },
+    "dynatrace-q2-fy27": {
+      "path": "data/datasets/dynatrace-q2-fy27.js",
+      "updatedAtMs": 1795640522235,
+      "updatedAt": "2026-11-25T21:02:02.235Z",
+      "timeSource": "publication"
+    },
+    "elastic-q2-fy27": {
+      "path": "data/datasets/elastic-q2-fy27.js",
+      "updatedAtMs": 1795640705246,
+      "updatedAt": "2026-11-25T21:05:05.246Z",
+      "timeSource": "publication"
+    },
+    "expedia-q3-fy26": {
+      "path": "data/datasets/expedia-q3-fy26.js",
+      "updatedAtMs": 1795640366380,
+      "updatedAt": "2026-11-25T20:59:26.380Z",
+      "timeSource": "publication"
+    },
+    "ferrari-q3-fy26": {
+      "path": "data/datasets/ferrari-q3-fy26.js",
+      "updatedAtMs": 1795640859468,
+      "updatedAt": "2026-11-25T21:07:39.468Z",
+      "timeSource": "publication"
+    },
+    "figma-q3-fy26": {
+      "path": "data/datasets/figma-q3-fy26.js",
+      "updatedAtMs": 1795640577269,
+      "updatedAt": "2026-11-25T21:02:57.269Z",
+      "timeSource": "publication"
+    },
+    "fiserv-q3-fy26": {
+      "path": "data/datasets/fiserv-q3-fy26.js",
+      "updatedAtMs": 1795641148468,
+      "updatedAt": "2026-11-25T21:12:28.468Z",
+      "timeSource": "publication"
+    },
+    "flutter-q3-fy26": {
+      "path": "data/datasets/flutter-q3-fy26.js",
+      "updatedAtMs": 1795640771944,
+      "updatedAt": "2026-11-25T21:06:11.944Z",
+      "timeSource": "publication"
+    },
+    "fox-q1-fy27": {
+      "path": "data/datasets/fox-q1-fy27.js",
+      "updatedAtMs": 1795640021094,
+      "updatedAt": "2026-11-25T20:53:41.094Z",
+      "timeSource": "publication"
+    },
+    "global-e-q3-fy26": {
+      "path": "data/datasets/global-e-q3-fy26.js",
+      "updatedAtMs": 1795640210323,
+      "updatedAt": "2026-11-25T20:56:50.323Z",
+      "timeSource": "publication"
+    },
+    "global-payments-q3-fy26": {
+      "path": "data/datasets/global-payments-q3-fy26.js",
+      "updatedAtMs": 1795641174760,
+      "updatedAt": "2026-11-25T21:12:54.760Z",
+      "timeSource": "publication"
+    },
+    "grab-q3-fy26": {
+      "path": "data/datasets/grab-q3-fy26.js",
+      "updatedAtMs": 1795639548900,
+      "updatedAt": "2026-11-25T20:45:48.900Z",
+      "timeSource": "publication"
+    },
+    "hims-hers-q3-fy26": {
+      "path": "data/datasets/hims-hers-q3-fy26.js",
+      "updatedAtMs": 1795640888163,
+      "updatedAt": "2026-11-25T21:08:08.163Z",
+      "timeSource": "publication"
+    },
+    "home-depot-q3-fy26": {
+      "path": "data/datasets/home-depot-q3-fy26.js",
+      "updatedAtMs": 1795639577124,
+      "updatedAt": "2026-11-25T20:46:17.124Z",
+      "timeSource": "publication"
+    },
+    "hp-q4-fy26": {
+      "path": "data/datasets/hp-q4-fy26.js",
+      "updatedAtMs": 1795639515536,
+      "updatedAt": "2026-11-25T20:45:15.536Z",
+      "timeSource": "publication"
+    },
+    "hpe-q4-fy26": {
+      "path": "data/datasets/hpe-q4-fy26.js",
+      "updatedAtMs": 1795639527297,
+      "updatedAt": "2026-11-25T20:45:27.297Z",
+      "timeSource": "publication"
+    },
+    "hubspot-q3-fy26": {
+      "path": "data/datasets/hubspot-q3-fy26.js",
+      "updatedAtMs": 1795640775547,
+      "updatedAt": "2026-11-25T21:06:15.547Z",
+      "timeSource": "publication"
+    },
+    "instacart-q3-fy26": {
+      "path": "data/datasets/instacart-q3-fy26.js",
+      "updatedAtMs": 1795639538499,
+      "updatedAt": "2026-11-25T20:45:38.499Z",
+      "timeSource": "publication"
+    },
+    "intuit-q1-fy27": {
+      "path": "data/datasets/intuit-q1-fy27.js",
+      "updatedAtMs": 1795640132151,
+      "updatedAt": "2026-11-25T20:55:32.151Z",
+      "timeSource": "publication"
+    },
+    "jd-com-q3-fy26": {
+      "path": "data/datasets/jd-com-q3-fy26.js",
+      "updatedAtMs": 1795639593380,
+      "updatedAt": "2026-11-25T20:46:33.380Z",
+      "timeSource": "publication"
+    },
+    "klarna-q3-fy26": {
+      "path": "data/datasets/klarna-q3-fy26.js",
+      "updatedAtMs": 1795641072256,
+      "updatedAt": "2026-11-25T21:11:12.256Z",
+      "timeSource": "publication"
+    },
+    "klaviyo-q3-fy26": {
+      "path": "data/datasets/klaviyo-q3-fy26.js",
+      "updatedAtMs": 1795640986376,
+      "updatedAt": "2026-11-25T21:09:46.376Z",
+      "timeSource": "publication"
+    },
+    "kraft-heinz-q3-fy26": {
+      "path": "data/datasets/kraft-heinz-q3-fy26.js",
+      "updatedAtMs": 1795640252830,
+      "updatedAt": "2026-11-25T20:57:32.830Z",
+      "timeSource": "publication"
+    },
+    "lenovo-q2-fy27": {
+      "path": "data/datasets/lenovo-q2-fy27.js",
+      "updatedAtMs": 1795639532203,
+      "updatedAt": "2026-11-25T20:45:32.203Z",
+      "timeSource": "publication"
+    },
+    "live-nation-q3-fy26": {
+      "path": "data/datasets/live-nation-q3-fy26.js",
+      "updatedAtMs": 1795639606345,
+      "updatedAt": "2026-11-25T20:46:46.345Z",
+      "timeSource": "publication"
+    },
+    "marriott-q3-fy26": {
+      "path": "data/datasets/marriott-q3-fy26.js",
+      "updatedAtMs": 1795640408753,
+      "updatedAt": "2026-11-25T21:00:08.753Z",
+      "timeSource": "publication"
+    },
+    "match-group-q3-fy26": {
+      "path": "data/datasets/match-group-q3-fy26.js",
+      "updatedAtMs": 1795639997053,
+      "updatedAt": "2026-11-25T20:53:17.053Z",
+      "timeSource": "publication"
+    },
+    "mcdonald-s-q3-fy26": {
+      "path": "data/datasets/mcdonald-s-q3-fy26.js",
+      "updatedAtMs": 1795640254600,
+      "updatedAt": "2026-11-25T20:57:34.600Z",
+      "timeSource": "publication"
+    },
+    "mercadolibre-q3-fy26": {
+      "path": "data/datasets/mercadolibre-q3-fy26.js",
+      "updatedAtMs": 1795640188199,
+      "updatedAt": "2026-11-25T20:56:28.199Z",
+      "timeSource": "publication"
+    },
+    "monday-com-q3-fy26": {
+      "path": "data/datasets/monday-com-q3-fy26.js",
+      "updatedAtMs": 1795641023285,
+      "updatedAt": "2026-11-25T21:10:23.285Z",
+      "timeSource": "publication"
+    },
+    "nebius-q3-fy26": {
+      "path": "data/datasets/nebius-q3-fy26.js",
+      "updatedAtMs": 1795639490486,
+      "updatedAt": "2026-11-25T20:44:50.486Z",
+      "timeSource": "publication"
+    },
+    "netease-q3-fy26": {
+      "path": "data/datasets/netease-q3-fy26.js",
+      "updatedAtMs": 1795639599575,
+      "updatedAt": "2026-11-25T20:46:39.575Z",
+      "timeSource": "publication"
+    },
+    "nintendo-h1-fy27": {
+      "path": "data/datasets/nintendo-h1-fy27.js",
+      "updatedAtMs": 1795639591843,
+      "updatedAt": "2026-11-25T20:46:31.843Z",
+      "timeSource": "publication"
+    },
+    "novo-nordisk-q3-fy26": {
+      "path": "data/datasets/novo-nordisk-q3-fy26.js",
+      "updatedAtMs": 1795640281006,
+      "updatedAt": "2026-11-25T20:58:01.006Z",
+      "timeSource": "publication"
+    },
+    "nu-q3-fy26": {
+      "path": "data/datasets/nu-q3-fy26.js",
+      "updatedAtMs": 1795640128098,
+      "updatedAt": "2026-11-25T20:55:28.098Z",
+      "timeSource": "publication"
+    },
+    "nutanix-q1-fy27": {
+      "path": "data/datasets/nutanix-q1-fy27.js",
+      "updatedAtMs": 1795640489251,
+      "updatedAt": "2026-11-25T21:01:29.251Z",
+      "timeSource": "publication"
+    },
+    "nvidia-q3-fy27": {
+      "path": "data/datasets/nvidia-q3-fy27.js",
+      "updatedAtMs": 1795639480946,
+      "updatedAt": "2026-11-25T20:44:40.946Z",
+      "timeSource": "publication"
+    },
+    "nyt-q3-fy26": {
+      "path": "data/datasets/nyt-q3-fy26.js",
+      "updatedAtMs": 1795640074015,
+      "updatedAt": "2026-11-25T20:54:34.015Z",
+      "timeSource": "publication"
+    },
+    "on-q3-fy26": {
+      "path": "data/datasets/on-q3-fy26.js",
+      "updatedAtMs": 1795640866315,
+      "updatedAt": "2026-11-25T21:07:46.315Z",
+      "timeSource": "publication"
+    },
+    "palantir-q3-fy26": {
+      "path": "data/datasets/palantir-q3-fy26.js",
+      "updatedAtMs": 1795640725643,
+      "updatedAt": "2026-11-25T21:05:25.643Z",
+      "timeSource": "publication"
+    },
+    "palo-alto-q1-fy27": {
+      "path": "data/datasets/palo-alto-q1-fy27.js",
+      "updatedAtMs": 1795639528945,
+      "updatedAt": "2026-11-25T20:45:28.945Z",
+      "timeSource": "publication"
+    },
+    "paramount-q3-fy26": {
+      "path": "data/datasets/paramount-q3-fy26.js",
+      "updatedAtMs": 1795640665151,
+      "updatedAt": "2026-11-25T21:04:25.151Z",
+      "timeSource": "publication"
+    },
+    "paycom-q3-fy26": {
+      "path": "data/datasets/paycom-q3-fy26.js",
+      "updatedAtMs": 1795640620097,
+      "updatedAt": "2026-11-25T21:03:40.097Z",
+      "timeSource": "publication"
+    },
+    "pdd-holdings-q3-fy26": {
+      "path": "data/datasets/pdd-holdings-q3-fy26.js",
+      "updatedAtMs": 1795639563589,
+      "updatedAt": "2026-11-25T20:46:03.589Z",
+      "timeSource": "publication"
+    },
+    "peloton-q1-fy27": {
+      "path": "data/datasets/peloton-q1-fy27.js",
+      "updatedAtMs": 1795640067976,
+      "updatedAt": "2026-11-25T20:54:27.976Z",
+      "timeSource": "publication"
+    },
+    "pfizer-q3-fy26": {
+      "path": "data/datasets/pfizer-q3-fy26.js",
+      "updatedAtMs": 1795640309358,
+      "updatedAt": "2026-11-25T20:58:29.358Z",
+      "timeSource": "publication"
+    },
+    "procore-q3-fy26": {
+      "path": "data/datasets/procore-q3-fy26.js",
+      "updatedAtMs": 1795640669220,
+      "updatedAt": "2026-11-25T21:04:29.220Z",
+      "timeSource": "publication"
+    },
+    "qualcomm-q4-fy26": {
+      "path": "data/datasets/qualcomm-q4-fy26.js",
+      "updatedAtMs": 1795639523852,
+      "updatedAt": "2026-11-25T20:45:23.852Z",
+      "timeSource": "publication"
+    },
+    "rbi-q3-fy26": {
+      "path": "data/datasets/rbi-q3-fy26.js",
+      "updatedAtMs": 1795640243051,
+      "updatedAt": "2026-11-25T20:57:23.051Z",
+      "timeSource": "publication"
+    },
+    "sea-q3-fy26": {
+      "path": "data/datasets/sea-q3-fy26.js",
+      "updatedAtMs": 1795640071613,
+      "updatedAt": "2026-11-25T20:54:31.613Z",
+      "timeSource": "publication"
+    },
+    "shopify-q3-fy26": {
+      "path": "data/datasets/shopify-q3-fy26.js",
+      "updatedAtMs": 1795640212413,
+      "updatedAt": "2026-11-25T20:56:52.413Z",
+      "timeSource": "publication"
+    },
+    "snap-q3-fy26": {
+      "path": "data/datasets/snap-q3-fy26.js",
+      "updatedAtMs": 1795639618075,
+      "updatedAt": "2026-11-25T20:46:58.075Z",
+      "timeSource": "publication"
+    },
+    "sony-q2-fy26": {
+      "path": "data/datasets/sony-q2-fy26.js",
+      "updatedAtMs": 1795639595038,
+      "updatedAt": "2026-11-25T20:46:35.038Z",
+      "timeSource": "publication"
+    },
+    "starbucks-q4-fy26": {
+      "path": "data/datasets/starbucks-q4-fy26.js",
+      "updatedAtMs": 1795640465073,
+      "updatedAt": "2026-11-25T21:01:05.073Z",
+      "timeSource": "publication"
+    },
+    "stoneco-q3-fy26": {
+      "path": "data/datasets/stoneco-q3-fy26.js",
+      "updatedAtMs": 1795640100348,
+      "updatedAt": "2026-11-25T20:55:00.348Z",
+      "timeSource": "publication"
+    },
+    "take-two-q2-fy27": {
+      "path": "data/datasets/take-two-q2-fy27.js",
+      "updatedAtMs": 1795639643740,
+      "updatedAt": "2026-11-25T20:47:23.740Z",
+      "timeSource": "publication"
+    },
+    "target-q3-fy26": {
+      "path": "data/datasets/target-q3-fy26.js",
+      "updatedAtMs": 1795639570749,
+      "updatedAt": "2026-11-25T20:46:10.749Z",
+      "timeSource": "publication"
+    },
+    "tempus-ai-q3-fy26": {
+      "path": "data/datasets/tempus-ai-q3-fy26.js",
+      "updatedAtMs": 1795640744927,
+      "updatedAt": "2026-11-25T21:05:44.927Z",
+      "timeSource": "publication"
+    },
+    "tencent-q3-fy26": {
+      "path": "data/datasets/tencent-q3-fy26.js",
+      "updatedAtMs": 1795639582027,
+      "updatedAt": "2026-11-25T20:46:22.027Z",
+      "timeSource": "publication"
+    },
+    "the-trade-desk-q3-fy26": {
+      "path": "data/datasets/the-trade-desk-q3-fy26.js",
+      "updatedAtMs": 1795640635341,
+      "updatedAt": "2026-11-25T21:03:55.341Z",
+      "timeSource": "publication"
+    },
+    "toast-q3-fy26": {
+      "path": "data/datasets/toast-q3-fy26.js",
+      "updatedAtMs": 1795640148558,
+      "updatedAt": "2026-11-25T20:55:48.558Z",
+      "timeSource": "publication"
+    },
+    "tripadvisor-q3-fy26": {
+      "path": "data/datasets/tripadvisor-q3-fy26.js",
+      "updatedAtMs": 1795640397605,
+      "updatedAt": "2026-11-25T20:59:57.605Z",
+      "timeSource": "publication"
+    },
+    "twilio-q3-fy26": {
+      "path": "data/datasets/twilio-q3-fy26.js",
+      "updatedAtMs": 1795639541089,
+      "updatedAt": "2026-11-25T20:45:41.089Z",
+      "timeSource": "publication"
+    },
+    "uber-q3-fy26": {
+      "path": "data/datasets/uber-q3-fy26.js",
+      "updatedAtMs": 1795639546767,
+      "updatedAt": "2026-11-25T20:45:46.767Z",
+      "timeSource": "publication"
+    },
+    "ubisoft-h1-fy27": {
+      "path": "data/datasets/ubisoft-h1-fy27.js",
+      "updatedAtMs": 1795639616459,
+      "updatedAt": "2026-11-25T20:46:56.459Z",
+      "timeSource": "publication"
+    },
+    "walmart-q3-fy27": {
+      "path": "data/datasets/walmart-q3-fy27.js",
+      "updatedAtMs": 1795639560305,
+      "updatedAt": "2026-11-25T20:46:00.305Z",
+      "timeSource": "publication"
+    },
+    "workday-q3-fy27": {
+      "path": "data/datasets/workday-q3-fy27.js",
+      "updatedAtMs": 1795640895583,
+      "updatedAt": "2026-11-25T21:08:15.583Z",
+      "timeSource": "publication"
+    },
+    "yum-brands-q3-fy26": {
+      "path": "data/datasets/yum-brands-q3-fy26.js",
+      "updatedAtMs": 1795640439396,
+      "updatedAt": "2026-11-25T21:00:39.396Z",
+      "timeSource": "publication"
+    },
+    "zillow-q3-fy26": {
+      "path": "data/datasets/zillow-q3-fy26.js",
+      "updatedAtMs": 1795640112128,
+      "updatedAt": "2026-11-25T20:55:12.128Z",
+      "timeSource": "publication"
+    },
+    "zoom-q3-fy27": {
+      "path": "data/datasets/zoom-q3-fy27.js",
+      "updatedAtMs": 1795640942165,
+      "updatedAt": "2026-11-25T21:09:02.165Z",
+      "timeSource": "publication"
+    },
+    "zscaler-q1-fy27": {
+      "path": "data/datasets/zscaler-q1-fy27.js",
+      "updatedAtMs": 1795640735344,
+      "updatedAt": "2026-11-25T21:05:35.344Z",
       "timeSource": "publication"
     },
     "data/revenue-metrics.js": {

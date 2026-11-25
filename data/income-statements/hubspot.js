@@ -3931,6 +3931,303 @@
         ]
       }
     }
+  },
+  {
+    "key": "hubspot-q3-fy26",
+    "company": "HubSpot",
+    "period": "Q3 FY26",
+    "periodNote": "Ending Sep. 2026",
+    "currency": "$",
+    "unit": "M",
+    "decimals": 0,
+    "sourceImage": "input/processed/hubspot-q3-fy26.png",
+    "roundingTolerance": 0.001,
+    "revenue": {
+      "total": 947.565,
+      "notes": [
+        "+17% Y/Y"
+      ],
+      "items": [
+        {
+          "id": "subscription",
+          "label": "Subscription",
+          "value": 930.242,
+          "notes": [
+            "+18% Y/Y",
+            "84% gross margin"
+          ]
+        },
+        {
+          "id": "professional_services",
+          "label": "Professional services",
+          "value": 17.323,
+          "notes": [
+            "(3%) Y/Y",
+            "15% gross margin"
+          ]
+        }
+      ]
+    },
+    "costs": {
+      "costOfRevenue": {
+        "id": "cost_of_revenue",
+        "label": "Cost of revenue",
+        "value": 164.68
+      },
+      "operatingExpenses": {
+        "total": 710.993,
+        "items": [
+          {
+            "id": "sm",
+            "label": "S&M",
+            "value": 401.607,
+            "notes": [
+              "42% of revenue",
+              "(2pp) Y/Y"
+            ]
+          },
+          {
+            "id": "rnd",
+            "label": "R&D",
+            "value": 223.281,
+            "notes": [
+              "24% of revenue",
+              "(5pp) Y/Y"
+            ]
+          },
+          {
+            "id": "ga",
+            "label": "G&A",
+            "value": 85.109,
+            "notes": [
+              "9% of revenue",
+              "(1pp) Y/Y"
+            ]
+          },
+          {
+            "id": "restructuring",
+            "label": "Restructuring",
+            "value": 0.996,
+            "notes": [
+              "0% of revenue",
+              "(0pp) Y/Y"
+            ]
+          }
+        ]
+      },
+      "tax": {
+        "id": "tax",
+        "label": "Tax",
+        "value": 7.236
+      }
+    },
+    "otherIncome": {
+      "total": 18.315,
+      "items": [
+        {
+          "id": "other",
+          "label": "Other",
+          "value": 18.315
+        }
+      ]
+    },
+    "profit": {
+      "gross": {
+        "id": "gross_profit",
+        "label": "Gross profit",
+        "value": 782.885,
+        "notes": [
+          "83% margin",
+          "(1pp) Y/Y"
+        ]
+      },
+      "operating": {
+        "id": "operating_profit",
+        "label": "Operating profit",
+        "value": 71.892,
+        "notes": [
+          "8% margin",
+          "+6pp Y/Y"
+        ]
+      },
+      "net": {
+        "id": "net_profit",
+        "label": "Net profit",
+        "value": 82.971,
+        "notes": [
+          "9% margin",
+          "+7pp Y/Y"
+        ]
+      }
+    },
+    "operatingMetrics": [
+      {
+        "id": "customers",
+        "label": "Customers",
+        "literal": "312K",
+        "value": "312000",
+        "unit": "count",
+        "currency": null,
+        "notes": [
+          "+12% Y/Y"
+        ],
+        "anchor": {
+          "type": "image-box",
+          "box": [
+            238,
+            1246,
+            388,
+            32
+          ]
+        },
+        "comparison": "eq",
+        "basis": "unspecified",
+        "quote": "Customers\n312K\n+12% Y/Y"
+      },
+      {
+        "id": "average_revenue",
+        "label": "Average Revenue",
+        "literal": "$12,038",
+        "value": "12.038",
+        "unit": "K",
+        "currency": "USD",
+        "notes": [
+          "+4% Y/Y"
+        ],
+        "anchor": {
+          "type": "image-box",
+          "box": [
+            176,
+            1288,
+            514,
+            31
+          ]
+        },
+        "comparison": "eq",
+        "basis": "unspecified",
+        "quote": "Average Revenue\n$12,038\n+4% Y/Y"
+      }
+    ],
+    "i18n": {
+      "zh": {
+        "period": "2026 财年第三季度",
+        "periodNote": "截至 2026 年 9 月",
+        "revenue": {
+          "notes": [
+            "同比 +17%"
+          ],
+          "items": [
+            {
+              "id": "subscription",
+              "label": "订阅",
+              "notes": [
+                "同比 +18%",
+                "毛利率 84%"
+              ]
+            },
+            {
+              "id": "professional_services",
+              "label": "专业服务",
+              "notes": [
+                "同比 (3%)",
+                "毛利率 15%"
+              ]
+            }
+          ]
+        },
+        "costs": {
+          "costOfRevenue": {
+            "label": "收入成本"
+          },
+          "operatingExpenses": {
+            "items": [
+              {
+                "id": "sm",
+                "label": "销售与市场",
+                "notes": [
+                  "占收入 42%",
+                  "同比 (2 个百分点)"
+                ]
+              },
+              {
+                "id": "rnd",
+                "label": "研发",
+                "notes": [
+                  "占收入 24%",
+                  "同比 (5 个百分点)"
+                ]
+              },
+              {
+                "id": "ga",
+                "label": "管理费用",
+                "notes": [
+                  "占收入 9%",
+                  "同比 (1 个百分点)"
+                ]
+              },
+              {
+                "id": "restructuring",
+                "label": "重组费用",
+                "notes": [
+                  "占收入 0%",
+                  "同比 (0 个百分点)"
+                ]
+              }
+            ]
+          },
+          "tax": {
+            "label": "税费"
+          }
+        },
+        "otherIncome": {
+          "items": [
+            {
+              "id": "other",
+              "label": "其他"
+            }
+          ]
+        },
+        "profit": {
+          "gross": {
+            "label": "毛利润",
+            "notes": [
+              "利润率 83%",
+              "同比 (1 个百分点)"
+            ]
+          },
+          "operating": {
+            "label": "营业利润",
+            "notes": [
+              "利润率 8%",
+              "同比 +6 个百分点"
+            ]
+          },
+          "net": {
+            "label": "净利润",
+            "notes": [
+              "利润率 9%",
+              "同比 +7 个百分点"
+            ]
+          }
+        },
+        "operatingMetrics": [
+          {
+            "id": "customers",
+            "label": "客户数",
+            "notes": [
+              "同比 +12%"
+            ]
+          },
+          {
+            "id": "average_revenue",
+            "label": "平均收入",
+            "notes": [
+              "同比 +4%"
+            ]
+          }
+        ]
+      }
+    }
   }
 ]);
 })(window);

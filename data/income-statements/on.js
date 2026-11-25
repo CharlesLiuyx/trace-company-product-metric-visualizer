@@ -870,4 +870,240 @@
       }
     }
   }
+},
+{
+  "key": "on-q3-fy26",
+  "company": "On",
+  "period": "Q3 FY26",
+  "periodNote": "Ending Sep. 2026",
+  "currency": "CHF",
+  "unit": "M",
+  "decimals": 0,
+  "sourceImage": "input/processed/on-q3-fy26.png",
+  "roundingTolerance": 1,
+  "revenue": {
+    "notes": [
+      "+17% Y/Y"
+    ],
+    "items": [
+      {
+        "id": "shoes",
+        "label": "Shoes",
+        "value": 844,
+        "notes": [
+          "+15% Y/Y"
+        ]
+      },
+      {
+        "id": "apparel",
+        "label": "Apparel",
+        "value": 70,
+        "notes": [
+          "+39% Y/Y"
+        ]
+      },
+      {
+        "id": "accessories",
+        "label": "Accessories",
+        "value": 18,
+        "notes": [
+          "+39% Y/Y"
+        ]
+      }
+    ],
+    "breakdowns": [
+      {
+        "id": "revenue_by_product",
+        "label": "Revenue by sales channel",
+        "items": [
+          {
+            "id": "wholesale",
+            "label": "Wholesale",
+            "value": 538,
+            "notes": [
+              "+12% Y/Y"
+            ]
+          },
+          {
+            "id": "direct_to_consumer",
+            "label": "Direct To Consumer",
+            "value": 393,
+            "notes": [
+              "+25% Y/Y"
+            ]
+          }
+        ],
+        "total": 931
+      }
+    ],
+    "total": 931
+  },
+  "costs": {
+    "costOfRevenue": {
+      "id": "cost_of_sales",
+      "label": "Cost of sales",
+      "value": 256
+    },
+    "operatingExpenses": {
+      "items": [
+        {
+          "id": "operating_expenses",
+          "label": "Operating expenses",
+          "value": 481
+        }
+      ],
+      "total": 481
+    },
+    "tax": {
+      "id": "tax",
+      "label": "Tax",
+      "value": 49
+    }
+  },
+  "otherIncome": {
+    "total": 17,
+    "items": [
+      {
+        "id": "other",
+        "label": "Other",
+        "value": 17
+      }
+    ]
+  },
+  "otherExpenses": {
+    "total": 0,
+    "items": []
+  },
+  "profit": {
+    "gross": {
+      "id": "gross_profit",
+      "label": "Gross profit",
+      "value": 676,
+      "notes": [
+        "73% margin",
+        "+7pp Y/Y"
+      ]
+    },
+    "operating": {
+      "id": "operating_profit",
+      "label": "Operating profit",
+      "value": 195,
+      "notes": [
+        "21% margin",
+        "+5pp Y/Y"
+      ]
+    },
+    "net": {
+      "id": "net_profit",
+      "label": "Net profit",
+      "value": 163,
+      "notes": [
+        "17% margin",
+        "+2pp Y/Y"
+      ]
+    }
+  },
+  "i18n": {
+    "zh": {
+      "period": "2026 财年第三季度",
+      "periodNote": "截至 2026 年 9 月",
+      "revenue": {
+        "notes": [
+          "同比 +17%"
+        ],
+        "items": [
+          {
+            "id": "shoes",
+            "label": "鞋类",
+            "notes": [
+              "同比 +15%"
+            ]
+          },
+          {
+            "id": "apparel",
+            "label": "服装",
+            "notes": [
+              "同比 +39%"
+            ]
+          },
+          {
+            "id": "accessories",
+            "label": "配饰",
+            "notes": [
+              "同比 +39%"
+            ]
+          }
+        ],
+        "breakdowns": [
+          {
+            "id": "revenue_by_product",
+            "label": "按销售渠道划分的收入",
+            "items": [
+              {
+                "id": "wholesale",
+                "label": "批发",
+                "notes": [
+                  "同比 +12%"
+                ]
+              },
+              {
+                "id": "direct_to_consumer",
+                "label": "直营消费者业务",
+                "notes": [
+                  "同比 +25%"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "costs": {
+        "costOfRevenue": {
+          "label": "销售成本"
+        },
+        "operatingExpenses": {
+          "items": [
+            {
+              "id": "operating_expenses",
+              "label": "运营费用"
+            }
+          ]
+        },
+        "tax": {
+          "label": "所得税"
+        }
+      },
+      "profit": {
+        "gross": {
+          "label": "毛利润",
+          "notes": [
+            "利润率 73%",
+            "同比 +7 个百分点"
+          ]
+        },
+        "operating": {
+          "label": "营业利润",
+          "notes": [
+            "利润率 21%",
+            "同比 +5 个百分点"
+          ]
+        },
+        "net": {
+          "label": "净利润",
+          "notes": [
+            "利润率 17%",
+            "同比 +2 个百分点"
+          ]
+        }
+      },
+      "otherIncome": {
+        "items": [
+          {
+            "id": "other",
+            "label": "其他"
+          }
+        ]
+      }
+    }
+  }
 });})(window);

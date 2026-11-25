@@ -1126,6 +1126,303 @@
           },
         },
       },
+    },
+    {
+      "key": "dell-q3-fy27",
+      "company": "Dell",
+      "period": "Q3 FY27",
+      "currency": "$",
+      "unit": "B",
+      "decimals": 1,
+      "sourceImage": "input/processed/dell-q3-fy27.png",
+      "roundingTolerance": 0.05,
+      "periodNote": "Ending Oct. 2026",
+      "revenue": {
+        "total": 54.937,
+        "notes": [
+          "+103% Y/Y"
+        ],
+        "items": [
+          {
+            "id": "isg",
+            "label": "ISG (Infrastructure)",
+            "value": 41.974,
+            "notes": [
+              "+198% Y/Y"
+            ],
+            "children": [
+              {
+                "id": "server_networking",
+                "label": "Server & Networking",
+                "value": 22.031,
+                "notes": [
+                  "+291% Y/Y"
+                ]
+              },
+              {
+                "id": "traditional_servers_networking",
+                "label": "Traditional Servers & Networking",
+                "value": 15.013,
+                "notes": [
+                  "+235% Y/Y"
+                ]
+              },
+              {
+                "id": "storage",
+                "label": "Storage",
+                "value": 4.93,
+                "notes": [
+                  "+24% Y/Y"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "csg",
+            "label": "CSG (Client)",
+            "value": 12.886,
+            "notes": [
+              "+3% Y/Y"
+            ],
+            "children": [
+              {
+                "id": "commercial",
+                "label": "Commercial",
+                "value": 11.3,
+                "notes": [
+                  "+6% Y/Y"
+                ]
+              },
+              {
+                "id": "consumer",
+                "label": "Consumer",
+                "value": 1.586,
+                "notes": [
+                  "(15%) Y/Y"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "other_revenue",
+            "label": "Other",
+            "value": 0.077,
+            "notes": [
+              "(82%) Y/Y"
+            ]
+          }
+        ]
+      },
+      "costs": {
+        "costOfRevenue": {
+          "id": "cost_of_revenue",
+          "label": "Cost of revenue",
+          "value": 43.378
+        },
+        "operatingExpenses": {
+          "total": 4.117,
+          "items": [
+            {
+              "id": "sga",
+              "label": "SG&A",
+              "value": 3.144,
+              "notes": [
+                "6% of revenue",
+                "(4pp) Y/Y"
+              ]
+            },
+            {
+              "id": "rnd",
+              "label": "R&D",
+              "value": 0.973,
+              "notes": [
+                "2% of revenue",
+                "(1pp) Y/Y"
+              ]
+            }
+          ]
+        },
+        "tax": {
+          "id": "tax",
+          "label": "Tax",
+          "value": 1.414
+        }
+      },
+      "otherExpenses": {
+        "items": [
+          {
+            "id": "other_expense",
+            "label": "Other",
+            "value": 0.355
+          }
+        ],
+        "total": 0.355
+      },
+      "profit": {
+        "gross": {
+          "id": "gross_profit",
+          "label": "Gross profit",
+          "value": 11.559,
+          "notes": [
+            "21% margin",
+            "+0pp Y/Y"
+          ]
+        },
+        "operating": {
+          "id": "operating_profit",
+          "label": "Operating profit",
+          "value": 7.442,
+          "notes": [
+            "14% margin",
+            "+6pp Y/Y"
+          ]
+        },
+        "net": {
+          "id": "net_profit",
+          "label": "Net profit",
+          "value": 5.673,
+          "notes": [
+            "10% margin",
+            "+5pp Y/Y"
+          ]
+        }
+      },
+      "i18n": {
+        "zh": {
+          "periodNote": "截至 2026 年 10 月",
+          "revenue": {
+            "notes": [
+              "同比 +103%"
+            ],
+            "items": [
+              {
+                "id": "isg",
+                "label": "ISG（基础设施）",
+                "notes": [
+                  "同比 +198%"
+                ],
+                "children": [
+                  {
+                    "id": "server_networking",
+                    "label": "服务器与网络",
+                    "notes": [
+                      "同比 +291%"
+                    ]
+                  },
+                  {
+                    "id": "traditional_servers_networking",
+                    "label": "传统服务器与网络",
+                    "notes": [
+                      "同比 +235%"
+                    ]
+                  },
+                  {
+                    "id": "storage",
+                    "label": "存储",
+                    "notes": [
+                      "同比 +24%"
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "csg",
+                "label": "CSG（客户端）",
+                "notes": [
+                  "同比 +3%"
+                ],
+                "children": [
+                  {
+                    "id": "commercial",
+                    "label": "商用业务",
+                    "notes": [
+                      "同比 +6%"
+                    ]
+                  },
+                  {
+                    "id": "consumer",
+                    "label": "消费业务",
+                    "notes": [
+                      "同比 (15%)"
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "other_revenue",
+                "label": "其他收入",
+                "notes": [
+                  "同比 (82%)"
+                ]
+              }
+            ]
+          },
+          "costs": {
+            "costOfRevenue": {
+              "id": "cost_of_revenue",
+              "label": "收入成本"
+            },
+            "operatingExpenses": {
+              "items": [
+                {
+                  "id": "sga",
+                  "label": "销售及管理费用",
+                  "notes": [
+                    "占收入 6%",
+                    "同比 (4 个百分点)"
+                  ]
+                },
+                {
+                  "id": "rnd",
+                  "label": "研发费用",
+                  "notes": [
+                    "占收入 2%",
+                    "同比 (1 个百分点)"
+                  ]
+                }
+              ]
+            },
+            "tax": {
+              "id": "tax",
+              "label": "税费"
+            }
+          },
+          "otherExpenses": {
+            "items": [
+              {
+                "id": "other_expense",
+                "label": "其他费用"
+              }
+            ]
+          },
+          "profit": {
+            "gross": {
+              "id": "gross_profit",
+              "label": "毛利润",
+              "notes": [
+                "利润率 21%",
+                "同比 +0 个百分点"
+              ]
+            },
+            "operating": {
+              "id": "operating_profit",
+              "label": "营业利润",
+              "notes": [
+                "利润率 14%",
+                "同比 +6 个百分点"
+              ]
+            },
+            "net": {
+              "id": "net_profit",
+              "label": "净利润",
+              "notes": [
+                "利润率 10%",
+                "同比 +5 个百分点"
+              ]
+            }
+          }
+        }
+      }
     }
   );
 })(window);

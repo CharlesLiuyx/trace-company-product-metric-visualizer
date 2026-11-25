@@ -1,0 +1,120 @@
+{
+  "source": "input/processed/amer-sports-q3-fy26.png",
+  "spec": "input/icon-crop-specs/amer-sports-q3-fy26.json",
+  "background": [
+    242,
+    242,
+    242
+  ],
+  "generatedAt": "2026-11-25T21:09:41.752635+00:00",
+  "compression": {
+    "enabled": true,
+    "paletteColors": [
+      256,
+      192,
+      128,
+      96,
+      64,
+      48,
+      32,
+      24,
+      16
+    ],
+    "limits": {
+      "maxMeanAbsoluteError": 1.2,
+      "maxRootMeanSquareError": 3.0,
+      "maxP99AbsoluteError": 12.0,
+      "maxMaxChannelDiff": 72
+    }
+  },
+  "backgroundRemoval": {
+    "enabled": true,
+    "mode": "edge-connected",
+    "tolerance": 8
+  },
+  "runtimeOutputDir": "data/assets/raster-annotations/amer-sports",
+  "crops": [
+    {
+      "key": "outdoor-performance-atomic-q3-fy26",
+      "output": "data/assets/icon-references/amer-sports/crops/outdoor-performance-atomic-q3-fy26.png",
+      "compression": {
+        "enabled": true,
+        "mode": "rgba-lossless",
+        "colors": null,
+        "bytes": 10146,
+        "losslessBytes": 10146,
+        "savingsVsLossless": 0.0
+      },
+      "backgroundRemoval": {
+        "enabled": true,
+        "mode": "edge-connected",
+        "tolerance": 8,
+        "background": [
+          242,
+          242,
+          242
+        ],
+        "transparentPixels": 16687,
+        "transparentPixelRatio": 0.8247
+      },
+      "searchBox": {
+        "x": 22,
+        "y": 918,
+        "width": 209,
+        "height": 92
+      },
+      "componentCount": 6,
+      "subjectBox": {
+        "x0": 29,
+        "y0": 922,
+        "x1": 226,
+        "y1": 1007
+      },
+      "cropBox": {
+        "x0": 20,
+        "y0": 917,
+        "x1": 233,
+        "y1": 1012
+      },
+      "validation": {
+        "width": 213,
+        "height": 95,
+        "foregroundPixels": 3225,
+        "edgeForegroundPixels": 0,
+        "forbiddenForegroundPixels": 0,
+        "sourceIsolationBands": [],
+        "margins": {
+          "left": 9,
+          "right": 7,
+          "top": 5,
+          "bottom": 5
+        },
+        "centerOffset": {
+          "x": 0.0047,
+          "y": 0.0
+        },
+        "passes": true
+      },
+      "note": "Preserve both complete Atomic skis and the wordmark. Mask the adjacent Outdoor Performance label at the upper-right edge.",
+      "excludedPixels": 912,
+      "runtimeOutput": "data/assets/raster-annotations/amer-sports/outdoor-performance-atomic-q3-fy26.png",
+      "runtimeCompression": {
+        "enabled": true,
+        "mode": "rgba-lossless",
+        "colors": null,
+        "bytes": 10146,
+        "losslessBytes": 10146,
+        "savingsVsLossless": 0.0
+      },
+      "validationSheet": "data/assets/icon-references/amer-sports/validation-sheets/outdoor-performance-atomic-q3-fy26.png",
+      "validationSheetCompression": {
+        "enabled": true,
+        "mode": "rgb-lossless",
+        "colors": null,
+        "bytes": 261855,
+        "losslessBytes": 261855,
+        "savingsVsLossless": 0.0
+      }
+    }
+  ]
+}

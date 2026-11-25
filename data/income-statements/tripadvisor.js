@@ -4524,6 +4524,215 @@
         }
       }
     }
-  }
+  },
+  {
+    "key": "tripadvisor-q3-fy26",
+    "company": "Tripadvisor",
+    "period": "Q3 FY26",
+    "currency": "$",
+    "unit": "M",
+    "decimals": 0,
+    "sourceImage": "input/processed/tripadvisor-q3-fy26.png",
+    "roundingTolerance": 1,
+    "revenue": {
+      "total": 436,
+      "notes": [
+        "(11%) Y/Y"
+      ],
+      "items": [
+        {
+          "id": "experiences",
+          "label": "Experiences",
+          "value": 285,
+          "notes": [
+            "(3%) Y/Y",
+            "Tours and activities marketplace"
+          ]
+        },
+        {
+          "id": "hotels_other",
+          "label": "Hotels & Other",
+          "value": 152,
+          "notes": [
+            "(23%) Y/Y"
+          ]
+        }
+      ]
+    },
+    "costs": {
+      "costOfRevenue": {
+        "id": "cost_of_revenue",
+        "label": "Cost of revenue",
+        "value": 37,
+        "notes": []
+      },
+      "operatingExpenses": {
+        "total": 735,
+        "items": [
+          {
+            "id": "sm",
+            "label": "S&M",
+            "value": 213,
+            "notes": [
+              "49% of revenue",
+              "+6pp Y/Y"
+            ]
+          },
+          {
+            "id": "personnel",
+            "label": "Personel",
+            "value": 94,
+            "notes": [
+              "22% of revenue",
+              "(4pp) Y/Y"
+            ]
+          },
+          {
+            "id": "technology",
+            "label": "Technology",
+            "value": 23,
+            "notes": []
+          },
+          {
+            "id": "da",
+            "label": "D&A",
+            "value": 19,
+            "notes": []
+          },
+          {
+            "id": "ga",
+            "label": "G&A",
+            "value": 17,
+            "notes": []
+          },
+          {
+            "id": "goodwill_impairment",
+            "label": "Impairment of goodwill",
+            "value": 370,
+            "notes": []
+          }
+        ]
+      }
+    },
+    "profit": {
+      "gross": {
+        "id": "gross_profit",
+        "label": "Gross profit",
+        "value": 399,
+        "notes": [
+          "91% margin",
+          "(1pp) Y/Y"
+        ]
+      },
+      "operating": {
+        "id": "operating_loss",
+        "label": "Operating loss",
+        "value": -336,
+        "notes": []
+      },
+      "net": {
+        "availability": "not-reported",
+        "value": null,
+        "label": "Net result not reported",
+        "notes": [
+          "Source ends at operating loss."
+        ]
+      }
+    },
+    "i18n": {
+      "zh": {
+        "revenue": {
+          "notes": [
+            "同比下降 11%"
+          ],
+          "items": [
+            {
+              "id": "experiences",
+              "label": "旅游体验",
+              "notes": [
+                "同比下降 3%",
+                "旅游与活动预订平台"
+              ]
+            },
+            {
+              "id": "hotels_other",
+              "label": "酒店及其他",
+              "notes": [
+                "同比下降 23%"
+              ]
+            }
+          ]
+        },
+        "costs": {
+          "costOfRevenue": {
+            "id": "cost_of_revenue",
+            "label": "营业成本",
+            "notes": []
+          },
+          "operatingExpenses": {
+            "items": [
+              {
+                "id": "sm",
+                "label": "销售与营销",
+                "notes": [
+                  "占收入 49%",
+                  "同比上升 6 个百分点"
+                ]
+              },
+              {
+                "id": "personnel",
+                "label": "人员费用",
+                "notes": [
+                  "占收入 22%",
+                  "同比下降 4 个百分点"
+                ]
+              },
+              {
+                "id": "technology",
+                "label": "技术",
+                "notes": []
+              },
+              {
+                "id": "da",
+                "label": "折旧与摊销",
+                "notes": []
+              },
+              {
+                "id": "ga",
+                "label": "一般及行政费用",
+                "notes": []
+              },
+              {
+                "id": "goodwill_impairment",
+                "label": "商誉减值",
+                "notes": []
+              }
+            ]
+          }
+        },
+        "profit": {
+          "gross": {
+            "id": "gross_profit",
+            "label": "毛利润",
+            "notes": [
+              "毛利率 91%",
+              "同比下降 1 个百分点"
+            ]
+          },
+          "operating": {
+            "id": "operating_loss",
+            "label": "营业亏损",
+            "notes": []
+          },
+          "net": {
+            "label": "原图未列示净损益",
+            "notes": [
+              "原图止于营业亏损。"
+            ]
+          }
+        }
+      }
+    }
+  },
 ]);
 })(window);

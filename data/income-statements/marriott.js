@@ -762,4 +762,390 @@
       "notes": []
     }
   ]
-}); })(window);
+});
+  global.INCOME_STATEMENT_SSOT.records.push({
+  "key": "marriott-q3-fy26",
+  "company": "Marriott",
+  "period": "Q3 FY26",
+  "periodNote": "Quarter ended Sep. 30, 2026",
+  "currency": "$",
+  "unit": "B",
+  "decimals": 3,
+  "sourceImage": "input/processed/marriott-q3-fy26.png",
+  "roundingTolerance": 0.069,
+  "revenue": {
+    "total": 7.005,
+    "notes": [
+      "+8% Y/Y"
+    ],
+    "items": [
+      {
+        "id": "gross_fee_revenue",
+        "label": "Gross fee Revenue",
+        "value": 1.522,
+        "notes": [
+          "+14% Y/Y"
+        ],
+        "children": [
+          {
+            "id": "base_management_fees",
+            "label": "Base management fees",
+            "value": 0.334,
+            "notes": [
+              "+6% Y/Y"
+            ]
+          },
+          {
+            "id": "franchise_fees",
+            "label": "Franchise fees",
+            "value": 1.007,
+            "notes": [
+              "+15% Y/Y"
+            ]
+          },
+          {
+            "id": "incentive_management_fees",
+            "label": "Incentive management fees",
+            "value": 0.181,
+            "notes": [
+              "+22% Y/Y"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "contract_investment_amortization",
+        "label": "Amortization",
+        "value": -0.033,
+        "notes": [
+          "Deduction from gross fee revenue."
+        ]
+      },
+      {
+        "id": "owned_leased_and_other_revenue",
+        "label": "Owned, leased and other",
+        "value": 0.436,
+        "notes": [
+          "+4% Y/Y"
+        ]
+      },
+      {
+        "id": "cost_reimbursement",
+        "label": "Cost reimbursement",
+        "value": 5.08,
+        "notes": [
+          "+7% Y/Y"
+        ]
+      }
+    ]
+  },
+  "costs": {
+    "costOfRevenue": {
+      "value": 0,
+      "notes": [
+        "The Source does not show a separate cost-of-revenue subtotal."
+      ]
+    },
+    "operatingExpenses": {
+      "total": 5.8,
+      "notes": [
+        "Source displays ($5.8B). Marriott reports $5.731B, equal to the sum of the four charted expense components. The reported subtotal rounds to ($5.7B); the Source subtotal is retained."
+      ],
+      "items": [
+        {
+          "id": "owned_leased_other_direct_costs",
+          "label": "Owned, lease and other direct costs",
+          "value": 0.395,
+          "notes": []
+        },
+        {
+          "id": "ga",
+          "label": "G&A",
+          "value": 0.214,
+          "notes": []
+        },
+        {
+          "id": "da",
+          "label": "D&A",
+          "value": 0.055,
+          "notes": [
+            "The corresponding reported line includes depreciation, amortization, and other."
+          ]
+        },
+        {
+          "id": "reimbursed_expenses",
+          "label": "Reimbursed expenses",
+          "value": 5.067,
+          "notes": []
+        }
+      ]
+    },
+    "tax": {
+      "id": "tax",
+      "label": "Tax",
+      "value": 0.266,
+      "notes": []
+    }
+  },
+  "otherExpenses": {
+    "total": 0.214,
+    "items": [
+      {
+        "id": "other_nonoperating",
+        "label": "Other",
+        "value": 0.214,
+        "notes": [
+          "$227M interest expense less $8M interest income, $4M net gains and other income, and $1M equity earnings."
+        ]
+      }
+    ]
+  },
+  "profit": {
+    "gross": {
+      "id": "gross_profit",
+      "label": "Bookkeeping subtotal",
+      "value": 7.005,
+      "notes": [
+        "Bookkeeping subtotal for reconciliation. The Source has no gross profit face."
+      ]
+    },
+    "operating": {
+      "id": "operating_profit",
+      "label": "Operating profit",
+      "value": 1.274,
+      "notes": [
+        "18% margin",
+        "+0pp Y/Y"
+      ]
+    },
+    "net": {
+      "id": "net_profit",
+      "label": "Net profit",
+      "value": 0.794,
+      "notes": [
+        "11% margin",
+        "+0pp Y/Y"
+      ]
+    }
+  },
+  "sourceUrls": [
+    "https://www.sec.gov/Archives/edgar/data/1048286/000104828626000040/mar-2026q3xex99earningsrel.htm"
+  ],
+  "operatingMetrics": [
+    {
+      "id": "revpar_yoy",
+      "label": "Comparable Systemwide RevPAR",
+      "value": "7",
+      "unit": "%",
+      "literal": "+7%",
+      "quote": "Comparable Systemwide RevPAR +7% Y/Y",
+      "basis": "comparable systemwide year-over-year change",
+      "notes": [
+        "Y/Y"
+      ],
+      "anchor": {
+        "type": "image-box",
+        "box": [
+          100,
+          1164,
+          304,
+          149
+        ]
+      },
+      "currency": null,
+      "comparison": "eq"
+    },
+    {
+      "id": "properties",
+      "label": "properties",
+      "value": "10241",
+      "unit": "count",
+      "literal": "10,241",
+      "quote": "10,241 properties",
+      "basis": "quarter-end property count",
+      "anchor": {
+        "type": "image-box",
+        "box": [
+          460,
+          1208,
+          241,
+          29
+        ]
+      },
+      "currency": null,
+      "comparison": "eq",
+      "notes": []
+    },
+    {
+      "id": "rooms",
+      "label": "rooms",
+      "value": "1800000",
+      "unit": "count",
+      "literal": "1.8M",
+      "quote": "1.8M rooms",
+      "basis": "quarter-end rooms, rounded as displayed by Source",
+      "anchor": {
+        "type": "image-box",
+        "box": [
+          499,
+          1249,
+          163,
+          29
+        ]
+      },
+      "currency": null,
+      "comparison": "eq",
+      "notes": []
+    }
+  ],
+  "i18n": {
+    "zh": {
+      "period": "2026 财年第三季度",
+      "periodNote": "截至 2026 年 9 月 30 日的季度",
+      "revenue": {
+        "notes": [
+          "同比 +8%"
+        ],
+        "items": [
+          {
+            "id": "gross_fee_revenue",
+            "label": "总费用收入",
+            "notes": [
+              "同比 +14%"
+            ],
+            "children": [
+              {
+                "id": "base_management_fees",
+                "label": "基础管理费",
+                "notes": [
+                  "同比 +6%"
+                ]
+              },
+              {
+                "id": "franchise_fees",
+                "label": "特许经营费",
+                "notes": [
+                  "同比 +15%"
+                ]
+              },
+              {
+                "id": "incentive_management_fees",
+                "label": "激励管理费",
+                "notes": [
+                  "同比 +22%"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "contract_investment_amortization",
+            "label": "摊销",
+            "notes": [
+              "总费用收入的抵减项。"
+            ]
+          },
+          {
+            "id": "owned_leased_and_other_revenue",
+            "label": "自有、租赁及其他收入",
+            "notes": [
+              "同比 +4%"
+            ]
+          },
+          {
+            "id": "cost_reimbursement",
+            "label": "成本报销",
+            "notes": [
+              "同比 +7%"
+            ]
+          }
+        ]
+      },
+      "costs": {
+        "operatingExpenses": {
+          "notes": [
+            "原图显示 ($5.8B)。万豪财报列报 $5.731B，等于图中四项费用的精确金额之和，按一位小数应为 ($5.7B)。此处保留原图总额。"
+          ],
+          "items": [
+            {
+              "id": "owned_leased_other_direct_costs",
+              "label": "自有、租赁及其他直接成本"
+            },
+            {
+              "id": "ga",
+              "label": "管理费用"
+            },
+            {
+              "id": "da",
+              "label": "折旧与摊销",
+              "notes": [
+                "对应财报项目为折旧、摊销及其他。"
+              ]
+            },
+            {
+              "id": "reimbursed_expenses",
+              "label": "报销费用"
+            }
+          ]
+        },
+        "tax": {
+          "id": "tax",
+          "label": "税费"
+        }
+      },
+      "otherExpenses": {
+        "items": [
+          {
+            "id": "other_nonoperating",
+            "label": "其他",
+            "notes": [
+              "利息费用 $227M，减去利息收入 $8M、收益及其他收入净额 $4M、权益法收益 $1M。"
+            ]
+          }
+        ]
+      },
+      "profit": {
+        "gross": {
+          "id": "gross_profit",
+          "label": "账面核对小计",
+          "notes": [
+            "用于会计核对的小计。原图没有毛利润节点。"
+          ]
+        },
+        "operating": {
+          "id": "operating_profit",
+          "label": "营业利润",
+          "notes": [
+            "利润率 18%",
+            "同比 +0 个百分点"
+          ]
+        },
+        "net": {
+          "id": "net_profit",
+          "label": "净利润",
+          "notes": [
+            "利润率 11%",
+            "同比 +0 个百分点"
+          ]
+        }
+      },
+      "operatingMetrics": [
+        {
+          "id": "revpar_yoy",
+          "label": "可比全系统 RevPAR",
+          "notes": [
+            "同比"
+          ]
+        },
+        {
+          "id": "properties",
+          "label": "物业数"
+        },
+        {
+          "id": "rooms",
+          "label": "客房数"
+        }
+      ]
+    }
+  }
+});
+})(window);

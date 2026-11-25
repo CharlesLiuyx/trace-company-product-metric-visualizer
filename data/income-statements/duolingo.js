@@ -1011,5 +1011,343 @@
         ]
       }
     }
+  },
+  {
+    "key": "duolingo-q3-fy26",
+    "company": "Duolingo",
+    "period": "Q3 FY26",
+    "periodNote": "",
+    "currency": "$",
+    "unit": "M",
+    "decimals": 0,
+    "sourceImage": "input/processed/duolingo-q3-fy26.png",
+    "roundingTolerance": 0.5,
+    "revenue": {
+      "total": 309,
+      "notes": [
+        "+14% Y/Y"
+      ],
+      "items": [
+        {
+          "id": "subscription",
+          "label": "Subscription",
+          "value": 270,
+          "notes": [
+            "+18% Y/Y"
+          ]
+        },
+        {
+          "id": "other_revenue",
+          "label": "Other",
+          "value": 39,
+          "notes": [
+            "(8%) Y/Y"
+          ]
+        }
+      ]
+    },
+    "costs": {
+      "costOfRevenue": {
+        "id": "cost_of_revenue",
+        "label": "Cost of revenue",
+        "value": 84
+      },
+      "operatingExpenses": {
+        "total": 201,
+        "items": [
+          {
+            "id": "rnd",
+            "label": "R&D",
+            "value": 108,
+            "notes": [
+              "35% of revenue",
+              "+4pp Y/Y"
+            ]
+          },
+          {
+            "id": "ga",
+            "label": "G&A",
+            "value": 51,
+            "notes": [
+              "17% of revenue",
+              "+0pp Y/Y"
+            ]
+          },
+          {
+            "id": "sm",
+            "label": "S&M",
+            "value": 42,
+            "notes": [
+              "14% of revenue",
+              "+1pp Y/Y"
+            ]
+          }
+        ]
+      },
+      "tax": {
+        "id": "tax",
+        "label": "Tax",
+        "value": 8
+      }
+    },
+    "otherIncome": {
+      "total": 11,
+      "items": [
+        {
+          "id": "other",
+          "label": "Other",
+          "value": 11
+        }
+      ]
+    },
+    "profit": {
+      "gross": {
+        "id": "gross_profit",
+        "label": "Gross profit",
+        "value": 225,
+        "notes": [
+          "73% margin",
+          "+0pp Y/Y"
+        ]
+      },
+      "operating": {
+        "id": "operating_profit",
+        "label": "Operating profit",
+        "value": 24,
+        "notes": [
+          "8% margin",
+          "(5pp) Y/Y"
+        ]
+      },
+      "net": {
+        "id": "net_profit",
+        "label": "Net profit",
+        "value": 27,
+        "notes": [
+          "9% margin",
+          "(100pp) Y/Y"
+        ]
+      }
+    },
+    "operatingMetrics": [
+      {
+        "id": "dau",
+        "label": "DAU",
+        "value": "65000000",
+        "unit": "count",
+        "currency": null,
+        "comparison": "eq",
+        "literal": "65M",
+        "basis": "unspecified",
+        "notes": [
+          "+29% Y/Y"
+        ],
+        "quote": "DAU\n65M\n+29% Y/Y",
+        "anchor": {
+          "type": "image-box",
+          "box": [
+            32,
+            1196,
+            210,
+            149
+          ]
+        }
+      },
+      {
+        "id": "mau",
+        "label": "MAU",
+        "value": "153000000",
+        "unit": "count",
+        "currency": null,
+        "comparison": "eq",
+        "literal": "153M",
+        "basis": "unspecified",
+        "notes": [
+          "+13% Y/Y"
+        ],
+        "quote": "MAU\n153M\n+13% Y/Y",
+        "anchor": {
+          "type": "image-box",
+          "box": [
+            255,
+            1196,
+            210,
+            149
+          ]
+        }
+      },
+      {
+        "id": "paid_subscribers",
+        "label": "Paid subscribers",
+        "value": "13100000",
+        "unit": "count",
+        "currency": null,
+        "comparison": "eq",
+        "literal": "13.1M",
+        "basis": "unspecified",
+        "notes": [
+          "+14% Y/Y"
+        ],
+        "quote": "Paid subscribers\n13.1M\n+14% Y/Y",
+        "anchor": {
+          "type": "image-box",
+          "box": [
+            478,
+            1196,
+            353,
+            149
+          ]
+        }
+      },
+      {
+        "id": "bookings",
+        "label": "Bookings",
+        "value": "316",
+        "unit": "M",
+        "currency": "USD",
+        "comparison": "eq",
+        "literal": "$316M",
+        "basis": "unspecified",
+        "notes": [
+          "+12% Y/Y"
+        ],
+        "quote": "Bookings\n$316M\n+12% Y/Y",
+        "anchor": {
+          "type": "image-box",
+          "box": [
+            844,
+            1196,
+            210,
+            149
+          ]
+        }
+      }
+    ],
+    "i18n": {
+      "zh": {
+        "period": "2026 财年第三季度",
+        "revenue": {
+          "notes": [
+            "同比 +14%"
+          ],
+          "items": [
+            {
+              "id": "subscription",
+              "label": "订阅",
+              "notes": [
+                "同比 +18%"
+              ]
+            },
+            {
+              "id": "other_revenue",
+              "label": "其他",
+              "notes": [
+                "同比 (8%)"
+              ]
+            }
+          ]
+        },
+        "costs": {
+          "costOfRevenue": {
+            "label": "收入成本"
+          },
+          "operatingExpenses": {
+            "items": [
+              {
+                "id": "rnd",
+                "label": "研发",
+                "notes": [
+                  "占收入 35%",
+                  "同比 +4 个百分点"
+                ]
+              },
+              {
+                "id": "ga",
+                "label": "管理费用",
+                "notes": [
+                  "占收入 17%",
+                  "同比 +0 个百分点"
+                ]
+              },
+              {
+                "id": "sm",
+                "label": "销售与营销",
+                "notes": [
+                  "占收入 14%",
+                  "同比 +1 个百分点"
+                ]
+              }
+            ]
+          },
+          "tax": {
+            "label": "税费"
+          }
+        },
+        "otherIncome": {
+          "items": [
+            {
+              "id": "other",
+              "label": "其他"
+            }
+          ]
+        },
+        "profit": {
+          "gross": {
+            "id": "gross_profit",
+            "label": "毛利润",
+            "notes": [
+              "利润率 73%",
+              "同比 +0 个百分点"
+            ]
+          },
+          "operating": {
+            "id": "operating_profit",
+            "label": "营业利润",
+            "notes": [
+              "利润率 8%",
+              "同比 (5 个百分点)"
+            ]
+          },
+          "net": {
+            "id": "net_profit",
+            "label": "净利润",
+            "notes": [
+              "利润率 9%",
+              "同比 (100 个百分点)"
+            ]
+          }
+        },
+        "operatingMetrics": [
+          {
+            "id": "dau",
+            "label": "DAU",
+            "notes": [
+              "同比 +29%"
+            ]
+          },
+          {
+            "id": "mau",
+            "label": "MAU",
+            "notes": [
+              "同比 +13%"
+            ]
+          },
+          {
+            "id": "paid_subscribers",
+            "label": "付费订阅用户",
+            "notes": [
+              "同比 +14%"
+            ]
+          },
+          {
+            "id": "bookings",
+            "label": "预订额",
+            "notes": [
+              "同比 +12%"
+            ]
+          }
+        ]
+      }
+    }
   }
 ]);})(window);

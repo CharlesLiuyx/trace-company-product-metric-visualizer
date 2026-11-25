@@ -290,6 +290,330 @@
       },
     }
   );
+
+  ssot.records.push({
+  "key": "klarna-q3-fy26",
+  "company": "Klarna",
+  "period": "Q3 FY26",
+  "currency": "$",
+  "unit": "M",
+  "decimals": 0,
+  "sourceImage": "input/processed/klarna-q3-fy26.png",
+  "roundingTolerance": 0.5,
+  "notes": [
+    "GMV = Gross Merchandise Value",
+    "Adjusted for the sale of Klarna Checkout (KCO)"
+  ],
+  "revenue": {
+    "total": 1009,
+    "notes": [
+      "+12% Y/Y"
+    ],
+    "items": [
+      {
+        "id": "transaction_revenue",
+        "label": "Transaction revenue",
+        "value": 683,
+        "notes": [
+          "+8% Y/Y"
+        ]
+      },
+      {
+        "id": "interest_revenue",
+        "label": "Interest",
+        "value": 273,
+        "notes": [
+          "+1% Y/Y"
+        ]
+      },
+      {
+        "id": "consumer_revenue",
+        "label": "Consumer Revenue",
+        "value": 53,
+        "notes": [
+          "New"
+        ]
+      }
+    ]
+  },
+  "costs": {
+    "costOfRevenue": {
+      "label": "Cost of revenue",
+      "value": 638,
+      "items": [
+        {
+          "id": "processing_servicing",
+          "label": "Processing and servicing costs",
+          "value": 255,
+          "notes": []
+        },
+        {
+          "id": "credit_losses",
+          "label": "Provision for credit losses",
+          "value": 201,
+          "notes": []
+        },
+        {
+          "id": "funding_costs",
+          "label": "Funding costs",
+          "value": 182,
+          "notes": []
+        }
+      ]
+    },
+    "operatingExpenses": {
+      "total": 424,
+      "items": [
+        {
+          "id": "technology_product",
+          "label": "Tech & product development",
+          "value": 138,
+          "notes": []
+        },
+        {
+          "id": "sales_marketing",
+          "label": "Sales & marketing",
+          "value": 127,
+          "notes": []
+        },
+        {
+          "id": "ga",
+          "label": "General & administrative",
+          "value": 99,
+          "notes": []
+        },
+        {
+          "id": "customer_service",
+          "label": "Customer service & operations",
+          "value": 54,
+          "notes": []
+        },
+        {
+          "id": "other_opex",
+          "label": "Other",
+          "value": 6,
+          "notes": []
+        }
+      ]
+    }
+  },
+  "profit": {
+    "gross": {
+      "id": "gross_profit",
+      "label": "Transaction margin dollars",
+      "value": 371,
+      "notes": [
+        "+32% Y/Y"
+      ]
+    },
+    "operating": {
+      "id": "operating_loss",
+      "label": "Operating loss",
+      "value": -53,
+      "notes": [
+        "(3%) Y/Y",
+        "+2pp Y/Y"
+      ]
+    },
+    "net": {
+      "availability": "not-reported",
+      "value": null,
+      "label": "Net result not reported",
+      "notes": [
+        "The Source ends at operating loss."
+      ]
+    }
+  },
+  "operatingMetrics": [
+    {
+      "id": "gmv",
+      "label": "GMV",
+      "value": "36.1",
+      "unit": "B",
+      "currency": "USD",
+      "comparison": "eq",
+      "literal": "$36.1B",
+      "basis": "unspecified",
+      "notes": [
+        "+11% Y/Y LfL"
+      ],
+      "quote": "GMV\n$36.1B\n+11% Y/Y LfL",
+      "anchor": {
+        "type": "image-box",
+        "box": [
+          62,
+          1145,
+          190,
+          159
+        ]
+      }
+    },
+    {
+      "id": "active_consumers",
+      "label": "Active Consumers",
+      "value": "122000000",
+      "unit": "count",
+      "currency": null,
+      "comparison": "eq",
+      "literal": "122M",
+      "basis": "unspecified",
+      "notes": [
+        "+7% Y/Y"
+      ],
+      "quote": "Active Consumers\n122M\n+7% Y/Y",
+      "anchor": {
+        "type": "image-box",
+        "box": [
+          262,
+          1145,
+          379,
+          159
+        ]
+      }
+    },
+    {
+      "id": "merchants",
+      "label": "Merchants",
+      "value": "1350000",
+      "unit": "count",
+      "currency": null,
+      "comparison": "eq",
+      "literal": "1,350K",
+      "basis": "unspecified",
+      "notes": [
+        "+59% Y/Y"
+      ],
+      "quote": "Merchants\n1,350K\n+59% Y/Y",
+      "anchor": {
+        "type": "image-box",
+        "box": [
+          650,
+          1145,
+          249,
+          159
+        ]
+      }
+    }
+  ],
+  "i18n": {
+    "zh": {
+      "period": "2026 财年第三季度",
+      "notes": [
+        "GMV = 商品交易总额",
+        "已按 Klarna Checkout (KCO) 出售事项调整"
+      ],
+      "operatingMetrics": [
+        {
+          "label": "GMV",
+          "notes": [
+            "可比口径同比 +11%"
+          ]
+        },
+        {
+          "label": "活跃消费者",
+          "notes": [
+            "同比 +7%"
+          ]
+        },
+        {
+          "label": "商户",
+          "notes": [
+            "同比 +59%"
+          ]
+        }
+      ],
+      "revenue": {
+        "notes": [
+          "同比 +12%"
+        ],
+        "items": [
+          {
+            "label": "交易收入",
+            "notes": [
+              "同比 +8%"
+            ]
+          },
+          {
+            "label": "利息收入",
+            "notes": [
+              "同比 +1%"
+            ]
+          },
+          {
+            "label": "消费者收入",
+            "notes": [
+              "新增"
+            ]
+          }
+        ]
+      },
+      "costs": {
+        "costOfRevenue": {
+          "label": "收入成本",
+          "items": [
+            {
+              "label": "处理及服务成本",
+              "notes": []
+            },
+            {
+              "label": "信用损失拨备",
+              "notes": []
+            },
+            {
+              "label": "融资成本",
+              "notes": []
+            }
+          ]
+        },
+        "operatingExpenses": {
+          "items": [
+            {
+              "label": "技术与产品开发",
+              "notes": []
+            },
+            {
+              "label": "销售与市场营销",
+              "notes": []
+            },
+            {
+              "label": "一般及行政费用",
+              "notes": []
+            },
+            {
+              "label": "客户服务与运营",
+              "notes": []
+            },
+            {
+              "label": "其他",
+              "notes": []
+            }
+          ]
+        }
+      },
+      "profit": {
+        "gross": {
+          "label": "交易利润额",
+          "notes": [
+            "同比 +32%"
+          ]
+        },
+        "operating": {
+          "label": "营业亏损",
+          "notes": [
+            "同比 (3%)",
+            "同比 +2 个百分点"
+          ]
+        },
+        "net": {
+          "label": "未披露净损益",
+          "notes": [
+            "原图只列到营业亏损。"
+          ]
+        }
+      }
+    }
+  }
+});
 })(window);
 
 /* Source contribution: klarna-q2-fy26. */

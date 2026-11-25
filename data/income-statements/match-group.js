@@ -4312,6 +4312,264 @@
         }
       }
     }
+  },
+  {
+    "key": "match-group-q3-fy26",
+    "company": "Match Group",
+    "period": "Q3 FY26",
+    "periodNote": "Ending Sep. 2026",
+    "currency": "$",
+    "unit": "M",
+    "decimals": 0,
+    "sourceImage": "input/processed/match-group-q3-fy26.png",
+    "roundingTolerance": 0.01,
+    "revenue": {
+      "total": 891.232,
+      "notes": [
+        "(3%) Y/Y"
+      ],
+      "items": [
+        {
+          "id": "tinder",
+          "label": "Tinder",
+          "value": 493.552,
+          "notes": [
+            "(2%) Y/Y"
+          ]
+        },
+        {
+          "id": "hinge",
+          "label": "Hinge",
+          "value": 220.586,
+          "notes": [
+            "+19% Y/Y"
+          ]
+        },
+        {
+          "id": "evergreen_emerging",
+          "label": "Evergreen & Emerging",
+          "value": 179.302,
+          "notes": [
+            "(20%) Y/Y"
+          ]
+        },
+        {
+          "id": "elimination",
+          "label": "Elimination",
+          "value": -2.208
+        }
+      ]
+    },
+    "costs": {
+      "costOfRevenue": {
+        "id": "cost_of_revenue",
+        "label": "Cost of revenue",
+        "value": 206.522
+      },
+      "operatingExpenses": {
+        "total": 416.141,
+        "items": [
+          {
+            "id": "sm",
+            "label": "S&M",
+            "value": 185.028,
+            "notes": [
+              "21% of revenue",
+              "+2pp Y/Y"
+            ]
+          },
+          {
+            "id": "product",
+            "label": "Product",
+            "value": 119.804,
+            "notes": [
+              "13% of revenue",
+              "+2pp Y/Y"
+            ]
+          },
+          {
+            "id": "ga",
+            "label": "G&A",
+            "value": 92.181,
+            "notes": [
+              "10% of revenue",
+              "(6pp) Y/Y"
+            ]
+          },
+          {
+            "id": "da",
+            "label": "D&A",
+            "value": 19.128,
+            "notes": [
+              "2% of revenue",
+              "(0pp) Y/Y"
+            ]
+          }
+        ]
+      },
+      "tax": {
+        "id": "tax",
+        "label": "Tax",
+        "value": 50.439
+      }
+    },
+    "otherExpenses": {
+      "total": 43.769,
+      "items": [
+        {
+          "id": "other_non_operating",
+          "label": "Other",
+          "value": 43.769
+        }
+      ]
+    },
+    "profit": {
+      "gross": {
+        "id": "gross_profit",
+        "label": "Gross profit",
+        "value": 684.71,
+        "notes": [
+          "77% margin",
+          "+4pp Y/Y"
+        ]
+      },
+      "operating": {
+        "id": "operating_profit",
+        "label": "Operating profit",
+        "value": 268.569,
+        "notes": [
+          "30% margin",
+          "+6pp Y/Y"
+        ]
+      },
+      "net": {
+        "id": "net_profit",
+        "label": "Net profit",
+        "value": 174.361,
+        "notes": [
+          "20% margin",
+          "+2pp Y/Y"
+        ]
+      }
+    },
+    "i18n": {
+      "zh": {
+        "period": "2026 财年第三季度",
+        "periodNote": "截至 2026 年 9 月",
+        "revenue": {
+          "notes": [
+            "同比 (3%)"
+          ],
+          "items": [
+            {
+              "id": "tinder",
+              "label": "Tinder",
+              "notes": [
+                "同比 (2%)"
+              ]
+            },
+            {
+              "id": "hinge",
+              "label": "Hinge",
+              "notes": [
+                "同比 +19%"
+              ]
+            },
+            {
+              "id": "evergreen_emerging",
+              "label": "常青与新兴品牌",
+              "notes": [
+                "同比 (20%)"
+              ]
+            },
+            {
+              "id": "elimination",
+              "label": "抵销"
+            }
+          ]
+        },
+        "costs": {
+          "costOfRevenue": {
+            "id": "cost_of_revenue",
+            "label": "收入成本"
+          },
+          "operatingExpenses": {
+            "items": [
+              {
+                "id": "sm",
+                "label": "销售与市场",
+                "notes": [
+                  "占收入 21%",
+                  "同比 +2 个百分点"
+                ]
+              },
+              {
+                "id": "product",
+                "label": "产品开发",
+                "notes": [
+                  "占收入 13%",
+                  "同比 +2 个百分点"
+                ]
+              },
+              {
+                "id": "ga",
+                "label": "管理费用",
+                "notes": [
+                  "占收入 10%",
+                  "同比 (6 个百分点)"
+                ]
+              },
+              {
+                "id": "da",
+                "label": "折旧及摊销",
+                "notes": [
+                  "占收入 2%",
+                  "同比 (0 个百分点)"
+                ]
+              }
+            ]
+          },
+          "tax": {
+            "id": "tax",
+            "label": "税费"
+          }
+        },
+        "otherExpenses": {
+          "items": [
+            {
+              "id": "other_non_operating",
+              "label": "其他"
+            }
+          ]
+        },
+        "profit": {
+          "gross": {
+            "id": "gross_profit",
+            "label": "毛利润",
+            "notes": [
+              "利润率 77%",
+              "同比 +4 个百分点"
+            ]
+          },
+          "operating": {
+            "id": "operating_profit",
+            "label": "营业利润",
+            "notes": [
+              "利润率 30%",
+              "同比 +6 个百分点"
+            ]
+          },
+          "net": {
+            "id": "net_profit",
+            "label": "净利润",
+            "notes": [
+              "利润率 20%",
+              "同比 +2 个百分点"
+            ]
+          }
+        }
+      }
+    }
   }
 ]);
 })(window);

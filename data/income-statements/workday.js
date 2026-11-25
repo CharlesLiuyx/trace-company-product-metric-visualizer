@@ -463,4 +463,303 @@
       }
     }
   }
+}); global.INCOME_STATEMENT_SSOT.records.push({
+  "key": "workday-q3-fy27",
+  "company": "Workday",
+  "period": "Q3 FY27",
+  "periodNote": "Ending Oct. 2026",
+  "currency": "$",
+  "unit": "B",
+  "decimals": 3,
+  "sourceImage": "input/processed/workday-q3-fy27.png",
+  "roundingTolerance": 0.001,
+  "revenue": {
+    "notes": [
+      "+11% Y/Y"
+    ],
+    "items": [
+      {
+        "id": "subscription",
+        "label": "Subscription",
+        "value": 2.532,
+        "valueText": "$2.5B",
+        "notes": [
+          "+13% Y/Y",
+          "82% gross margin"
+        ]
+      },
+      {
+        "id": "professional_services",
+        "label": "Professional services",
+        "value": 0.173,
+        "valueText": "$0.2B",
+        "notes": [
+          "(8%) Y/Y",
+          "(12%) gross margin"
+        ]
+      }
+    ],
+    "total": 2.705
+  },
+  "costs": {
+    "costOfRevenue": {
+      "id": "cost_of_revenue",
+      "label": "Cost of revenue",
+      "value": 0.644,
+      "valueText": "($0.6B)"
+    },
+    "operatingExpenses": {
+      "items": [
+        {
+          "id": "sm",
+          "label": "S&M",
+          "value": 0.737,
+          "valueText": "($0.7B)",
+          "notes": [
+            "27% of revenue",
+            "(1pp) Y/Y"
+          ]
+        },
+        {
+          "id": "product_development",
+          "label": "Product development",
+          "value": 0.714,
+          "valueText": "($0.7B)",
+          "notes": [
+            "26% of revenue",
+            "(1pp) Y/Y"
+          ]
+        },
+        {
+          "id": "ga",
+          "label": "G&A",
+          "value": 0.23,
+          "valueText": "($0.2B)",
+          "notes": [
+            "9% of revenue",
+            "(1pp) Y/Y"
+          ]
+        },
+        {
+          "id": "restructuring",
+          "label": "Restructuring",
+          "value": 0.051,
+          "valueText": "($0.1B)",
+          "notes": [
+            "2% of revenue"
+          ]
+        }
+      ],
+      "total": 1.732
+    }
+  },
+  "otherIncome": {
+    "items": [
+      {
+        "id": "tax_benefit",
+        "label": "Tax benefit",
+        "value": 0.093,
+        "valueText": "$0.1B"
+      }
+    ],
+    "total": 0.093
+  },
+  "profit": {
+    "gross": {
+      "id": "gross_profit",
+      "label": "Gross profit",
+      "value": 2.061,
+      "valueText": "$2.1B",
+      "notes": [
+        "76% margin",
+        "+0pp Y/Y"
+      ]
+    },
+    "operating": {
+      "id": "operating_profit",
+      "label": "Operating profit",
+      "value": 0.329,
+      "valueText": "$0.3B",
+      "notes": [
+        "12% margin",
+        "+2pp Y/Y"
+      ]
+    },
+    "net": {
+      "id": "net_profit",
+      "label": "Net profit",
+      "value": 0.422,
+      "valueText": "$0.4B",
+      "notes": [
+        "16% margin",
+        "+5pp Y/Y"
+      ]
+    }
+  },
+  "otherExpenses": {
+    "total": 0,
+    "items": []
+  },
+  "operatingMetrics": [
+    {
+      "id": "subscription_backlog",
+      "label": "Subscription Backlog",
+      "value": "28",
+      "unit": "B",
+      "currency": "USD",
+      "comparison": "eq",
+      "literal": "$28B",
+      "basis": "unspecified",
+      "notes": [
+        "+6% Y/Y"
+      ],
+      "quote": "Subscription Backlog\n$28B\n+6% Y/Y",
+      "anchor": {
+        "type": "image-box",
+        "box": [
+          38,
+          1178,
+          435,
+          168
+        ]
+      }
+    },
+    {
+      "id": "gross_revenue_retention",
+      "label": "Gross Revenue Retention",
+      "value": "97",
+      "unit": "%",
+      "currency": null,
+      "comparison": "eq",
+      "literal": "97%",
+      "basis": "unspecified",
+      "notes": [],
+      "quote": "Gross Revenue Retention\n97%",
+      "anchor": {
+        "type": "image-box",
+        "box": [
+          482,
+          1178,
+          319,
+          168
+        ]
+      }
+    }
+  ],
+  "i18n": {
+    "zh": {
+      "periodNote": "截至 2026 年 10 月",
+      "revenue": {
+        "notes": [
+          "同比 +11%"
+        ],
+        "items": [
+          {
+            "id": "subscription",
+            "label": "订阅",
+            "notes": [
+              "同比 +13%",
+              "毛利率 82%"
+            ]
+          },
+          {
+            "id": "professional_services",
+            "label": "专业服务",
+            "notes": [
+              "同比 (8%)",
+              "毛利率 (12%)"
+            ]
+          }
+        ]
+      },
+      "costs": {
+        "costOfRevenue": {
+          "id": "cost_of_revenue",
+          "label": "营收成本"
+        },
+        "operatingExpenses": {
+          "items": [
+            {
+              "id": "sm",
+              "label": "销售与营销",
+              "notes": [
+                "占收入 27%",
+                "同比 (1 个百分点)"
+              ]
+            },
+            {
+              "id": "product_development",
+              "label": "产品开发",
+              "notes": [
+                "占收入 26%",
+                "同比 (1 个百分点)"
+              ]
+            },
+            {
+              "id": "ga",
+              "label": "管理费用",
+              "notes": [
+                "占收入 9%",
+                "同比 (1 个百分点)"
+              ]
+            },
+            {
+              "id": "restructuring",
+              "label": "重组费用",
+              "notes": [
+                "占收入 2%"
+              ]
+            }
+          ]
+        }
+      },
+      "otherIncome": {
+        "items": [
+          {
+            "id": "tax_benefit",
+            "label": "税收收益"
+          }
+        ]
+      },
+      "profit": {
+        "gross": {
+          "id": "gross_profit",
+          "label": "毛利润",
+          "notes": [
+            "利润率 76%",
+            "同比 +0 个百分点"
+          ]
+        },
+        "operating": {
+          "id": "operating_profit",
+          "label": "营业利润",
+          "notes": [
+            "利润率 12%",
+            "同比 +2 个百分点"
+          ]
+        },
+        "net": {
+          "id": "net_profit",
+          "label": "净利润",
+          "notes": [
+            "利润率 16%",
+            "同比 +5 个百分点"
+          ]
+        }
+      },
+      "operatingMetrics": [
+        {
+          "id": "subscription_backlog",
+          "label": "订阅积压金额",
+          "notes": [
+            "同比 +6%"
+          ]
+        },
+        {
+          "id": "gross_revenue_retention",
+          "label": "总收入留存率"
+        }
+      ]
+    }
+  }
 }); })(window);

@@ -1,0 +1,689 @@
+{
+  "source": "input/processed/alibaba-q2-fy27.png",
+  "spec": "input/icon-crop-specs/alibaba-q2-fy27.json",
+  "background": [
+    242,
+    242,
+    242
+  ],
+  "generatedAt": "2026-11-25T20:49:12.037665+00:00",
+  "compression": {
+    "enabled": true,
+    "paletteColors": [
+      256,
+      192,
+      128,
+      96,
+      64,
+      48,
+      32,
+      24,
+      16
+    ],
+    "limits": {
+      "maxMeanAbsoluteError": 1.2,
+      "maxRootMeanSquareError": 3.0,
+      "maxP99AbsoluteError": 12.0,
+      "maxMaxChannelDiff": 72
+    }
+  },
+  "backgroundRemoval": {
+    "enabled": true,
+    "mode": "edge-connected",
+    "tolerance": 6
+  },
+  "runtimeOutputDir": "data/assets/raster-annotations/alibaba",
+  "crops": [
+    {
+      "key": "company-logo",
+      "output": "data/assets/icon-references/alibaba/alibaba-q2-fy27/crops/company-logo-alibaba-q2-fy27.png",
+      "compression": {
+        "enabled": true,
+        "mode": "palette",
+        "colors": 32,
+        "bytes": 4044,
+        "losslessBytes": 18756,
+        "savingsVsLossless": 0.7844,
+        "metrics": {
+          "meanAbsoluteError": 0.3077,
+          "rootMeanSquareError": 1.143,
+          "p99AbsoluteError": 6.0,
+          "maxChannelDiff": 20,
+          "changedPixelRatio": 0.4299
+        }
+      },
+      "backgroundRemoval": {
+        "enabled": true,
+        "mode": "edge-connected",
+        "tolerance": 6,
+        "background": [
+          242,
+          242,
+          242
+        ],
+        "transparentPixels": 39953,
+        "transparentPixelRatio": 0.576
+      },
+      "searchBox": {
+        "x": 672,
+        "y": 311,
+        "width": 680,
+        "height": 102
+      },
+      "componentCount": 9,
+      "subjectBox": {
+        "x0": 680,
+        "y0": 319,
+        "x1": 1343,
+        "y1": 405
+      },
+      "cropBox": {
+        "x0": 672,
+        "y0": 311,
+        "x1": 1352,
+        "y1": 413
+      },
+      "validation": {
+        "width": 680,
+        "height": 102,
+        "foregroundPixels": 27125,
+        "edgeForegroundPixels": 0,
+        "forbiddenForegroundPixels": 0,
+        "sourceIsolationBands": [],
+        "margins": {
+          "left": 8,
+          "right": 9,
+          "top": 8,
+          "bottom": 8
+        },
+        "centerOffset": {
+          "x": -0.0007,
+          "y": 0.0
+        },
+        "passes": true
+      },
+      "note": "Alibaba brand cluster from the Alibaba Q2 FY27 source.",
+      "runtimeOutput": "data/assets/raster-annotations/alibaba/company-logo-alibaba-q2-fy27.png",
+      "runtimeCompression": {
+        "enabled": true,
+        "mode": "palette",
+        "colors": 32,
+        "bytes": 4044,
+        "losslessBytes": 18756,
+        "savingsVsLossless": 0.7844,
+        "metrics": {
+          "meanAbsoluteError": 0.3077,
+          "rootMeanSquareError": 1.143,
+          "p99AbsoluteError": 6.0,
+          "maxChannelDiff": 20,
+          "changedPixelRatio": 0.4299
+        }
+      },
+      "validationSheet": "data/assets/icon-references/alibaba/alibaba-q2-fy27/validation-sheets/company-logo.png",
+      "validationSheetCompression": {
+        "enabled": true,
+        "mode": "rgb-lossless",
+        "colors": null,
+        "bytes": 278507,
+        "losslessBytes": 278507,
+        "savingsVsLossless": 0.0
+      }
+    },
+    {
+      "key": "china-ecommerce-brands",
+      "output": "data/assets/icon-references/alibaba/alibaba-q2-fy27/crops/china-ecommerce-brands-alibaba-q2-fy27.png",
+      "compression": {
+        "enabled": true,
+        "mode": "palette",
+        "colors": 24,
+        "bytes": 2088,
+        "losslessBytes": 10483,
+        "savingsVsLossless": 0.8008,
+        "metrics": {
+          "meanAbsoluteError": 0.6794,
+          "rootMeanSquareError": 2.1918,
+          "p99AbsoluteError": 11.0,
+          "maxChannelDiff": 41,
+          "changedPixelRatio": 0.2962
+        }
+      },
+      "backgroundRemoval": {
+        "enabled": true,
+        "mode": "edge-connected",
+        "tolerance": 6,
+        "background": [
+          242,
+          242,
+          242
+        ],
+        "transparentPixels": 11555,
+        "transparentPixelRatio": 0.7148
+      },
+      "searchBox": {
+        "x": 7,
+        "y": 464,
+        "width": 137,
+        "height": 118
+      },
+      "componentCount": 15,
+      "subjectBox": {
+        "x0": 10,
+        "y0": 470,
+        "x1": 137,
+        "y1": 576
+      },
+      "cropBox": {
+        "x0": 7,
+        "y0": 464,
+        "x1": 144,
+        "y1": 582
+      },
+      "validation": {
+        "width": 137,
+        "height": 118,
+        "foregroundPixels": 4106,
+        "edgeForegroundPixels": 0,
+        "forbiddenForegroundPixels": 0,
+        "sourceIsolationBands": [],
+        "margins": {
+          "left": 3,
+          "right": 7,
+          "top": 6,
+          "bottom": 6
+        },
+        "centerOffset": {
+          "x": -0.0146,
+          "y": 0.0
+        },
+        "passes": true
+      },
+      "note": "Taobao and Tmall brand cluster from the Alibaba Q2 FY27 source.",
+      "runtimeOutput": "data/assets/raster-annotations/alibaba/china-ecommerce-brands-alibaba-q2-fy27.png",
+      "runtimeCompression": {
+        "enabled": true,
+        "mode": "palette",
+        "colors": 24,
+        "bytes": 2088,
+        "losslessBytes": 10483,
+        "savingsVsLossless": 0.8008,
+        "metrics": {
+          "meanAbsoluteError": 0.6794,
+          "rootMeanSquareError": 2.1918,
+          "p99AbsoluteError": 11.0,
+          "maxChannelDiff": 41,
+          "changedPixelRatio": 0.2962
+        }
+      },
+      "validationSheet": "data/assets/icon-references/alibaba/alibaba-q2-fy27/validation-sheets/china-ecommerce-brands.png",
+      "validationSheetCompression": {
+        "enabled": true,
+        "mode": "rgb-lossless",
+        "colors": null,
+        "bytes": 348106,
+        "losslessBytes": 348106,
+        "savingsVsLossless": 0.0
+      }
+    },
+    {
+      "key": "china-quick-commerce-brand",
+      "output": "data/assets/icon-references/alibaba/alibaba-q2-fy27/crops/china-quick-commerce-brand-alibaba-q2-fy27.png",
+      "compression": {
+        "enabled": true,
+        "mode": "palette",
+        "colors": 32,
+        "bytes": 1551,
+        "losslessBytes": 6205,
+        "savingsVsLossless": 0.75,
+        "metrics": {
+          "meanAbsoluteError": 0.7075,
+          "rootMeanSquareError": 2.1399,
+          "p99AbsoluteError": 11.0,
+          "maxChannelDiff": 59,
+          "changedPixelRatio": 0.3238
+        }
+      },
+      "backgroundRemoval": {
+        "enabled": true,
+        "mode": "edge-connected",
+        "tolerance": 6,
+        "background": [
+          242,
+          242,
+          242
+        ],
+        "transparentPixels": 5322,
+        "transparentPixelRatio": 0.607
+      },
+      "searchBox": {
+        "x": 5,
+        "y": 594,
+        "width": 137,
+        "height": 64
+      },
+      "componentCount": 5,
+      "subjectBox": {
+        "x0": 12,
+        "y0": 601,
+        "x1": 135,
+        "y1": 650
+      },
+      "cropBox": {
+        "x0": 5,
+        "y0": 594,
+        "x1": 142,
+        "y1": 658
+      },
+      "validation": {
+        "width": 137,
+        "height": 64,
+        "foregroundPixels": 2479,
+        "edgeForegroundPixels": 0,
+        "forbiddenForegroundPixels": 0,
+        "sourceIsolationBands": [],
+        "margins": {
+          "left": 7,
+          "right": 7,
+          "top": 7,
+          "bottom": 8
+        },
+        "centerOffset": {
+          "x": 0.0,
+          "y": -0.0078
+        },
+        "passes": true
+      },
+      "note": "Freshippo brand cluster from the Alibaba Q2 FY27 source.",
+      "runtimeOutput": "data/assets/raster-annotations/alibaba/china-quick-commerce-brand-alibaba-q2-fy27.png",
+      "runtimeCompression": {
+        "enabled": true,
+        "mode": "palette",
+        "colors": 32,
+        "bytes": 1551,
+        "losslessBytes": 6205,
+        "savingsVsLossless": 0.75,
+        "metrics": {
+          "meanAbsoluteError": 0.7075,
+          "rootMeanSquareError": 2.1399,
+          "p99AbsoluteError": 11.0,
+          "maxChannelDiff": 59,
+          "changedPixelRatio": 0.3238
+        }
+      },
+      "validationSheet": "data/assets/icon-references/alibaba/alibaba-q2-fy27/validation-sheets/china-quick-commerce-brand.png",
+      "validationSheetCompression": {
+        "enabled": true,
+        "mode": "rgb-lossless",
+        "colors": null,
+        "bytes": 311875,
+        "losslessBytes": 311875,
+        "savingsVsLossless": 0.0
+      }
+    },
+    {
+      "key": "international-brands",
+      "output": "data/assets/icon-references/alibaba/alibaba-q2-fy27/crops/international-brands-alibaba-q2-fy27.png",
+      "compression": {
+        "enabled": true,
+        "mode": "palette",
+        "colors": 96,
+        "bytes": 3795,
+        "losslessBytes": 15383,
+        "savingsVsLossless": 0.7533,
+        "metrics": {
+          "meanAbsoluteError": 0.7729,
+          "rootMeanSquareError": 2.3706,
+          "p99AbsoluteError": 10.0,
+          "maxChannelDiff": 41,
+          "changedPixelRatio": 0.3294
+        }
+      },
+      "backgroundRemoval": {
+        "enabled": true,
+        "mode": "edge-connected",
+        "tolerance": 6,
+        "background": [
+          242,
+          242,
+          242
+        ],
+        "transparentPixels": 13118,
+        "transparentPixelRatio": 0.6612
+      },
+      "searchBox": {
+        "x": 3,
+        "y": 798,
+        "width": 155,
+        "height": 128
+      },
+      "componentCount": 23,
+      "subjectBox": {
+        "x0": 6,
+        "y0": 805,
+        "x1": 157,
+        "y1": 925
+      },
+      "cropBox": {
+        "x0": 3,
+        "y0": 798,
+        "x1": 158,
+        "y1": 926
+      },
+      "validation": {
+        "width": 155,
+        "height": 128,
+        "foregroundPixels": 5898,
+        "edgeForegroundPixels": 0,
+        "forbiddenForegroundPixels": 0,
+        "sourceIsolationBands": [],
+        "margins": {
+          "left": 3,
+          "right": 1,
+          "top": 7,
+          "bottom": 1
+        },
+        "centerOffset": {
+          "x": 0.0065,
+          "y": 0.0234
+        },
+        "passes": true
+      },
+      "note": "Lazada, AliExpress and Trendyol brand cluster from the Alibaba Q2 FY27 source.",
+      "runtimeOutput": "data/assets/raster-annotations/alibaba/international-brands-alibaba-q2-fy27.png",
+      "runtimeCompression": {
+        "enabled": true,
+        "mode": "palette",
+        "colors": 96,
+        "bytes": 3795,
+        "losslessBytes": 15383,
+        "savingsVsLossless": 0.7533,
+        "metrics": {
+          "meanAbsoluteError": 0.7729,
+          "rootMeanSquareError": 2.3706,
+          "p99AbsoluteError": 10.0,
+          "maxChannelDiff": 41,
+          "changedPixelRatio": 0.3294
+        }
+      },
+      "validationSheet": "data/assets/icon-references/alibaba/alibaba-q2-fy27/validation-sheets/international-brands.png",
+      "validationSheetCompression": {
+        "enabled": true,
+        "mode": "rgb-lossless",
+        "colors": null,
+        "bytes": 361717,
+        "losslessBytes": 361717,
+        "savingsVsLossless": 0.0
+      }
+    },
+    {
+      "key": "cloud-logo",
+      "output": "data/assets/icon-references/alibaba/alibaba-q2-fy27/crops/cloud-logo-alibaba-q2-fy27.png",
+      "compression": {
+        "enabled": true,
+        "mode": "palette",
+        "colors": 24,
+        "bytes": 1011,
+        "losslessBytes": 4286,
+        "savingsVsLossless": 0.7641,
+        "metrics": {
+          "meanAbsoluteError": 0.8418,
+          "rootMeanSquareError": 2.1052,
+          "p99AbsoluteError": 9.0,
+          "maxChannelDiff": 18,
+          "changedPixelRatio": 0.3961
+        }
+      },
+      "backgroundRemoval": {
+        "enabled": true,
+        "mode": "edge-connected",
+        "tolerance": 6,
+        "background": [
+          242,
+          242,
+          242
+        ],
+        "transparentPixels": 2745,
+        "transparentPixelRatio": 0.6267
+      },
+      "searchBox": {
+        "x": 5,
+        "y": 1048,
+        "width": 146,
+        "height": 30
+      },
+      "componentCount": 9,
+      "subjectBox": {
+        "x0": 9,
+        "y0": 1052,
+        "x1": 148,
+        "y1": 1071
+      },
+      "cropBox": {
+        "x0": 5,
+        "y0": 1048,
+        "x1": 151,
+        "y1": 1078
+      },
+      "validation": {
+        "width": 146,
+        "height": 30,
+        "foregroundPixels": 1359,
+        "edgeForegroundPixels": 0,
+        "forbiddenForegroundPixels": 0,
+        "sourceIsolationBands": [],
+        "margins": {
+          "left": 4,
+          "right": 3,
+          "top": 4,
+          "bottom": 7
+        },
+        "centerOffset": {
+          "x": 0.0034,
+          "y": -0.05
+        },
+        "passes": true
+      },
+      "note": "Alibaba Cloud brand cluster from the Alibaba Q2 FY27 source.",
+      "runtimeOutput": "data/assets/raster-annotations/alibaba/cloud-logo-alibaba-q2-fy27.png",
+      "runtimeCompression": {
+        "enabled": true,
+        "mode": "palette",
+        "colors": 24,
+        "bytes": 1011,
+        "losslessBytes": 4286,
+        "savingsVsLossless": 0.7641,
+        "metrics": {
+          "meanAbsoluteError": 0.8418,
+          "rootMeanSquareError": 2.1052,
+          "p99AbsoluteError": 9.0,
+          "maxChannelDiff": 18,
+          "changedPixelRatio": 0.3961
+        }
+      },
+      "validationSheet": "data/assets/icon-references/alibaba/alibaba-q2-fy27/validation-sheets/cloud-logo.png",
+      "validationSheetCompression": {
+        "enabled": true,
+        "mode": "rgb-lossless",
+        "colors": null,
+        "bytes": 292102,
+        "losslessBytes": 292102,
+        "savingsVsLossless": 0.0
+      }
+    },
+    {
+      "key": "ai-apps-brands",
+      "output": "data/assets/icon-references/alibaba/alibaba-q2-fy27/crops/ai-apps-brands-alibaba-q2-fy27.png",
+      "compression": {
+        "enabled": true,
+        "mode": "palette",
+        "colors": 64,
+        "bytes": 3006,
+        "losslessBytes": 13046,
+        "savingsVsLossless": 0.7696,
+        "metrics": {
+          "meanAbsoluteError": 0.8599,
+          "rootMeanSquareError": 2.4822,
+          "p99AbsoluteError": 10.0,
+          "maxChannelDiff": 43,
+          "changedPixelRatio": 0.3525
+        }
+      },
+      "backgroundRemoval": {
+        "enabled": true,
+        "mode": "edge-connected",
+        "tolerance": 6,
+        "background": [
+          242,
+          242,
+          242
+        ],
+        "transparentPixels": 11588,
+        "transparentPixelRatio": 0.6603
+      },
+      "searchBox": {
+        "x": 8,
+        "y": 1208,
+        "width": 195,
+        "height": 90
+      },
+      "componentCount": 16,
+      "subjectBox": {
+        "x0": 11,
+        "y0": 1214,
+        "x1": 196,
+        "y1": 1293
+      },
+      "cropBox": {
+        "x0": 8,
+        "y0": 1208,
+        "x1": 203,
+        "y1": 1298
+      },
+      "validation": {
+        "width": 195,
+        "height": 90,
+        "foregroundPixels": 4840,
+        "edgeForegroundPixels": 0,
+        "forbiddenForegroundPixels": 0,
+        "sourceIsolationBands": [],
+        "margins": {
+          "left": 3,
+          "right": 7,
+          "top": 6,
+          "bottom": 5
+        },
+        "centerOffset": {
+          "x": -0.0103,
+          "y": 0.0056
+        },
+        "passes": true
+      },
+      "note": "Youku, Cainiao, Qwen and Amap brand cluster from the Alibaba Q2 FY27 source.",
+      "runtimeOutput": "data/assets/raster-annotations/alibaba/ai-apps-brands-alibaba-q2-fy27.png",
+      "runtimeCompression": {
+        "enabled": true,
+        "mode": "palette",
+        "colors": 64,
+        "bytes": 3006,
+        "losslessBytes": 13046,
+        "savingsVsLossless": 0.7696,
+        "metrics": {
+          "meanAbsoluteError": 0.8599,
+          "rootMeanSquareError": 2.4822,
+          "p99AbsoluteError": 10.0,
+          "maxChannelDiff": 43,
+          "changedPixelRatio": 0.3525
+        }
+      },
+      "validationSheet": "data/assets/icon-references/alibaba/alibaba-q2-fy27/validation-sheets/ai-apps-brands.png",
+      "validationSheetCompression": {
+        "enabled": true,
+        "mode": "rgb-lossless",
+        "colors": null,
+        "bytes": 320882,
+        "losslessBytes": 320882,
+        "savingsVsLossless": 0.0
+      }
+    },
+    {
+      "key": "amap-logo",
+      "output": "data/assets/icon-references/alibaba/alibaba-q2-fy27/crops/amap-logo-alibaba-q2-fy27.png",
+      "compression": {
+        "enabled": true,
+        "mode": "rgba-lossless",
+        "colors": null,
+        "bytes": 2127,
+        "losslessBytes": 2127,
+        "savingsVsLossless": 0.0
+      },
+      "backgroundRemoval": {
+        "enabled": true,
+        "mode": "edge-connected",
+        "tolerance": 6,
+        "background": [
+          241,
+          232,
+          242
+        ],
+        "transparentPixels": 0,
+        "transparentPixelRatio": 0.0
+      },
+      "searchBox": {
+        "x": 27,
+        "y": 1297,
+        "width": 57,
+        "height": 49
+      },
+      "componentCount": 1,
+      "subjectBox": {
+        "x0": 33,
+        "y0": 1299,
+        "x1": 76,
+        "y1": 1342
+      },
+      "cropBox": {
+        "x0": 27,
+        "y0": 1297,
+        "x1": 84,
+        "y1": 1346
+      },
+      "validation": {
+        "width": 57,
+        "height": 49,
+        "foregroundPixels": 1300,
+        "edgeForegroundPixels": 0,
+        "forbiddenForegroundPixels": 0,
+        "sourceIsolationBands": [],
+        "margins": {
+          "left": 6,
+          "right": 8,
+          "top": 2,
+          "bottom": 4
+        },
+        "centerOffset": {
+          "x": -0.0175,
+          "y": -0.0204
+        },
+        "passes": true
+      },
+      "note": "Amap brand cluster from the Alibaba Q2 FY27 source.",
+      "runtimeOutput": "data/assets/raster-annotations/alibaba/amap-logo-alibaba-q2-fy27.png",
+      "runtimeCompression": {
+        "enabled": true,
+        "mode": "rgba-lossless",
+        "colors": null,
+        "bytes": 2127,
+        "losslessBytes": 2127,
+        "savingsVsLossless": 0.0
+      },
+      "validationSheet": "data/assets/icon-references/alibaba/alibaba-q2-fy27/validation-sheets/amap-logo.png",
+      "validationSheetCompression": {
+        "enabled": true,
+        "mode": "rgb-lossless",
+        "colors": null,
+        "bytes": 323009,
+        "losslessBytes": 323009,
+        "savingsVsLossless": 0.0
+      }
+    }
+  ]
+}

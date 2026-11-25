@@ -3,6 +3,237 @@
   const target = global.INCOME_STATEMENT_SSOT = global.INCOME_STATEMENT_SSOT || { schemaVersion: 1, records: [] };
   target.records.push(...[
   {
+    "key": "ferrari-q3-fy26",
+    "company": "Ferrari",
+    "period": "Q3 FY26",
+    "periodNote": "Ending Sep. 2026",
+    "currency": "€",
+    "unit": "B",
+    "decimals": 3,
+    "sourceImage": "input/processed/ferrari-q3-fy26.png",
+    "roundingTolerance": 0.109,
+    "revenue": {
+      "notes": [
+        "+7% Y/Y"
+      ],
+      "items": [
+        {
+          "id": "cars_and_spare_parts",
+          "label": "Cars and spare parts",
+          "value": 1.6,
+          "notes": [
+            "+7% Y/Y"
+          ]
+        },
+        {
+          "id": "sponsorships_commercial_brands",
+          "label": "Sponsorships, commercial & brands",
+          "value": 0.2,
+          "notes": [
+            "+4% Y/Y"
+          ]
+        },
+        {
+          "id": "other",
+          "label": "Other",
+          "value": 0.1,
+          "notes": [
+            "+18% Y/Y"
+          ]
+        }
+      ],
+      "total": 1.9
+    },
+    "costs": {
+      "costOfRevenue": {
+        "id": "cost_of_sales",
+        "label": "Cost of sales",
+        "value": 0.9
+      },
+      "operatingExpenses": {
+        "items": [
+          {
+            "id": "rnd",
+            "label": "R&D",
+            "value": 0.3,
+            "notes": [
+              "13% of revenue",
+              "+1pp Y/Y"
+            ]
+          },
+          {
+            "id": "sga",
+            "label": "SG&A",
+            "value": 0.2,
+            "notes": [
+              "9% of revenue",
+              "+0pp Y/Y"
+            ]
+          },
+          {
+            "id": "other_opex",
+            "label": "Other",
+            "value": 0.008
+          }
+        ],
+        "total": 0.4
+      },
+      "tax": {
+        "id": "tax",
+        "label": "Tax",
+        "value": 0.1
+      }
+    },
+    "otherExpenses": {
+      "items": [
+        {
+          "id": "finance",
+          "label": "Finance",
+          "value": 0.003
+        }
+      ],
+      "total": 0.003
+    },
+    "profit": {
+      "gross": {
+        "id": "gross_profit",
+        "label": "Gross profit",
+        "value": 1.0,
+        "notes": [
+          "52% margin",
+          "+2pp Y/Y"
+        ]
+      },
+      "operating": {
+        "id": "operating_profit",
+        "label": "Operating profit",
+        "value": 0.6,
+        "notes": [
+          "30% margin",
+          "+1pp Y/Y"
+        ]
+      },
+      "net": {
+        "id": "net_profit",
+        "label": "Net profit",
+        "value": 0.4,
+        "notes": [
+          "23% margin",
+          "+1pp Y/Y"
+        ]
+      }
+    },
+    "notes": [
+      "Amounts retain the Source precision. The published rounding intervals can reconcile the expense and net-profit bridges. The Ferrari interim report was used for comparison: https://www.sec.gov/Archives/edgar/data/1648416/000162828026069195/ferrarinvinterimreport-093.htm.",
+      "Source Finance is €3M, versus €4.158M of net financial expenses in the interim statement. The Source does not show the separate €2.885M result from investments, which explains the operating bridge difference."
+    ],
+    "i18n": {
+      "zh": {
+        "periodNote": "截至 2026 年 9 月",
+        "revenue": {
+          "notes": [
+            "同比 +7%"
+          ],
+          "items": [
+            {
+              "id": "cars_and_spare_parts",
+              "label": "汽车及零部件",
+              "notes": [
+                "同比 +7%"
+              ]
+            },
+            {
+              "id": "sponsorships_commercial_brands",
+              "label": "赞助、商业与品牌",
+              "notes": [
+                "同比 +4%"
+              ]
+            },
+            {
+              "id": "other",
+              "label": "其他",
+              "notes": [
+                "同比 +18%"
+              ]
+            }
+          ]
+        },
+        "costs": {
+          "costOfRevenue": {
+            "id": "cost_of_sales",
+            "label": "销售成本"
+          },
+          "operatingExpenses": {
+            "items": [
+              {
+                "id": "rnd",
+                "label": "研发",
+                "notes": [
+                  "占收入 13%",
+                  "同比 +1 个百分点"
+                ]
+              },
+              {
+                "id": "sga",
+                "label": "销售管理费用",
+                "notes": [
+                  "占收入 9%",
+                  "同比 +0 个百分点"
+                ]
+              },
+              {
+                "id": "other_opex",
+                "label": "其他"
+              }
+            ]
+          },
+          "tax": {
+            "id": "tax",
+            "label": "税费"
+          }
+        },
+        "otherExpenses": {
+          "items": [
+            {
+              "id": "finance",
+              "label": "财务费用"
+            }
+          ]
+        },
+        "profit": {
+          "gross": {
+            "id": "gross_profit",
+            "label": "毛利润",
+            "notes": [
+              "利润率 52%",
+              "同比 +2 个百分点"
+            ]
+          },
+          "operating": {
+            "id": "operating_profit",
+            "label": "营业利润",
+            "notes": [
+              "利润率 30%",
+              "同比 +1 个百分点"
+            ]
+          },
+          "net": {
+            "id": "net_profit",
+            "label": "净利润",
+            "notes": [
+              "利润率 23%",
+              "同比 +1 个百分点"
+            ]
+          }
+        },
+        "notes": [
+          "图中金额保留原图精度。费用明细与净利润桥接的差额落在各项合计的舍入范围内。核对使用法拉利季度财报：https://www.sec.gov/Archives/edgar/data/1648416/000162828026069195/ferrarinvinterimreport-093.htm。",
+          "原图财务费用为 300 万欧元，财报披露净财务费用为 415.8 万欧元。原图未单列 288.5 万欧元投资收益，因此营业利润桥接有差额。"
+        ]
+      }
+    }
+  },
+  {
     "key": "ferrari-q2-fy26",
     "company": "Ferrari",
     "period": "Q2 FY26",

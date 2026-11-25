@@ -1,0 +1,133 @@
+{
+  "source": "input/processing/anthropic-q3-fy26.png",
+  "spec": "input/icon-crop-specs/anthropic-q3-fy26.json",
+  "background": [
+    242,
+    242,
+    242
+  ],
+  "generatedAt": "2026-11-25T20:45:29.534247+00:00",
+  "compression": {
+    "enabled": true,
+    "paletteColors": [
+      256,
+      192,
+      128,
+      96,
+      64,
+      48,
+      32,
+      24,
+      16
+    ],
+    "limits": {
+      "maxMeanAbsoluteError": 1.2,
+      "maxRootMeanSquareError": 3.0,
+      "maxP99AbsoluteError": 12.0,
+      "maxMaxChannelDiff": 72
+    }
+  },
+  "backgroundRemoval": {
+    "enabled": true,
+    "mode": "edge-connected",
+    "tolerance": 8
+  },
+  "runtimeOutputDir": "data/assets/raster-annotations/anthropic",
+  "crops": [
+    {
+      "key": "claude-logo-q3-fy26",
+      "output": "data/assets/icon-references/anthropic/crops/claude-logo-q3-fy26.png",
+      "compression": {
+        "enabled": true,
+        "mode": "palette",
+        "colors": 24,
+        "bytes": 2906,
+        "losslessBytes": 14816,
+        "savingsVsLossless": 0.8039,
+        "metrics": {
+          "meanAbsoluteError": 0.2458,
+          "rootMeanSquareError": 0.9016,
+          "p99AbsoluteError": 5.0,
+          "maxChannelDiff": 16,
+          "changedPixelRatio": 0.4152
+        }
+      },
+      "backgroundRemoval": {
+        "enabled": true,
+        "mode": "edge-connected",
+        "tolerance": 8,
+        "background": [
+          242,
+          242,
+          242
+        ],
+        "transparentPixels": 25156,
+        "transparentPixelRatio": 0.5957
+      },
+      "searchBox": {
+        "x": 944,
+        "y": 213,
+        "width": 206,
+        "height": 205
+      },
+      "componentCount": 1,
+      "subjectBox": {
+        "x0": 947,
+        "y0": 216,
+        "x1": 1147,
+        "y1": 416
+      },
+      "cropBox": {
+        "x0": 944,
+        "y0": 213,
+        "x1": 1150,
+        "y1": 418
+      },
+      "validation": {
+        "width": 206,
+        "height": 205,
+        "foregroundPixels": 16865,
+        "edgeForegroundPixels": 0,
+        "forbiddenForegroundPixels": 0,
+        "sourceIsolationBands": [],
+        "margins": {
+          "left": 3,
+          "right": 3,
+          "top": 3,
+          "bottom": 2
+        },
+        "centerOffset": {
+          "x": 0.0,
+          "y": 0.0024
+        },
+        "passes": true
+      },
+      "note": "Claude star above revenue; no chart text.",
+      "runtimeOutput": "data/assets/raster-annotations/anthropic/claude-logo-q3-fy26.png",
+      "runtimeCompression": {
+        "enabled": true,
+        "mode": "palette",
+        "colors": 24,
+        "bytes": 2906,
+        "losslessBytes": 14816,
+        "savingsVsLossless": 0.8039,
+        "metrics": {
+          "meanAbsoluteError": 0.2458,
+          "rootMeanSquareError": 0.9016,
+          "p99AbsoluteError": 5.0,
+          "maxChannelDiff": 16,
+          "changedPixelRatio": 0.4152
+        }
+      },
+      "validationSheet": "data/assets/icon-references/anthropic/validation-sheets/claude-logo-q3-fy26.png",
+      "validationSheetCompression": {
+        "enabled": true,
+        "mode": "rgb-lossless",
+        "colors": null,
+        "bytes": 282974,
+        "losslessBytes": 282974,
+        "savingsVsLossless": 0.0
+      }
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "source": "input/processed/fox-q1-fy27.png",
+  "outputDir": "data/assets/icon-references/fox",
+  "runtimeOutputDir": "data/assets/raster-annotations/fox",
+  "validationSheetDir": "data/assets/icon-references/fox/validation-sheets",
+  "report": "crop-report-q1-fy27.json",
+  "background": [
+    242,
+    242,
+    242
+  ],
+  "crops": [
+    {
+      "key": "fox-company-wordmark-q1-fy27",
+      "output": "crops/company-wordmark-q1-fy27.png",
+      "runtimeOutput": "company-wordmark-q1-fy27.png",
+      "searchBox": {
+        "x": 800,
+        "y": 260,
+        "width": 394,
+        "height": 180
+      },
+      "cropBox": {
+        "x": 800,
+        "y": 260,
+        "width": 394,
+        "height": 180
+      },
+      "threshold": 10,
+      "minComponentArea": 18,
+      "validation": {
+        "borderBand": 0,
+        "maxCenterOffset": 0.18,
+        "maxForbiddenForegroundPixels": 0
+      },
+      "note": "FOX wordmark above the revenue flow."
+    },
+    {
+      "key": "fox-cable-network-cluster-q1-fy27",
+      "output": "crops/cable-network-cluster-q1-fy27.png",
+      "runtimeOutput": "cable-network-cluster-q1-fy27.png",
+      "searchBox": {
+        "x": 5,
+        "y": 350,
+        "width": 225,
+        "height": 266
+      },
+      "cropBox": {
+        "x": 5,
+        "y": 350,
+        "width": 225,
+        "height": 266
+      },
+      "threshold": 10,
+      "minComponentArea": 18,
+      "validation": {
+        "borderBand": 0,
+        "maxCenterOffset": 0.18,
+        "maxForbiddenForegroundPixels": 0
+      },
+      "note": "FOX News, FOX Business, FS1 and FS2. Mask excludes intersecting segment label.",
+      "excludeBoxes": [
+        {
+          "x": 176,
+          "y": 413,
+          "width": 60,
+          "height": 39
+        },
+        {
+          "x": 198,
+          "y": 461,
+          "width": 36,
+          "height": 48
+        }
+      ]
+    },
+    {
+      "key": "fox-television-cluster-q1-fy27",
+      "output": "crops/television-cluster-q1-fy27.png",
+      "runtimeOutput": "television-cluster-q1-fy27.png",
+      "searchBox": {
+        "x": 44,
+        "y": 686,
+        "width": 164,
+        "height": 277
+      },
+      "cropBox": {
+        "x": 44,
+        "y": 686,
+        "width": 164,
+        "height": 277
+      },
+      "threshold": 10,
+      "minComponentArea": 18,
+      "validation": {
+        "borderBand": 0,
+        "maxCenterOffset": 0.18,
+        "maxForbiddenForegroundPixels": 0
+      },
+      "note": "FOX, FOX TV Stations, MyNetworkTV and Tubi."
+    }
+  ]
+}

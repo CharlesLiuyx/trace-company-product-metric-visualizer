@@ -1,0 +1,55 @@
+{
+  "source": "input/processed/nintendo-h1-fy27.png",
+  "outputDir": "data/assets/icon-references/nintendo",
+  "runtimeOutputDir": "data/assets/raster-annotations/nintendo",
+  "validationSheetDir": "data/assets/icon-references/nintendo/validation-sheets",
+  "report": "nintendo-h1-fy27-crop-report.json",
+  "background": [
+    242,
+    242,
+    242
+  ],
+  "crops": [
+    {
+      "key": "mario-h1-fy27",
+      "output": "crops/mario-h1-fy27.png",
+      "runtimeOutput": "mario-h1-fy27.png",
+      "searchBox": {
+        "x": 1757,
+        "y": 1021,
+        "width": 188,
+        "height": 393
+      },
+      "cropBox": {
+        "x": 1749,
+        "y": 1013,
+        "width": 205,
+        "height": 413
+      },
+      "excludeBoxes": [
+        {
+          "x": 1914,
+          "y": 1379,
+          "width": 40,
+          "height": 47
+        }
+      ],
+      "backgroundRemoval": {
+        "color": [
+          242,
+          242,
+          242
+        ],
+        "tolerance": 6
+      },
+      "threshold": 15,
+      "minComponentArea": 35,
+      "validation": {
+        "borderBand": 3,
+        "maxCenterOffset": 0.05,
+        "maxForbiddenForegroundPixels": 0
+      },
+      "note": "Mario illustration, isolated from the publisher mark at the bottom right."
+    }
+  ]
+}

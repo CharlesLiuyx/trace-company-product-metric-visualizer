@@ -520,3 +520,290 @@
     }
   }
 });})(window);
+
+/* Source contribution: autodesk-q3-fy27. */
+(function(global){global.INCOME_STATEMENT_SSOT.records.push({
+  "key": "autodesk-q3-fy27",
+  "company": "Autodesk",
+  "period": "Q3 FY27",
+  "periodNote": "Ending Oct. 2026",
+  "currency": "$",
+  "unit": "M",
+  "decimals": 0,
+  "sourceImage": "input/processed/autodesk-q3-fy27.png",
+  "roundingTolerance": 0.5,
+  "revenue": {
+    "total": 2160,
+    "notes": [
+      "+17% Y/Y"
+    ],
+    "items": [
+      {
+        "id": "aec",
+        "label": "Architecture Engineering & Construction",
+        "value": 1097,
+        "notes": [
+          "+19% Y/Y"
+        ]
+      },
+      {
+        "id": "autocad",
+        "label": "AutoCAD",
+        "value": 525,
+        "notes": [
+          "+11% Y/Y",
+          "Computer-aided design",
+          "Including LT"
+        ]
+      },
+      {
+        "id": "manufacturing",
+        "label": "Manufacturing",
+        "value": 403,
+        "notes": [
+          "+13% Y/Y"
+        ]
+      },
+      {
+        "id": "other_products",
+        "label": "Other",
+        "value": 135,
+        "notes": [
+          "+35% Y/Y"
+        ]
+      }
+    ]
+  },
+  "costs": {
+    "costOfRevenue": {
+      "id": "cost_of_revenue",
+      "label": "Cost of revenue",
+      "value": 204
+    },
+    "operatingExpenses": {
+      "total": 1405,
+      "items": [
+        {
+          "id": "sm",
+          "label": "S&M",
+          "value": 692,
+          "notes": [
+            "32% of revenue",
+            "(1pp) Y/Y"
+          ]
+        },
+        {
+          "id": "rd",
+          "label": "R&D",
+          "value": 499,
+          "notes": [
+            "23% of revenue",
+            "+1pp Y/Y"
+          ]
+        },
+        {
+          "id": "ga",
+          "label": "G&A",
+          "value": 193,
+          "notes": [
+            "9% of revenue",
+            "(0pp) Y/Y"
+          ]
+        },
+        {
+          "id": "other_opex",
+          "label": "Other",
+          "value": 21,
+          "notes": [
+            "1% of revenue",
+            "+0pp Y/Y"
+          ]
+        }
+      ]
+    }
+  },
+  "otherIncome": {
+    "total": 40,
+    "items": [
+      {
+        "id": "tax_benefit",
+        "label": "Tax",
+        "value": 40
+      }
+    ]
+  },
+  "otherExpenses": {
+    "total": 28,
+    "items": [
+      {
+        "id": "other_nonoperating",
+        "label": "Other",
+        "value": 28
+      }
+    ]
+  },
+  "profit": {
+    "gross": {
+      "id": "gross_profit",
+      "label": "Gross profit",
+      "value": 1956,
+      "notes": [
+        "91% margin",
+        "(1pp) Y/Y"
+      ]
+    },
+    "operating": {
+      "id": "operating_profit",
+      "label": "Operating profit",
+      "value": 551,
+      "notes": [
+        "26% margin",
+        "+0pp Y/Y"
+      ]
+    },
+    "net": {
+      "id": "net_profit",
+      "label": "Net profit",
+      "value": 563,
+      "notes": [
+        "26% margin",
+        "+8pp Y/Y"
+      ]
+    }
+  },
+  "notes": [
+    "The Other product family follows the Q3 FY27 source presentation, which Autodesk reclassified this quarter.",
+    "Tax is a benefit of $40M. Other non-operating expense is $28M. Other operating expense combines $20M of acquired intangible amortization and $1M of restructuring and related costs."
+  ],
+  "i18n": {
+    "zh": {
+      "period": "2027 财年第三季度",
+      "periodNote": "截至 2026 年 10 月",
+      "revenue": {
+        "notes": [
+          "同比 +17%"
+        ],
+        "items": [
+          {
+            "id": "aec",
+            "label": "建筑、工程与施工",
+            "notes": [
+              "同比 +19%"
+            ]
+          },
+          {
+            "id": "autocad",
+            "label": "AutoCAD 产品",
+            "notes": [
+              "同比 +11%",
+              "计算机辅助设计",
+              "含 LT"
+            ]
+          },
+          {
+            "id": "manufacturing",
+            "label": "制造",
+            "notes": [
+              "同比 +13%"
+            ]
+          },
+          {
+            "id": "other_products",
+            "label": "其他产品",
+            "notes": [
+              "同比 +35%"
+            ]
+          }
+        ]
+      },
+      "costs": {
+        "costOfRevenue": {
+          "id": "cost_of_revenue",
+          "label": "收入成本"
+        },
+        "operatingExpenses": {
+          "items": [
+            {
+              "id": "sm",
+              "label": "销售与市场",
+              "notes": [
+                "占收入 32%",
+                "同比 (1 个百分点)"
+              ]
+            },
+            {
+              "id": "rd",
+              "label": "研发",
+              "notes": [
+                "占收入 23%",
+                "同比 +1 个百分点"
+              ]
+            },
+            {
+              "id": "ga",
+              "label": "管理费用",
+              "notes": [
+                "占收入 9%",
+                "同比 (0 个百分点)"
+              ]
+            },
+            {
+              "id": "other_opex",
+              "label": "其他",
+              "notes": [
+                "占收入 1%",
+                "同比 +0 个百分点"
+              ]
+            }
+          ]
+        }
+      },
+      "otherIncome": {
+        "items": [
+          {
+            "id": "tax_benefit",
+            "label": "税收收益"
+          }
+        ]
+      },
+      "otherExpenses": {
+        "items": [
+          {
+            "id": "other_nonoperating",
+            "label": "其他"
+          }
+        ]
+      },
+      "profit": {
+        "gross": {
+          "id": "gross_profit",
+          "label": "毛利润",
+          "notes": [
+            "利润率 91%",
+            "同比 (1 个百分点)"
+          ]
+        },
+        "operating": {
+          "id": "operating_profit",
+          "label": "营业利润",
+          "notes": [
+            "利润率 26%",
+            "同比 +0 个百分点"
+          ]
+        },
+        "net": {
+          "id": "net_profit",
+          "label": "净利润",
+          "notes": [
+            "利润率 26%",
+            "同比 +8 个百分点"
+          ]
+        }
+      },
+      "notes": [
+        "产品收入中的「其他产品」沿用源图口径。Autodesk 自本季度起调整了产品收入分类。",
+        "税收收益为 4,000 万美元。其他非经营费用为 2,800 万美元。其他营业费用包括 2,000 万美元的购入无形资产摊销，以及 100 万美元的重组及相关费用。"
+      ]
+    }
+  }
+});})(window);

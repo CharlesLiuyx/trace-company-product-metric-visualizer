@@ -446,6 +446,292 @@
         "Displayed financial amounts have a 1M rounding residual between gross profit, operating loss and operating expenses.",
         "MUPs: 3.6M; +9% Y/Y. ARPMUP: $132; (13%) Y/Y. MUP = Monthly Unique Players; ARPMUP = Average Revenue per MUP."
       ]
+    },
+    {
+      "key": "draftkings-q3-fy26",
+      "company": "DraftKings",
+      "period": "Q3 FY26",
+      "periodNote": "",
+      "currency": "$",
+      "unit": "M",
+      "decimals": 0,
+      "sourceImage": "input/processed/draftkings-q3-fy26.png",
+      "roundingTolerance": 1.5,
+      "revenue": {
+        "total": 1329,
+        "notes": [
+          "+16% Y/Y"
+        ],
+        "items": [
+          {
+            "id": "online_gaming",
+            "label": "Online Gaming",
+            "value": 784,
+            "notes": [
+              "+31% Y/Y"
+            ]
+          },
+          {
+            "id": "gaming_software",
+            "label": "Gaming Software",
+            "value": 461,
+            "notes": [
+              "+2% Y/Y"
+            ]
+          },
+          {
+            "id": "other_revenue",
+            "label": "Other",
+            "value": 85,
+            "notes": [
+              "(13%) Y/Y"
+            ]
+          }
+        ]
+      },
+      "costs": {
+        "costOfRevenue": {
+          "id": "cost_of_revenue",
+          "label": "Cost of revenue",
+          "value": 900
+        },
+        "operatingExpenses": {
+          "total": 922,
+          "items": [
+            {
+              "id": "sm",
+              "label": "S&M",
+              "value": 606,
+              "notes": [
+                "46% of revenue",
+                "+14pp Y/Y"
+              ]
+            },
+            {
+              "id": "ga",
+              "label": "G&A",
+              "value": 179,
+              "notes": [
+                "13% of revenue",
+                "(0pp) Y/Y"
+              ]
+            },
+            {
+              "id": "rnd",
+              "label": "R&D",
+              "value": 137,
+              "notes": [
+                "10% of revenue",
+                "+0pp Y/Y"
+              ]
+            }
+          ]
+        },
+        "tax": {
+          "label": "Tax",
+          "value": 0
+        }
+      },
+      "otherIncome": {
+        "total": 0,
+        "items": []
+      },
+      "otherExpenses": {
+        "total": 0,
+        "items": []
+      },
+      "profit": {
+        "gross": {
+          "id": "gross_profit",
+          "label": "Gross profit",
+          "value": 429,
+          "notes": [
+            "32% margin",
+            "+1pp Y/Y"
+          ]
+        },
+        "operating": {
+          "id": "operating_loss",
+          "label": "Operating loss",
+          "value": -493,
+          "notes": [
+            "(37%) margin",
+            "(13pp) Y/Y"
+          ]
+        },
+        "net": {
+          "availability": "not-reported",
+          "value": null,
+          "label": "Net result not reported",
+          "notes": [
+            "Source ends at operating loss."
+          ]
+        }
+      },
+      "operatingMetrics": [
+        {
+          "id": "mups",
+          "label": "MUPs",
+          "value": "4100000",
+          "unit": "count",
+          "currency": null,
+          "comparison": "eq",
+          "literal": "4.1M",
+          "basis": "unspecified",
+          "notes": [
+            "+13% Y/Y"
+          ],
+          "quote": "MUPs\n4.1M\n+13% Y/Y",
+          "anchor": {
+            "type": "image-box",
+            "box": [
+              193,
+              1119,
+              160,
+              159
+            ]
+          }
+        },
+        {
+          "id": "arpmup",
+          "label": "ARPMUP",
+          "value": "0.109",
+          "unit": "K",
+          "currency": "USD",
+          "comparison": "eq",
+          "literal": "$109",
+          "basis": "unspecified",
+          "notes": [
+            "+3% Y/Y"
+          ],
+          "quote": "ARPMUP\n$109\n+3% Y/Y",
+          "anchor": {
+            "type": "image-box",
+            "box": [
+              358,
+              1116,
+              312,
+              165
+            ]
+          }
+        }
+      ],
+      "sourceNotes": [
+        "Displayed revenue components sum to $1,330M versus the displayed total of $1,329M, consistent with rounding.",
+        "MUP = Monthly Unique Players",
+        "ARPMUP = Average Revenue per MUP"
+      ],
+      "i18n": {
+        "zh": {
+          "period": "2026 财年第三季度",
+          "periodNote": "",
+          "revenue": {
+            "notes": [
+              "同比 +16%"
+            ],
+            "items": [
+              {
+                "id": "online_gaming",
+                "label": "在线博彩",
+                "notes": [
+                  "同比 +31%"
+                ]
+              },
+              {
+                "id": "gaming_software",
+                "label": "游戏软件",
+                "notes": [
+                  "同比 +2%"
+                ]
+              },
+              {
+                "id": "other_revenue",
+                "label": "其他",
+                "notes": [
+                  "同比 (13%)"
+                ]
+              }
+            ]
+          },
+          "costs": {
+            "costOfRevenue": {
+              "id": "cost_of_revenue",
+              "label": "收入成本"
+            },
+            "operatingExpenses": {
+              "items": [
+                {
+                  "id": "sm",
+                  "label": "销售与市场",
+                  "notes": [
+                    "占收入 46%",
+                    "同比 +14 个百分点"
+                  ]
+                },
+                {
+                  "id": "ga",
+                  "label": "管理费用",
+                  "notes": [
+                    "占收入 13%",
+                    "同比 (0 个百分点)"
+                  ]
+                },
+                {
+                  "id": "rnd",
+                  "label": "研发",
+                  "notes": [
+                    "占收入 10%",
+                    "同比 +0 个百分点"
+                  ]
+                }
+              ]
+            },
+            "tax": {
+              "label": "税费"
+            }
+          },
+          "profit": {
+            "gross": {
+              "id": "gross_profit",
+              "label": "毛利润",
+              "notes": [
+                "利润率 32%",
+                "同比 +1 个百分点"
+              ]
+            },
+            "operating": {
+              "id": "operating_loss",
+              "label": "营业亏损",
+              "notes": [
+                "利润率 (37%)",
+                "同比 (13 个百分点)"
+              ]
+            },
+            "net": {
+              "label": "未披露净损益",
+              "notes": [
+                "原图仅列至营业亏损。"
+              ]
+            }
+          },
+          "operatingMetrics": [
+            {
+              "id": "mups",
+              "label": "月独立玩家",
+              "notes": [
+                "同比 +13%"
+              ]
+            },
+            {
+              "id": "arpmup",
+              "label": "每位玩家平均收入",
+              "notes": [
+                "同比 +3%"
+              ]
+            }
+          ]
+        }
+      }
     }
   );
 })(window);

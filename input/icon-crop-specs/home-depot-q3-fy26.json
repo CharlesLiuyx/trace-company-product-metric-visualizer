@@ -1,0 +1,162 @@
+{
+  "source": "input/processed/home-depot-q3-fy26.png",
+  "outputDir": "data/assets/icon-references/home-depot",
+  "runtimeOutputDir": "data/assets/raster-annotations/home-depot",
+  "report": "crop-report-q3-fy26.json",
+  "background": [
+    242,
+    242,
+    242
+  ],
+  "backgroundRemoval": {
+    "enabled": true,
+    "mode": "edge-connected",
+    "color": [
+      242,
+      242,
+      242
+    ],
+    "tolerance": 8
+  },
+  "skipped": [
+    {
+      "key": "publisher-how-they-make-money",
+      "reason": "The lower-left HOW THEY MAKE MONEY badge and miniature Sankey are publisher attribution, not Home Depot financial content."
+    },
+    {
+      "key": "publisher-website",
+      "reason": "appeconomyinsights.com is source attribution, not a financial-chart target."
+    },
+    {
+      "key": "publisher-footer-lockup",
+      "reason": "The lower-right APP ECONOMY INSIGHTS lockup is publisher attribution, not Home Depot financial content."
+    }
+  ],
+  "crops": [
+    {
+      "key": "home-depot-company-logo",
+      "output": "crops/company-logo-q3-fy26.png",
+      "runtimeOutput": "company-logo-q3-fy26.png",
+      "searchBox": {
+        "x": 791,
+        "y": 248,
+        "width": 271,
+        "height": 271
+      },
+      "cropBox": {
+        "x": 791,
+        "y": 248,
+        "width": 271,
+        "height": 271
+      },
+      "threshold": 15,
+      "minComponentArea": 20,
+      "validation": {
+        "borderBand": 1,
+        "maxCenterOffset": 0.18,
+        "maxForbiddenForegroundPixels": 0
+      },
+      "note": "The Home Depot square wordmark only; excludes the Net Sales label, all Sankey nodes, and publisher attribution."
+    },
+    {
+      "key": "home-depot-building-materials-icons",
+      "output": "crops/building-materials-icons-q3-fy26.png",
+      "runtimeOutput": "building-materials-icons-q3-fy26.png",
+      "searchBox": {
+        "x": 45,
+        "y": 330,
+        "width": 358,
+        "height": 104
+      },
+      "cropBox": {
+        "x": 45,
+        "y": 330,
+        "width": 358,
+        "height": 104
+      },
+      "threshold": 24,
+      "minComponentArea": 12,
+      "validation": {
+        "borderBand": 0,
+        "maxCenterOffset": 0.18,
+        "maxForbiddenForegroundPixels": 0
+      },
+      "note": "Building Materials' orange line-art business-icon cluster only; excludes all labels, values, notes, and source bar."
+    },
+    {
+      "key": "home-depot-decor-icons",
+      "output": "crops/decor-icons-q3-fy26.png",
+      "runtimeOutput": "decor-icons-q3-fy26.png",
+      "searchBox": {
+        "x": 94,
+        "y": 601,
+        "width": 285,
+        "height": 97
+      },
+      "cropBox": {
+        "x": 94,
+        "y": 601,
+        "width": 285,
+        "height": 97
+      },
+      "threshold": 15,
+      "minComponentArea": 12,
+      "validation": {
+        "borderBand": 1,
+        "maxCenterOffset": 0.18,
+        "maxForbiddenForegroundPixels": 0
+      },
+      "note": "Decor's orange line-art furnishing cluster only; excludes all labels, values, notes, and source bar."
+    },
+    {
+      "key": "home-depot-hardlines-icons",
+      "output": "crops/hardlines-icons-q3-fy26.png",
+      "runtimeOutput": "hardlines-icons-q3-fy26.png",
+      "searchBox": {
+        "x": 131,
+        "y": 851,
+        "width": 227,
+        "height": 96
+      },
+      "cropBox": {
+        "x": 131,
+        "y": 851,
+        "width": 227,
+        "height": 96
+      },
+      "threshold": 15,
+      "minComponentArea": 12,
+      "validation": {
+        "borderBand": 1,
+        "maxCenterOffset": 0.18,
+        "maxForbiddenForegroundPixels": 0
+      },
+      "note": "Hardlines' orange line-art vehicle and power-tool cluster only; excludes all labels, values, notes, and source bar."
+    },
+    {
+      "key": "home-depot-other-distributor-logos",
+      "output": "crops/other-distributor-logos-q3-fy26.png",
+      "runtimeOutput": "other-distributor-logos-q3-fy26.png",
+      "searchBox": {
+        "x": 145,
+        "y": 1074,
+        "width": 198,
+        "height": 62
+      },
+      "cropBox": {
+        "x": 145,
+        "y": 1074,
+        "width": 198,
+        "height": 62
+      },
+      "threshold": 15,
+      "minComponentArea": 12,
+      "validation": {
+        "borderBand": 1,
+        "maxCenterOffset": 0.18,
+        "maxForbiddenForegroundPixels": 0
+      },
+      "note": "Other segment's SRS Distribution and GMS company-logo cluster only; excludes its label, value, note, source bar, and publisher footer."
+    }
+  ]
+}

@@ -1554,4 +1554,447 @@
       },
     }
   );
+  ssot.records.push({
+  "key": "uber-q3-fy26",
+  "company": "Uber",
+  "period": "Q3 FY26",
+  "currency": "$",
+  "unit": "B",
+  "decimals": 1,
+  "sourceImage": "input/processed/uber-q3-fy26.png",
+  "revenue": {
+    "total": 14.766,
+    "notes": [
+      "+10% Y/Y"
+    ],
+    "items": [
+      {
+        "id": "mobility",
+        "label": "Mobility",
+        "value": 7.52,
+        "notes": [
+          "(2%) Y/Y",
+          "31% adjusted margin",
+          "+7pp Y/Y"
+        ]
+      },
+      {
+        "id": "delivery",
+        "label": "Delivery",
+        "value": 5.488,
+        "notes": [
+          "+23% Y/Y",
+          "19% adjusted margin",
+          "+1pp Y/Y"
+        ]
+      },
+      {
+        "id": "freight",
+        "label": "Uber Freight",
+        "value": 1.758,
+        "notes": [
+          "+34% Y/Y",
+          "(2%) adjusted margin",
+          "+1pp Y/Y"
+        ]
+      }
+    ]
+  },
+  "costs": {
+    "costOfRevenue": {
+      "id": "cost_of_revenue",
+      "label": "Cost of revenue",
+      "value": 8.349,
+      "notes": []
+    },
+    "operatingExpenses": {
+      "total": 4.97,
+      "items": [
+        {
+          "id": "sm",
+          "label": "S&M",
+          "value": 1.563,
+          "notes": [
+            "11% of revenue",
+            "+1pp Y/Y"
+          ]
+        },
+        {
+          "id": "rnd",
+          "label": "R&D",
+          "value": 1.273,
+          "notes": [
+            "9% of revenue",
+            "+2pp Y/Y"
+          ]
+        },
+        {
+          "id": "ga",
+          "label": "G&A",
+          "value": 1.047,
+          "notes": [
+            "7% of revenue",
+            "(2pp) Y/Y"
+          ]
+        },
+        {
+          "id": "operations",
+          "label": "Operations",
+          "value": 0.875,
+          "notes": [
+            "6% of revenue",
+            "+0pp Y/Y"
+          ]
+        },
+        {
+          "id": "da",
+          "label": "D&A",
+          "value": 0.212,
+          "notes": [
+            "1% of revenue",
+            "+0pp Y/Y"
+          ]
+        }
+      ]
+    },
+    "tax": {
+      "id": "tax",
+      "label": "Tax",
+      "value": 0.244,
+      "notes": []
+    }
+  },
+  "otherExpenses": {
+    "total": 0.634,
+    "items": [
+      {
+        "id": "other",
+        "label": "Other",
+        "value": 0.634,
+        "notes": []
+      }
+    ]
+  },
+  "profit": {
+    "gross": {
+      "id": "gross_profit",
+      "label": "Gross profit",
+      "value": 6.417,
+      "notes": [
+        "43% margin",
+        "+4pp Y/Y"
+      ]
+    },
+    "operating": {
+      "id": "operating_profit",
+      "label": "Operating profit",
+      "value": 1.447,
+      "notes": [
+        "10% margin",
+        "+2pp Y/Y"
+      ]
+    },
+    "net": {
+      "id": "net_profit",
+      "label": "Net profit",
+      "value": 0.569,
+      "notes": []
+    }
+  },
+  "operatingMetrics": [
+    {
+      "id": "trips",
+      "label": "Trips",
+      "value": "4100000000",
+      "unit": "count",
+      "currency": null,
+      "comparison": "eq",
+      "literal": "4.1B",
+      "basis": "unspecified",
+      "notes": [
+        "+16% Y/Y"
+      ],
+      "quote": "Trips\n4.1B\n+16% Y/Y",
+      "anchor": {
+        "type": "image-box",
+        "box": [
+          30,
+          1163,
+          158,
+          148
+        ]
+      }
+    },
+    {
+      "id": "mapc",
+      "label": "MAPC",
+      "value": "215000000",
+      "unit": "count",
+      "currency": null,
+      "comparison": "eq",
+      "literal": "215M",
+      "basis": "unspecified",
+      "notes": [
+        "+14% Y/Y"
+      ],
+      "quote": "MAPC\n215M\n+14% Y/Y",
+      "anchor": {
+        "type": "image-box",
+        "box": [
+          193,
+          1163,
+          172,
+          148
+        ]
+      }
+    },
+    {
+      "id": "gross_bookings",
+      "label": "Gross Bookings",
+      "value": "59.8",
+      "unit": "B",
+      "currency": "USD",
+      "comparison": "eq",
+      "literal": "$59.8B",
+      "basis": "unspecified",
+      "notes": [
+        "+20% Y/Y"
+      ],
+      "quote": "Gross Bookings\n$59.8B\n+20% Y/Y",
+      "anchor": {
+        "type": "image-box",
+        "box": [
+          371,
+          1163,
+          331,
+          148
+        ]
+      }
+    },
+    {
+      "id": "mobility_take_rate",
+      "label": "Mobility take rate",
+      "value": "24.9",
+      "unit": "%",
+      "currency": null,
+      "comparison": "eq",
+      "literal": "24.9%",
+      "basis": "unspecified",
+      "notes": [
+        "-5.6pp Y/Y"
+      ],
+      "quote": "Mobility take rate\n24.9%\n-5.6pp Y/Y",
+      "anchor": {
+        "type": "image-box",
+        "box": [
+          734,
+          1219,
+          324,
+          35
+        ]
+      }
+    },
+    {
+      "id": "delivery_take_rate",
+      "label": "Delivery take rate",
+      "value": "18.4",
+      "unit": "%",
+      "currency": null,
+      "comparison": "eq",
+      "literal": "18.4%",
+      "basis": "unspecified",
+      "notes": [
+        "+0.8pp Y/Y"
+      ],
+      "quote": "Delivery take rate\n18.4%\n+0.8pp Y/Y",
+      "anchor": {
+        "type": "image-box",
+        "box": [
+          734,
+          1259,
+          324,
+          34
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "App Economy Insights source infographic",
+      "url": "https://www.appeconomyinsights.com/"
+    },
+    {
+      "name": "Uber Q3 2026 financial results",
+      "url": "https://investor.uber.com/news-events/news/press-release-details/2026/Uber-Announces-Results-for-Third-Quarter-2026/default.aspx"
+    }
+  ],
+  "notes": [
+    "Financial amounts retain the infographic’s rounding and use Uber’s results for underlying precision. Net profit includes non-controlling interests. Other is the implied $634M net non-operating expense, including net interest and equity-method losses.",
+    "Take rates are transcribed from the infographic. Its calculation basis is unspecified."
+  ],
+  "i18n": {
+    "zh": {
+      "period": "2026 财年第三季度",
+      "revenue": {
+        "notes": [
+          "同比 +10%"
+        ],
+        "items": [
+          {
+            "id": "mobility",
+            "label": "出行",
+            "notes": [
+              "同比 (2%)",
+              "调整后利润率 31%",
+              "同比 +7 个百分点"
+            ]
+          },
+          {
+            "id": "delivery",
+            "label": "配送",
+            "notes": [
+              "同比 +23%",
+              "调整后利润率 19%",
+              "同比 +1 个百分点"
+            ]
+          },
+          {
+            "id": "freight",
+            "label": "Uber 货运",
+            "notes": [
+              "同比 +34%",
+              "调整后利润率 (2%)",
+              "同比 +1 个百分点"
+            ]
+          }
+        ]
+      },
+      "costs": {
+        "costOfRevenue": {
+          "id": "cost_of_revenue",
+          "label": "收入成本",
+          "notes": []
+        },
+        "operatingExpenses": {
+          "items": [
+            {
+              "id": "sm",
+              "label": "销售与市场",
+              "notes": [
+                "占收入 11%",
+                "同比 +1 个百分点"
+              ]
+            },
+            {
+              "id": "rnd",
+              "label": "研发",
+              "notes": [
+                "占收入 9%",
+                "同比 +2 个百分点"
+              ]
+            },
+            {
+              "id": "ga",
+              "label": "管理费用",
+              "notes": [
+                "占收入 7%",
+                "同比 (2 个百分点)"
+              ]
+            },
+            {
+              "id": "operations",
+              "label": "运营",
+              "notes": [
+                "占收入 6%",
+                "同比 +0 个百分点"
+              ]
+            },
+            {
+              "id": "da",
+              "label": "折旧与摊销",
+              "notes": [
+                "占收入 1%",
+                "同比 +0 个百分点"
+              ]
+            }
+          ]
+        },
+        "tax": {
+          "id": "tax",
+          "label": "税费",
+          "notes": []
+        }
+      },
+      "otherExpenses": {
+        "items": [
+          {
+            "id": "other",
+            "label": "其他",
+            "notes": []
+          }
+        ]
+      },
+      "profit": {
+        "gross": {
+          "id": "gross_profit",
+          "label": "毛利润",
+          "notes": [
+            "利润率 43%",
+            "同比 +4 个百分点"
+          ]
+        },
+        "operating": {
+          "id": "operating_profit",
+          "label": "营业利润",
+          "notes": [
+            "利润率 10%",
+            "同比 +2 个百分点"
+          ]
+        },
+        "net": {
+          "id": "net_profit",
+          "label": "净利润",
+          "notes": []
+        }
+      },
+      "operatingMetrics": [
+        {
+          "id": "trips",
+          "label": "行程",
+          "notes": [
+            "同比 +16%"
+          ]
+        },
+        {
+          "id": "mapc",
+          "label": "MAPC",
+          "notes": [
+            "同比 +14%"
+          ]
+        },
+        {
+          "id": "gross_bookings",
+          "label": "总预订额",
+          "notes": [
+            "同比 +20%"
+          ]
+        },
+        {
+          "id": "mobility_take_rate",
+          "label": "出行抽成率",
+          "notes": [
+            "同比 -5.6 个百分点"
+          ]
+        },
+        {
+          "id": "delivery_take_rate",
+          "label": "配送抽成率",
+          "notes": [
+            "同比 +0.8 个百分点"
+          ]
+        }
+      ]
+    }
+  }
+});
 })(window);

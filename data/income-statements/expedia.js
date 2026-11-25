@@ -4872,6 +4872,319 @@
         ]
       }
     }
+  },
+{
+  "key": "expedia-q3-fy26",
+  "company": "Expedia",
+  "period": "Q3 FY26",
+  "periodNote": "",
+  "currency": "$",
+  "unit": "B",
+  "decimals": 3,
+  "sourceImage": "input/processed/expedia-q3-fy26.png",
+  "roundingTolerance": 0.15,
+  "revenue": {
+    "total": 4.9,
+    "notes": [
+      "+12% Y/Y"
+    ],
+    "items": [
+      {
+        "id": "lodging",
+        "label": "Lodging",
+        "value": 4.0,
+        "notes": [
+          "+11% Y/Y"
+        ]
+      },
+      {
+        "id": "air",
+        "label": "Air",
+        "value": 0.1,
+        "notes": [
+          "(8%) Y/Y"
+        ]
+      },
+      {
+        "id": "advertising",
+        "label": "Advertising",
+        "value": 0.4,
+        "notes": [
+          "+12% Y/Y"
+        ]
+      },
+      {
+        "id": "other_revenue",
+        "label": "Other",
+        "value": 0.5,
+        "notes": [
+          "+28% Y/Y"
+        ]
+      }
+    ]
+  },
+  "costs": {
+    "costOfRevenue": {
+      "id": "cost_of_revenue",
+      "label": "Cost of revenue",
+      "value": 0.4
+    },
+    "operatingExpenses": {
+      "total": 3.2,
+      "items": [
+        {
+          "id": "sm",
+          "label": "Sales & marketing",
+          "value": 2.4,
+          "notes": [
+            "48% of revenue",
+            "(1pp) Y/Y"
+          ]
+        },
+        {
+          "id": "technology",
+          "label": "Technology",
+          "value": 0.3
+        },
+        {
+          "id": "amortization",
+          "label": "Amortization",
+          "value": 0.2
+        },
+        {
+          "id": "ga",
+          "label": "G&A",
+          "value": 0.2
+        },
+        {
+          "id": "impairment",
+          "label": "Impairment",
+          "value": 0.048
+        }
+      ]
+    },
+    "tax": {
+      "id": "tax",
+      "label": "Tax",
+      "value": 0.3
+    }
+  },
+  "otherExpenses": {
+    "total": 0.023,
+    "items": [
+      {
+        "id": "other_expense",
+        "label": "Other",
+        "value": 0.023
+      }
+    ]
+  },
+  "profit": {
+    "gross": {
+      "id": "gross_profit",
+      "label": "Gross profit",
+      "value": 4.5,
+      "notes": [
+        "92% margin",
+        "+0pp Y/Y"
+      ]
+    },
+    "operating": {
+      "id": "operating_profit",
+      "label": "Operating profit",
+      "value": 1.3,
+      "notes": [
+        "27% margin",
+        "+3pp Y/Y"
+      ]
+    },
+    "net": {
+      "id": "net_profit",
+      "label": "Net profit",
+      "value": 1.0,
+      "notes": [
+        "21% margin",
+        "(1pp) Y/Y"
+      ]
+    }
+  },
+  "operatingMetrics": [
+    {
+      "id": "gross-bookings",
+      "label": "Gross bookings",
+      "value": "34",
+      "unit": "B",
+      "currency": "USD",
+      "comparison": "eq",
+      "literal": "$34.0B",
+      "notes": [
+        "+11% Y/Y"
+      ],
+      "basis": "unspecified",
+      "quote": "Gross bookings\n$34.0B\n+11% Y/Y",
+      "anchor": {
+        "type": "image-box",
+        "box": [
+          100,
+          1196,
+          305,
+          149
+        ]
+      }
+    },
+    {
+      "id": "nights-booked",
+      "label": "Nights booked",
+      "value": "116000000",
+      "unit": "count",
+      "currency": null,
+      "comparison": "eq",
+      "literal": "116M",
+      "notes": [
+        "+7% Y/Y"
+      ],
+      "basis": "unspecified",
+      "quote": "Nights booked\n116M\n+7% Y/Y",
+      "anchor": {
+        "type": "image-box",
+        "box": [
+          416,
+          1196,
+          331,
+          150
+        ]
+      }
+    }
+  ],
+  "i18n": {
+    "zh": {
+      "period": "2026 财年第三季度",
+      "periodNote": "",
+      "revenue": {
+        "notes": [
+          "同比 +12%"
+        ],
+        "items": [
+          {
+            "id": "lodging",
+            "label": "住宿",
+            "notes": [
+              "同比 +11%"
+            ]
+          },
+          {
+            "id": "air",
+            "label": "机票",
+            "notes": [
+              "同比 −8%"
+            ]
+          },
+          {
+            "id": "advertising",
+            "label": "广告",
+            "notes": [
+              "同比 +12%"
+            ]
+          },
+          {
+            "id": "other_revenue",
+            "label": "其他",
+            "notes": [
+              "同比 +28%"
+            ]
+          }
+        ]
+      },
+      "costs": {
+        "costOfRevenue": {
+          "id": "cost_of_revenue",
+          "label": "收入成本"
+        },
+        "operatingExpenses": {
+          "items": [
+            {
+              "id": "sm",
+              "label": "销售与营销",
+              "notes": [
+                "占收入 48%",
+                "同比 −1 个百分点"
+              ]
+            },
+            {
+              "id": "technology",
+              "label": "技术"
+            },
+            {
+              "id": "amortization",
+              "label": "摊销"
+            },
+            {
+              "id": "ga",
+              "label": "管理费用"
+            },
+            {
+              "id": "impairment",
+              "label": "减值"
+            }
+          ]
+        },
+        "tax": {
+          "id": "tax",
+          "label": "所得税"
+        }
+      },
+      "otherExpenses": {
+        "items": [
+          {
+            "id": "other_expense",
+            "label": "其他"
+          }
+        ]
+      },
+      "profit": {
+        "gross": {
+          "id": "gross_profit",
+          "label": "毛利润",
+          "notes": [
+            "利润率 92%",
+            "同比 +0 个百分点"
+          ]
+        },
+        "operating": {
+          "id": "operating_profit",
+          "label": "营业利润",
+          "notes": [
+            "利润率 27%",
+            "同比 +3 个百分点"
+          ]
+        },
+        "net": {
+          "id": "net_profit",
+          "label": "净利润",
+          "notes": [
+            "利润率 21%",
+            "同比 −1 个百分点"
+          ]
+        }
+      },
+      "operatingMetrics": [
+        {
+          "id": "gross-bookings",
+          "label": "总预订额",
+          "notes": [
+            "同比 +11%"
+          ]
+        },
+        {
+          "id": "nights-booked",
+          "label": "预订间夜数",
+          "notes": [
+            "同比 +7%"
+          ]
+        }
+      ]
+    }
   }
+}
 ]);
 })(window);

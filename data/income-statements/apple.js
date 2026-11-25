@@ -10,6 +10,306 @@
 
   ssot.records.push(
     {
+      "key": "apple-q4-fy26",
+      "company": "Apple",
+      "period": "Q4 FY26",
+      "periodNote": "Ending Sep. 2026",
+      "currency": "$",
+      "unit": "B",
+      "decimals": 1,
+      "sourceImage": "input/processed/apple-q4-fy26.png",
+      "roundingTolerance": 0.15,
+      "revenue": {
+        "items": [
+          {
+            "id": "products",
+            "label": "Products",
+            "value": 82.9,
+            "notes": [
+              "+12% Y/Y"
+            ],
+            "children": [
+              {
+                "id": "iphone",
+                "label": "iPhone",
+                "value": 57.6,
+                "notes": [
+                  "+17% Y/Y"
+                ]
+              },
+              {
+                "id": "mac",
+                "label": "Mac",
+                "value": 10.8,
+                "notes": [
+                  "+24% Y/Y",
+                  "Air, Pro, Mini"
+                ]
+              },
+              {
+                "id": "ipad",
+                "label": "iPad",
+                "value": 6.2,
+                "notes": [
+                  "(10%) Y/Y"
+                ]
+              },
+              {
+                "id": "wearables",
+                "label": "Wearables, Home, and Accessories",
+                "value": 8.3,
+                "notes": [
+                  "(8%) Y/Y"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "services",
+            "label": "Services",
+            "value": 31.6,
+            "notes": [
+              "+10% Y/Y"
+            ]
+          }
+        ],
+        "notes": [
+          "+12% Y/Y"
+        ],
+        "total": 114.5
+      },
+      "costs": {
+        "costOfRevenue": {
+          "id": "cost_of_revenue",
+          "label": "Cost of revenue",
+          "value": 59.7,
+          "items": [
+            {
+              "id": "product_cost",
+              "label": "Products",
+              "value": 52.1,
+              "notes": [
+                "37% gross margin"
+              ]
+            },
+            {
+              "id": "service_cost",
+              "label": "Services",
+              "value": 7.6,
+              "notes": [
+                "76% gross margin"
+              ]
+            }
+          ]
+        },
+        "operatingExpenses": {
+          "items": [
+            {
+              "id": "rnd",
+              "label": "R&D",
+              "value": 11.7,
+              "notes": [
+                "10% of revenue",
+                "+2pp Y/Y"
+              ]
+            },
+            {
+              "id": "sga",
+              "label": "SG&A",
+              "value": 7.5,
+              "notes": [
+                "7% of revenue",
+                "(0pp) Y/Y"
+              ]
+            }
+          ],
+          "total": 19.2
+        },
+        "tax": {
+          "id": "tax",
+          "label": "Tax",
+          "value": 5.4
+        }
+      },
+      "otherIncome": {
+        "items": [
+          {
+            "id": "other_income",
+            "label": "Other",
+            "value": 0.5
+          }
+        ],
+        "total": 0.5
+      },
+      "profit": {
+        "gross": {
+          "id": "gross_profit",
+          "label": "Gross profit",
+          "value": 54.8,
+          "notes": [
+            "48% margin",
+            "+1pp Y/Y"
+          ]
+        },
+        "operating": {
+          "id": "operating_profit",
+          "label": "Operating profit",
+          "value": 35.6,
+          "notes": [
+            "31% margin",
+            "(1pp) Y/Y"
+          ]
+        },
+        "net": {
+          "id": "net_profit",
+          "label": "Net profit",
+          "value": 30.7,
+          "notes": [
+            "27% margin",
+            "+0pp Y/Y"
+          ]
+        }
+      },
+      "i18n": {
+        "zh": {
+          "period": "2026 财年第四季度",
+          "periodNote": "截至 2026 年 9 月",
+          "revenue": {
+            "items": [
+              {
+                "id": "products",
+                "label": "产品",
+                "notes": [
+                  "同比 +12%"
+                ],
+                "children": [
+                  {
+                    "id": "iphone",
+                    "label": "iPhone",
+                    "notes": [
+                      "同比 +17%"
+                    ]
+                  },
+                  {
+                    "id": "mac",
+                    "label": "Mac",
+                    "notes": [
+                      "同比 +24%",
+                      "Air、Pro、Mini"
+                    ]
+                  },
+                  {
+                    "id": "ipad",
+                    "label": "iPad",
+                    "notes": [
+                      "同比 (10%)"
+                    ]
+                  },
+                  {
+                    "id": "wearables",
+                    "label": "可穿戴设备、家居与配件",
+                    "notes": [
+                      "同比 (8%)"
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "services",
+                "label": "服务",
+                "notes": [
+                  "同比 +10%"
+                ]
+              }
+            ],
+            "notes": [
+              "同比 +12%"
+            ]
+          },
+          "costs": {
+            "costOfRevenue": {
+              "id": "cost_of_revenue",
+              "label": "收入成本",
+              "items": [
+                {
+                  "id": "product_cost",
+                  "label": "产品",
+                  "notes": [
+                    "毛利率 37%"
+                  ]
+                },
+                {
+                  "id": "service_cost",
+                  "label": "服务",
+                  "notes": [
+                    "毛利率 76%"
+                  ]
+                }
+              ]
+            },
+            "operatingExpenses": {
+              "items": [
+                {
+                  "id": "rnd",
+                  "label": "研发",
+                  "notes": [
+                    "占收入 10%",
+                    "同比 +2 个百分点"
+                  ]
+                },
+                {
+                  "id": "sga",
+                  "label": "销售、一般及行政",
+                  "notes": [
+                    "占收入 7%",
+                    "同比 (0 个百分点)"
+                  ]
+                }
+              ]
+            },
+            "tax": {
+              "id": "tax",
+              "label": "税费"
+            }
+          },
+          "otherIncome": {
+            "items": [
+              {
+                "id": "other_income",
+                "label": "其他"
+              }
+            ]
+          },
+          "profit": {
+            "gross": {
+              "id": "gross_profit",
+              "label": "毛利润",
+              "notes": [
+                "利润率 48%",
+                "同比 +1 个百分点"
+              ]
+            },
+            "operating": {
+              "id": "operating_profit",
+              "label": "营业利润",
+              "notes": [
+                "利润率 31%",
+                "同比 (1 个百分点)"
+              ]
+            },
+            "net": {
+              "id": "net_profit",
+              "label": "净利润",
+              "notes": [
+                "利润率 27%",
+                "同比 +0 个百分点"
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
       key: 'apple-q3-fy26',
       company: 'Apple',
       period: 'Q3 FY26',

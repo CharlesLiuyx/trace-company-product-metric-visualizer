@@ -5855,6 +5855,556 @@
       "digest": "sha256:5a67da8407e525ce88dc21da10c4f9d70c99d55fadf60c5551852469db78caeb",
       "updatedAt": "2026-11-06T15:26:50.918Z",
       "publishedDigest": "sha256:1a11b685a16d00105303a974d4144abab8a7cc163815e72c774cd270aad100c0"
+    },
+    "data/datasets/affirm-q1-fy27.js": {
+      "digest": "sha256:318e449da9b60e29845872b4b7afa61a3acae9cef7bf830a6f539ac90c04ddd3",
+      "updatedAt": "2026-11-25T20:57:02.608Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/airbnb-q3-fy26.js": {
+      "digest": "sha256:a7d5a160ff14bf9e8f6cf83716ad3e0b094a4db07e597f437cdef3f2b935dedb",
+      "updatedAt": "2026-11-25T20:58:39.172Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/alibaba-q2-fy27.js": {
+      "digest": "sha256:ec57811649b3571d9164dbbe6a40430e081092a8df48a9b92fece4719e2764ce",
+      "updatedAt": "2026-11-25T20:46:15.880Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/amc-q3-fy26.js": {
+      "digest": "sha256:60e92571326ac46ec00f6f2a42e81bb57d2ffa982a802909670d9f63bb8bc285",
+      "updatedAt": "2026-11-25T20:48:14.040Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/amd-q3-fy26.js": {
+      "digest": "sha256:020f03e6f51778183a6d6b8848c8c3ec137ed4d6d101c3490b69159c34c20c16",
+      "updatedAt": "2026-11-25T20:44:36.032Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/amer-sports-q3-fy26.js": {
+      "digest": "sha256:d7e0a4f2a10e08ce6a0d16a3c41c15f6c966a4aad4ad5e44d26fb0c541d158bf",
+      "updatedAt": "2026-11-25T21:07:43.834Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/amgen-q3-fy26.js": {
+      "digest": "sha256:e115f53f1ea6fc13c5834f5ba7a56db3f997e03c9eb85f9c59eb1877f85282ca",
+      "updatedAt": "2026-11-25T20:57:57.468Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/analog-devices-q4-fy26.js": {
+      "digest": "sha256:3f7782238a3c339abc3ae27e0780dbb56bca4d99026ac8634ed21d0b01184d01",
+      "updatedAt": "2026-11-25T20:44:52.950Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/anthropic-q3-fy26.js": {
+      "digest": "sha256:ef3a72d0bbdffa7562130fd87aebf18bb90c774bda3eb5546e56bfdeb1d46c42",
+      "updatedAt": "2026-11-25T20:44:20.270Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/apple-q4-fy26.js": {
+      "digest": "sha256:cba0bbb806731392250900eab4b559576e44d5e17d4f2fee8b605a345983b95e",
+      "updatedAt": "2026-11-25T20:44:16.618Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/applied-materials-q4-fy26.js": {
+      "digest": "sha256:19c7ff20fd214b4d9f2f1771d3aeb64aa8195f3dc4db284c3af6c52e0f813947",
+      "updatedAt": "2026-11-25T20:45:00.296Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/applovin-q3-fy26.js": {
+      "digest": "sha256:8ccef369f423ebee88bac23cfbcac6fdb836e1d30fa4689311285283b052c62b",
+      "updatedAt": "2026-11-25T21:03:24.474Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/aramco-q3-fy26.js": {
+      "digest": "sha256:45e7e8ff1bd7e8c05fe9994fc6a095f1bf8bd5832747cf17b1a323985801db3f",
+      "updatedAt": "2026-11-25T21:13:37.832Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/arista-q3-fy26.js": {
+      "digest": "sha256:430d63ad856f6773b7e2c622c54916a2a208996c00672a34ea35e56674ad87be",
+      "updatedAt": "2026-11-25T21:01:01.587Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/arm-q2-fy27.js": {
+      "digest": "sha256:f63f418c55906245c7548c75d9a087c86c4db5689a6f6d146b83d93adc3b164a",
+      "updatedAt": "2026-11-25T20:44:35.346Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/astera-labs-q3-fy26.js": {
+      "digest": "sha256:1ea4849250c36fc28ad49688095850ae5894046696ea5bd63d01c201f50814fa",
+      "updatedAt": "2026-11-25T20:45:12.306Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/atlassian-q1-fy27.js": {
+      "digest": "sha256:ed32aebb35d323ba4b70ecb17ab71e869ae6f51fe525c4006722f26fbc73993f",
+      "updatedAt": "2026-11-25T20:55:22.756Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/autodesk-q3-fy27.js": {
+      "digest": "sha256:da7b05d88b6480f72e846456d9cfd29b2dbb4a41f7ae64652fdcd14029bc006e",
+      "updatedAt": "2026-11-25T21:09:26.251Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/axon-q3-fy26.js": {
+      "digest": "sha256:1470e106f4d670db9eb450cf201aaa184f9331bd5600a559ade711029b8404e0",
+      "updatedAt": "2026-11-25T21:03:01.909Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/bending-spoons-q3-fy26.js": {
+      "digest": "sha256:1de6b168d29cd0de395e4d752631b60578aba781bce50d1f99b79c6ac9919ea7",
+      "updatedAt": "2026-11-25T21:13:40.857Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/best-buy-q3-fy27.js": {
+      "digest": "sha256:fb5fba6bf9051641790b97545b3071f9fec2b5d156bec2e7e65be827ae20f62a",
+      "updatedAt": "2026-11-25T20:45:48.318Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/block-q3-fy26.js": {
+      "digest": "sha256:af1959c83fd8a7aed7c79a0ff7a0ee75191d73602ca96fc731fa37f533b1ea2d",
+      "updatedAt": "2026-11-25T20:55:03.276Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/booking-q3-fy26.js": {
+      "digest": "sha256:48dce149adbc65d8d7469620fd5fc4db44332d4323e07c7a6add71b3a8ddff46",
+      "updatedAt": "2026-11-25T20:58:56.876Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/celsius-q3-fy26.js": {
+      "digest": "sha256:5566253101456de7a593f684323180914345cf709790be8d1df53d37cb2cd019",
+      "updatedAt": "2026-11-25T21:13:00.730Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/cerebras-q3-fy26.js": {
+      "digest": "sha256:e1aedf66e52e5638f061df8127cf79822c37901e3faec3d2692667d8ce4f7468",
+      "updatedAt": "2026-11-25T20:44:45.256Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/chime-q3-fy26.js": {
+      "digest": "sha256:af88a3fbd9b35f8ce4e6ebb080d7890d3017c8928d4891cfea659ca6331f2207",
+      "updatedAt": "2026-11-25T21:12:01.211Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/circle-q3-fy26.js": {
+      "digest": "sha256:9173fc903c84cca7a6ec33fa25f089cdac327e5b96132702641e3032233c6cdb",
+      "updatedAt": "2026-11-25T21:11:33.318Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/cisco-q1-fy27.js": {
+      "digest": "sha256:55fcef713f6bacfcf334b102a6a75d51e3c5ddd45f4631269150f9055e7b15d4",
+      "updatedAt": "2026-11-25T21:01:09.029Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/cloudflare-q3-fy26.js": {
+      "digest": "sha256:90afaabe64aeabcb28022a7ad8b50265717fa50baf315023deaa53c68fcb7052",
+      "updatedAt": "2026-11-25T21:08:12.581Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/coreweave-q3-fy26.js": {
+      "digest": "sha256:8f8dd8e957b11a42b98117d8331335ea63f3da8b3e03a893272d8288f0044422",
+      "updatedAt": "2026-11-25T20:45:07.377Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/coupang-q3-fy26.js": {
+      "digest": "sha256:7916839d7894fe8e28097d432b15d67ab30e45a4e16d7d452fd10f0ebc565f4c",
+      "updatedAt": "2026-11-25T20:54:05.981Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/crowdstrike-q3-fy27.js": {
+      "digest": "sha256:2eb1cfcfd820f3cc5bf178aafb618d89e1ab4eb4e11aeffb56de43d32c7e0be9",
+      "updatedAt": "2026-11-25T21:05:21.324Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/datadog-q3-fy26.js": {
+      "digest": "sha256:a2f73fcd11b1a88daee7dd6bd4edc9203fd1b7a990488698f0a15564248758ce",
+      "updatedAt": "2026-11-25T21:04:33.608Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/dell-q3-fy27.js": {
+      "digest": "sha256:6698b814ef6fc9e66e33329d096a6934b8c4f15b8deb6d209a1945d275f8e947",
+      "updatedAt": "2026-11-25T20:45:11.074Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/digital-ocean-q3-fy26.js": {
+      "digest": "sha256:6f3bc49bb070e2e7da4f79f610cdf3bbddc0830dd4e9f2cb85a803153e2fc50f",
+      "updatedAt": "2026-11-25T21:11:04.168Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/dlocal-q3-fy26.js": {
+      "digest": "sha256:7c88db28a32f64451cd0c9677bfedc21f18eb7f8a9022993dad2a69d79afc2ff",
+      "updatedAt": "2026-11-25T20:54:24.460Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/docebo-q3-fy26.js": {
+      "digest": "sha256:bfab864d721412a1a983605aa9f8dfe18c250762e962bcfd4544f730431dcbbc",
+      "updatedAt": "2026-11-25T21:11:21.178Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/doordash-q3-fy26.js": {
+      "digest": "sha256:a0e8e8ac7c4771fc59917600b3622c20c1e803683bbcc6ca4dfe0a661b1999ad",
+      "updatedAt": "2026-11-25T20:45:55.105Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/draftkings-q3-fy26.js": {
+      "digest": "sha256:dd8c094e5a2cb4e92ce2b92c790f7b7589f0168ce82caaa3d66d10cf7984afe1",
+      "updatedAt": "2026-11-25T21:06:59.467Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/duolingo-q3-fy26.js": {
+      "digest": "sha256:026287caf6ee8661c9a440c0515157ee99e0b2006d1c1e1eb558eec567050a4b",
+      "updatedAt": "2026-11-25T20:53:37.645Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/dynatrace-q2-fy27.js": {
+      "digest": "sha256:16865e6e9547c11db7d71820b540a5ea0a39c7760e265637628c68268df18849",
+      "updatedAt": "2026-11-25T21:02:02.235Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/elastic-q2-fy27.js": {
+      "digest": "sha256:a682598032e0633038a4bd274c131e2bae07f1bd4f2a344fb3ff5a7828960b23",
+      "updatedAt": "2026-11-25T21:05:05.246Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/expedia-q3-fy26.js": {
+      "digest": "sha256:c4d2e34f5e2d7c0f2841d0ae5466cca849a33c86e8703e25398541ac6831780d",
+      "updatedAt": "2026-11-25T20:59:26.380Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/ferrari-q3-fy26.js": {
+      "digest": "sha256:8787508582c21a525fdf5f49597f16055ea97b34ba6af24ca187bff347d7007d",
+      "updatedAt": "2026-11-25T21:07:39.468Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/figma-q3-fy26.js": {
+      "digest": "sha256:445ef9dca30869db2679bad0c78b9f155b2c37f497813140001ca0a7ef942a1f",
+      "updatedAt": "2026-11-25T21:02:57.269Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/fiserv-q3-fy26.js": {
+      "digest": "sha256:57564c4d5ae3e1a7b8c6299b596eafcee74babff36eb8b58596d01e7aabda270",
+      "updatedAt": "2026-11-25T21:12:28.468Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/flutter-q3-fy26.js": {
+      "digest": "sha256:2b46e52819e3e0a1342ee09e9d7b5e8eec08f8cae860a9d16bc920cf61de764d",
+      "updatedAt": "2026-11-25T21:06:11.944Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/fox-q1-fy27.js": {
+      "digest": "sha256:388d999ce8cbff3a3cd831d7dafe25aea42efb07df836544d6a597f9a8a3eb4a",
+      "updatedAt": "2026-11-25T20:53:41.094Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/global-e-q3-fy26.js": {
+      "digest": "sha256:7c10a5c0f14358005ff98a89574f9205af6bd316d77d21947cf83c07438e8f13",
+      "updatedAt": "2026-11-25T20:56:50.323Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/global-payments-q3-fy26.js": {
+      "digest": "sha256:1fc1e143ce87913b9cb35a3ad537ce918f40781ec33f679b4e4ece6f3397376e",
+      "updatedAt": "2026-11-25T21:12:54.760Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/grab-q3-fy26.js": {
+      "digest": "sha256:4fe9f17613ed7e10b78a6519b345813c12733009e9dd6e6c8481e72fa17fd15b",
+      "updatedAt": "2026-11-25T20:45:48.900Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/hims-hers-q3-fy26.js": {
+      "digest": "sha256:14b17b5f8aa6e96d419406093a6a6a541a16ab8fcaaf7ea1d6d49ce20f5b4777",
+      "updatedAt": "2026-11-25T21:08:08.163Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/home-depot-q3-fy26.js": {
+      "digest": "sha256:6f0452dd7c9ed0b3abe36c9aa0742adf2ab309427795a0e11aa5e72a1580ac65",
+      "updatedAt": "2026-11-25T20:46:17.124Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/hp-q4-fy26.js": {
+      "digest": "sha256:6acc7e840b2fd2903747eb80ef42e4453751ca112b035958d6f6e75b94dd299c",
+      "updatedAt": "2026-11-25T20:45:15.536Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/hpe-q4-fy26.js": {
+      "digest": "sha256:a13c2837c6f91a4c61e5ebea8b6b5f087921bce28a1267f5b59a9aaedc5319f9",
+      "updatedAt": "2026-11-25T20:45:27.297Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/hubspot-q3-fy26.js": {
+      "digest": "sha256:f0bd8c573a8526e6ec53fa15562a33ac7ac03f4f23adccd90a73d5e50c9a1929",
+      "updatedAt": "2026-11-25T21:06:15.547Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/instacart-q3-fy26.js": {
+      "digest": "sha256:28d130a2543ef32296600ce76392e9d7287ade177f5cee72bf9a7b1265d421cd",
+      "updatedAt": "2026-11-25T20:45:38.499Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/intuit-q1-fy27.js": {
+      "digest": "sha256:365b295f5c520f4c8ee29ed3fc41e76d02fe9a082f805611c489c22f1521931a",
+      "updatedAt": "2026-11-25T20:55:32.151Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/jd-com-q3-fy26.js": {
+      "digest": "sha256:6551b22f7dc197ebe8d1d620b1aca60ea9ea7e4530c6f489e643701b467fd18b",
+      "updatedAt": "2026-11-25T20:46:33.380Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/klarna-q3-fy26.js": {
+      "digest": "sha256:80076fe76997fed4732e03d0d9982c0fb8b1c293c26835bcbde9cf81f11e8f32",
+      "updatedAt": "2026-11-25T21:11:12.256Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/klaviyo-q3-fy26.js": {
+      "digest": "sha256:7a616a7e533bfe0b08b93063f64307c0d25fe268c088e6b13e8c0478a5fc5631",
+      "updatedAt": "2026-11-25T21:09:46.376Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/kraft-heinz-q3-fy26.js": {
+      "digest": "sha256:a7ce00f0158df301a2d295449a692d0adfe9dc205b987931d899b33436dd76db",
+      "updatedAt": "2026-11-25T20:57:32.830Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/lenovo-q2-fy27.js": {
+      "digest": "sha256:116a0ca4b40d898100673fab886cb40220ec08db6d32480bd9e117218321589d",
+      "updatedAt": "2026-11-25T20:45:32.203Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/live-nation-q3-fy26.js": {
+      "digest": "sha256:7e8b957d83628163556096a7b9cb03f80c4df8f42b34b445de6981a0a60c2309",
+      "updatedAt": "2026-11-25T20:46:46.345Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/marriott-q3-fy26.js": {
+      "digest": "sha256:37069a888bc892e607d8e64042cee8d8162be58e8bf3e4fa3b35d66638308e4a",
+      "updatedAt": "2026-11-25T21:00:08.753Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/match-group-q3-fy26.js": {
+      "digest": "sha256:a346414b0c690cb3754a2f6dad8a935b68b5a9fcca4e34f6fa7b0bf6b339d7e8",
+      "updatedAt": "2026-11-25T20:53:17.053Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/mcdonald-s-q3-fy26.js": {
+      "digest": "sha256:30097d67d1716cda180b58b414b2e9d9c66bc09f9edb8e76c04693c95ca94973",
+      "updatedAt": "2026-11-25T20:57:34.600Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/mercadolibre-q3-fy26.js": {
+      "digest": "sha256:bf66a1927ed7c10191d3799a5da9b528c522d037f923d30d60730c470ad7ac01",
+      "updatedAt": "2026-11-25T20:56:28.199Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/monday-com-q3-fy26.js": {
+      "digest": "sha256:fc16edd44e413ba408399f3153dc129a808d52dc386e23e8f9b9357a6138cf5f",
+      "updatedAt": "2026-11-25T21:10:23.285Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/nebius-q3-fy26.js": {
+      "digest": "sha256:a89bfb4dd8f4439c3d16aee5b2a705e0ece983bf497ac0e81a33bc5bee712157",
+      "updatedAt": "2026-11-25T20:44:50.486Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/netease-q3-fy26.js": {
+      "digest": "sha256:3447d7fc661eb173074cc3df047a5f34ebbbdf7bd6da84f3900a41e5f9a76047",
+      "updatedAt": "2026-11-25T20:46:39.575Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/nintendo-h1-fy27.js": {
+      "digest": "sha256:c49fde08ecbb82f7beb31e6159a5597c5bb11c57621c98bd2c6c34bb32ed8e6f",
+      "updatedAt": "2026-11-25T20:46:31.843Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/novo-nordisk-q3-fy26.js": {
+      "digest": "sha256:f28dd7a271797c6d6c4125c35e92c613cc7fc6fef5fe89479160faf45d703441",
+      "updatedAt": "2026-11-25T20:58:01.006Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/nu-q3-fy26.js": {
+      "digest": "sha256:dd1ca5065ba2566249bcf087951b993d2d6feb5321ef4b2aca30ce76f2dffd0b",
+      "updatedAt": "2026-11-25T20:55:28.098Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/nutanix-q1-fy27.js": {
+      "digest": "sha256:995e611110e09790715cfa641b85e613ca95302d59c2bfd3c4cd2c8cf65c56a2",
+      "updatedAt": "2026-11-25T21:01:29.251Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/nvidia-q3-fy27.js": {
+      "digest": "sha256:159dcdfa1bf58d8b166bfb71fe3b560b8bf3865b19ea364e968cb3779ef5af53",
+      "updatedAt": "2026-11-25T20:44:40.946Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/nyt-q3-fy26.js": {
+      "digest": "sha256:b81d63a773741a3f666c9ffaded635b8301db18eae24b277a3917f5c6450710f",
+      "updatedAt": "2026-11-25T20:54:34.015Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/on-q3-fy26.js": {
+      "digest": "sha256:bb7162f085d01be034cacd18fb4a5228a33faaf48869f250c379f51bf632b079",
+      "updatedAt": "2026-11-25T21:07:46.315Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/palantir-q3-fy26.js": {
+      "digest": "sha256:9c0b338230e5964770c949f55061f466d790c4266fcde8acd05198e74b2041ea",
+      "updatedAt": "2026-11-25T21:05:25.643Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/palo-alto-q1-fy27.js": {
+      "digest": "sha256:5a92185dc3b3362c2f10d7504002228f4ea2cee0317ba93ef7e6f6f0807e82db",
+      "updatedAt": "2026-11-25T20:45:28.945Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/paramount-q3-fy26.js": {
+      "digest": "sha256:7b177428b905452fc4a895033cc4bbdef1c92046de2cacec53d0391f07ac10da",
+      "updatedAt": "2026-11-25T21:04:25.151Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/paycom-q3-fy26.js": {
+      "digest": "sha256:296a6e8fa1f8f648ba68837fc7ab03daee742193114c528d32aa24f94cbe0879",
+      "updatedAt": "2026-11-25T21:03:40.097Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/pdd-holdings-q3-fy26.js": {
+      "digest": "sha256:da9659e84216915c3da9cc18574107debd35436152f82820a22883a8765d604b",
+      "updatedAt": "2026-11-25T20:46:03.589Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/peloton-q1-fy27.js": {
+      "digest": "sha256:c0f66cd405696a459f88de090056ea7583e784830454f1e35eaf1924af5b232f",
+      "updatedAt": "2026-11-25T20:54:27.976Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/pfizer-q3-fy26.js": {
+      "digest": "sha256:17cb5ac34b9c3cfb3a7bc5920c3f514b77d933bae18cb81ba9cf2858ad9c965a",
+      "updatedAt": "2026-11-25T20:58:29.358Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/procore-q3-fy26.js": {
+      "digest": "sha256:97bedc1e1f8e724ed3e95d50fdaf75e289f302aaad8dd492d53cf9e631076167",
+      "updatedAt": "2026-11-25T21:04:29.220Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/qualcomm-q4-fy26.js": {
+      "digest": "sha256:90c089484cffc5f6c2902c67f1bec3f9ac24e2c45b8d62df90a09cfd069cd2e7",
+      "updatedAt": "2026-11-25T20:45:23.852Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/rbi-q3-fy26.js": {
+      "digest": "sha256:a32300813374ae32af9a7ba795833f0a7b2e0a635ac61524306526b6e55477fe",
+      "updatedAt": "2026-11-25T20:57:23.051Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/sea-q3-fy26.js": {
+      "digest": "sha256:d255fe839e4aab904e10de92917bd36a54792f41f1f549655382ddda210b9e43",
+      "updatedAt": "2026-11-25T20:54:31.613Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/shopify-q3-fy26.js": {
+      "digest": "sha256:083ab290ec3925be837917efc4d6589fb9a1dd592c170271731fb6612f1ef562",
+      "updatedAt": "2026-11-25T20:56:52.413Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/snap-q3-fy26.js": {
+      "digest": "sha256:35c3ebf8d88865cd534530bfe635c8e84ca46e21d04852c1819b7068cf995030",
+      "updatedAt": "2026-11-25T20:46:58.075Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/sony-q2-fy26.js": {
+      "digest": "sha256:ad75f8f0d0610dc2399a53e1b95d8eb92052c4222ac26922bef2249fa5cfc6bc",
+      "updatedAt": "2026-11-25T20:46:35.038Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/starbucks-q4-fy26.js": {
+      "digest": "sha256:2299f1b69825077772dc5da5cbb5409278ab5a83d5de08af8f14f7798a81467f",
+      "updatedAt": "2026-11-25T21:01:05.073Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/stoneco-q3-fy26.js": {
+      "digest": "sha256:ef51a30fe2658c673dc09da8fc57abcd25ce16f02b112079a072806f97bb86fb",
+      "updatedAt": "2026-11-25T20:55:00.348Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/take-two-q2-fy27.js": {
+      "digest": "sha256:3580c7b618ff28479d158a972dd187285db5c7f8912997eb26618bfbb9b07e20",
+      "updatedAt": "2026-11-25T20:47:23.740Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/target-q3-fy26.js": {
+      "digest": "sha256:271202fbf7c32aa64e9d283d5d62b432c36712b21555b0106f8dca964b03ec48",
+      "updatedAt": "2026-11-25T20:46:10.749Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/tempus-ai-q3-fy26.js": {
+      "digest": "sha256:7c26dd1c9952250a97066d8cae069c1cbeca4c75031f0d199e6796e30658d598",
+      "updatedAt": "2026-11-25T21:05:44.927Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/tencent-q3-fy26.js": {
+      "digest": "sha256:3d5a2b8fbb2e9a1b122630642a501f5013a3f6cbdfe1a008518a6d09408bd31e",
+      "updatedAt": "2026-11-25T20:46:22.027Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/the-trade-desk-q3-fy26.js": {
+      "digest": "sha256:79f6cf34e70dd15efd9c425ca05f8c7d7412ae1bd0452effd01e025374b5a244",
+      "updatedAt": "2026-11-25T21:03:55.341Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/toast-q3-fy26.js": {
+      "digest": "sha256:3d27ab6f3ba0b4c7f06403d5e102764376e73a53dd607e0a6ae2bc570812aff9",
+      "updatedAt": "2026-11-25T20:55:48.558Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/tripadvisor-q3-fy26.js": {
+      "digest": "sha256:4a2b6bfa684a29637e7c73a69da34c9832d2b6abba40ab2cddd6edf2703567d3",
+      "updatedAt": "2026-11-25T20:59:57.605Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/twilio-q3-fy26.js": {
+      "digest": "sha256:1591fa8ad0d30d1e5ceef303c05cf4ff6c95389bdae0a1af1fc7524247eac1b7",
+      "updatedAt": "2026-11-25T20:45:41.089Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/uber-q3-fy26.js": {
+      "digest": "sha256:e51b89730b75ee2ecc94feba4197da59e8d82b5e6b37719dfd6164b6ddb2d542",
+      "updatedAt": "2026-11-25T20:45:46.767Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/ubisoft-h1-fy27.js": {
+      "digest": "sha256:91f8bfeea2438a3adba0f3369c4f35c8a755c39382f6eb67378e24591ba25692",
+      "updatedAt": "2026-11-25T20:46:56.459Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/walmart-q3-fy27.js": {
+      "digest": "sha256:ac1c3864b662b9dc8e5fb4c8f242516e171c25db2d6125abca6cead09e0672cb",
+      "updatedAt": "2026-11-25T20:46:00.305Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/workday-q3-fy27.js": {
+      "digest": "sha256:aef5998526e739b12d1dda8f8e86db514aa72620f8d0d35db59c7888b7eba874",
+      "updatedAt": "2026-11-25T21:08:15.583Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/yum-brands-q3-fy26.js": {
+      "digest": "sha256:e1ee3362f59ba005c0603388992dea8b5b398dcbd42b71916a9e98e05e77c4a8",
+      "updatedAt": "2026-11-25T21:00:39.396Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/zillow-q3-fy26.js": {
+      "digest": "sha256:4c9f93bd67e25fc5c3af215896b960e5b4ec2d99447af279070f07e6ce45bda9",
+      "updatedAt": "2026-11-25T20:55:12.128Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/zoom-q3-fy27.js": {
+      "digest": "sha256:682bc621c8e5aa07dd15c67c8797ce25d8e17ce040678c6150ed7c37619f3185",
+      "updatedAt": "2026-11-25T21:09:02.165Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
+    },
+    "data/datasets/zscaler-q1-fy27.js": {
+      "digest": "sha256:4135f43087035f1517c58ec0e527792574ba5ca1b593346578876840ddb8bd75",
+      "updatedAt": "2026-11-25T21:05:35.344Z",
+      "publishedDigest": "sha256:5dc72212e3b1cc5458cf94a7ac0ccbd437b936da860ff2cbf52318539749c3b6"
     }
   }
 }

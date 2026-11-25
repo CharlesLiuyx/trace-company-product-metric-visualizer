@@ -4875,6 +4875,306 @@
         }
       }
     }
+  },
+  {
+    "key": "cisco-q1-fy27",
+    "company": "Cisco",
+    "period": "Q1 FY27",
+    "periodNote": "Ending Oct. 2026",
+    "currency": "$",
+    "unit": "B",
+    "decimals": 1,
+    "sourceImage": "input/processed/cisco-q1-fy27.png",
+    "roundingTolerance": 0.03,
+    "revenue": {
+      "items": [
+        {
+          "id": "products",
+          "label": "Products",
+          "value": 14.667,
+          "notes": [
+            "+32% Y/Y"
+          ],
+          "children": [
+            {
+              "id": "networking",
+              "label": "Networking",
+              "value": 11.132,
+              "notes": [
+                "+43% Y/Y"
+              ]
+            },
+            {
+              "id": "security",
+              "label": "Security",
+              "value": 2.12,
+              "notes": [
+                "+7% Y/Y"
+              ]
+            },
+            {
+              "id": "collaboration",
+              "label": "Collaboration",
+              "value": 1.136,
+              "notes": [
+                "+8% Y/Y"
+              ]
+            },
+            {
+              "id": "observability",
+              "label": "Observability",
+              "value": 0.279,
+              "notes": [
+                "+2% Y/Y"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "services",
+          "label": "Services",
+          "value": 3.85,
+          "notes": [
+            "+1% Y/Y"
+          ]
+        }
+      ],
+      "notes": [
+        "+24% Y/Y"
+      ],
+      "total": 18.517
+    },
+    "costs": {
+      "costOfRevenue": {
+        "id": "cost_of_sales",
+        "label": "Cost of sales",
+        "value": 6.729,
+        "items": [
+          {
+            "id": "product_cost_of_sales",
+            "label": "Products",
+            "value": 5.61,
+            "notes": [
+              "62% gross margin"
+            ]
+          },
+          {
+            "id": "services_cost_of_sales",
+            "label": "Services",
+            "value": 1.119,
+            "notes": [
+              "71% gross margin"
+            ]
+          }
+        ]
+      },
+      "operatingExpenses": {
+        "items": [
+          {
+            "id": "sm",
+            "label": "S&M",
+            "value": 2.831
+          },
+          {
+            "id": "rnd",
+            "label": "R&D",
+            "value": 2.423
+          },
+          {
+            "id": "ga",
+            "label": "G&A",
+            "value": 0.717
+          },
+          {
+            "id": "amortization",
+            "label": "Amortization",
+            "value": 0.191
+          }
+        ],
+        "total": 6.19
+      },
+      "tax": {
+        "id": "tax",
+        "label": "Tax",
+        "value": 0.943
+      }
+    },
+    "otherExpenses": {
+      "items": [
+        {
+          "id": "other",
+          "label": "Other",
+          "value": 0.103
+        }
+      ],
+      "total": 0.103
+    },
+    "profit": {
+      "gross": {
+        "id": "gross_profit",
+        "label": "Gross profit",
+        "value": 11.788,
+        "notes": [
+          "64% margin",
+          "(2pp) Y/Y"
+        ]
+      },
+      "operating": {
+        "id": "operating_profit",
+        "label": "Operating profit",
+        "value": 5.598,
+        "notes": [
+          "30% margin",
+          "+8pp Y/Y"
+        ]
+      },
+      "net": {
+        "id": "net_profit",
+        "label": "Net profit",
+        "value": 4.552,
+        "notes": [
+          "25% margin",
+          "+5pp Y/Y"
+        ]
+      }
+    },
+    "i18n": {
+      "zh": {
+        "period": "2027 财年第一季度",
+        "periodNote": "截至 2026 年 10 月",
+        "revenue": {
+          "items": [
+            {
+              "id": "products",
+              "label": "产品",
+              "notes": [
+                "同比 +32%"
+              ],
+              "children": [
+                {
+                  "id": "networking",
+                  "label": "网络",
+                  "notes": [
+                    "同比 +43%"
+                  ]
+                },
+                {
+                  "id": "security",
+                  "label": "安全",
+                  "notes": [
+                    "同比 +7%"
+                  ]
+                },
+                {
+                  "id": "collaboration",
+                  "label": "协作",
+                  "notes": [
+                    "同比 +8%"
+                  ]
+                },
+                {
+                  "id": "observability",
+                  "label": "可观测性",
+                  "notes": [
+                    "同比 +2%"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "services",
+              "label": "服务",
+              "notes": [
+                "同比 +1%"
+              ]
+            }
+          ],
+          "notes": [
+            "同比 +24%"
+          ]
+        },
+        "costs": {
+          "costOfRevenue": {
+            "id": "cost_of_sales",
+            "label": "销售成本",
+            "items": [
+              {
+                "id": "product_cost_of_sales",
+                "label": "产品",
+                "notes": [
+                  "毛利率 62%"
+                ]
+              },
+              {
+                "id": "services_cost_of_sales",
+                "label": "服务",
+                "notes": [
+                  "毛利率 71%"
+                ]
+              }
+            ]
+          },
+          "operatingExpenses": {
+            "items": [
+              {
+                "id": "sm",
+                "label": "销售与市场"
+              },
+              {
+                "id": "rnd",
+                "label": "研发"
+              },
+              {
+                "id": "ga",
+                "label": "一般及行政"
+              },
+              {
+                "id": "amortization",
+                "label": "摊销"
+              }
+            ]
+          },
+          "tax": {
+            "id": "tax",
+            "label": "税费"
+          }
+        },
+        "otherExpenses": {
+          "items": [
+            {
+              "id": "other",
+              "label": "其他"
+            }
+          ]
+        },
+        "profit": {
+          "gross": {
+            "id": "gross_profit",
+            "label": "毛利润",
+            "notes": [
+              "利润率 64%",
+              "同比 (2 个百分点)"
+            ]
+          },
+          "operating": {
+            "id": "operating_profit",
+            "label": "营业利润",
+            "notes": [
+              "利润率 30%",
+              "同比 +8 个百分点"
+            ]
+          },
+          "net": {
+            "id": "net_profit",
+            "label": "净利润",
+            "notes": [
+              "利润率 25%",
+              "同比 +5 个百分点"
+            ]
+          }
+        }
+      }
+    }
   }
 ]);
 })(window);

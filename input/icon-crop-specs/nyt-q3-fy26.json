@@ -1,0 +1,137 @@
+{
+  "source": "input/processing/nyt-q3-fy26.png",
+  "outputDir": "data/assets/icon-references/nyt",
+  "runtimeOutputDir": "data/assets/raster-annotations/nyt",
+  "report": "crop-report-q3-fy26.json",
+  "backgroundSampleBlocks": [
+    [
+      0,
+      0,
+      80,
+      80
+    ],
+    [
+      2587,
+      0,
+      80,
+      80
+    ],
+    [
+      0,
+      1420,
+      80,
+      80
+    ],
+    [
+      2587,
+      1420,
+      80,
+      80
+    ]
+  ],
+  "backgroundRemoval": {
+    "enabled": true,
+    "mode": "edge-connected",
+    "tolerance": 6
+  },
+  "crops": [
+    {
+      "key": "company-wordmark-q3-fy26",
+      "output": "crops/company-wordmark-q3-fy26.png",
+      "cropBox": {
+        "x": 961,
+        "y": 240,
+        "width": 362,
+        "height": 256
+      },
+      "searchBox": {
+        "x": 963,
+        "y": 242,
+        "width": 358,
+        "height": 252
+      },
+      "threshold": 14,
+      "minComponentArea": 8,
+      "validation": {
+        "borderBand": 2,
+        "maxCenterOffset": 0.15,
+        "maxForbiddenForegroundPixels": 0
+      }
+    },
+    {
+      "key": "business-digital-device-q3-fy26",
+      "output": "crops/business-digital-device-q3-fy26.png",
+      "cropBox": {
+        "x": 15,
+        "y": 472,
+        "width": 172,
+        "height": 106
+      },
+      "searchBox": {
+        "x": 17,
+        "y": 474,
+        "width": 168,
+        "height": 102
+      },
+      "threshold": 14,
+      "minComponentArea": 8,
+      "validation": {
+        "borderBand": 2,
+        "maxCenterOffset": 0.15,
+        "maxForbiddenForegroundPixels": 0
+      }
+    },
+    {
+      "key": "business-print-newspapers-q3-fy26",
+      "output": "crops/business-print-newspapers-q3-fy26.png",
+      "cropBox": {
+        "x": 12,
+        "y": 795,
+        "width": 170,
+        "height": 130
+      },
+      "searchBox": {
+        "x": 14,
+        "y": 797,
+        "width": 166,
+        "height": 126
+      },
+      "threshold": 14,
+      "minComponentArea": 8,
+      "validation": {
+        "borderBand": 2,
+        "maxCenterOffset": 0.15,
+        "maxForbiddenForegroundPixels": 0
+      }
+    },
+    {
+      "key": "business-wirecutter-wordmark-q3-fy26",
+      "output": "crops/business-wirecutter-wordmark-q3-fy26.png",
+      "cropBox": {
+        "x": 203,
+        "y": 1101,
+        "width": 312,
+        "height": 49
+      },
+      "searchBox": {
+        "x": 205,
+        "y": 1103,
+        "width": 308,
+        "height": 45
+      },
+      "threshold": 14,
+      "minComponentArea": 8,
+      "validation": {
+        "borderBand": 2,
+        "maxCenterOffset": 0.15,
+        "maxForbiddenForegroundPixels": 0
+      }
+    }
+  ],
+  "skipped": [
+    {
+      "key": "publisher-identity",
+      "reason": "Publisher wordmarks, website and series branding."
+    }
+  ]
+}

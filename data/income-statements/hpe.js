@@ -744,5 +744,267 @@
         }
       }
     }
+  },
+  {
+    "key": "hpe-q4-fy26",
+    "company": "HPE",
+    "period": "Q4 FY26",
+    "periodNote": "Ending Oct. 2026",
+    "currency": "$",
+    "unit": "B",
+    "decimals": 3,
+    "sourceImage": "input/processed/hpe-q4-fy26.png",
+    "roundingTolerance": 0.001,
+    "revenue": {
+      "total": 14.547,
+      "notes": [
+        "+50% Y/Y"
+      ],
+      "items": [
+        {
+          "id": "networking",
+          "label": "Networking",
+          "value": 3.056,
+          "notes": [
+            "+12% Y/Y",
+            "22% operating margin",
+            "(1pp) Y/Y"
+          ]
+        },
+        {
+          "id": "cloud_ai",
+          "label": "Cloud &AI",
+          "value": 11.257,
+          "notes": [
+            "+69% Y/Y",
+            "18% operating margin",
+            "+9pp Y/Y"
+          ]
+        },
+        {
+          "id": "corporate_other",
+          "label": "Corporate & Other",
+          "value": 0.234,
+          "notes": [
+            "(17%) Y/Y"
+          ]
+        }
+      ]
+    },
+    "costs": {
+      "costOfRevenue": {
+        "id": "cost_of_revenue",
+        "label": "Cost of revenue",
+        "value": 9.02,
+        "notes": []
+      },
+      "operatingExpenses": {
+        "total": 3.573,
+        "items": [
+          {
+            "id": "sga",
+            "label": "SG&A",
+            "value": 2.185,
+            "notes": [
+              "15% of revenue",
+              "(2pp) Y/Y"
+            ]
+          },
+          {
+            "id": "rnd",
+            "label": "R&D",
+            "value": 1.063,
+            "notes": [
+              "7% of revenue",
+              "(2pp) Y/Y"
+            ]
+          },
+          {
+            "id": "intangibles",
+            "label": "Intangibles",
+            "value": 0.288,
+            "notes": [
+              "2% of revenue",
+              "(1pp) Y/Y"
+            ]
+          },
+          {
+            "id": "other_opex",
+            "label": "Other",
+            "value": 0.037,
+            "notes": [
+              "0% of revenue",
+              "(4pp) Y/Y"
+            ]
+          }
+        ]
+      },
+      "tax": {
+        "id": "tax",
+        "label": "Tax",
+        "value": 0.193,
+        "notes": []
+      }
+    },
+    "otherIncome": {
+      "total": 0.056,
+      "items": [
+        {
+          "id": "other_nonoperating",
+          "label": "Other",
+          "value": 0.056,
+          "notes": []
+        }
+      ]
+    },
+    "otherExpenses": {
+      "total": 0,
+      "items": []
+    },
+    "profit": {
+      "gross": {
+        "id": "gross_profit",
+        "label": "Gross profit",
+        "value": 5.527,
+        "notes": [
+          "38% margin",
+          "+5pp Y/Y"
+        ]
+      },
+      "operating": {
+        "id": "operating_profit",
+        "label": "Operating profit",
+        "value": 1.954,
+        "notes": [
+          "13% margin",
+          "+14pp Y/Y"
+        ]
+      },
+      "net": {
+        "id": "net_profit",
+        "label": "Net profit",
+        "value": 1.817,
+        "notes": [
+          "12% margin",
+          "+11pp Y/Y"
+        ]
+      }
+    },
+    "i18n": {
+      "zh": {
+        "period": "2026 财年第四季度",
+        "periodNote": "截至 2026 年 10 月",
+        "revenue": {
+          "notes": [
+            "同比 +50%"
+          ],
+          "items": [
+            {
+              "id": "networking",
+              "label": "网络业务",
+              "notes": [
+                "同比 +12%",
+                "营业利润率 22%",
+                "同比 (1 个百分点)"
+              ]
+            },
+            {
+              "id": "cloud_ai",
+              "label": "云与 AI",
+              "notes": [
+                "同比 +69%",
+                "营业利润率 18%",
+                "同比 +9 个百分点"
+              ]
+            },
+            {
+              "id": "corporate_other",
+              "label": "公司及其他",
+              "notes": [
+                "同比 (17%)"
+              ]
+            }
+          ]
+        },
+        "costs": {
+          "costOfRevenue": {
+            "label": "收入成本",
+            "notes": []
+          },
+          "operatingExpenses": {
+            "items": [
+              {
+                "id": "sga",
+                "label": "SG&A 费用",
+                "notes": [
+                  "占收入 15%",
+                  "同比 (2 个百分点)"
+                ]
+              },
+              {
+                "id": "rnd",
+                "label": "R&D 研发",
+                "notes": [
+                  "占收入 7%",
+                  "同比 (2 个百分点)"
+                ]
+              },
+              {
+                "id": "intangibles",
+                "label": "无形资产摊销",
+                "notes": [
+                  "占收入 2%",
+                  "同比 (1 个百分点)"
+                ]
+              },
+              {
+                "id": "other_opex",
+                "label": "其他",
+                "notes": [
+                  "占收入 0%",
+                  "同比 (4 个百分点)"
+                ]
+              }
+            ]
+          },
+          "tax": {
+            "label": "税费",
+            "notes": []
+          }
+        },
+        "otherIncome": {
+          "items": [
+            {
+              "id": "other_nonoperating",
+              "label": "其他",
+              "notes": []
+            }
+          ]
+        },
+        "profit": {
+          "gross": {
+            "label": "毛利润",
+            "notes": [
+              "利润率 38%",
+              "同比 +5 个百分点"
+            ]
+          },
+          "operating": {
+            "label": "营业利润",
+            "notes": [
+              "利润率 13%",
+              "同比 +14 个百分点"
+            ]
+          },
+          "net": {
+            "label": "净利润",
+            "notes": [
+              "利润率 12%",
+              "同比 +11 个百分点"
+            ]
+          }
+        }
+      }
+    }
   }
 ]);})(window);

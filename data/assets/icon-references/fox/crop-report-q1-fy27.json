@@ -1,0 +1,310 @@
+{
+  "source": "input/processed/fox-q1-fy27.png",
+  "spec": "input/icon-crop-specs/fox-q1-fy27.json",
+  "background": [
+    242,
+    242,
+    242
+  ],
+  "generatedAt": "2026-11-25T20:55:16.816573+00:00",
+  "compression": {
+    "enabled": true,
+    "paletteColors": [
+      256,
+      192,
+      128,
+      96,
+      64,
+      48,
+      32,
+      24,
+      16
+    ],
+    "limits": {
+      "maxMeanAbsoluteError": 1.2,
+      "maxRootMeanSquareError": 3.0,
+      "maxP99AbsoluteError": 12.0,
+      "maxMaxChannelDiff": 72
+    }
+  },
+  "backgroundRemoval": {
+    "enabled": true,
+    "mode": "edge-connected",
+    "tolerance": 6
+  },
+  "runtimeOutputDir": "data/assets/raster-annotations/fox",
+  "crops": [
+    {
+      "key": "fox-company-wordmark-q1-fy27",
+      "output": "data/assets/icon-references/fox/crops/company-wordmark-q1-fy27.png",
+      "compression": {
+        "enabled": true,
+        "mode": "palette",
+        "colors": 16,
+        "bytes": 2897,
+        "losslessBytes": 11909,
+        "savingsVsLossless": 0.7567,
+        "metrics": {
+          "meanAbsoluteError": 0.3718,
+          "rootMeanSquareError": 0.9842,
+          "p99AbsoluteError": 4.0,
+          "maxChannelDiff": 26,
+          "changedPixelRatio": 0.3899
+        }
+      },
+      "backgroundRemoval": {
+        "enabled": true,
+        "mode": "edge-connected",
+        "tolerance": 6,
+        "background": [
+          0,
+          57,
+          152
+        ],
+        "transparentPixels": 0,
+        "transparentPixelRatio": 0.0
+      },
+      "searchBox": {
+        "x": 800,
+        "y": 260,
+        "width": 394,
+        "height": 180
+      },
+      "componentCount": 3,
+      "subjectBox": {
+        "x0": 806,
+        "y0": 268,
+        "x1": 1188,
+        "y1": 434
+      },
+      "cropBox": {
+        "x0": 800,
+        "y0": 260,
+        "x1": 1194,
+        "y1": 440
+      },
+      "validation": {
+        "width": 394,
+        "height": 180,
+        "foregroundPixels": 45742,
+        "edgeForegroundPixels": 0,
+        "forbiddenForegroundPixels": 0,
+        "sourceIsolationBands": [],
+        "margins": {
+          "left": 6,
+          "right": 6,
+          "top": 8,
+          "bottom": 6
+        },
+        "centerOffset": {
+          "x": 0.0,
+          "y": 0.0056
+        },
+        "passes": true
+      },
+      "note": "FOX wordmark above the revenue flow.",
+      "runtimeOutput": "data/assets/raster-annotations/fox/company-wordmark-q1-fy27.png",
+      "runtimeCompression": {
+        "enabled": true,
+        "mode": "palette",
+        "colors": 16,
+        "bytes": 2897,
+        "losslessBytes": 11909,
+        "savingsVsLossless": 0.7567,
+        "metrics": {
+          "meanAbsoluteError": 0.3718,
+          "rootMeanSquareError": 0.9842,
+          "p99AbsoluteError": 4.0,
+          "maxChannelDiff": 26,
+          "changedPixelRatio": 0.3899
+        }
+      },
+      "validationSheet": "data/assets/icon-references/fox/validation-sheets/fox-company-wordmark-q1-fy27.png",
+      "validationSheetCompression": {
+        "enabled": true,
+        "mode": "rgb-lossless",
+        "colors": null,
+        "bytes": 236251,
+        "losslessBytes": 236251,
+        "savingsVsLossless": 0.0
+      }
+    },
+    {
+      "key": "fox-cable-network-cluster-q1-fy27",
+      "output": "data/assets/icon-references/fox/crops/cable-network-cluster-q1-fy27.png",
+      "compression": {
+        "enabled": true,
+        "mode": "rgba-lossless",
+        "colors": null,
+        "bytes": 21128,
+        "losslessBytes": 21128,
+        "savingsVsLossless": 0.0
+      },
+      "backgroundRemoval": {
+        "enabled": true,
+        "mode": "edge-connected",
+        "tolerance": 6,
+        "background": [
+          242,
+          242,
+          242
+        ],
+        "transparentPixels": 32376,
+        "transparentPixelRatio": 0.541
+      },
+      "searchBox": {
+        "x": 5,
+        "y": 350,
+        "width": 225,
+        "height": 266
+      },
+      "componentCount": 11,
+      "subjectBox": {
+        "x0": 12,
+        "y0": 360,
+        "x1": 224,
+        "y1": 608
+      },
+      "cropBox": {
+        "x0": 5,
+        "y0": 350,
+        "x1": 230,
+        "y1": 616
+      },
+      "validation": {
+        "width": 225,
+        "height": 266,
+        "foregroundPixels": 25646,
+        "edgeForegroundPixels": 0,
+        "forbiddenForegroundPixels": 0,
+        "sourceIsolationBands": [],
+        "margins": {
+          "left": 7,
+          "right": 6,
+          "top": 10,
+          "bottom": 8
+        },
+        "centerOffset": {
+          "x": 0.0022,
+          "y": 0.0038
+        },
+        "passes": true
+      },
+      "note": "FOX News, FOX Business, FS1 and FS2. Mask excludes intersecting segment label.",
+      "excludedPixels": 3642,
+      "runtimeOutput": "data/assets/raster-annotations/fox/cable-network-cluster-q1-fy27.png",
+      "runtimeCompression": {
+        "enabled": true,
+        "mode": "rgba-lossless",
+        "colors": null,
+        "bytes": 21128,
+        "losslessBytes": 21128,
+        "savingsVsLossless": 0.0
+      },
+      "validationSheet": "data/assets/icon-references/fox/validation-sheets/fox-cable-network-cluster-q1-fy27.png",
+      "validationSheetCompression": {
+        "enabled": true,
+        "mode": "rgb-lossless",
+        "colors": null,
+        "bytes": 278078,
+        "losslessBytes": 278078,
+        "savingsVsLossless": 0.0
+      }
+    },
+    {
+      "key": "fox-television-cluster-q1-fy27",
+      "output": "data/assets/icon-references/fox/crops/television-cluster-q1-fy27.png",
+      "compression": {
+        "enabled": true,
+        "mode": "palette",
+        "colors": 48,
+        "bytes": 4403,
+        "losslessBytes": 18630,
+        "savingsVsLossless": 0.7637,
+        "metrics": {
+          "meanAbsoluteError": 0.6006,
+          "rootMeanSquareError": 2.3605,
+          "p99AbsoluteError": 10.0,
+          "maxChannelDiff": 43,
+          "changedPixelRatio": 0.2713
+        }
+      },
+      "backgroundRemoval": {
+        "enabled": true,
+        "mode": "edge-connected",
+        "tolerance": 6,
+        "background": [
+          242,
+          242,
+          242
+        ],
+        "transparentPixels": 23523,
+        "transparentPixelRatio": 0.5178
+      },
+      "searchBox": {
+        "x": 44,
+        "y": 686,
+        "width": 164,
+        "height": 277
+      },
+      "componentCount": 14,
+      "subjectBox": {
+        "x0": 52,
+        "y0": 696,
+        "x1": 198,
+        "y1": 955
+      },
+      "cropBox": {
+        "x0": 44,
+        "y0": 686,
+        "x1": 208,
+        "y1": 963
+      },
+      "validation": {
+        "width": 164,
+        "height": 277,
+        "foregroundPixels": 21283,
+        "edgeForegroundPixels": 0,
+        "forbiddenForegroundPixels": 0,
+        "sourceIsolationBands": [],
+        "margins": {
+          "left": 8,
+          "right": 10,
+          "top": 10,
+          "bottom": 8
+        },
+        "centerOffset": {
+          "x": -0.0061,
+          "y": 0.0036
+        },
+        "passes": true
+      },
+      "note": "FOX, FOX TV Stations, MyNetworkTV and Tubi.",
+      "runtimeOutput": "data/assets/raster-annotations/fox/television-cluster-q1-fy27.png",
+      "runtimeCompression": {
+        "enabled": true,
+        "mode": "palette",
+        "colors": 48,
+        "bytes": 4403,
+        "losslessBytes": 18630,
+        "savingsVsLossless": 0.7637,
+        "metrics": {
+          "meanAbsoluteError": 0.6006,
+          "rootMeanSquareError": 2.3605,
+          "p99AbsoluteError": 10.0,
+          "maxChannelDiff": 43,
+          "changedPixelRatio": 0.2713
+        }
+      },
+      "validationSheet": "data/assets/icon-references/fox/validation-sheets/fox-television-cluster-q1-fy27.png",
+      "validationSheetCompression": {
+        "enabled": true,
+        "mode": "rgb-lossless",
+        "colors": null,
+        "bytes": 270964,
+        "losslessBytes": 270964,
+        "savingsVsLossless": 0.0
+      }
+    }
+  ]
+}

@@ -492,4 +492,278 @@
     "Source ends at operating loss; no separate net result or taxes are reported.",
     "Subscribers: 2.9M; +19% Y/Y. Monthly revenue per subscriber: $92; +21% Y/Y."
   ]
-}); })(window);
+}, {
+  "key": "hims-hers-q3-fy26",
+  "company": "Hims & Hers",
+  "period": "Q3 FY26",
+  "periodNote": "Quarter ended Sep. 30, 2026",
+  "currency": "$",
+  "unit": "M",
+  "decimals": 0,
+  "sourceImage": "input/processed/hims-hers-q3-fy26.png",
+  "roundingTolerance": 1.1,
+  "revenue": {
+    "notes": [
+      "+49% Y/Y"
+    ],
+    "items": [
+      {
+        "id": "united_states",
+        "label": "United States",
+        "value": 657,
+        "notes": [
+          "+21% Y/Y"
+        ]
+      },
+      {
+        "id": "rest_of_world",
+        "label": "Rest of World",
+        "value": 233,
+        "notes": [
+          "+321% Y/Y"
+        ]
+      }
+    ],
+    "total": 890
+  },
+  "costs": {
+    "costOfRevenue": {
+      "id": "cost_of_revenue",
+      "label": "Cost of revenue",
+      "value": 381
+    },
+    "operatingExpenses": {
+      "notes": [
+        "Rounded operating expense items sum to $574M; reported total rounds to $575M."
+      ],
+      "items": [
+        {
+          "id": "marketing",
+          "label": "Marketing",
+          "value": 247,
+          "notes": [
+            "28% of revenue",
+            "(11pp) Y/Y"
+          ]
+        },
+        {
+          "id": "general_admin",
+          "label": "General & admin",
+          "value": 151,
+          "notes": [
+            "17% of revenue",
+            "+4pp Y/Y"
+          ]
+        },
+        {
+          "id": "operations_support",
+          "label": "Operations & support",
+          "value": 107,
+          "notes": [
+            "12% of revenue",
+            "(1pp) Y/Y"
+          ]
+        },
+        {
+          "id": "tech_development",
+          "label": "Tech & Development",
+          "value": 69,
+          "notes": [
+            "8% of revenue",
+            "+1pp Y/Y"
+          ]
+        }
+      ],
+      "total": 575
+    }
+  },
+  "profit": {
+    "gross": {
+      "id": "gross_profit",
+      "label": "Gross profit",
+      "value": 509,
+      "notes": [
+        "57% margin",
+        "(17pp) Y/Y"
+      ]
+    },
+    "operating": {
+      "id": "operating_loss",
+      "label": "Operating loss",
+      "value": -66,
+      "notes": [
+        "(7%) margin",
+        "(9pp) Y/Y"
+      ]
+    },
+    "net": {
+      "label": "Net result not reported",
+      "notes": [
+        "Source ends at operating loss and does not report a net result."
+      ],
+      "availability": "not-reported",
+      "value": null
+    }
+  },
+  "operatingMetrics": [
+    {
+      "id": "subscribers",
+      "label": "Subscribers",
+      "value": "2800000",
+      "unit": "count",
+      "currency": null,
+      "comparison": "eq",
+      "literal": "2.8M",
+      "basis": "unspecified",
+      "notes": [
+        "+13% Y/Y"
+      ],
+      "quote": "Subscribers\n2.8M\n+13% Y/Y",
+      "anchor": {
+        "type": "image-box",
+        "box": [
+          71,
+          1200,
+          244,
+          151
+        ]
+      }
+    },
+    {
+      "id": "monthly_revenue_per_subscriber",
+      "label": "Monthly Rev. per Sub",
+      "value": "0.105",
+      "unit": "K",
+      "currency": "USD",
+      "comparison": "eq",
+      "literal": "$105",
+      "basis": "unspecified",
+      "notes": [
+        "+30% Y/Y"
+      ],
+      "quote": "Monthly Rev. per Sub\n$105\n+30% Y/Y",
+      "anchor": {
+        "type": "image-box",
+        "box": [
+          324,
+          1200,
+          381,
+          151
+        ]
+      }
+    }
+  ],
+  "i18n": {
+    "zh": {
+      "period": "2026 财年第三季度",
+      "periodNote": "截至 2026 年 9 月 30 日",
+      "revenue": {
+        "notes": [
+          "同比 +49%"
+        ],
+        "items": [
+          {
+            "id": "united_states",
+            "label": "美国",
+            "notes": [
+              "同比 +21%"
+            ]
+          },
+          {
+            "id": "rest_of_world",
+            "label": "世界其他地区",
+            "notes": [
+              "同比 +321%"
+            ]
+          }
+        ]
+      },
+      "costs": {
+        "costOfRevenue": {
+          "id": "cost_of_revenue",
+          "label": "收入成本"
+        },
+        "operatingExpenses": {
+          "notes": [
+            "各项营业费用舍入后合计 574M 美元，总额舍入后为 575M 美元。"
+          ],
+          "items": [
+            {
+              "id": "marketing",
+              "label": "营销费用",
+              "notes": [
+                "占收入 28%",
+                "同比 (11 个百分点)"
+              ]
+            },
+            {
+              "id": "general_admin",
+              "label": "一般及行政费用",
+              "notes": [
+                "占收入 17%",
+                "同比 +4 个百分点"
+              ]
+            },
+            {
+              "id": "operations_support",
+              "label": "运营与支持",
+              "notes": [
+                "占收入 12%",
+                "同比 (1 个百分点)"
+              ]
+            },
+            {
+              "id": "tech_development",
+              "label": "技术与开发",
+              "notes": [
+                "占收入 8%",
+                "同比 +1 个百分点"
+              ]
+            }
+          ]
+        }
+      },
+      "profit": {
+        "gross": {
+          "id": "gross_profit",
+          "label": "毛利润",
+          "notes": [
+            "毛利率 57%",
+            "同比 (17 个百分点)"
+          ]
+        },
+        "operating": {
+          "id": "operating_loss",
+          "label": "营业亏损",
+          "notes": [
+            "利润率 (7%)",
+            "同比 (9 个百分点)"
+          ]
+        },
+        "net": {
+          "label": "原图未列示净利润",
+          "notes": [
+            "原图止于营业亏损，未列示净利润。"
+          ]
+        }
+      },
+      "operatingMetrics": [
+        {
+          "id": "subscribers",
+          "label": "订阅用户",
+          "notes": [
+            "同比 +13%"
+          ]
+        },
+        {
+          "id": "monthly_revenue_per_subscriber",
+          "label": "每位订阅用户月收入",
+          "notes": [
+            "同比 +30%"
+          ]
+        }
+      ]
+    }
+  }
+}
+); })(window);

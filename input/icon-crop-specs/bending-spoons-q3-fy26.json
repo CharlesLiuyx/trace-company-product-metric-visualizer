@@ -1,0 +1,20 @@
+{
+  "source": "input/processed/bending-spoons-q3-fy26.png",
+  "outputDir": "data/assets/icon-references/bending-spoons",
+  "runtimeOutputDir": "data/assets/raster-annotations/bending-spoons",
+  "report": "crop-report-q3-fy26.json",
+  "background": [242, 242, 242],
+  "backgroundRemoval": {"enabled": true, "mode": "edge-connected", "color": [242, 242, 242], "tolerance": 8},
+  "skipped": [{"key": "publisher-marks", "reason": "Publisher and creator branding are decorative."}],
+  "crops": [{
+    "key": "bending-spoons-wordmark-q3-fy26",
+    "output": "crops/company-wordmark-q3-fy26.png",
+    "runtimeOutput": "company-wordmark-q3-fy26.png",
+    "searchBox": {"x": 538, "y": 257, "width": 665, "height": 264},
+    "cropBox": {"x": 538, "y": 257, "width": 665, "height": 264},
+    "threshold": 15,
+    "minComponentArea": 2,
+    "validation": {"borderBand": 1, "maxCenterOffset": 0.2, "maxForbiddenForegroundPixels": 0},
+    "note": "Complete two-line Bending Spoons wordmark and integral infinity symbol."
+  }]
+}

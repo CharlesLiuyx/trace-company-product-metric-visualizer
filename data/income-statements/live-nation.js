@@ -315,6 +315,247 @@
           },
         },
       },
+    },
+    {
+      "key": "live-nation-q3-fy26",
+      "company": "Live Nation",
+      "period": "Q3 FY26",
+      "periodNote": "Ending Sep. 2026",
+      "currency": "$",
+      "unit": "B",
+      "decimals": 6,
+      "sourceImage": "input/processed/live-nation-q3-fy26.png",
+      "roundingTolerance": 0.001,
+      "revenue": {
+        "notes": [
+          "+19% Y/Y"
+        ],
+        "items": [
+          {
+            "id": "concerts",
+            "label": "Concerts",
+            "value": 8.746446,
+            "notes": [
+              "+20% Y/Y",
+              "7% adjusted margin"
+            ]
+          },
+          {
+            "id": "ticketing",
+            "label": "Ticketing",
+            "value": 0.870273,
+            "notes": [
+              "+9% Y/Y",
+              "36% adjusted margin"
+            ]
+          },
+          {
+            "id": "sponsorship",
+            "label": "Sponsorship",
+            "value": 0.505667,
+            "notes": [
+              "+14% Y/Y",
+              "69% adjusted margin"
+            ]
+          },
+          {
+            "id": "eliminations",
+            "label": "Eliminations",
+            "value": -0.017351
+          }
+        ],
+        "total": 10.105035
+      },
+      "costs": {
+        "costOfRevenue": {
+          "id": "direct_operating_expenses",
+          "label": "Direct operating expenses",
+          "value": 7.747178
+        },
+        "operatingExpenses": {
+          "items": [
+            {
+              "id": "sga",
+              "label": "SG&A",
+              "value": 1.161352,
+              "notes": [
+                "11% of revenue"
+              ]
+            },
+            {
+              "id": "da",
+              "label": "D&A",
+              "value": 0.183315,
+              "notes": [
+                "2% of revenue"
+              ]
+            },
+            {
+              "id": "corporate_other",
+              "label": "Corporate & Other",
+              "value": 0.121237,
+              "notes": [
+                "1% of revenue"
+              ]
+            }
+          ],
+          "total": 1.465904
+        },
+        "tax": {
+          "id": "tax",
+          "label": "Tax",
+          "value": 0.258043
+        }
+      },
+      "otherExpenses": {
+        "items": [
+          {
+            "id": "other",
+            "label": "Other",
+            "value": 0.067035
+          }
+        ],
+        "total": 0.067035
+      },
+      "profit": {
+        "gross": {
+          "id": "gross_profit",
+          "label": "Gross profit",
+          "value": 2.357857,
+          "notes": [
+            "23% margin",
+            "(1pp) Y/Y"
+          ]
+        },
+        "operating": {
+          "id": "operating_profit",
+          "label": "Operating profit",
+          "value": 0.891953,
+          "notes": [
+            "9% margin",
+            "(0pp) Y/Y"
+          ]
+        },
+        "net": {
+          "id": "net_profit",
+          "label": "Net profit",
+          "value": 0.566875,
+          "notes": [
+            "6% margin",
+            "(0pp) Y/Y"
+          ]
+        }
+      },
+      "i18n": {
+        "zh": {
+          "period": "2026 财年第三季度",
+          "periodNote": "截至 2026 年 9 月",
+          "revenue": {
+            "notes": [
+              "同比 +19%"
+            ],
+            "items": [
+              {
+                "id": "concerts",
+                "label": "演唱会",
+                "notes": [
+                  "同比 +20%",
+                  "调整后利润率 7%"
+                ]
+              },
+              {
+                "id": "ticketing",
+                "label": "票务",
+                "notes": [
+                  "同比 +9%",
+                  "调整后利润率 36%"
+                ]
+              },
+              {
+                "id": "sponsorship",
+                "label": "赞助",
+                "notes": [
+                  "同比 +14%",
+                  "调整后利润率 69%"
+                ]
+              },
+              {
+                "id": "eliminations",
+                "label": "抵销"
+              }
+            ]
+          },
+          "costs": {
+            "costOfRevenue": {
+              "id": "direct_operating_expenses",
+              "label": "直接运营费用"
+            },
+            "operatingExpenses": {
+              "items": [
+                {
+                  "id": "sga",
+                  "label": "销售、一般及管理费用",
+                  "notes": [
+                    "占收入 11%"
+                  ]
+                },
+                {
+                  "id": "da",
+                  "label": "折旧与摊销",
+                  "notes": [
+                    "占收入 2%"
+                  ]
+                },
+                {
+                  "id": "corporate_other",
+                  "label": "公司及其他",
+                  "notes": [
+                    "占收入 1%"
+                  ]
+                }
+              ]
+            },
+            "tax": {
+              "id": "tax",
+              "label": "税费"
+            }
+          },
+          "otherExpenses": {
+            "items": [
+              {
+                "id": "other",
+                "label": "其他"
+              }
+            ]
+          },
+          "profit": {
+            "gross": {
+              "id": "gross_profit",
+              "label": "毛利润",
+              "notes": [
+                "利润率 23%",
+                "同比下降 1 个百分点"
+              ]
+            },
+            "operating": {
+              "id": "operating_profit",
+              "label": "营业利润",
+              "notes": [
+                "利润率 9%",
+                "同比持平"
+              ]
+            },
+            "net": {
+              "id": "net_profit",
+              "label": "净利润",
+              "notes": [
+                "利润率 6%",
+                "同比持平"
+              ]
+            }
+          }
+        }
+      }
     }
   );
 })(window);

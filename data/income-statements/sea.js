@@ -5856,6 +5856,377 @@
         ]
       }
     }
+  },
+  {
+    "key": "sea-q3-fy26",
+    "company": "Sea",
+    "period": "Q3 FY26",
+    "periodNote": "Ending Sep. 2026",
+    "currency": "$",
+    "unit": "B",
+    "decimals": 3,
+    "sourceImage": "input/processed/sea-q3-fy26.png",
+    "roundingTolerance": 0.001,
+    "revenue": {
+      "total": 8.582284,
+      "notes": [
+        "+43% Y/Y"
+      ],
+      "items": [
+        {
+          "id": "shopee",
+          "label": "Shopee",
+          "value": 6.072611,
+          "valueText": "$6.1B",
+          "notes": [
+            "+41% Y/Y",
+            "E-commerce"
+          ]
+        },
+        {
+          "id": "monee",
+          "label": "Monee",
+          "value": 1.621938,
+          "valueText": "$1.6B",
+          "notes": [
+            "+64% Y/Y",
+            "Digital Financial Services"
+          ]
+        },
+        {
+          "id": "garena",
+          "label": "Garena",
+          "value": 0.840105,
+          "valueText": "$0.8B",
+          "notes": [
+            "+29% Y/Y",
+            "Digital Entertainment"
+          ]
+        },
+        {
+          "id": "other_services",
+          "label": "Other Services",
+          "value": 0.04763,
+          "valueText": "$48M"
+        }
+      ]
+    },
+    "costs": {
+      "costOfRevenue": {
+        "id": "cost_of_revenue",
+        "label": "Cost of revenue",
+        "value": 4.646843,
+        "valueText": "($4.6B)"
+      },
+      "operatingExpenses": {
+        "total": 3.295159,
+        "items": [
+          {
+            "id": "sm",
+            "label": "S&M",
+            "value": 1.886748,
+            "valueText": "($1.9B)",
+            "notes": [
+              "22% of revenue",
+              "+3pp Y/Y"
+            ]
+          },
+          {
+            "id": "credit_losses",
+            "label": "Provision for credit losses",
+            "value": 0.681519,
+            "valueText": "($0.7B)",
+            "notes": [
+              "8% of revenue",
+              "+2pp Y/Y"
+            ]
+          },
+          {
+            "id": "ga",
+            "label": "G&A",
+            "value": 0.425217,
+            "valueText": "($0.4B)",
+            "notes": [
+              "5% of revenue",
+              "(1pp) Y/Y"
+            ]
+          },
+          {
+            "id": "rnd",
+            "label": "R&D",
+            "value": 0.301675,
+            "valueText": "($0.3B)",
+            "notes": [
+              "4% of revenue",
+              "(1pp) Y/Y"
+            ]
+          }
+        ]
+      }
+    },
+    "operatingOtherIncome": {
+      "total": 0.023889,
+      "items": [
+        {
+          "id": "other",
+          "label": "Other",
+          "value": 0.023889,
+          "valueText": "$24M"
+        }
+      ]
+    },
+    "profit": {
+      "gross": {
+        "id": "gross_profit",
+        "label": "Gross profit",
+        "value": 3.935441,
+        "valueText": "$3.9B",
+        "notes": [
+          "46% margin",
+          "+2pp Y/Y"
+        ]
+      },
+      "operating": {
+        "id": "operating_profit",
+        "label": "Operating profit",
+        "value": 0.664171,
+        "valueText": "$0.7B",
+        "notes": [
+          "8% margin",
+          "(0pp) Y/Y"
+        ],
+        "items": [
+          {
+            "id": "shopee_operating_profit",
+            "label": "Shopee",
+            "value": 0.155421,
+            "valueText": "$0.2B"
+          },
+          {
+            "id": "monee_operating_profit",
+            "label": "Monee",
+            "value": 0.288487,
+            "valueText": "$0.3B"
+          },
+          {
+            "id": "garena_operating_profit",
+            "label": "Garena",
+            "value": 0.453205,
+            "valueText": "$0.5B"
+          },
+          {
+            "id": "other_operating_profit",
+            "label": "Other",
+            "value": -0.232942,
+            "valueText": "($0.2B)"
+          }
+        ]
+      },
+      "net": {
+        "availability": "not-reported",
+        "value": null,
+        "label": "Net result not reported",
+        "notes": [
+          "Source ends at operating profit."
+        ]
+      }
+    },
+    "operatingMetrics": [
+      {
+        "id": "shopee-marketplace",
+        "label": "Shopee Marketplace",
+        "value": "5.3",
+        "unit": "B",
+        "currency": "USD",
+        "comparison": "eq",
+        "literal": "$5.3B",
+        "basis": "unspecified",
+        "notes": [
+          "+41% Y/Y"
+        ],
+        "quote": "Shopee Marketplace $5.3B +41% Y/Y",
+        "anchor": {
+          "type": "image-box",
+          "box": [
+            30,
+            1257,
+            431,
+            100
+          ]
+        }
+      },
+      {
+        "id": "garena-bookings",
+        "label": "Garena Bookings",
+        "value": "0.9",
+        "unit": "B",
+        "currency": "USD",
+        "comparison": "eq",
+        "literal": "$0.9B",
+        "basis": "unspecified",
+        "notes": [
+          "+6% Y/Y"
+        ],
+        "quote": "Garena Bookings $0.9B +6% Y/Y",
+        "anchor": {
+          "type": "image-box",
+          "box": [
+            471,
+            1257,
+            379,
+            100
+          ]
+        }
+      }
+    ],
+    "i18n": {
+      "zh": {
+        "periodNote": "截至 2026 年 9 月",
+        "revenue": {
+          "notes": [
+            "同比 +43%"
+          ],
+          "items": [
+            {
+              "id": "shopee",
+              "label": "Shopee 电商",
+              "notes": [
+                "同比 +41%",
+                "电商"
+              ]
+            },
+            {
+              "id": "monee",
+              "label": "Monee 金融服务",
+              "notes": [
+                "同比 +64%",
+                "数字金融服务"
+              ]
+            },
+            {
+              "id": "garena",
+              "label": "Garena 游戏娱乐",
+              "notes": [
+                "同比 +29%",
+                "数字娱乐"
+              ]
+            },
+            {
+              "id": "other_services",
+              "label": "其他服务"
+            }
+          ]
+        },
+        "costs": {
+          "costOfRevenue": {
+            "id": "cost_of_revenue",
+            "label": "收入成本"
+          },
+          "operatingExpenses": {
+            "items": [
+              {
+                "id": "sm",
+                "label": "销售与营销",
+                "notes": [
+                  "占收入 22%",
+                  "同比 +3 个百分点"
+                ]
+              },
+              {
+                "id": "credit_losses",
+                "label": "信用损失拨备",
+                "notes": [
+                  "占收入 8%",
+                  "同比 +2 个百分点"
+                ]
+              },
+              {
+                "id": "ga",
+                "label": "一般及行政",
+                "notes": [
+                  "占收入 5%",
+                  "同比 (1 个百分点)"
+                ]
+              },
+              {
+                "id": "rnd",
+                "label": "研发",
+                "notes": [
+                  "占收入 4%",
+                  "同比 (1 个百分点)"
+                ]
+              }
+            ]
+          }
+        },
+        "operatingOtherIncome": {
+          "items": [
+            {
+              "id": "other",
+              "label": "其他"
+            }
+          ]
+        },
+        "profit": {
+          "gross": {
+            "id": "gross_profit",
+            "label": "毛利润",
+            "notes": [
+              "毛利率 46%",
+              "同比 +2 个百分点"
+            ]
+          },
+          "operating": {
+            "id": "operating_profit",
+            "label": "营业利润",
+            "notes": [
+              "利润率 8%",
+              "同比 (0 个百分点)"
+            ],
+            "items": [
+              {
+                "id": "shopee_operating_profit",
+                "label": "Shopee 电商"
+              },
+              {
+                "id": "monee_operating_profit",
+                "label": "Monee 金融服务"
+              },
+              {
+                "id": "garena_operating_profit",
+                "label": "Garena 游戏娱乐"
+              },
+              {
+                "id": "other_operating_profit",
+                "label": "其他"
+              }
+            ]
+          },
+          "net": {
+            "label": "原图未列净利润",
+            "notes": [
+              "原图止于营业利润。"
+            ]
+          }
+        },
+        "operatingMetrics": [
+          {
+            "id": "shopee-marketplace",
+            "label": "Shopee 平台",
+            "notes": [
+              "同比 +41%"
+            ]
+          },
+          {
+            "id": "garena-bookings",
+            "label": "Garena 预订额",
+            "notes": [
+              "同比 +6%"
+            ]
+          }
+        ]
+      }
+    }
   }
 ]);
 })(window);

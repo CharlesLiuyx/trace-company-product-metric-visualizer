@@ -745,4 +745,264 @@
       }
     }
   }
+},
+{
+  "key": "coreweave-q3-fy26",
+  "company": "CoreWeave",
+  "period": "Q3 FY26",
+  "currency": "$",
+  "unit": "B",
+  "decimals": 3,
+  "sourceImage": "input/processed/coreweave-q3-fy26.png",
+  "roundingTolerance": 0.001,
+  "revenue": {
+    "total": 3.661,
+    "notes": [
+      "+168% Y/Y"
+    ],
+    "items": [
+      {
+        "id": "united_states",
+        "label": "United States",
+        "value": 3.437,
+        "notes": [
+          "+168% Y/Y"
+        ]
+      },
+      {
+        "id": "rest_of_world",
+        "label": "Rest of World",
+        "value": 0.224,
+        "notes": [
+          "+167% Y/Y"
+        ]
+      }
+    ],
+    "breakdowns": [
+      {
+        "id": "contract_mix",
+        "label": "Revenue by contract type",
+        "total": 3.661,
+        "notes": [
+          "The two amounts are estimated using the 98% and 2% revenue shares, which are rounded."
+        ],
+        "items": [
+          {
+            "id": "committed_contracts",
+            "label": "Committed Contracts",
+            "value": 3.588,
+            "notes": [
+              "98% of revenue"
+            ]
+          },
+          {
+            "id": "on_demand_services",
+            "label": "On-demand Services",
+            "value": 0.073,
+            "notes": [
+              "2% of revenue"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "costs": {
+    "costOfRevenue": {
+      "id": "cost_of_revenue",
+      "label": "Cost of revenue",
+      "value": 1.183
+    },
+    "operatingExpenses": {
+      "total": 2.271,
+      "items": [
+        {
+          "id": "rnd",
+          "label": "R&D",
+          "value": 2.025,
+          "notes": [
+            "55% of revenue",
+            "+1pp Y/Y"
+          ]
+        },
+        {
+          "id": "ga",
+          "label": "G&A",
+          "value": 0.188,
+          "notes": [
+            "5% of revenue",
+            "(6pp) Y/Y"
+          ]
+        },
+        {
+          "id": "sm",
+          "label": "S&M",
+          "value": 0.058,
+          "notes": [
+            "2% of revenue",
+            "(2pp) Y/Y"
+          ]
+        }
+      ]
+    }
+  },
+  "profit": {
+    "gross": {
+      "id": "gross_profit",
+      "label": "Gross profit",
+      "value": 2.478,
+      "notes": [
+        "68% margin",
+        "(5pp) Y/Y"
+      ]
+    },
+    "operating": {
+      "id": "operating_profit",
+      "label": "Operating profit",
+      "value": 0.207,
+      "notes": [
+        "6% margin",
+        "+2pp Y/Y"
+      ]
+    },
+    "net": {
+      "id": "net_loss",
+      "label": "Net loss",
+      "value": -0.709
+    }
+  },
+  "otherExpenses": {
+    "total": 0.916,
+    "items": [
+      {
+        "id": "interest",
+        "label": "Interest",
+        "value": 0.846
+      },
+      {
+        "id": "tax_and_other",
+        "label": "Tax & other",
+        "value": 0.07
+      }
+    ]
+  },
+  "i18n": {
+    "zh": {
+      "period": "2026 财年第三季度",
+      "revenue": {
+        "notes": [
+          "同比 +168%"
+        ],
+        "items": [
+          {
+            "id": "united_states",
+            "label": "美国",
+            "notes": [
+              "同比 +168%"
+            ]
+          },
+          {
+            "id": "rest_of_world",
+            "label": "世界其他地区",
+            "notes": [
+              "同比 +167%"
+            ]
+          }
+        ],
+        "breakdowns": [
+          {
+            "id": "contract_mix",
+            "label": "按合约类型拆分的收入",
+            "notes": [
+              "两项金额按四舍五入后的 98% 和 2% 收入占比估算。"
+            ],
+            "items": [
+              {
+                "id": "committed_contracts",
+                "label": "承诺合约",
+                "notes": [
+                  "占收入 98%"
+                ]
+              },
+              {
+                "id": "on_demand_services",
+                "label": "按需服务",
+                "notes": [
+                  "占收入 2%"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "costs": {
+        "costOfRevenue": {
+          "id": "cost_of_revenue",
+          "label": "收入成本"
+        },
+        "operatingExpenses": {
+          "items": [
+            {
+              "id": "rnd",
+              "label": "研发",
+              "notes": [
+                "占收入 55%",
+                "同比 +1 个百分点"
+              ]
+            },
+            {
+              "id": "ga",
+              "label": "一般及行政",
+              "notes": [
+                "占收入 5%",
+                "同比 (6 个百分点)"
+              ]
+            },
+            {
+              "id": "sm",
+              "label": "销售与营销",
+              "notes": [
+                "占收入 2%",
+                "同比 (2 个百分点)"
+              ]
+            }
+          ]
+        }
+      },
+      "profit": {
+        "gross": {
+          "id": "gross_profit",
+          "label": "毛利润",
+          "notes": [
+            "利润率 68%",
+            "同比 (5 个百分点)"
+          ]
+        },
+        "operating": {
+          "id": "operating_profit",
+          "label": "营业利润",
+          "notes": [
+            "利润率 6%",
+            "同比 +2 个百分点"
+          ]
+        },
+        "net": {
+          "id": "net_loss",
+          "label": "净亏损"
+        }
+      },
+      "otherExpenses": {
+        "items": [
+          {
+            "id": "interest",
+            "label": "利息"
+          },
+          {
+            "id": "tax_and_other",
+            "label": "税项及其他"
+          }
+        ]
+      }
+    }
+  }
 });})(window);

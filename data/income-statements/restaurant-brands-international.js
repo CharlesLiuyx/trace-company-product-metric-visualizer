@@ -755,3 +755,374 @@
     }
   }
 }); })(window);
+
+(function (global) {
+  global.INCOME_STATEMENT_SSOT.records.push({
+  "key": "rbi-q3-fy26",
+  "company": "Restaurant Brands International",
+  "period": "Q3 FY26",
+  "periodNote": "",
+  "currency": "$",
+  "unit": "B",
+  "decimals": 3,
+  "sourceImage": "input/processed/rbi-q3-fy26.png",
+  "roundingTolerance": 0.053,
+  "revenue": {
+    "total": 2.525,
+    "notes": [
+      "+3% Y/Y",
+      "The six displayed reportable segments include $52M of intersegment revenues eliminated in the consolidated total. The Source has no elimination node."
+    ],
+    "items": [
+      {
+        "id": "tim_hortons",
+        "label": "Tim Hortons",
+        "value": 1.136,
+        "notes": [
+          "+1% Y/Y"
+        ]
+      },
+      {
+        "id": "burger_king",
+        "label": "Burger King",
+        "value": 0.396,
+        "notes": [
+          "+2% Y/Y"
+        ]
+      },
+      {
+        "id": "popeyes",
+        "label": "Popeyes",
+        "value": 0.204,
+        "notes": [
+          "+1% Y/Y"
+        ]
+      },
+      {
+        "id": "firehouse_subs",
+        "label": "Firehouse Subs",
+        "value": 0.065,
+        "notes": [
+          "+8% Y/Y"
+        ]
+      },
+      {
+        "id": "international",
+        "label": "International",
+        "value": 0.289,
+        "notes": [
+          "+8% Y/Y"
+        ]
+      },
+      {
+        "id": "restaurant_holdings",
+        "label": "Restaurant Holdings",
+        "value": 0.487,
+        "notes": [
+          "+6% Y/Y"
+        ]
+      }
+    ],
+    "breakdowns": [
+      {
+        "id": "revenue_type",
+        "label": "Revenue by type",
+        "total": 2.525,
+        "items": [
+          {
+            "id": "supply_chain_sales",
+            "label": "Supply chain sales",
+            "value": 0.78,
+            "notes": [
+              "+8% Y/Y"
+            ]
+          },
+          {
+            "id": "company_restaurant",
+            "label": "Company restaurant",
+            "value": 0.608,
+            "notes": [
+              "+3% Y/Y"
+            ]
+          },
+          {
+            "id": "franchise_property_rev",
+            "label": "Franchise & property",
+            "value": 0.814,
+            "notes": [
+              "+4% Y/Y"
+            ]
+          },
+          {
+            "id": "advertising",
+            "label": "Advertising revenue",
+            "value": 0.323,
+            "notes": [
+              "+1% Y/Y"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "costs": {
+    "costOfRevenue": {
+      "id": "cost_of_revenue",
+      "label": "Cost of revenue",
+      "value": 0,
+      "notes": [
+        "Not separately shown in the Source. Schema bookkeeping only."
+      ]
+    },
+    "operatingExpenses": {
+      "total": 1.829,
+      "items": [
+        {
+          "id": "supply_chain_costs",
+          "label": "Supply chain costs",
+          "value": 0.618
+        },
+        {
+          "id": "company_restaurants",
+          "label": "Company restaurants",
+          "value": 0.509
+        },
+        {
+          "id": "franchise_expenses",
+          "label": "Franchise expenses",
+          "value": 0.505
+        },
+        {
+          "id": "ga",
+          "label": "G&A",
+          "value": 0.183
+        },
+        {
+          "id": "other",
+          "label": "Other",
+          "value": 0.014,
+          "notes": [
+            "Source prints ($0.1B). RBI reports $20M of other operating expenses net of $6M of equity-method income in this chart grouping, yielding $14M."
+          ]
+        }
+      ]
+    },
+    "tax": {
+      "id": "tax",
+      "label": "Tax",
+      "value": 0.1,
+      "notes": [
+        "The chart shows a tax outflow. RBI reported a $133M income tax benefit."
+      ]
+    }
+  },
+  "otherIncome": {
+    "total": 0.1,
+    "items": [
+      {
+        "id": "other_nonoperating",
+        "label": "Other",
+        "value": 0.1,
+        "notes": [
+          "The chart shows a positive Other inflow. RBI reported $125M of net interest expense for the corresponding non-operating line."
+        ]
+      }
+    ]
+  },
+  "profit": {
+    "gross": {
+      "id": "gross_profit",
+      "label": "Gross profit",
+      "value": 2.525,
+      "notes": [
+        "Not separately shown in the Source. Schema bookkeeping only."
+      ]
+    },
+    "operating": {
+      "id": "operating_profit",
+      "label": "Operating profit",
+      "value": 0.696,
+      "notes": [
+        "28% margin",
+        "+0pp Y/Y"
+      ]
+    },
+    "net": {
+      "id": "net_profit",
+      "label": "Net profit",
+      "value": 0.704,
+      "notes": [
+        "28% margin",
+        "+10pp Y/Y"
+      ]
+    }
+  },
+  "i18n": {
+    "zh": {
+      "revenue": {
+        "notes": [
+          "同比 +3%",
+          "图中六个分部包含 5200 万美元的分部间收入，合并收入已抵销这部分收入。原图没有单列抵销节点。"
+        ],
+        "items": [
+          {
+            "id": "tim_hortons",
+            "label": "Tim Hortons",
+            "notes": [
+              "同比 +1%"
+            ]
+          },
+          {
+            "id": "burger_king",
+            "label": "汉堡王",
+            "notes": [
+              "同比 +2%"
+            ]
+          },
+          {
+            "id": "popeyes",
+            "label": "Popeyes",
+            "notes": [
+              "同比 +1%"
+            ]
+          },
+          {
+            "id": "firehouse_subs",
+            "label": "Firehouse Subs",
+            "notes": [
+              "同比 +8%"
+            ]
+          },
+          {
+            "id": "international",
+            "label": "国际业务",
+            "notes": [
+              "同比 +8%"
+            ]
+          },
+          {
+            "id": "restaurant_holdings",
+            "label": "餐厅控股",
+            "notes": [
+              "同比 +6%"
+            ]
+          }
+        ],
+        "breakdowns": [
+          {
+            "id": "revenue_type",
+            "label": "按类型划分的收入",
+            "items": [
+              {
+                "id": "supply_chain_sales",
+                "label": "供应链销售",
+                "notes": [
+                  "同比 +8%"
+                ]
+              },
+              {
+                "id": "company_restaurant",
+                "label": "自营餐厅",
+                "notes": [
+                  "同比 +3%"
+                ]
+              },
+              {
+                "id": "franchise_property_rev",
+                "label": "特许经营与物业",
+                "notes": [
+                  "同比 +4%"
+                ]
+              },
+              {
+                "id": "advertising",
+                "label": "广告收入",
+                "notes": [
+                  "同比 +1%"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "costs": {
+        "costOfRevenue": {
+          "label": "收入成本",
+          "notes": [
+            "原图未单列此项，此值仅用于结构对账。"
+          ]
+        },
+        "operatingExpenses": {
+          "items": [
+            {
+              "id": "supply_chain_costs",
+              "label": "供应链成本"
+            },
+            {
+              "id": "company_restaurants",
+              "label": "自营餐厅"
+            },
+            {
+              "id": "franchise_expenses",
+              "label": "特许经营费用"
+            },
+            {
+              "id": "ga",
+              "label": "管理费用"
+            },
+            {
+              "id": "other",
+              "label": "其他",
+              "notes": [
+                "原图印为 ($0.1B)。RBI 财报的 2000 万美元其他营业费用扣除 600 万美元权益法投资收益，净额为 1400 万美元。"
+              ]
+            }
+          ]
+        },
+        "tax": {
+          "id": "tax",
+          "label": "税费",
+          "notes": [
+            "原图把税费画为流出，RBI 财报列示 1.33 亿美元所得税收益。"
+          ]
+        }
+      },
+      "otherIncome": {
+        "items": [
+          {
+            "id": "other_nonoperating",
+            "label": "其他",
+            "notes": [
+              "原图把其他项目画为流入，对应的财报非营业项目为 1.25 亿美元净利息费用。"
+            ]
+          }
+        ]
+      },
+      "profit": {
+        "gross": {
+          "label": "毛利润",
+          "notes": [
+            "原图未单列此项，此值仅用于结构对账。"
+          ]
+        },
+        "operating": {
+          "id": "operating_profit",
+          "label": "营业利润",
+          "notes": [
+            "利润率 28%",
+            "同比 +0 个百分点"
+          ]
+        },
+        "net": {
+          "id": "net_profit",
+          "label": "净利润",
+          "notes": [
+            "利润率 28%",
+            "同比 +10 个百分点"
+          ]
+        }
+      }
+    }
+  }
+});
+})(window);

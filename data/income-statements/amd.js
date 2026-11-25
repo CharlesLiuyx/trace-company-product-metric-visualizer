@@ -4148,5 +4148,274 @@
         }
       }
     }
+  },
+  {
+    "key": "amd-q3-fy26",
+    "company": "AMD",
+    "period": "Q3 FY26",
+    "periodNote": "",
+    "currency": "$",
+    "unit": "B",
+    "decimals": 1,
+    "sourceImage": "input/processed/amd-q3-fy26.png",
+    "roundingTolerance": 0.15,
+    "revenue": {
+      "total": 13.4,
+      "notes": [
+        "+45% Y/Y"
+      ],
+      "items": [
+        {
+          "id": "data_center",
+          "label": "Data Center",
+          "value": 8.5,
+          "notes": [
+            "+97% Y/Y",
+            "34% operating margin",
+            "+9pp Y/Y"
+          ]
+        },
+        {
+          "id": "client",
+          "label": "Client",
+          "value": 2.9,
+          "notes": [
+            "+7% Y/Y",
+            "Client and Gaming",
+            "15% operating margin",
+            "(6pp) Y/Y"
+          ]
+        },
+        {
+          "id": "gaming",
+          "label": "Gaming",
+          "value": 0.8,
+          "notes": [
+            "(40%) Y/Y"
+          ]
+        },
+        {
+          "id": "embedded",
+          "label": "Embedded",
+          "value": 1.1,
+          "notes": [
+            "+29% Y/Y",
+            "41% operating margin",
+            "+8pp Y/Y"
+          ]
+        }
+      ]
+    },
+    "costs": {
+      "costOfRevenue": {
+        "id": "cost_of_revenue",
+        "label": "Cost of revenue",
+        "value": 6.2
+      },
+      "operatingExpenses": {
+        "total": 4.4,
+        "items": [
+          {
+            "id": "rnd",
+            "label": "Research & Development",
+            "value": 2.8,
+            "notes": [
+              "21% of revenue",
+              "(2pp) Y/Y"
+            ]
+          },
+          {
+            "id": "sga",
+            "label": "Sales, General & Admin",
+            "value": 1.3,
+            "notes": [
+              "10% of revenue",
+              "(2pp) Y/Y"
+            ]
+          },
+          {
+            "id": "amortization",
+            "label": "Amortization of intangibles",
+            "value": 0.3,
+            "notes": [
+              "2% of revenue",
+              "(1pp) Y/Y"
+            ]
+          }
+        ]
+      }
+    },
+    "otherIncome": {
+      "total": 0.6,
+      "items": [
+        {
+          "id": "tax_benefit",
+          "label": "Tax benefit",
+          "value": 0.6
+        }
+      ]
+    },
+    "otherExpenses": {
+      "total": 1.0,
+      "items": [
+        {
+          "id": "other",
+          "label": "Other",
+          "value": 1.0
+        }
+      ]
+    },
+    "profit": {
+      "gross": {
+        "id": "gross_profit",
+        "label": "Gross profit",
+        "value": 7.2,
+        "notes": [
+          "54% margin",
+          "+2pp Y/Y"
+        ]
+      },
+      "operating": {
+        "id": "operating_profit",
+        "label": "Operating profit",
+        "value": 2.8,
+        "notes": [
+          "21% margin",
+          "+7pp Y/Y"
+        ]
+      },
+      "net": {
+        "id": "net_profit",
+        "label": "Net profit",
+        "value": 2.3,
+        "notes": [
+          "20% margin",
+          "+9pp Y/Y"
+        ]
+      }
+    },
+    "i18n": {
+      "zh": {
+        "period": "2026 财年第三季度",
+        "revenue": {
+          "notes": [
+            "同比 +45%"
+          ],
+          "items": [
+            {
+              "id": "data_center",
+              "label": "数据中心",
+              "notes": [
+                "同比 +97%",
+                "营业利润率 34%",
+                "同比 +9 个百分点"
+              ]
+            },
+            {
+              "id": "client",
+              "label": "客户端",
+              "notes": [
+                "同比 +7%",
+                "客户端和游戏",
+                "营业利润率 15%",
+                "同比 (6 个百分点)"
+              ]
+            },
+            {
+              "id": "gaming",
+              "label": "游戏",
+              "notes": [
+                "同比 (40%)"
+              ]
+            },
+            {
+              "id": "embedded",
+              "label": "嵌入式",
+              "notes": [
+                "同比 +29%",
+                "营业利润率 41%",
+                "同比 +8 个百分点"
+              ]
+            }
+          ]
+        },
+        "costs": {
+          "costOfRevenue": {
+            "id": "cost_of_revenue",
+            "label": "收入成本"
+          },
+          "operatingExpenses": {
+            "items": [
+              {
+                "id": "rnd",
+                "label": "研发",
+                "notes": [
+                  "占收入 21%",
+                  "同比 (2 个百分点)"
+                ]
+              },
+              {
+                "id": "sga",
+                "label": "销售、一般及行政",
+                "notes": [
+                  "占收入 10%",
+                  "同比 (2 个百分点)"
+                ]
+              },
+              {
+                "id": "amortization",
+                "label": "无形资产摊销",
+                "notes": [
+                  "占收入 2%",
+                  "同比 (1 个百分点)"
+                ]
+              }
+            ]
+          }
+        },
+        "otherIncome": {
+          "items": [
+            {
+              "id": "tax_benefit",
+              "label": "所得税收益"
+            }
+          ]
+        },
+        "otherExpenses": {
+          "items": [
+            {
+              "id": "other",
+              "label": "其他"
+            }
+          ]
+        },
+        "profit": {
+          "gross": {
+            "id": "gross_profit",
+            "label": "毛利润",
+            "notes": [
+              "利润率 54%",
+              "同比 +2 个百分点"
+            ]
+          },
+          "operating": {
+            "id": "operating_profit",
+            "label": "营业利润",
+            "notes": [
+              "利润率 21%",
+              "同比 +7 个百分点"
+            ]
+          },
+          "net": {
+            "id": "net_profit",
+            "label": "净利润",
+            "notes": [
+              "利润率 20%",
+              "同比 +9 个百分点"
+            ]
+          }
+        }
+      }
+    }
   }
 ]);})(window);

@@ -1,0 +1,10 @@
+{
+  "dataset": "circle-q3-fy26",
+  "sourceDigest": "sha256:fc53ff44a41b40232adfcee50f8be8008002f81734e522d50d0f8df8ecf168d6",
+  "status": "executor-visual-check-complete; operator-review-pending",
+  "checks": [
+    "Complete Circle wordmark and integral symbol",
+    "No financial labels, flows, or publisher marks",
+    "Native crop and compressed runtime PNG inspected"
+  ]
+}

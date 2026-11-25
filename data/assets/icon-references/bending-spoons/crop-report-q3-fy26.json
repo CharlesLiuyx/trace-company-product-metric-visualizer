@@ -1,0 +1,124 @@
+{
+  "source": "input/processed/bending-spoons-q3-fy26.png",
+  "spec": "input/icon-crop-specs/bending-spoons-q3-fy26.json",
+  "background": [
+    242,
+    242,
+    242
+  ],
+  "generatedAt": "2026-11-25T21:14:13.082652+00:00",
+  "compression": {
+    "enabled": true,
+    "paletteColors": [
+      256,
+      192,
+      128,
+      96,
+      64,
+      48,
+      32,
+      24,
+      16
+    ],
+    "limits": {
+      "maxMeanAbsoluteError": 1.2,
+      "maxRootMeanSquareError": 3.0,
+      "maxP99AbsoluteError": 12.0,
+      "maxMaxChannelDiff": 72
+    }
+  },
+  "backgroundRemoval": {
+    "enabled": true,
+    "mode": "edge-connected",
+    "tolerance": 8
+  },
+  "runtimeOutputDir": "data/assets/raster-annotations/bending-spoons",
+  "crops": [
+    {
+      "key": "bending-spoons-wordmark-q3-fy26",
+      "output": "data/assets/icon-references/bending-spoons/crops/company-wordmark-q3-fy26.png",
+      "compression": {
+        "enabled": true,
+        "mode": "palette",
+        "colors": 24,
+        "bytes": 8619,
+        "losslessBytes": 39131,
+        "savingsVsLossless": 0.7797,
+        "metrics": {
+          "meanAbsoluteError": 0.3501,
+          "rootMeanSquareError": 1.22,
+          "p99AbsoluteError": 6.0,
+          "maxChannelDiff": 15,
+          "changedPixelRatio": 0.5036
+        }
+      },
+      "backgroundRemoval": {
+        "enabled": true,
+        "mode": "edge-connected",
+        "tolerance": 8,
+        "background": [
+          242,
+          242,
+          242
+        ],
+        "transparentPixels": 87588,
+        "transparentPixelRatio": 0.4989
+      },
+      "searchBox": {
+        "x": 538,
+        "y": 257,
+        "width": 665,
+        "height": 264
+      },
+      "componentCount": 13,
+      "subjectBox": {
+        "x0": 544,
+        "y0": 263,
+        "x1": 1198,
+        "y1": 517
+      },
+      "cropBox": {
+        "x0": 538,
+        "y0": 257,
+        "x1": 1203,
+        "y1": 521
+      },
+      "validation": {
+        "width": 665,
+        "height": 264,
+        "foregroundPixels": 82087,
+        "edgeForegroundPixels": 0,
+        "forbiddenForegroundPixels": 0,
+        "sourceIsolationBands": [],
+        "margins": {
+          "left": 6,
+          "right": 5,
+          "top": 6,
+          "bottom": 4
+        },
+        "centerOffset": {
+          "x": 0.0008,
+          "y": 0.0038
+        },
+        "passes": true
+      },
+      "note": "Complete two-line Bending Spoons wordmark and integral infinity symbol.",
+      "runtimeOutput": "data/assets/raster-annotations/bending-spoons/company-wordmark-q3-fy26.png",
+      "runtimeCompression": {
+        "enabled": true,
+        "mode": "palette",
+        "colors": 24,
+        "bytes": 8619,
+        "losslessBytes": 39131,
+        "savingsVsLossless": 0.7797,
+        "metrics": {
+          "meanAbsoluteError": 0.3501,
+          "rootMeanSquareError": 1.22,
+          "p99AbsoluteError": 6.0,
+          "maxChannelDiff": 15,
+          "changedPixelRatio": 0.5036
+        }
+      }
+    }
+  ]
+}

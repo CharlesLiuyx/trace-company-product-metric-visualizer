@@ -285,4 +285,193 @@
     }
   }
 });
+  ssot.records.push({
+  "key": "cerebras-q3-fy26",
+  "company": "Cerebras",
+  "period": "Q3 FY26",
+  "currency": "$",
+  "unit": "M",
+  "decimals": 0,
+  "sourceImage": "input/processed/cerebras-q3-fy26.png",
+  "roundingTolerance": 1.1,
+  "revenue": {
+    "notes": [
+      "+55% Y/Y"
+    ],
+    "items": [
+      {
+        "id": "hardware",
+        "label": "Hardware",
+        "value": 69,
+        "notes": [
+          "(29%) Y/Y",
+          "11% gross margin"
+        ]
+      },
+      {
+        "id": "cloud_services",
+        "label": "Cloud & Other services",
+        "value": 142,
+        "notes": [
+          "+265% Y/Y",
+          "24% gross margin"
+        ]
+      }
+    ],
+    "total": 211
+  },
+  "costs": {
+    "costOfRevenue": {
+      "id": "cost_of_revenue",
+      "label": "Cost of revenue",
+      "value": 169
+    },
+    "operatingExpenses": {
+      "items": [
+        {
+          "id": "sm",
+          "label": "S&M",
+          "value": 33,
+          "notes": [
+            "16% of revenue",
+            "+0pp Y/Y"
+          ]
+        },
+        {
+          "id": "ga",
+          "label": "G&A",
+          "value": 56,
+          "notes": [
+            "26% of revenue",
+            "+24pp Y/Y"
+          ]
+        },
+        {
+          "id": "rnd",
+          "label": "R&D",
+          "value": 178,
+          "notes": [
+            "84% of revenue",
+            "+42pp Y/Y"
+          ]
+        }
+      ],
+      "total": 266
+    }
+  },
+  "profit": {
+    "gross": {
+      "id": "gross_profit",
+      "label": "Gross profit",
+      "value": 42,
+      "notes": [
+        "20% margin",
+        "(21pp) Y/Y"
+      ]
+    },
+    "operating": {
+      "id": "operating_loss",
+      "label": "Operating loss",
+      "value": -224,
+      "notes": [
+        "(106%) margin",
+        "(87pp) Y/Y"
+      ]
+    },
+    "net": {
+      "label": "Net result not reported",
+      "notes": [
+        "Source ends at operating loss."
+      ],
+      "availability": "not-reported",
+      "value": null
+    }
+  },
+  "i18n": {
+    "zh": {
+      "period": "2026 财年第三季度",
+      "revenue": {
+        "notes": [
+          "同比 +55%"
+        ],
+        "items": [
+          {
+            "id": "hardware",
+            "label": "硬件",
+            "notes": [
+              "同比 (29%)",
+              "毛利率 11%"
+            ]
+          },
+          {
+            "id": "cloud_services",
+            "label": "云与其他服务",
+            "notes": [
+              "同比 +265%",
+              "毛利率 24%"
+            ]
+          }
+        ]
+      },
+      "costs": {
+        "costOfRevenue": {
+          "id": "cost_of_revenue",
+          "label": "收入成本"
+        },
+        "operatingExpenses": {
+          "items": [
+            {
+              "id": "sm",
+              "label": "销售与市场",
+              "notes": [
+                "占收入 16%",
+                "同比 +0 个百分点"
+              ]
+            },
+            {
+              "id": "ga",
+              "label": "管理费用",
+              "notes": [
+                "占收入 26%",
+                "同比 +24 个百分点"
+              ]
+            },
+            {
+              "id": "rnd",
+              "label": "研发",
+              "notes": [
+                "占收入 84%",
+                "同比 +42 个百分点"
+              ]
+            }
+          ]
+        }
+      },
+      "profit": {
+        "gross": {
+          "id": "gross_profit",
+          "label": "毛利润",
+          "notes": [
+            "毛利率 20%",
+            "同比 (21 个百分点)"
+          ]
+        },
+        "operating": {
+          "id": "operating_loss",
+          "label": "营业亏损",
+          "notes": [
+            "利润率 (106%)",
+            "同比 (87 个百分点)"
+          ]
+        },
+        "net": {
+          "label": "未报告净利润",
+          "notes": [
+            "来源图止于营业亏损。"
+          ]
+        }
+      }
+    }
+  }
+});
 })(window);

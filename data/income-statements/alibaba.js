@@ -1561,6 +1561,283 @@
       }
     }
   }
+},
+{
+  "key": "alibaba-q2-fy27",
+  "company": "Alibaba",
+  "period": "Q2 FY27",
+  "periodNote": "Ending Sept. 2026",
+  "currency": "$",
+  "unit": "B",
+  "decimals": 1,
+  "sourceImage": "input/processed/alibaba-q2-fy27.png",
+  "roundingTolerance": 0.15,
+  "revenue": {
+    "notes": [
+      "+10% Y/Y"
+    ],
+    "items": [
+      {
+        "id": "china_ecommerce",
+        "label": "China E-commerce",
+        "value": 14.7,
+        "notes": [
+          "(5%) Y/Y"
+        ]
+      },
+      {
+        "id": "china_quick_commerce",
+        "label": "China Quick Commerce",
+        "value": 8.7,
+        "notes": [
+          "+22% Y/Y"
+        ]
+      },
+      {
+        "id": "international_commerce",
+        "label": "International Commerce",
+        "value": 6.0,
+        "notes": [
+          "+22% Y/Y"
+        ]
+      },
+      {
+        "id": "cloud",
+        "label": "Cloud",
+        "value": 9.1,
+        "notes": [
+          "+53% Y/Y",
+          "14% adjusted margin"
+        ]
+      },
+      {
+        "id": "ai_apps_others",
+        "label": "AI Apps & Others",
+        "value": 4.9,
+        "notes": [
+          "+0% Y/Y",
+          "(53%) adjusted margin"
+        ]
+      },
+      {
+        "id": "intersegment_eliminations",
+        "label": "Inter-segment Eliminations",
+        "value": -2.9
+      }
+    ],
+    "total": 40.5
+  },
+  "costs": {
+    "costOfRevenue": {
+      "id": "cost_of_revenue",
+      "label": "Cost of revenue",
+      "value": 25.1
+    },
+    "operatingExpenses": {
+      "items": [
+        {
+          "id": "sm",
+          "label": "Sales & marketing",
+          "value": 6.2,
+          "notes": [
+            "15% of revenue"
+          ]
+        },
+        {
+          "id": "product_development",
+          "label": "Product development",
+          "value": 3.4,
+          "notes": [
+            "8% of revenue"
+          ]
+        },
+        {
+          "id": "ga",
+          "label": "General & Administrative",
+          "value": 1.5,
+          "notes": [
+            "4% of revenue"
+          ]
+        },
+        {
+          "id": "amortization_impairment",
+          "label": "Amortization & impairment",
+          "value": 0.1,
+          "notes": [
+            "0% of revenue"
+          ]
+        }
+      ],
+      "total": 11.1
+    }
+  },
+  "otherIncome": {
+    "items": [
+      {
+        "id": "other_income",
+        "label": "Investments & other",
+        "value": 5.3,
+        "notes": [
+          "The Source aggregates the bridge from operating profit to net income, including the effects of interest, income taxes and equity method investees."
+        ]
+      }
+    ],
+    "total": 5.3
+  },
+  "profit": {
+    "gross": {
+      "id": "gross_profit",
+      "label": "Gross profit",
+      "value": 15.4,
+      "notes": [
+        "38% margin",
+        "(1pp) Y/Y"
+      ]
+    },
+    "operating": {
+      "id": "operating_profit",
+      "label": "Operating profit",
+      "value": 4.3,
+      "notes": [
+        "11% margin",
+        "+9pp Y/Y"
+      ]
+    },
+    "net": {
+      "id": "net_profit",
+      "label": "Net profit",
+      "value": 9.6
+    }
+  },
+  "otherExpenses": {
+    "total": 0,
+    "items": []
+  },
+  "i18n": {
+    "zh": {
+      "period": "2027 财年第二季度",
+      "periodNote": "截至 2026 年 9 月",
+      "revenue": {
+        "notes": [
+          "同比 +10%"
+        ],
+        "items": [
+          {
+            "id": "china_ecommerce",
+            "label": "中国电子商务",
+            "notes": [
+              "同比 (5%)"
+            ]
+          },
+          {
+            "id": "china_quick_commerce",
+            "label": "中国即时零售",
+            "notes": [
+              "同比 +22%"
+            ]
+          },
+          {
+            "id": "international_commerce",
+            "label": "国际商业",
+            "notes": [
+              "同比 +22%"
+            ]
+          },
+          {
+            "id": "cloud",
+            "label": "云",
+            "notes": [
+              "同比 +53%",
+              "调整后利润率 14%"
+            ]
+          },
+          {
+            "id": "ai_apps_others",
+            "label": "AI 应用及其他",
+            "notes": [
+              "同比 +0%",
+              "调整后利润率 (53%)"
+            ]
+          },
+          {
+            "id": "intersegment_eliminations",
+            "label": "分部间抵销"
+          }
+        ]
+      },
+      "costs": {
+        "costOfRevenue": {
+          "id": "cost_of_revenue",
+          "label": "收入成本"
+        },
+        "operatingExpenses": {
+          "items": [
+            {
+              "id": "sm",
+              "label": "销售与市场",
+              "notes": [
+                "占收入 15%"
+              ]
+            },
+            {
+              "id": "product_development",
+              "label": "产品开发",
+              "notes": [
+                "占收入 8%"
+              ]
+            },
+            {
+              "id": "ga",
+              "label": "一般及行政",
+              "notes": [
+                "占收入 4%"
+              ]
+            },
+            {
+              "id": "amortization_impairment",
+              "label": "摊销与减值",
+              "notes": [
+                "占收入 0%"
+              ]
+            }
+          ]
+        }
+      },
+      "otherIncome": {
+        "items": [
+          {
+            "id": "other_income",
+            "label": "投资及其他",
+            "notes": [
+              "原图合并展示营业利润到净利润之间的净额，包含利息、所得税及权益法核算投资等影响。"
+            ]
+          }
+        ]
+      },
+      "profit": {
+        "gross": {
+          "id": "gross_profit",
+          "label": "毛利润",
+          "notes": [
+            "毛利率 38%",
+            "同比 (1 个百分点)"
+          ]
+        },
+        "operating": {
+          "id": "operating_profit",
+          "label": "营业利润",
+          "notes": [
+            "利润率 11%",
+            "同比 +9 个百分点"
+          ]
+        },
+        "net": {
+          "id": "net_profit",
+          "label": "净利润"
+        }
+      }
+    }
+  }
 }
   );
 })(window);

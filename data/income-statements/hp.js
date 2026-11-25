@@ -1256,5 +1256,310 @@
         ]
       }
     }
+  },
+  {
+    "key": "hp-q4-fy26",
+    "company": "HP",
+    "period": "Q4 FY26",
+    "periodNote": "Ending Oct. 2026",
+    "currency": "$",
+    "unit": "B",
+    "decimals": 3,
+    "sourceImage": "input/processed/hp-q4-fy26.png",
+    "roundingTolerance": 0.002,
+    "revenue": {
+      "total": 16.004,
+      "notes": [
+        "+9% Y/Y"
+      ],
+      "items": [
+        {
+          "id": "personal_systems",
+          "label": "Personal Systems",
+          "value": 11.751,
+          "notes": [
+            "+14% Y/Y"
+          ],
+          "children": [
+            {
+              "id": "ps_commercial",
+              "label": "Personal Systems Commercial",
+              "value": 8.601,
+              "notes": [
+                "+23% Y/Y"
+              ]
+            },
+            {
+              "id": "ps_consumer",
+              "label": "Personal Systems Consumer",
+              "value": 3.15,
+              "notes": [
+                "(7%) Y/Y"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "printing",
+          "label": "Printing",
+          "value": 4.252,
+          "notes": [
+            "(1%) Y/Y"
+          ],
+          "children": [
+            {
+              "id": "printing_supplies",
+              "label": "Printing Supplies",
+              "value": 2.717,
+              "notes": [
+                "(2%) Y/Y"
+              ]
+            },
+            {
+              "id": "printing_commercial",
+              "label": "Printing Commercial",
+              "value": 1.229,
+              "notes": [
+                "+2% Y/Y"
+              ]
+            },
+            {
+              "id": "printing_consumer",
+              "label": "Printing Consumer",
+              "value": 0.306,
+              "notes": [
+                "(1%) Y/Y"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "costs": {
+      "costOfRevenue": {
+        "id": "cost_of_revenue",
+        "label": "Cost of revenue",
+        "value": 13.204
+      },
+      "tax": {
+        "id": "tax",
+        "label": "Tax & other",
+        "value": 0.075
+      },
+      "operatingExpenses": {
+        "total": 1.956,
+        "items": [
+          {
+            "id": "sga",
+            "label": "SG&A",
+            "value": 1.446,
+            "notes": [
+              "9% of revenue",
+              "(1pp) Y/Y"
+            ]
+          },
+          {
+            "id": "rnd",
+            "label": "R&D",
+            "value": 0.384,
+            "notes": [
+              "2% of revenue",
+              "(0pp) Y/Y"
+            ]
+          },
+          {
+            "id": "restructuring",
+            "label": "Restructuring",
+            "value": 0.072,
+            "notes": [
+              "0% of revenue",
+              "(0pp) Y/Y"
+            ]
+          },
+          {
+            "id": "other_opex",
+            "label": "Other",
+            "value": 0.054,
+            "notes": [
+              "0% of revenue",
+              "(0pp) Y/Y"
+            ]
+          }
+        ]
+      }
+    },
+    "profit": {
+      "gross": {
+        "id": "gross_profit",
+        "label": "Gross profit",
+        "value": 2.8,
+        "notes": [
+          "17% margin",
+          "(3pp) Y/Y"
+        ]
+      },
+      "operating": {
+        "id": "operating_profit",
+        "label": "Operating profit",
+        "value": 0.844,
+        "notes": [
+          "5% margin",
+          "(1pp) Y/Y"
+        ]
+      },
+      "net": {
+        "id": "net_profit",
+        "label": "Net profit",
+        "value": 0.769,
+        "notes": [
+          "5% margin",
+          "(1pp) Y/Y"
+        ]
+      }
+    },
+    "notes": [
+      "Exact amounts are from the quarterly GAAP results HP Inc. filed with the SEC. The Source does not show Corporate Investments revenue of $1M. Other operating expense combines $2M acquisition and divestiture charges and $52M amortization. Tax & other combines $62M interest and other, net and $13M income tax."
+    ],
+    "i18n": {
+      "zh": {
+        "period": "2026 财年第四季度",
+        "periodNote": "截至 2026 年 10 月",
+        "revenue": {
+          "notes": [
+            "同比 +9%"
+          ],
+          "items": [
+            {
+              "id": "personal_systems",
+              "label": "个人系统",
+              "notes": [
+                "同比 +14%"
+              ],
+              "children": [
+                {
+                  "id": "ps_commercial",
+                  "label": "商用个人系统",
+                  "notes": [
+                    "同比 +23%"
+                  ]
+                },
+                {
+                  "id": "ps_consumer",
+                  "label": "消费者个人系统",
+                  "notes": [
+                    "同比 (7%)"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "printing",
+              "label": "打印",
+              "notes": [
+                "同比 (1%)"
+              ],
+              "children": [
+                {
+                  "id": "printing_supplies",
+                  "label": "打印耗材",
+                  "notes": [
+                    "同比 (2%)"
+                  ]
+                },
+                {
+                  "id": "printing_commercial",
+                  "label": "商用打印",
+                  "notes": [
+                    "同比 +2%"
+                  ]
+                },
+                {
+                  "id": "printing_consumer",
+                  "label": "消费者打印",
+                  "notes": [
+                    "同比 (1%)"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "costs": {
+          "costOfRevenue": {
+            "id": "cost_of_revenue",
+            "label": "收入成本"
+          },
+          "tax": {
+            "id": "tax",
+            "label": "税费及其他"
+          },
+          "operatingExpenses": {
+            "items": [
+              {
+                "id": "sga",
+                "label": "销管（SG&A）",
+                "notes": [
+                  "占收入 9%",
+                  "同比 (1 个百分点)"
+                ]
+              },
+              {
+                "id": "rnd",
+                "label": "研发（R&D）",
+                "notes": [
+                  "占收入 2%",
+                  "同比 (0 个百分点)"
+                ]
+              },
+              {
+                "id": "restructuring",
+                "label": "重组",
+                "notes": [
+                  "占收入 0%",
+                  "同比 (0 个百分点)"
+                ]
+              },
+              {
+                "id": "other_opex",
+                "label": "其他",
+                "notes": [
+                  "占收入 0%",
+                  "同比 (0 个百分点)"
+                ]
+              }
+            ]
+          }
+        },
+        "profit": {
+          "gross": {
+            "id": "gross_profit",
+            "label": "毛利润",
+            "notes": [
+              "利润率 17%",
+              "同比 (3 个百分点)"
+            ]
+          },
+          "operating": {
+            "id": "operating_profit",
+            "label": "营业利润",
+            "notes": [
+              "利润率 5%",
+              "同比 (1 个百分点)"
+            ]
+          },
+          "net": {
+            "id": "net_profit",
+            "label": "净利润",
+            "notes": [
+              "利润率 5%",
+              "同比 (1 个百分点)"
+            ]
+          }
+        },
+        "notes": [
+          "精确金额来自惠普向 SEC 提交的季度 GAAP 财报。原图略去企业投资收入 $1M。其他运营费用包括收购及剥离费用 $2M 和摊销 $52M。税费及其他包括利息及其他净支出 $62M 和所得税 $13M。"
+        ]
+      }
+    }
   }
 ]);})(window);

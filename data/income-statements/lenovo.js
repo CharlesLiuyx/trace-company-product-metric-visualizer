@@ -528,4 +528,235 @@
       }
     }
   }
+},
+{
+  "key": "lenovo-q2-fy27",
+  "company": "Lenovo",
+  "period": "Q2 FY27",
+  "periodNote": "Ending Sept. 2026",
+  "currency": "$",
+  "unit": "B",
+  "decimals": 1,
+  "sourceImage": "input/processed/lenovo-q2-fy27.png",
+  "roundingTolerance": 0.15,
+  "revenue": {
+    "total": 30.237557,
+    "notes": [
+      "+48% Y/Y"
+    ],
+    "items": [
+      {
+        "id": "idg",
+        "label": "IDG Intelligent Devices Group",
+        "value": 17.365018,
+        "notes": [
+          "+15% Y/Y",
+          "7% operating margin"
+        ]
+      },
+      {
+        "id": "isg",
+        "label": "ISG Infrastructure Solutions Group",
+        "value": 11.344809,
+        "notes": [
+          "+178% Y/Y",
+          "10% operating margin"
+        ]
+      },
+      {
+        "id": "ssg",
+        "label": "SSG Solutions & Services Group",
+        "value": 3.076623,
+        "notes": [
+          "+20% Y/Y",
+          "26% operating margin"
+        ]
+      },
+      {
+        "id": "eliminations",
+        "label": "Eliminations",
+        "value": -1.548893
+      }
+    ]
+  },
+  "costs": {
+    "costOfRevenue": {
+      "id": "cost_of_revenue",
+      "label": "Cost of revenue",
+      "value": 25.396684
+    },
+    "operatingExpenses": {
+      "total": 4.957952,
+      "items": [
+        {
+          "id": "selling_distribution",
+          "label": "Selling & Distribution",
+          "value": 1.134294,
+          "notes": [
+            "4% of revenue",
+            "(1pp) Y/Y"
+          ]
+        },
+        {
+          "id": "rnd",
+          "label": "R&D",
+          "value": 0.793993,
+          "notes": [
+            "3% of revenue",
+            "(0pp) Y/Y"
+          ]
+        },
+        {
+          "id": "administrative",
+          "label": "Administrative",
+          "value": 0.861223,
+          "notes": [
+            "3% of revenue",
+            "(1pp) Y/Y"
+          ]
+        },
+        {
+          "id": "other_operating",
+          "label": "Other",
+          "value": 2.168442,
+          "notes": [
+            "7% of revenue",
+            "+6pp Y/Y"
+          ]
+        }
+      ]
+    }
+  },
+  "profit": {
+    "gross": {
+      "id": "gross_profit",
+      "label": "Gross profit",
+      "value": 4.840873,
+      "notes": [
+        "16% margin",
+        "+1pp Y/Y"
+      ]
+    },
+    "operating": {
+      "id": "operating_loss",
+      "label": "Operating loss",
+      "value": -0.117079,
+      "notes": [
+        "0% margin",
+        "(4pp) Y/Y"
+      ]
+    },
+    "net": {
+      "availability": "not-reported",
+      "value": null,
+      "label": "Net result not reported",
+      "notes": [
+        "Source ends at operating loss."
+      ]
+    }
+  },
+  "i18n": {
+    "zh": {
+      "period": "2027 财年第二季度",
+      "periodNote": "截至 2026 年 9 月",
+      "revenue": {
+        "notes": [
+          "同比 +48%"
+        ],
+        "items": [
+          {
+            "id": "idg",
+            "label": "IDG 智能设备集团",
+            "notes": [
+              "同比 +15%",
+              "营业利润率 7%"
+            ]
+          },
+          {
+            "id": "isg",
+            "label": "ISG 基础设施方案集团",
+            "notes": [
+              "同比 +178%",
+              "营业利润率 10%"
+            ]
+          },
+          {
+            "id": "ssg",
+            "label": "SSG 方案与服务集团",
+            "notes": [
+              "同比 +20%",
+              "营业利润率 26%"
+            ]
+          },
+          {
+            "id": "eliminations",
+            "label": "抵销"
+          }
+        ]
+      },
+      "costs": {
+        "costOfRevenue": {
+          "label": "收入成本"
+        },
+        "operatingExpenses": {
+          "items": [
+            {
+              "id": "selling_distribution",
+              "label": "销售与分销",
+              "notes": [
+                "占收入 4%",
+                "同比 (1 个百分点)"
+              ]
+            },
+            {
+              "id": "rnd",
+              "label": "研发",
+              "notes": [
+                "占收入 3%",
+                "同比 (0 个百分点)"
+              ]
+            },
+            {
+              "id": "administrative",
+              "label": "行政",
+              "notes": [
+                "占收入 3%",
+                "同比 (1 个百分点)"
+              ]
+            },
+            {
+              "id": "other_operating",
+              "label": "其他",
+              "notes": [
+                "占收入 7%",
+                "同比 +6 个百分点"
+              ]
+            }
+          ]
+        }
+      },
+      "profit": {
+        "gross": {
+          "label": "毛利润",
+          "notes": [
+            "利润率 16%",
+            "同比 +1 个百分点"
+          ]
+        },
+        "operating": {
+          "label": "营业亏损",
+          "notes": [
+            "利润率 0%",
+            "同比 (4 个百分点)"
+          ]
+        },
+        "net": {
+          "label": "原图未列净损益",
+          "notes": [
+            "原图止于营业亏损。"
+          ]
+        }
+      }
+    }
+  }
 }); })(window);

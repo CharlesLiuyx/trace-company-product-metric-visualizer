@@ -1026,5 +1026,297 @@
         ]
       }
     }
+  },
+{
+  "key": "zillow-q3-fy26",
+  "company": "Zillow",
+  "period": "Q3 FY26",
+  "currency": "$",
+  "unit": "M",
+  "decimals": 0,
+  "sourceImage": "input/processed/zillow-q3-fy26.png",
+  "roundingTolerance": 0.5,
+  "revenue": {
+    "total": 724,
+    "notes": [
+      "+7% Y/Y"
+    ],
+    "items": [
+      {
+        "id": "residential",
+        "label": "Residential",
+        "value": 419,
+        "notes": [
+          "(4%) Y/Y"
+        ]
+      },
+      {
+        "id": "rentals",
+        "label": "Rentals",
+        "value": 220,
+        "notes": [
+          "+26% Y/Y"
+        ]
+      },
+      {
+        "id": "home_loans",
+        "label": "Home Loans",
+        "value": 70,
+        "notes": [
+          "+32% Y/Y"
+        ]
+      },
+      {
+        "id": "other_revenue",
+        "label": "Other",
+        "value": 15,
+        "notes": [
+          "+7% Y/Y"
+        ]
+      }
+    ]
+  },
+  "costs": {
+    "costOfRevenue": {
+      "id": "cost_of_revenue",
+      "label": "Cost of revenue",
+      "value": 208,
+      "notes": []
+    },
+    "operatingExpenses": {
+      "total": 677,
+      "items": [
+        {
+          "id": "ga",
+          "label": "G&A",
+          "value": 279,
+          "notes": [
+            "39% of revenue",
+            "+19pp Y/Y"
+          ]
+        },
+        {
+          "id": "sm",
+          "label": "S&M",
+          "value": 216,
+          "notes": [
+            "30% of revenue",
+            "(2pp) Y/Y"
+          ]
+        },
+        {
+          "id": "product",
+          "label": "Product",
+          "value": 150,
+          "notes": [
+            "21% of revenue",
+            "(2pp) Y/Y"
+          ]
+        },
+        {
+          "id": "other_expense",
+          "label": "Other",
+          "value": 32,
+          "notes": []
+        }
+      ]
+    }
+  },
+  "profit": {
+    "gross": {
+      "id": "gross_profit",
+      "label": "Gross profit",
+      "value": 516,
+      "notes": [
+        "71% margin",
+        "(1pp) Y/Y"
+      ]
+    },
+    "operating": {
+      "id": "operating_loss",
+      "label": "Operating loss",
+      "value": -161,
+      "notes": [
+        "(22%) margin",
+        "(22pp) Y/Y"
+      ]
+    },
+    "net": {
+      "availability": "not-reported",
+      "value": null,
+      "label": "Net result not reported",
+      "notes": [
+        "Source ends at operating loss."
+      ]
+    }
+  },
+  "operatingMetrics": [
+    {
+      "id": "visits",
+      "label": "Visits",
+      "value": "2400000000",
+      "literal": "2.4B",
+      "unit": "count",
+      "currency": null,
+      "comparison": "eq",
+      "basis": "unspecified",
+      "quote": "Visits 2.4B (5%) Y/Y",
+      "notes": [
+        "(5%) Y/Y"
+      ],
+      "anchor": {
+        "type": "image-box",
+        "box": [
+          80,
+          1194,
+          165,
+          165
+        ]
+      }
+    },
+    {
+      "id": "monthly-unique-users",
+      "label": "Average Monthly Unique Users",
+      "value": "222000000",
+      "literal": "222M",
+      "unit": "count",
+      "currency": null,
+      "comparison": "eq",
+      "basis": "unspecified",
+      "quote": "Average Monthly Unique Users 222M (3%) Y/Y",
+      "notes": [
+        "(3%) Y/Y"
+      ],
+      "anchor": {
+        "type": "image-box",
+        "box": [
+          260,
+          1194,
+          589,
+          165
+        ]
+      }
+    }
+  ],
+  "i18n": {
+    "zh": {
+      "period": "2026 财年第三季度",
+      "revenue": {
+        "notes": [
+          "同比 +7%"
+        ],
+        "items": [
+          {
+            "id": "residential",
+            "label": "住宅业务",
+            "notes": [
+              "同比 (4%)"
+            ]
+          },
+          {
+            "id": "rentals",
+            "label": "租赁",
+            "notes": [
+              "同比 +26%"
+            ]
+          },
+          {
+            "id": "home_loans",
+            "label": "住房贷款",
+            "notes": [
+              "同比 +32%"
+            ]
+          },
+          {
+            "id": "other_revenue",
+            "label": "其他",
+            "notes": [
+              "同比 +7%"
+            ]
+          }
+        ]
+      },
+      "costs": {
+        "costOfRevenue": {
+          "id": "cost_of_revenue",
+          "label": "营业成本",
+          "notes": []
+        },
+        "operatingExpenses": {
+          "items": [
+            {
+              "id": "ga",
+              "label": "管理费用",
+              "notes": [
+                "占收入 39%",
+                "同比 +19 个百分点"
+              ]
+            },
+            {
+              "id": "sm",
+              "label": "销售与营销费用",
+              "notes": [
+                "占收入 30%",
+                "同比 (2 个百分点)"
+              ]
+            },
+            {
+              "id": "product",
+              "label": "产品费用",
+              "notes": [
+                "占收入 21%",
+                "同比 (2 个百分点)"
+              ]
+            },
+            {
+              "id": "other_expense",
+              "label": "其他",
+              "notes": []
+            }
+          ]
+        }
+      },
+      "profit": {
+        "gross": {
+          "id": "gross_profit",
+          "label": "毛利润",
+          "notes": [
+            "毛利率 71%",
+            "同比 (1 个百分点)"
+          ]
+        },
+        "operating": {
+          "id": "operating_loss",
+          "label": "营业亏损",
+          "notes": [
+            "营业利润率 (22%)",
+            "同比 (22 个百分点)"
+          ]
+        },
+        "net": {
+          "label": "净损益未列示",
+          "notes": [
+            "原图列示至营业亏损。"
+          ]
+        }
+      },
+      "operatingMetrics": [
+        {
+          "id": "visits",
+          "label": "访问次数",
+          "notes": [
+            "同比 (5%)"
+          ]
+        },
+        {
+          "id": "monthly-unique-users",
+          "label": "月均独立用户",
+          "notes": [
+            "同比 (3%)"
+          ]
+        }
+      ]
+    }
   }
+}
 ]);})(window);

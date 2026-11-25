@@ -5948,6 +5948,344 @@
       "Operator confirmed Q4 FY23. The source title and September 2023 ending date indicate Q4, while the upper-left Q3 FY23 label is a source annotation error.",
       "Source rounded revenue components sum to $9.4B; cost components plus gross profit sum to $9.3B. Original displayed amounts retained."
     ]
+  },
+{
+  "key": "starbucks-q4-fy26",
+  "company": "Starbucks",
+  "period": "Q4 FY26",
+  "periodNote": "Ending Sep. 2026",
+  "currency": "$",
+  "unit": "B",
+  "decimals": 1,
+  "sourceImage": "input/processed/starbucks-q4-fy26.png",
+  "roundingTolerance": 0.06,
+  "revenue": {
+    "notes": [
+      "(4%) Y/Y"
+    ],
+    "items": [
+      {
+        "id": "beverage",
+        "label": "Beverage",
+        "value": 6.6,
+        "notes": [
+          "(6%) Y/Y"
+        ]
+      },
+      {
+        "id": "food",
+        "label": "Food",
+        "value": 2.2,
+        "notes": [
+          "(0%) Y/Y"
+        ]
+      },
+      {
+        "id": "other_revenue",
+        "label": "Other",
+        "value": 0.4,
+        "notes": [
+          "(4%) Y/Y",
+          "Packaged beverages, royalty and",
+          "licensing revenue, ingredients"
+        ]
+      }
+    ],
+    "total": 9.1412
+  },
+  "costs": {
+    "costOfRevenue": {
+      "label": "Cost of revenue",
+      "items": [
+        {
+          "id": "store_opex",
+          "label": "Store opex",
+          "value": 4.0315
+        },
+        {
+          "id": "product_distribution",
+          "label": "Product & distribution",
+          "value": 2.9245
+        }
+      ],
+      "value": 6.956
+    },
+    "operatingExpenses": {
+      "items": [
+        {
+          "id": "ga",
+          "label": "General & administrative",
+          "value": 0.5173
+        },
+        {
+          "id": "depreciation_amortization",
+          "label": "Depreciation & amortization",
+          "value": 0.3574
+        },
+        {
+          "id": "restructuring",
+          "label": "Restructuring",
+          "value": 0.2728
+        },
+        {
+          "id": "other_opex",
+          "label": "Other opex",
+          "value": 0.1508
+        }
+      ],
+      "total": 1.2983
+    },
+    "tax": {
+      "id": "tax",
+      "label": "Tax",
+      "value": 0.2517
+    }
+  },
+  "operatingOtherIncome": {
+    "items": [
+      {
+        "id": "other_income",
+        "label": "Other",
+        "value": 0.1049
+      }
+    ],
+    "total": 0.1049
+  },
+  "otherExpenses": {
+    "items": [
+      {
+        "id": "other_expense",
+        "label": "Other",
+        "value": 0.0629
+      }
+    ],
+    "total": 0.0629
+  },
+  "profit": {
+    "gross": {
+      "id": "gross_profit",
+      "label": "Gross profit",
+      "value": 2.1852,
+      "notes": [
+        "24% margin",
+        "+1pp Y/Y"
+      ]
+    },
+    "operating": {
+      "id": "operating_profit",
+      "label": "Operating profit",
+      "value": 0.9918,
+      "notes": [
+        "11% margin",
+        "+8pp Y/Y"
+      ]
+    },
+    "net": {
+      "id": "net_profit",
+      "label": "Net profit",
+      "value": 0.6772,
+      "notes": [
+        "7% margin",
+        "+6pp Y/Y"
+      ]
+    }
+  },
+  "notes": [
+    "The heading and the upper-left period stamp disagree. The dataset follows the period stamp.",
+    "The chart’s Beverage, Food and Other amounts are retained as printed. Deriving the quarter from the annual and nine-month filings gives a different product mix. The sum of the printed components differs from the total within combined rounding.",
+    "Both operating cards correspond to the company’s North America segment. Chart percentages are retained at their displayed precision.",
+    "Positive Other is equity investee income; negative Other is interest expense net of interest income and other. Both keep their Source nodes and signs."
+  ],
+  "operatingMetrics": [
+    {
+      "id": "coffeehouse_count",
+      "label": "Coffehouse count",
+      "value": "18176",
+      "unit": "count",
+      "currency": null,
+      "comparison": "eq",
+      "literal": "18,176",
+      "basis": "unspecified",
+      "notes": [
+        "(1%) Y/Y"
+      ],
+      "quote": "Coffehouse count\n18,176\n(1%) Y/Y",
+      "anchor": {
+        "type": "image-box",
+        "box": [
+          27,
+          1207,
+          380,
+          150
+        ]
+      }
+    },
+    {
+      "id": "same_store_sales",
+      "label": "Same Store Sale",
+      "value": "8",
+      "unit": "%",
+      "currency": null,
+      "comparison": "eq",
+      "literal": "+8%",
+      "basis": "unspecified",
+      "notes": [
+        "Y/Y",
+        "Ticket +5% Y/Y",
+        "Transactions +3% Y/Y"
+      ],
+      "quote": "Same Store Sale (+8%) Y/Y\nTicket +5% Y/Y\nTransactions +3% Y/Y",
+      "anchor": {
+        "type": "image-box",
+        "box": [
+          411,
+          1207,
+          440,
+          150
+        ]
+      }
+    }
+  ],
+  "i18n": {
+    "zh": {
+      "periodNote": "截至 2026 年 9 月",
+      "operatingMetrics": [
+        {
+          "id": "coffeehouse_count",
+          "label": "门店数",
+          "notes": [
+            "同比 (1%)"
+          ]
+        },
+        {
+          "id": "same_store_sales",
+          "label": "同店销售额",
+          "notes": [
+            "同比",
+            "客单价同比 +5%",
+            "交易量同比 +3%"
+          ]
+        }
+      ],
+      "revenue": {
+        "notes": [
+          "同比 (4%)"
+        ],
+        "items": [
+          {
+            "id": "beverage",
+            "label": "饮品",
+            "notes": [
+              "同比 (6%)"
+            ]
+          },
+          {
+            "id": "food",
+            "label": "食品",
+            "notes": [
+              "同比 (0%)"
+            ]
+          },
+          {
+            "id": "other_revenue",
+            "label": "其他",
+            "notes": [
+              "同比 (4%)",
+              "包装饮品、版税和",
+              "授权收入、原料"
+            ]
+          }
+        ]
+      },
+      "costs": {
+        "costOfRevenue": {
+          "label": "收入成本",
+          "items": [
+            {
+              "id": "store_opex",
+              "label": "门店运营费用"
+            },
+            {
+              "id": "product_distribution",
+              "label": "产品与 分销"
+            }
+          ]
+        },
+        "operatingExpenses": {
+          "items": [
+            {
+              "id": "ga",
+              "label": "一般及 行政"
+            },
+            {
+              "id": "depreciation_amortization",
+              "label": "折旧与 摊销"
+            },
+            {
+              "id": "restructuring",
+              "label": "重组"
+            },
+            {
+              "id": "other_opex",
+              "label": "其他运营费用"
+            }
+          ]
+        },
+        "tax": {
+          "id": "tax",
+          "label": "税费"
+        }
+      },
+      "operatingOtherIncome": {
+        "items": [
+          {
+            "id": "other_income",
+            "label": "其他"
+          }
+        ]
+      },
+      "otherExpenses": {
+        "items": [
+          {
+            "id": "other_expense",
+            "label": "其他"
+          }
+        ]
+      },
+      "profit": {
+        "gross": {
+          "id": "gross_profit",
+          "label": "毛利润",
+          "notes": [
+            "毛利率 24%",
+            "同比 +1 个百分点"
+          ]
+        },
+        "operating": {
+          "id": "operating_profit",
+          "label": "营业利润",
+          "notes": [
+            "营业利润率 11%",
+            "同比 +8 个百分点"
+          ]
+        },
+        "net": {
+          "id": "net_profit",
+          "label": "净利润",
+          "notes": [
+            "净利率 7%",
+            "同比 +6 个百分点"
+          ]
+        }
+      },
+      "notes": [
+        "原图标题与左上角的期间标注不一致，按左上角登记。",
+        "饮品、食品和其他收入沿用原图。年报减去期初至上季末的数据所得的当季收入拆分与原图不同。原图分项加总与总额的差距在舍入误差范围内。",
+        "经营卡片对应公司北美分部，保留原图百分比的显示精度。",
+        "正向其他代表权益法投资收益，负向其他代表利息支出扣除利息和其他收入后的净额，均保留原图节点和方向。"
+      ]
+    }
   }
+}
 ]);
 })(window);

@@ -1,0 +1,382 @@
+{
+  "source": "input/processed/ubisoft-h1-fy27.png",
+  "spec": "input/icon-crop-specs/ubisoft-h1-fy27.json",
+  "background": [
+    242,
+    242,
+    242
+  ],
+  "generatedAt": "2026-11-25T20:48:59.051219+00:00",
+  "compression": {
+    "enabled": true,
+    "paletteColors": [
+      256,
+      192,
+      128,
+      96,
+      64,
+      48,
+      32,
+      24,
+      16
+    ],
+    "limits": {
+      "maxMeanAbsoluteError": 1.2,
+      "maxRootMeanSquareError": 3.0,
+      "maxP99AbsoluteError": 12.0,
+      "maxMaxChannelDiff": 72
+    }
+  },
+  "backgroundRemoval": {
+    "enabled": true,
+    "mode": "edge-connected",
+    "tolerance": 6
+  },
+  "runtimeOutputDir": "data/assets/raster-annotations/ubisoft",
+  "crops": [
+    {
+      "key": "ubisoft-company-logo-h1-fy27",
+      "output": "data/assets/icon-references/ubisoft/crops/company-logo-h1-fy27.png",
+      "compression": {
+        "enabled": true,
+        "mode": "palette",
+        "colors": 24,
+        "bytes": 4897,
+        "losslessBytes": 22219,
+        "savingsVsLossless": 0.7796,
+        "metrics": {
+          "meanAbsoluteError": 0.3129,
+          "rootMeanSquareError": 1.1764,
+          "p99AbsoluteError": 6.0,
+          "maxChannelDiff": 15,
+          "changedPixelRatio": 0.1983
+        }
+      },
+      "backgroundRemoval": {
+        "enabled": true,
+        "mode": "edge-connected",
+        "tolerance": 6,
+        "background": [
+          242,
+          242,
+          242
+        ],
+        "transparentPixels": 43018,
+        "transparentPixelRatio": 0.5218
+      },
+      "searchBox": {
+        "x": 607,
+        "y": 239,
+        "width": 302,
+        "height": 273
+      },
+      "componentCount": 8,
+      "subjectBox": {
+        "x0": 615,
+        "y0": 243,
+        "x1": 905,
+        "y1": 508
+      },
+      "cropBox": {
+        "x0": 607,
+        "y0": 239,
+        "x1": 909,
+        "y1": 512
+      },
+      "validation": {
+        "width": 302,
+        "height": 273,
+        "foregroundPixels": 27797,
+        "edgeForegroundPixels": 0,
+        "forbiddenForegroundPixels": 0,
+        "sourceIsolationBands": [],
+        "margins": {
+          "left": 8,
+          "right": 4,
+          "top": 4,
+          "bottom": 4
+        },
+        "centerOffset": {
+          "x": 0.0066,
+          "y": 0.0
+        },
+        "passes": true
+      },
+      "note": "",
+      "runtimeOutput": "data/assets/raster-annotations/ubisoft/company-logo-h1-fy27.png",
+      "runtimeCompression": {
+        "enabled": true,
+        "mode": "palette",
+        "colors": 24,
+        "bytes": 4897,
+        "losslessBytes": 22219,
+        "savingsVsLossless": 0.7796,
+        "metrics": {
+          "meanAbsoluteError": 0.3129,
+          "rootMeanSquareError": 1.1764,
+          "p99AbsoluteError": 6.0,
+          "maxChannelDiff": 15,
+          "changedPixelRatio": 0.1983
+        }
+      }
+    },
+    {
+      "key": "ubisoft-console-icons-h1-fy27",
+      "output": "data/assets/icon-references/ubisoft/crops/console-icons-h1-fy27.png",
+      "compression": {
+        "enabled": true,
+        "mode": "palette",
+        "colors": 32,
+        "bytes": 2442,
+        "losslessBytes": 10555,
+        "savingsVsLossless": 0.7686,
+        "metrics": {
+          "meanAbsoluteError": 0.3828,
+          "rootMeanSquareError": 1.9144,
+          "p99AbsoluteError": 9.0,
+          "maxChannelDiff": 44,
+          "changedPixelRatio": 0.1328
+        }
+      },
+      "backgroundRemoval": {
+        "enabled": true,
+        "mode": "edge-connected",
+        "tolerance": 6,
+        "background": [
+          242,
+          242,
+          242
+        ],
+        "transparentPixels": 22029,
+        "transparentPixelRatio": 0.6438
+      },
+      "searchBox": {
+        "x": 23,
+        "y": 449,
+        "width": 188,
+        "height": 182
+      },
+      "componentCount": 11,
+      "subjectBox": {
+        "x0": 27,
+        "y0": 453,
+        "x1": 207,
+        "y1": 628
+      },
+      "cropBox": {
+        "x0": 23,
+        "y0": 449,
+        "x1": 211,
+        "y1": 631
+      },
+      "validation": {
+        "width": 188,
+        "height": 182,
+        "foregroundPixels": 10585,
+        "edgeForegroundPixels": 0,
+        "forbiddenForegroundPixels": 0,
+        "sourceIsolationBands": [],
+        "margins": {
+          "left": 4,
+          "right": 4,
+          "top": 4,
+          "bottom": 3
+        },
+        "centerOffset": {
+          "x": 0.0,
+          "y": 0.0027
+        },
+        "passes": true
+      },
+      "note": "",
+      "runtimeOutput": "data/assets/raster-annotations/ubisoft/console-icons-h1-fy27.png",
+      "runtimeCompression": {
+        "enabled": true,
+        "mode": "palette",
+        "colors": 32,
+        "bytes": 2442,
+        "losslessBytes": 10555,
+        "savingsVsLossless": 0.7686,
+        "metrics": {
+          "meanAbsoluteError": 0.3828,
+          "rootMeanSquareError": 1.9144,
+          "p99AbsoluteError": 9.0,
+          "maxChannelDiff": 44,
+          "changedPixelRatio": 0.1328
+        }
+      }
+    },
+    {
+      "key": "ubisoft-pc-icon-h1-fy27",
+      "output": "data/assets/icon-references/ubisoft/crops/pc-icon-h1-fy27.png",
+      "compression": {
+        "enabled": true,
+        "mode": "palette",
+        "colors": 64,
+        "bytes": 1413,
+        "losslessBytes": 4781,
+        "savingsVsLossless": 0.7045,
+        "metrics": {
+          "meanAbsoluteError": 1.1516,
+          "rootMeanSquareError": 2.4271,
+          "p99AbsoluteError": 9.0,
+          "maxChannelDiff": 19,
+          "changedPixelRatio": 0.6011
+        }
+      },
+      "backgroundRemoval": {
+        "enabled": true,
+        "mode": "edge-connected",
+        "tolerance": 6,
+        "background": [
+          242,
+          242,
+          242
+        ],
+        "transparentPixels": 2471,
+        "transparentPixelRatio": 0.3813
+      },
+      "searchBox": {
+        "x": 91,
+        "y": 778,
+        "width": 80,
+        "height": 81
+      },
+      "componentCount": 3,
+      "subjectBox": {
+        "x0": 96,
+        "y0": 782,
+        "x1": 166,
+        "y1": 853
+      },
+      "cropBox": {
+        "x0": 91,
+        "y0": 778,
+        "x1": 171,
+        "y1": 859
+      },
+      "validation": {
+        "width": 80,
+        "height": 81,
+        "foregroundPixels": 3082,
+        "edgeForegroundPixels": 0,
+        "forbiddenForegroundPixels": 0,
+        "sourceIsolationBands": [],
+        "margins": {
+          "left": 5,
+          "right": 5,
+          "top": 4,
+          "bottom": 6
+        },
+        "centerOffset": {
+          "x": 0.0,
+          "y": -0.0123
+        },
+        "passes": true
+      },
+      "note": "",
+      "runtimeOutput": "data/assets/raster-annotations/ubisoft/pc-icon-h1-fy27.png",
+      "runtimeCompression": {
+        "enabled": true,
+        "mode": "palette",
+        "colors": 64,
+        "bytes": 1413,
+        "losslessBytes": 4781,
+        "savingsVsLossless": 0.7045,
+        "metrics": {
+          "meanAbsoluteError": 1.1516,
+          "rootMeanSquareError": 2.4271,
+          "p99AbsoluteError": 9.0,
+          "maxChannelDiff": 19,
+          "changedPixelRatio": 0.6011
+        }
+      }
+    },
+    {
+      "key": "ubisoft-mobile-icons-h1-fy27",
+      "output": "data/assets/icon-references/ubisoft/crops/mobile-icons-h1-fy27.png",
+      "compression": {
+        "enabled": true,
+        "mode": "palette",
+        "colors": 48,
+        "bytes": 1647,
+        "losslessBytes": 6252,
+        "savingsVsLossless": 0.7366,
+        "metrics": {
+          "meanAbsoluteError": 0.8822,
+          "rootMeanSquareError": 2.7712,
+          "p99AbsoluteError": 12.0,
+          "maxChannelDiff": 46,
+          "changedPixelRatio": 0.578
+        }
+      },
+      "backgroundRemoval": {
+        "enabled": true,
+        "mode": "edge-connected",
+        "tolerance": 6,
+        "background": [
+          242,
+          242,
+          242
+        ],
+        "transparentPixels": 6406,
+        "transparentPixelRatio": 0.3807
+      },
+      "searchBox": {
+        "x": 55,
+        "y": 967,
+        "width": 179,
+        "height": 94
+      },
+      "componentCount": 2,
+      "subjectBox": {
+        "x0": 61,
+        "y0": 972,
+        "x1": 229,
+        "y1": 1056
+      },
+      "cropBox": {
+        "x0": 55,
+        "y0": 967,
+        "x1": 234,
+        "y1": 1061
+      },
+      "validation": {
+        "width": 179,
+        "height": 94,
+        "foregroundPixels": 9475,
+        "edgeForegroundPixels": 0,
+        "forbiddenForegroundPixels": 0,
+        "sourceIsolationBands": [],
+        "margins": {
+          "left": 6,
+          "right": 5,
+          "top": 5,
+          "bottom": 5
+        },
+        "centerOffset": {
+          "x": 0.0028,
+          "y": 0.0
+        },
+        "passes": true
+      },
+      "note": "",
+      "runtimeOutput": "data/assets/raster-annotations/ubisoft/mobile-icons-h1-fy27.png",
+      "runtimeCompression": {
+        "enabled": true,
+        "mode": "palette",
+        "colors": 48,
+        "bytes": 1647,
+        "losslessBytes": 6252,
+        "savingsVsLossless": 0.7366,
+        "metrics": {
+          "meanAbsoluteError": 0.8822,
+          "rootMeanSquareError": 2.7712,
+          "p99AbsoluteError": 12.0,
+          "maxChannelDiff": 46,
+          "changedPixelRatio": 0.578
+        }
+      }
+    }
+  ]
+}

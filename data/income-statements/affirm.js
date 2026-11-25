@@ -802,3 +802,415 @@ window.INCOME_STATEMENT_SSOT.records.push({
     }
   ]
 });
+
+window.INCOME_STATEMENT_SSOT.records.push({
+  "key": "affirm-q1-fy27",
+  "company": "Affirm",
+  "period": "Q1 FY27",
+  "periodNote": "Ending Sep. 2026",
+  "currency": "$",
+  "unit": "M",
+  "decimals": 0,
+  "sourceImage": "input/processed/affirm-q1-fy27.png",
+  "roundingTolerance": 1,
+  "notes": [
+    "Source rounding: revenue components sum to $1,261M versus $1,262M shown. Operating expense components sum to $1,076M versus $1,075M shown."
+  ],
+  "revenue": {
+    "total": 1262,
+    "notes": [
+      "+35% Y/Y"
+    ],
+    "items": [
+      {
+        "id": "total_network_revenue",
+        "label": "Total network",
+        "value": 393,
+        "notes": [
+          "+23% Y/Y"
+        ],
+        "children": [
+          {
+            "id": "merchant_network_revenue",
+            "label": "Merchant network",
+            "value": 297,
+            "notes": [
+              "+18% Y/Y"
+            ]
+          },
+          {
+            "id": "card_network_revenue",
+            "label": "Card network",
+            "value": 96,
+            "notes": [
+              "+39% Y/Y"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "interest_income",
+        "label": "Interest income",
+        "value": 658,
+        "notes": [
+          "+45% Y/Y"
+        ]
+      },
+      {
+        "id": "gain_on_sale_of_loans",
+        "label": "Gain on sale of loans",
+        "value": 162,
+        "notes": [
+          "+36% Y/Y"
+        ]
+      },
+      {
+        "id": "servicing_income",
+        "label": "Servicing income",
+        "value": 48,
+        "notes": [
+          "+22% Y/Y"
+        ]
+      }
+    ]
+  },
+  "costs": {
+    "costOfRevenue": {
+      "label": "Cost of revenue not separately shown",
+      "value": 0
+    },
+    "operatingExpenses": {
+      "total": 1075,
+      "items": [
+        {
+          "id": "loss_on_loan_purchase_commitment",
+          "label": "Loss on loan purchase commitment",
+          "value": 83
+        },
+        {
+          "id": "provision_for_credit_losses",
+          "label": "Provision for credit loss",
+          "value": 259
+        },
+        {
+          "id": "funding_costs",
+          "label": "Funding costs",
+          "value": 134
+        },
+        {
+          "id": "processing_servicing",
+          "label": "Processing & Servicing",
+          "value": 169
+        },
+        {
+          "id": "technology_data_analytics",
+          "label": "Technology & data analytics",
+          "value": 203
+        },
+        {
+          "id": "sales_marketing",
+          "label": "S&M",
+          "value": 87
+        },
+        {
+          "id": "general_administrative",
+          "label": "G&A",
+          "value": 141
+        }
+      ]
+    },
+    "tax": {
+      "id": "tax",
+      "label": "Tax",
+      "value": 41
+    }
+  },
+  "otherIncome": {
+    "total": 18,
+    "items": [
+      {
+        "id": "other_income",
+        "label": "Other",
+        "value": 18
+      }
+    ]
+  },
+  "profit": {
+    "gross": {
+      "label": "Gross profit not separately shown",
+      "value": 1262
+    },
+    "operating": {
+      "id": "operating_profit",
+      "label": "Operating profit",
+      "value": 187,
+      "notes": [
+        "15% margin",
+        "+8pp Y/Y"
+      ]
+    },
+    "net": {
+      "id": "net_profit",
+      "label": "Net profit",
+      "value": 164,
+      "notes": [
+        "13% margin",
+        "+4pp Y/Y"
+      ]
+    }
+  },
+  "operatingMetrics": [
+    {
+      "id": "gmv",
+      "label": "GMV",
+      "value": "14.4",
+      "unit": "B",
+      "currency": "USD",
+      "literal": "$14.4B",
+      "comparison": "eq",
+      "basis": "unspecified",
+      "notes": [
+        "+34% Y/Y"
+      ],
+      "quote": "GMV\n$14.4B\n+34% Y/Y",
+      "anchor": {
+        "type": "image-box",
+        "box": [
+          102,
+          820,
+          147,
+          160
+        ]
+      }
+    },
+    {
+      "id": "d2c_gmv",
+      "label": "D2C GMV",
+      "value": "5.1",
+      "unit": "B",
+      "currency": "USD",
+      "literal": "$5.1B",
+      "comparison": "eq",
+      "basis": "unspecified",
+      "notes": [
+        "+55% Y/Y"
+      ],
+      "quote": "D2C GMV\n$5.1B\n+55% Y/Y",
+      "anchor": {
+        "type": "image-box",
+        "box": [
+          255,
+          820,
+          241,
+          160
+        ]
+      }
+    },
+    {
+      "id": "active_consumers",
+      "label": "Active consumers",
+      "value": "28700000",
+      "unit": "count",
+      "currency": null,
+      "literal": "28.7M",
+      "comparison": "eq",
+      "basis": "unspecified",
+      "notes": [
+        "+19% Y/Y"
+      ],
+      "quote": "Active consumers\n28.7M\n+19% Y/Y",
+      "anchor": {
+        "type": "image-box",
+        "box": [
+          103,
+          990,
+          392,
+          160
+        ]
+      }
+    },
+    {
+      "id": "active_merchants",
+      "label": "Active merchants",
+      "value": "621000",
+      "unit": "count",
+      "currency": null,
+      "literal": "621K",
+      "comparison": "eq",
+      "basis": "unspecified",
+      "notes": [
+        "+48% Y/Y"
+      ],
+      "quote": "Active merchants\n621K\n+48% Y/Y",
+      "anchor": {
+        "type": "image-box",
+        "box": [
+          103,
+          1159,
+          392,
+          160
+        ]
+      }
+    }
+  ],
+  "i18n": {
+    "zh": {
+      "period": "2027 财年第一季度",
+      "periodNote": "截至 2026 年 9 月",
+      "notes": [
+        "原图的收入与运营费用分项合计和总额各有舍入差。"
+      ],
+      "revenue": {
+        "notes": [
+          "同比 +35%"
+        ],
+        "items": [
+          {
+            "id": "total_network_revenue",
+            "label": "网络总收入",
+            "notes": [
+              "同比 +23%"
+            ],
+            "children": [
+              {
+                "id": "merchant_network_revenue",
+                "label": "商户网络",
+                "notes": [
+                  "同比 +18%"
+                ]
+              },
+              {
+                "id": "card_network_revenue",
+                "label": "卡网络",
+                "notes": [
+                  "同比 +39%"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "interest_income",
+            "label": "利息收入",
+            "notes": [
+              "同比 +45%"
+            ]
+          },
+          {
+            "id": "gain_on_sale_of_loans",
+            "label": "贷款出售收益",
+            "notes": [
+              "同比 +36%"
+            ]
+          },
+          {
+            "id": "servicing_income",
+            "label": "服务收入",
+            "notes": [
+              "同比 +22%"
+            ]
+          }
+        ]
+      },
+      "costs": {
+        "costOfRevenue": {
+          "label": "未单列收入成本"
+        },
+        "operatingExpenses": {
+          "items": [
+            {
+              "id": "loss_on_loan_purchase_commitment",
+              "label": "贷款购买承诺损失"
+            },
+            {
+              "id": "provision_for_credit_losses",
+              "label": "信贷损失准备"
+            },
+            {
+              "id": "funding_costs",
+              "label": "融资成本"
+            },
+            {
+              "id": "processing_servicing",
+              "label": "处理与服务"
+            },
+            {
+              "id": "technology_data_analytics",
+              "label": "技术与数据分析"
+            },
+            {
+              "id": "sales_marketing",
+              "label": "销售与营销"
+            },
+            {
+              "id": "general_administrative",
+              "label": "一般及行政"
+            }
+          ]
+        },
+        "tax": {
+          "id": "tax",
+          "label": "所得税"
+        }
+      },
+      "otherIncome": {
+        "items": [
+          {
+            "id": "other_income",
+            "label": "其他"
+          }
+        ]
+      },
+      "profit": {
+        "gross": {
+          "label": "未单列毛利润"
+        },
+        "operating": {
+          "id": "operating_profit",
+          "label": "营业利润",
+          "notes": [
+            "利润率 15%",
+            "同比 +8 个百分点"
+          ]
+        },
+        "net": {
+          "id": "net_profit",
+          "label": "净利润",
+          "notes": [
+            "利润率 13%",
+            "同比 +4 个百分点"
+          ]
+        }
+      },
+      "operatingMetrics": [
+        {
+          "id": "gmv",
+          "label": "GMV",
+          "notes": [
+            "同比 +34%"
+          ]
+        },
+        {
+          "id": "d2c_gmv",
+          "label": "D2C GMV",
+          "notes": [
+            "同比 +55%"
+          ]
+        },
+        {
+          "id": "active_consumers",
+          "label": "活跃消费者",
+          "notes": [
+            "同比 +19%"
+          ]
+        },
+        {
+          "id": "active_merchants",
+          "label": "活跃商户",
+          "notes": [
+            "同比 +48%"
+          ]
+        }
+      ]
+    }
+  }
+});

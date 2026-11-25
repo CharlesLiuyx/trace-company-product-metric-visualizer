@@ -4048,6 +4048,227 @@
         ]
       }
     }
+  },
+  {
+    "key": "coupang-q3-fy26",
+    "company": "Coupang",
+    "period": "Q3 FY26",
+    "periodNote": "Q3 FY26 (Source-stated)",
+    "currency": "$",
+    "unit": "B",
+    "decimals": 1,
+    "sourceImage": "input/processed/coupang-q3-fy26.png",
+    "roundingTolerance": 0.15,
+    "revenue": {
+      "total": 10,
+      "notes": [
+        "+7% Y/Y",
+        "+11% Y/Y fxn"
+      ],
+      "items": [
+        {
+          "id": "product_commerce",
+          "label": "Product Commerce",
+          "value": 7.6,
+          "notes": [
+            "+5% Y/Y",
+            "5% adjusted margin",
+            "(4pp) Y/Y",
+            "Core retail",
+            "Marketplace",
+            "Rocket Fresh"
+          ]
+        },
+        {
+          "id": "developing_offerings",
+          "label": "Developing Offerings",
+          "value": 2.3,
+          "notes": [
+            "+23% Y/Y",
+            "(17%) adjusted margin",
+            "+6pp Y/Y",
+            "Coupang Eats and Coupang Play"
+          ]
+        }
+      ]
+    },
+    "costs": {
+      "costOfRevenue": {
+        "id": "cost_of_revenue",
+        "label": "Cost of revenue",
+        "value": 7.4
+      },
+      "operatingExpenses": {
+        "total": 3,
+        "items": [
+          {
+            "id": "operating_expenses",
+            "label": "Operating expenses",
+            "value": 3.0
+          }
+        ]
+      }
+    },
+    "profit": {
+      "gross": {
+        "id": "gross_profit",
+        "label": "Gross profit",
+        "value": 2.6,
+        "notes": [
+          "26% margin",
+          "(4pp) Y/Y"
+        ]
+      },
+      "operating": {
+        "id": "operating_loss",
+        "label": "Operating loss",
+        "value": -0.5,
+        "notes": [
+          "(5%) of revenue",
+          "(6pp) Y/Y"
+        ]
+      },
+      "net": {
+        "availability": "not-reported",
+        "value": null,
+        "label": "Net result not reported",
+        "notes": [
+          "Source ends at operating loss."
+        ]
+      }
+    },
+    "operatingMetrics": [
+      {
+        "id": "active_customers",
+        "label": "Active Customers",
+        "value": "25200000",
+        "unit": "count",
+        "currency": null,
+        "comparison": "eq",
+        "literal": "25.2M",
+        "basis": "unspecified",
+        "quote": "Active Customers 25.2M (+2% Y/Y)",
+        "notes": [
+          "+2% Y/Y"
+        ],
+        "anchor": {
+          "type": "image-box",
+          "box": [
+            180,
+            1269,
+            507,
+            33
+          ]
+        }
+      },
+      {
+        "id": "revenue_per_active_customer",
+        "label": "Revenue per Active Customers",
+        "value": "0.332",
+        "unit": "K",
+        "currency": "USD",
+        "comparison": "eq",
+        "literal": "$332",
+        "basis": "unspecified",
+        "quote": "Revenue per Active Customers $332 (+3% Y/Y)",
+        "notes": [
+          "+3% Y/Y"
+        ],
+        "anchor": {
+          "type": "image-box",
+          "box": [
+            90,
+            1310,
+            690,
+            32
+          ]
+        }
+      }
+    ],
+    "i18n": {
+      "zh": {
+        "period": "2026 财年第三季度",
+        "periodNote": "2026 财年第三季度（原图标注）",
+        "revenue": {
+          "notes": [
+            "同比 +7%",
+            "按固定汇率同比 +11%"
+          ],
+          "items": [
+            {
+              "label": "产品商业",
+              "notes": [
+                "同比 +5%",
+                "调整后利润率 5%",
+                "同比 (4 个百分点)",
+                "核心零售",
+                "平台业务",
+                "火箭生鲜"
+              ]
+            },
+            {
+              "label": "培育中业务",
+              "notes": [
+                "同比 +23%",
+                "调整后利润率 (17%)",
+                "同比 +6 个百分点",
+                "Coupang Eats 和 Coupang Play"
+              ]
+            }
+          ]
+        },
+        "costs": {
+          "costOfRevenue": {
+            "label": "收入成本"
+          },
+          "operatingExpenses": {
+            "items": [
+              {
+                "label": "运营费用"
+              }
+            ]
+          }
+        },
+        "profit": {
+          "gross": {
+            "label": "毛利润",
+            "notes": [
+              "利润率 26%",
+              "同比 (4 个百分点)"
+            ]
+          },
+          "operating": {
+            "label": "营业亏损",
+            "notes": [
+              "占收入 (5%)",
+              "同比 (6 个百分点)"
+            ]
+          },
+          "net": {
+            "label": "净利润未报告",
+            "notes": [
+              "原图止于营业亏损。"
+            ]
+          }
+        },
+        "operatingMetrics": [
+          {
+            "id": "active_customers",
+            "label": "活跃客户",
+            "notes": [
+              "同比 +2%"
+            ]
+          },
+          {
+            "id": "revenue_per_active_customer",
+            "label": "每位活跃客户收入",
+            "notes": [
+              "同比 +3%"
+            ]
+          }
+        ]
+      }
+    }
   }
 ]);
 })(window);

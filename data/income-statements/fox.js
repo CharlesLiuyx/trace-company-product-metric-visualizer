@@ -495,5 +495,234 @@
         }
       }
     }
+  },
+{
+  "key": "fox-q1-fy27",
+  "company": "FOX",
+  "period": "Q1 FY27",
+  "periodNote": "Ending Sep. 2026",
+  "currency": "$",
+  "unit": "B",
+  "decimals": 3,
+  "sourceImage": "input/processed/fox-q1-fy27.png",
+  "roundingTolerance": 0.05,
+  "revenue": {
+    "total": 4.571,
+    "notes": [
+      "+22% Y/Y"
+    ],
+    "items": [
+      {
+        "id": "cable_network_programming",
+        "label": "Cable Network Programming",
+        "value": 1.803,
+        "notes": [
+          "+8% Y/Y",
+          "48% adj. margin",
+          "(0pp) Y/Y"
+        ]
+      },
+      {
+        "id": "television",
+        "label": "Television",
+        "value": 2.713,
+        "notes": [
+          "+32% Y/Y",
+          "34% adj. margin",
+          "+15pp Y/Y"
+        ]
+      },
+      {
+        "id": "corporate_other",
+        "label": "Corporate & Other",
+        "value": 0.246,
+        "notes": [
+          "+176% Y/Y",
+          "(62%) adj. margin",
+          "+89pp Y/Y"
+        ]
+      },
+      {
+        "id": "eliminations",
+        "label": "Eliminations",
+        "value": -0.191
+      }
+    ]
+  },
+  "costs": {
+    "costOfRevenue": {
+      "label": "Cost of revenue",
+      "value": 0,
+      "notes": [
+        "The chart has no separate cost-of-revenue layer."
+      ]
+    },
+    "operatingExpenses": {
+      "total": 3.288,
+      "items": [
+        {
+          "id": "operating",
+          "label": "Operating",
+          "value": 2.363
+        },
+        {
+          "id": "sga",
+          "label": "SG&A",
+          "value": 0.567
+        },
+        {
+          "id": "other_cost",
+          "label": "Other",
+          "value": 0.24,
+          "notes": [
+            "Includes restructuring, net interest and non-operating other expense."
+          ]
+        },
+        {
+          "id": "da",
+          "label": "D&A",
+          "value": 0.118
+        }
+      ]
+    },
+    "tax": {
+      "id": "tax",
+      "label": "Tax",
+      "value": 0.326
+    }
+  },
+  "profit": {
+    "gross": {
+      "id": "revenue",
+      "label": "Revenue",
+      "value": 4.571,
+      "notes": [
+        "The chart has no separate gross-profit layer."
+      ]
+    },
+    "operating": {
+      "id": "operating_profit",
+      "label": "Operating profit",
+      "value": 1.283,
+      "notes": [
+        "28% margin",
+        "+7pp Y/Y",
+        "The chart calls this Operating profit. It equals income before income taxes in the Fox Corporation 10-Q."
+      ]
+    },
+    "net": {
+      "id": "net_profit",
+      "label": "Net profit",
+      "value": 0.957,
+      "notes": [
+        "21% margin",
+        "+5pp Y/Y"
+      ]
+    }
+  },
+  "i18n": {
+    "zh": {
+      "period": "2027 财年第一季度",
+      "periodNote": "截至 2026 年 9 月",
+      "revenue": {
+        "notes": [
+          "同比 +22%"
+        ],
+        "items": [
+          {
+            "id": "cable_network_programming",
+            "label": "有线网络节目",
+            "notes": [
+              "同比 +8%",
+              "调整后利润率 48%",
+              "同比 (0 个百分点)"
+            ]
+          },
+          {
+            "id": "television",
+            "label": "电视",
+            "notes": [
+              "同比 +32%",
+              "调整后利润率 34%",
+              "同比 +15 个百分点"
+            ]
+          },
+          {
+            "id": "corporate_other",
+            "label": "企业及其他",
+            "notes": [
+              "同比 +176%",
+              "调整后利润率 (62%)",
+              "同比 +89 个百分点"
+            ]
+          },
+          {
+            "id": "eliminations",
+            "label": "抵销"
+          }
+        ]
+      },
+      "costs": {
+        "costOfRevenue": {
+          "label": "收入成本",
+          "notes": [
+            "原图没有单列收入成本。"
+          ]
+        },
+        "operatingExpenses": {
+          "items": [
+            {
+              "id": "operating",
+              "label": "经营费用"
+            },
+            {
+              "id": "sga",
+              "label": "销售及管理费用"
+            },
+            {
+              "id": "other_cost",
+              "label": "其他",
+              "notes": [
+                "包含重组费用、净利息费用和非经营性其他费用。"
+              ]
+            },
+            {
+              "id": "da",
+              "label": "折旧与摊销"
+            }
+          ]
+        },
+        "tax": {
+          "id": "tax",
+          "label": "税费"
+        }
+      },
+      "profit": {
+        "gross": {
+          "label": "收入",
+          "notes": [
+            "原图没有单列毛利润。"
+          ]
+        },
+        "operating": {
+          "id": "operating_profit",
+          "label": "营业利润",
+          "notes": [
+            "利润率 28%",
+            "同比 +7 个百分点",
+            "原图标注为营业利润，该金额对应福克斯公司季报中的税前利润。"
+          ]
+        },
+        "net": {
+          "id": "net_profit",
+          "label": "净利润",
+          "notes": [
+            "利润率 21%",
+            "同比 +5 个百分点"
+          ]
+        }
+      }
+    }
   }
+}
 ]);})(window);

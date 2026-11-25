@@ -10,6 +10,252 @@
 
   ssot.records.push(
     {
+      "key": "arista-q3-fy26",
+      "company": "Arista",
+      "period": "Q3 FY26",
+      "periodNote": "",
+      "currency": "$",
+      "unit": "B",
+      "decimals": 4,
+      "sourceImage": "input/processed/arista-q3-fy26.png",
+      "roundingTolerance": 0.0002,
+      "revenue": {
+        "total": 3.6576,
+        "notes": [
+          "+58% Y/Y"
+        ],
+        "items": [
+          {
+            "id": "product",
+            "label": "Product",
+            "value": 3.19,
+            "notes": [
+              "+67% Y/Y",
+              "61% gross margin",
+              "(0pp) Y/Y"
+            ]
+          },
+          {
+            "id": "service",
+            "label": "Service",
+            "value": 0.4676,
+            "notes": [
+              "+18% Y/Y",
+              "84% gross margin",
+              "+2pp Y/Y"
+            ]
+          }
+        ]
+      },
+      "costs": {
+        "costOfRevenue": {
+          "id": "cost_of_revenue",
+          "label": "Cost of revenue",
+          "value": 1.3319,
+          "items": [
+            {
+              "id": "product_cor",
+              "label": "Product",
+              "value": 1.2551
+            },
+            {
+              "id": "service_cor",
+              "label": "Service",
+              "value": 0.0768
+            }
+          ]
+        },
+        "operatingExpenses": {
+          "total": 0.6833,
+          "items": [
+            {
+              "id": "rnd",
+              "label": "R&D",
+              "value": 0.4869,
+              "notes": [
+                "13% of revenue",
+                "(1pp) Y/Y"
+              ]
+            },
+            {
+              "id": "sm",
+              "label": "S&M",
+              "value": 0.1566,
+              "notes": [
+                "4% of revenue",
+                "(2pp) Y/Y"
+              ]
+            },
+            {
+              "id": "ga",
+              "label": "G&A",
+              "value": 0.04,
+              "notes": [
+                "1% of revenue",
+                "(0pp) Y/Y"
+              ]
+            }
+          ]
+        },
+        "tax": {
+          "id": "tax",
+          "label": "Tax",
+          "value": 0.3551
+        }
+      },
+      "otherIncome": {
+        "total": 0.2731,
+        "items": [
+          {
+            "id": "other_income",
+            "label": "Other",
+            "value": 0.2731
+          }
+        ]
+      },
+      "otherExpenses": {
+        "total": 0,
+        "items": []
+      },
+      "profit": {
+        "gross": {
+          "id": "gross_profit",
+          "label": "Gross profit",
+          "value": 2.3257,
+          "notes": [
+            "64% margin",
+            "(1pp) Y/Y"
+          ]
+        },
+        "operating": {
+          "id": "operating_profit",
+          "label": "Operating profit",
+          "value": 1.6424,
+          "notes": [
+            "45% margin",
+            "+3pp Y/Y"
+          ]
+        },
+        "net": {
+          "id": "net_profit",
+          "label": "Net profit",
+          "value": 1.5604,
+          "notes": [
+            "43% margin",
+            "+6pp Y/Y"
+          ]
+        }
+      },
+      "i18n": {
+        "zh": {
+          "period": "2026 财年第三季度",
+          "periodNote": "",
+          "revenue": {
+            "notes": [
+              "同比 +58%"
+            ],
+            "items": [
+              {
+                "id": "product",
+                "label": "产品",
+                "notes": [
+                  "同比 +67%",
+                  "毛利率 61%",
+                  "同比 (0 个百分点)"
+                ]
+              },
+              {
+                "id": "service",
+                "label": "服务",
+                "notes": [
+                  "同比 +18%",
+                  "毛利率 84%",
+                  "同比 +2 个百分点"
+                ]
+              }
+            ]
+          },
+          "costs": {
+            "costOfRevenue": {
+              "label": "收入成本",
+              "items": [
+                {
+                  "id": "product_cor",
+                  "label": "产品"
+                },
+                {
+                  "id": "service_cor",
+                  "label": "服务"
+                }
+              ]
+            },
+            "operatingExpenses": {
+              "items": [
+                {
+                  "id": "rnd",
+                  "label": "研发",
+                  "notes": [
+                    "占收入 13%",
+                    "同比 (1 个百分点)"
+                  ]
+                },
+                {
+                  "id": "sm",
+                  "label": "销售与市场",
+                  "notes": [
+                    "占收入 4%",
+                    "同比 (2 个百分点)"
+                  ]
+                },
+                {
+                  "id": "ga",
+                  "label": "一般及行政",
+                  "notes": [
+                    "占收入 1%",
+                    "同比 (0 个百分点)"
+                  ]
+                }
+              ]
+            },
+            "tax": {
+              "label": "税费"
+            }
+          },
+          "otherIncome": {
+            "items": [
+              {
+                "id": "other_income",
+                "label": "其他收入"
+              }
+            ]
+          },
+          "profit": {
+            "gross": {
+              "label": "毛利润",
+              "notes": [
+                "利润率 64%",
+                "同比 (1 个百分点)"
+              ]
+            },
+            "operating": {
+              "label": "营业利润",
+              "notes": [
+                "利润率 45%",
+                "同比 +3 个百分点"
+              ]
+            },
+            "net": {
+              "label": "净利润",
+              "notes": [
+                "利润率 43%",
+                "同比 +6 个百分点"
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
       key: 'arista-q1-fy25', company: 'Arista', period: 'Q1 FY25', periodNote: 'Ending Mar. 2025',
       currency: '$', unit: 'B', decimals: 4,
       sourceImage: 'input/processed/arista-q1-fy25.png', roundingTolerance: 0.12,

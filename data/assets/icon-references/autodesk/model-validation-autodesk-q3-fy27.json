@@ -1,0 +1,51 @@
+{
+  "dataset": "autodesk-q3-fy27",
+  "sourceDigest": "sha256:efe2182226acfbf3049d3fb05bc97609099920644d635d670c892712d7ca864f",
+  "status": "executor-visual-check-complete; operator-review-pending",
+  "checks": [
+    "The full Autodesk symbol and wordmark are present.",
+    "No financial labels, connectors, or publisher marks appear in the crop.",
+    "The crop is centered and the compressed runtime image was visually checked."
+  ],
+  "exclusions": [],
+  "crops": [
+    {
+      "key": "autodesk-q3-fy27-company-logo",
+      "output": "data/assets/raster-annotations/autodesk/company-logo-autodesk-q3-fy27.png",
+      "validation": {
+        "width": 416,
+        "height": 241,
+        "foregroundPixels": 30053,
+        "edgeForegroundPixels": 0,
+        "forbiddenForegroundPixels": 0,
+        "sourceIsolationBands": [],
+        "margins": {
+          "left": 5,
+          "right": 5,
+          "top": 5,
+          "bottom": 6
+        },
+        "centerOffset": {
+          "x": 0.0,
+          "y": -0.0021
+        },
+        "passes": true
+      },
+      "compression": {
+        "enabled": true,
+        "mode": "palette",
+        "colors": 24,
+        "bytes": 4354,
+        "losslessBytes": 18708,
+        "savingsVsLossless": 0.7673,
+        "metrics": {
+          "meanAbsoluteError": 0.2537,
+          "rootMeanSquareError": 1.2037,
+          "p99AbsoluteError": 7.0,
+          "maxChannelDiff": 15,
+          "changedPixelRatio": 0.0876
+        }
+      }
+    }
+  ]
+}

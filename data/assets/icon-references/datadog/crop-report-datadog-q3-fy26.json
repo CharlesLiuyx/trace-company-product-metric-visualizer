@@ -1,0 +1,124 @@
+{
+  "source": "input/processed/datadog-q3-fy26.png",
+  "spec": "input/icon-crop-specs/datadog-q3-fy26.json",
+  "background": [
+    242,
+    242,
+    242
+  ],
+  "generatedAt": "2026-11-25T21:06:00.843568+00:00",
+  "compression": {
+    "enabled": true,
+    "paletteColors": [
+      256,
+      192,
+      128,
+      96,
+      64,
+      48,
+      32,
+      24,
+      16
+    ],
+    "limits": {
+      "maxMeanAbsoluteError": 1.2,
+      "maxRootMeanSquareError": 3.0,
+      "maxP99AbsoluteError": 12.0,
+      "maxMaxChannelDiff": 72
+    }
+  },
+  "backgroundRemoval": {
+    "enabled": true,
+    "mode": "edge-connected",
+    "tolerance": 8
+  },
+  "runtimeOutputDir": "data/assets/raster-annotations/datadog",
+  "crops": [
+    {
+      "key": "datadog-q3-fy26-company-wordmark",
+      "output": "data/assets/icon-references/datadog/crops/company-wordmark-datadog-q3-fy26.png",
+      "compression": {
+        "enabled": true,
+        "mode": "palette",
+        "colors": 24,
+        "bytes": 7363,
+        "losslessBytes": 30358,
+        "savingsVsLossless": 0.7575,
+        "metrics": {
+          "meanAbsoluteError": 0.2663,
+          "rootMeanSquareError": 1.2244,
+          "p99AbsoluteError": 6.0,
+          "maxChannelDiff": 45,
+          "changedPixelRatio": 0.1417
+        }
+      },
+      "backgroundRemoval": {
+        "enabled": true,
+        "mode": "edge-connected",
+        "tolerance": 8,
+        "background": [
+          242,
+          242,
+          242
+        ],
+        "transparentPixels": 71495,
+        "transparentPixelRatio": 0.7037
+      },
+      "searchBox": {
+        "x": 546,
+        "y": 286,
+        "width": 612,
+        "height": 166
+      },
+      "componentCount": 11,
+      "subjectBox": {
+        "x0": 553,
+        "y0": 293,
+        "x1": 1146,
+        "y1": 444
+      },
+      "cropBox": {
+        "x0": 546,
+        "y0": 286,
+        "x1": 1158,
+        "y1": 452
+      },
+      "validation": {
+        "width": 612,
+        "height": 166,
+        "foregroundPixels": 23729,
+        "edgeForegroundPixels": 0,
+        "forbiddenForegroundPixels": 0,
+        "sourceIsolationBands": [],
+        "margins": {
+          "left": 7,
+          "right": 12,
+          "top": 7,
+          "bottom": 8
+        },
+        "centerOffset": {
+          "x": -0.0041,
+          "y": -0.003
+        },
+        "passes": true
+      },
+      "note": "The Datadog dog icon and wordmark form a single logo lockup.",
+      "runtimeOutput": "data/assets/raster-annotations/datadog/company-wordmark-datadog-q3-fy26.png",
+      "runtimeCompression": {
+        "enabled": true,
+        "mode": "palette",
+        "colors": 24,
+        "bytes": 7363,
+        "losslessBytes": 30358,
+        "savingsVsLossless": 0.7575,
+        "metrics": {
+          "meanAbsoluteError": 0.2663,
+          "rootMeanSquareError": 1.2244,
+          "p99AbsoluteError": 6.0,
+          "maxChannelDiff": 45,
+          "changedPixelRatio": 0.1417
+        }
+      }
+    }
+  ]
+}

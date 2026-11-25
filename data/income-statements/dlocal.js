@@ -496,4 +496,258 @@
     }
   ]
 });
+  global.INCOME_STATEMENT_SSOT.records.push({
+  "key": "dlocal-q3-fy26",
+  "company": "dLocal",
+  "period": "Q3 FY26",
+  "currency": "$",
+  "unit": "M",
+  "decimals": 0,
+  "sourceImage": "input/processed/dlocal-q3-fy26.png",
+  "roundingTolerance": 1.5,
+  "revenue": {
+    "total": 398,
+    "notes": [
+      "+41% Y/Y"
+    ],
+    "items": [
+      {
+        "id": "latam",
+        "label": "LATAM",
+        "value": 324,
+        "notes": [
+          "+38% Y/Y"
+        ]
+      },
+      {
+        "id": "africa_asia",
+        "label": "Africa & Asia",
+        "value": 74,
+        "notes": [
+          "+53% Y/Y"
+        ]
+      }
+    ]
+  },
+  "costs": {
+    "costOfRevenue": {
+      "id": "cost_of_services",
+      "label": "Cost of services",
+      "value": 266
+    },
+    "operatingExpenses": {
+      "total": 56,
+      "items": [
+        {
+          "id": "ga",
+          "label": "G&A",
+          "value": 33
+        },
+        {
+          "id": "technology_development",
+          "label": "Technology & development",
+          "value": 13
+        },
+        {
+          "id": "sm",
+          "label": "S&M",
+          "value": 9
+        },
+        {
+          "id": "other_opex",
+          "label": "Other",
+          "value": 1
+        }
+      ]
+    },
+    "tax": {
+      "id": "tax",
+      "label": "Tax",
+      "value": 12
+    }
+  },
+  "otherIncome": {
+    "total": 4,
+    "items": [
+      {
+        "id": "other_income",
+        "label": "Other",
+        "value": 4
+      }
+    ]
+  },
+  "otherExpenses": {
+    "total": 0,
+    "items": []
+  },
+  "profit": {
+    "gross": {
+      "id": "gross_profit",
+      "label": "Gross profit",
+      "value": 132,
+      "notes": [
+        "33% margin",
+        "(3pp) Y/Y"
+      ]
+    },
+    "operating": {
+      "id": "operating_profit",
+      "label": "Operating profit",
+      "value": 76,
+      "notes": [
+        "19% margin",
+        "(1pp) Y/Y"
+      ]
+    },
+    "net": {
+      "id": "net_profit",
+      "label": "Net profit",
+      "value": 68,
+      "notes": [
+        "17% margin",
+        "(1pp) Y/Y"
+      ]
+    }
+  },
+  "i18n": {
+    "zh": {
+      "period": "2026 财年第三季度",
+      "revenue": {
+        "notes": [
+          "同比 +41%"
+        ],
+        "items": [
+          {
+            "label": "拉丁美洲",
+            "notes": [
+              "同比 +38%"
+            ]
+          },
+          {
+            "label": "非洲和亚洲",
+            "notes": [
+              "同比 +53%"
+            ]
+          }
+        ]
+      },
+      "costs": {
+        "costOfRevenue": {
+          "label": "服务成本"
+        },
+        "operatingExpenses": {
+          "items": [
+            {
+              "label": "一般及行政"
+            },
+            {
+              "label": "技术与开发"
+            },
+            {
+              "label": "销售与营销"
+            },
+            {
+              "label": "其他"
+            }
+          ]
+        },
+        "tax": {
+          "label": "税费"
+        }
+      },
+      "otherIncome": {
+        "items": [
+          {
+            "label": "其他"
+          }
+        ]
+      },
+      "profit": {
+        "gross": {
+          "label": "毛利润",
+          "notes": [
+            "利润率 33%",
+            "同比 (3 个百分点)"
+          ]
+        },
+        "operating": {
+          "label": "营业利润",
+          "notes": [
+            "利润率 19%",
+            "同比 (1 个百分点)"
+          ]
+        },
+        "net": {
+          "label": "净利润",
+          "notes": [
+            "利润率 17%",
+            "同比 (1 个百分点)"
+          ]
+        }
+      },
+      "operatingMetrics": [
+        {
+          "label": "净收入留存率",
+          "notes": [
+            "环比 (13 个百分点)"
+          ]
+        },
+        {
+          "label": "总支付额（TPV）",
+          "notes": [
+            "同比 +77%"
+          ]
+        }
+      ]
+    }
+  },
+  "operatingMetrics": [
+    {
+      "id": "net_revenue_retention",
+      "label": "Net Revenue Retention",
+      "value": "140",
+      "unit": "%",
+      "currency": null,
+      "comparison": "eq",
+      "literal": "140%",
+      "basis": "unspecified",
+      "notes": [
+        "(13pp) Q/Q"
+      ],
+      "quote": "Net Revenue Retention\n140% (13pp) Q/Q",
+      "anchor": {
+        "type": "image-box",
+        "box": [
+          88,
+          1169,
+          333,
+          146
+        ]
+      }
+    },
+    {
+      "id": "tpv",
+      "label": "TPV",
+      "value": "18.3",
+      "unit": "B",
+      "currency": "USD",
+      "comparison": "eq",
+      "literal": "$18.3B",
+      "basis": "unspecified",
+      "notes": [
+        "+77% Y/Y"
+      ],
+      "quote": "TPV\n$18.3B\n+77% Y/Y",
+      "anchor": {
+        "type": "image-box",
+        "box": [
+          430,
+          1169,
+          333,
+          146
+        ]
+      }
+    }
+  ]
+});
 })(window);

@@ -539,3 +539,251 @@ window.INCOME_STATEMENT_SSOT.records.push({
     ]
   }
 });
+
+window.INCOME_STATEMENT_SSOT.records.push({
+  "key": "analog-devices-q4-fy26",
+  "company": "Analog Devices",
+  "period": "Q4 FY26",
+  "periodNote": "Ending Oct. 2026",
+  "currency": "$",
+  "unit": "B",
+  "decimals": 3,
+  "sourceImage": "input/processed/analog-devices-q4-fy26.png",
+  "roundingTolerance": 0.001,
+  "revenue": {
+    "total": 4.37342,
+    "notes": [
+      "+42% Y/Y"
+    ],
+    "items": [
+      {
+        "id": "industrial",
+        "label": "Industrial",
+        "value": 2.193592,
+        "notes": [
+          "+55% Y/Y"
+        ]
+      },
+      {
+        "id": "automotive",
+        "label": "Automotive",
+        "value": 1.043711,
+        "notes": [
+          "+21% Y/Y"
+        ]
+      },
+      {
+        "id": "communications",
+        "label": "Communications",
+        "value": 0.706763,
+        "notes": [
+          "+81% Y/Y"
+        ]
+      },
+      {
+        "id": "consumer",
+        "label": "Consumer",
+        "value": 0.429354,
+        "notes": [
+          "+7% Y/Y"
+        ]
+      }
+    ]
+  },
+  "costs": {
+    "costOfRevenue": {
+      "id": "cost_of_sales",
+      "label": "Cost of sales",
+      "value": 1.3407
+    },
+    "operatingExpenses": {
+      "total": 1.164206,
+      "items": [
+        {
+          "id": "rnd",
+          "label": "R&D",
+          "value": 0.574357,
+          "notes": [
+            "13% of revenue",
+            "(2pp) Y/Y"
+          ]
+        },
+        {
+          "id": "sga",
+          "label": "SG&A",
+          "value": 0.401215,
+          "notes": [
+            "9% of revenue",
+            "(2pp) Y/Y"
+          ]
+        },
+        {
+          "id": "amortization",
+          "label": "Amortization",
+          "value": 0.188634,
+          "notes": [
+            "4% of revenue",
+            "(2pp) Y/Y"
+          ]
+        }
+      ]
+    },
+    "tax": {
+      "id": "tax",
+      "label": "Tax",
+      "value": 0.183737
+    }
+  },
+  "otherExpenses": {
+    "total": 0.035,
+    "items": [
+      {
+        "id": "interest",
+        "label": "Interest",
+        "value": 0.035
+      }
+    ]
+  },
+  "profit": {
+    "gross": {
+      "id": "gross_profit",
+      "label": "Gross profit",
+      "value": 3.03272,
+      "notes": [
+        "69% margin",
+        "+6pp Y/Y"
+      ]
+    },
+    "operating": {
+      "id": "operating_profit",
+      "label": "Operating profit",
+      "value": 1.868514,
+      "notes": [
+        "43% margin",
+        "+12pp Y/Y"
+      ]
+    },
+    "net": {
+      "id": "net_profit",
+      "label": "Net profit",
+      "value": 1.650159,
+      "notes": [
+        "38% margin",
+        "+12pp Y/Y"
+      ]
+    }
+  },
+  "i18n": {
+    "zh": {
+      "period": "2026 财年第四季度",
+      "periodNote": "截至 2026 年 10 月",
+      "revenue": {
+        "notes": [
+          "同比 +42%"
+        ],
+        "items": [
+          {
+            "id": "industrial",
+            "label": "工业",
+            "notes": [
+              "同比 +55%"
+            ]
+          },
+          {
+            "id": "automotive",
+            "label": "汽车",
+            "notes": [
+              "同比 +21%"
+            ]
+          },
+          {
+            "id": "communications",
+            "label": "通信",
+            "notes": [
+              "同比 +81%"
+            ]
+          },
+          {
+            "id": "consumer",
+            "label": "消费电子",
+            "notes": [
+              "同比 +7%"
+            ]
+          }
+        ]
+      },
+      "costs": {
+        "costOfRevenue": {
+          "id": "cost_of_sales",
+          "label": "销售成本"
+        },
+        "operatingExpenses": {
+          "items": [
+            {
+              "id": "rnd",
+              "label": "研发",
+              "notes": [
+                "占收入 13%",
+                "同比 (2 个百分点)"
+              ]
+            },
+            {
+              "id": "sga",
+              "label": "销售及管理",
+              "notes": [
+                "占收入 9%",
+                "同比 (2 个百分点)"
+              ]
+            },
+            {
+              "id": "amortization",
+              "label": "摊销",
+              "notes": [
+                "占收入 4%",
+                "同比 (2 个百分点)"
+              ]
+            }
+          ]
+        },
+        "tax": {
+          "id": "tax",
+          "label": "税费"
+        }
+      },
+      "otherExpenses": {
+        "items": [
+          {
+            "id": "interest",
+            "label": "利息"
+          }
+        ]
+      },
+      "profit": {
+        "gross": {
+          "id": "gross_profit",
+          "label": "毛利润",
+          "notes": [
+            "利润率 69%",
+            "同比 +6 个百分点"
+          ]
+        },
+        "operating": {
+          "id": "operating_profit",
+          "label": "营业利润",
+          "notes": [
+            "利润率 43%",
+            "同比 +12 个百分点"
+          ]
+        },
+        "net": {
+          "id": "net_profit",
+          "label": "净利润",
+          "notes": [
+            "利润率 38%",
+            "同比 +12 个百分点"
+          ]
+        }
+      }
+    }
+  }
+});

@@ -4983,4 +4983,238 @@
     ]
   }
 ]);
+  target.records.push({
+  "key": "block-q3-fy26",
+  "company": "Block",
+  "period": "Q3 FY26",
+  "currency": "$",
+  "unit": "B",
+  "decimals": 3,
+  "sourceImage": "input/processed/block-q3-fy26.png",
+  "roundingTolerance": 0.001,
+  "revenue": {
+    "total": 6.719359,
+    "notes": [
+      "+10% Y/Y"
+    ],
+    "items": [
+      {
+        "id": "commerce_enablement",
+        "label": "Commerce Enablement",
+        "value": 3.475923,
+        "notes": [
+          "+16% Y/Y",
+          "54% gross margin"
+        ]
+      },
+      {
+        "id": "financial_solutions",
+        "label": "Financial Solutions",
+        "value": 1.439629,
+        "notes": [
+          "+31% Y/Y",
+          "93% gross margin"
+        ]
+      },
+      {
+        "id": "bitcoin_ecosystem",
+        "label": "Bitcoin Ecosystem",
+        "value": 1.803807,
+        "notes": [
+          "(11%) Y/Y",
+          "3% gross margin"
+        ]
+      }
+    ]
+  },
+  "costs": {
+    "costOfRevenue": {
+      "id": "cost_of_revenue",
+      "label": "Cost of revenue",
+      "value": 3.484086
+    },
+    "operatingExpenses": {
+      "total": 2.806782,
+      "items": [
+        {
+          "id": "ga",
+          "label": "G&A",
+          "value": 0.847461
+        },
+        {
+          "id": "sales_marketing",
+          "label": "S&M",
+          "value": 0.6879
+        },
+        {
+          "id": "product_development",
+          "label": "Product Development",
+          "value": 0.63559
+        },
+        {
+          "id": "loan_losses",
+          "label": "Loan losses",
+          "value": 0.601706
+        },
+        {
+          "id": "other_operating",
+          "label": "Other",
+          "value": 0.034125
+        }
+      ]
+    },
+    "tax": {
+      "id": "tax",
+      "label": "Tax",
+      "value": 0.04835
+    }
+  },
+  "otherIncome": {
+    "total": 0.184,
+    "items": [
+      {
+        "id": "other_non_operating",
+        "label": "Other",
+        "value": 0.184
+      }
+    ]
+  },
+  "profit": {
+    "gross": {
+      "id": "gross_profit",
+      "label": "Gross profit",
+      "value": 3.235273,
+      "notes": [
+        "+22% Y/Y"
+      ]
+    },
+    "operating": {
+      "id": "operating_profit",
+      "label": "Operating profit",
+      "value": 0.428491,
+      "notes": [
+        "6% margin",
+        "(0pp) Y/Y"
+      ]
+    },
+    "net": {
+      "id": "net_profit",
+      "label": "Net profit",
+      "value": 0.564141,
+      "notes": [
+        "+1% margin",
+        "(8pp) Y/Y"
+      ]
+    }
+  },
+  "notes": [
+    "Source display amounts are retained. The underlying values are within the printed rounding intervals and follow the Block Q3 2026 shareholder letter. The non-operating Other is net of the interest expense and includes the bitcoin remeasurement gain. The printed net margin and year-over-year change differ from the margins implied by reported revenue and earnings."
+  ],
+  "i18n": {
+    "zh": {
+      "period": "2026 财年第三季度",
+      "revenue": {
+        "notes": [
+          "同比 +10%"
+        ],
+        "items": [
+          {
+            "id": "commerce_enablement",
+            "label": "商业 赋能",
+            "notes": [
+              "同比 +16%",
+              "毛利率 54%"
+            ]
+          },
+          {
+            "id": "financial_solutions",
+            "label": "金融 解决方案",
+            "notes": [
+              "同比 +31%",
+              "毛利率 93%"
+            ]
+          },
+          {
+            "id": "bitcoin_ecosystem",
+            "label": "比特币 生态",
+            "notes": [
+              "同比 (11%)",
+              "毛利率 3%"
+            ]
+          }
+        ]
+      },
+      "costs": {
+        "costOfRevenue": {
+          "id": "cost_of_revenue",
+          "label": "收入 成本"
+        },
+        "operatingExpenses": {
+          "items": [
+            {
+              "id": "ga",
+              "label": "一般及行政"
+            },
+            {
+              "id": "sales_marketing",
+              "label": "销售与营销"
+            },
+            {
+              "id": "product_development",
+              "label": "产品 开发"
+            },
+            {
+              "id": "loan_losses",
+              "label": "贷款损失"
+            },
+            {
+              "id": "other_operating",
+              "label": "其他"
+            }
+          ]
+        },
+        "tax": {
+          "id": "tax",
+          "label": "税费"
+        }
+      },
+      "otherIncome": {
+        "items": [
+          {
+            "id": "other_non_operating",
+            "label": "其他"
+          }
+        ]
+      },
+      "profit": {
+        "gross": {
+          "id": "gross_profit",
+          "label": "毛利润",
+          "notes": [
+            "同比 +22%"
+          ]
+        },
+        "operating": {
+          "id": "operating_profit",
+          "label": "营业利润",
+          "notes": [
+            "利润率 6%",
+            "同比 (0 个百分点)"
+          ]
+        },
+        "net": {
+          "id": "net_profit",
+          "label": "净利润",
+          "notes": [
+            "利润率 +1%",
+            "同比 (8 个百分点)"
+          ]
+        }
+      },
+      "notes": [
+        "图表沿用原图的金额字面量。底层金额取自 Block 2026 年第三季度股东信，均落在原图的舍入区间内。营业外其他收入包含比特币重估收益，已扣除利息支出。原图净利率和同比变动与财报营收和利润推算的净利率不符。"
+      ]
+    }
+  }
+});
 })(window);

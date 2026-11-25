@@ -4508,6 +4508,295 @@
         ]
       }
     }
+  },
+  {
+    "key": "crowdstrike-q3-fy27",
+    "company": "CrowdStrike",
+    "period": "Q3 FY27",
+    "periodNote": "Ending Oct. 2026",
+    "currency": "$",
+    "unit": "M",
+    "decimals": 0,
+    "sourceImage": "input/processed/crowdstrike-q3-fy27.png",
+    "roundingTolerance": 1.1,
+    "revenue": {
+      "total": 1583,
+      "notes": [
+        "+28% Y/Y"
+      ],
+      "items": [
+        {
+          "id": "subscription",
+          "label": "Subscription",
+          "value": 1503,
+          "notes": [
+            "+29% Y/Y"
+          ]
+        },
+        {
+          "id": "professional_services",
+          "label": "Professional services",
+          "value": 80,
+          "notes": [
+            "+23% Y/Y"
+          ]
+        }
+      ]
+    },
+    "costs": {
+      "costOfRevenue": {
+        "id": "cost_of_revenue",
+        "label": "Cost of revenue",
+        "value": 381,
+        "notes": []
+      },
+      "operatingExpenses": {
+        "total": 1203,
+        "items": [
+          {
+            "id": "sm",
+            "label": "S&M",
+            "value": 558,
+            "notes": [
+              "35% of revenue",
+              "(4pp) Y/Y"
+            ]
+          },
+          {
+            "id": "rnd",
+            "label": "R&D",
+            "value": 450,
+            "notes": [
+              "28% of revenue",
+              "+0pp Y/Y"
+            ]
+          },
+          {
+            "id": "ga",
+            "label": "G&A",
+            "value": 194,
+            "notes": [
+              "12% of revenue",
+              "(1pp) Y/Y"
+            ]
+          }
+        ]
+      }
+    },
+    "profit": {
+      "gross": {
+        "id": "gross_profit",
+        "label": "Gross profit",
+        "value": 1202,
+        "notes": [
+          "76% margin",
+          "+1pp Y/Y"
+        ]
+      },
+      "operating": {
+        "id": "operating_loss",
+        "label": "Operating loss",
+        "value": -1,
+        "notes": [
+          "(0%) margin",
+          "+6pp Y/Y"
+        ]
+      },
+      "net": {
+        "availability": "not-reported",
+        "value": null,
+        "label": "Net result not reported",
+        "notes": [
+          "Source ends at operating loss."
+        ]
+      }
+    },
+    "operatingMetrics": [
+      {
+        "id": "arr",
+        "label": "ARR",
+        "value": "6.26",
+        "unit": "B",
+        "currency": "USD",
+        "comparison": "eq",
+        "literal": "$6.26B",
+        "basis": "unspecified",
+        "notes": [
+          "+27% Y/Y"
+        ],
+        "quote": "ARR\n$6.26B\n+27% Y/Y",
+        "anchor": {
+          "type": "image-box",
+          "box": [
+            29,
+            1142,
+            149,
+            166
+          ]
+        }
+      },
+      {
+        "id": "modules_6_plus",
+        "label": "6+ modules",
+        "value": "52",
+        "unit": "%",
+        "currency": null,
+        "comparison": "eq",
+        "literal": "52%",
+        "basis": "unspecified",
+        "notes": [
+          "+3pp Y/Y"
+        ],
+        "quote": "Customers with\n6+ modules 52% +3pp Y/Y",
+        "anchor": {
+          "type": "image-box",
+          "box": [
+            190,
+            1143,
+            519,
+            88
+          ]
+        }
+      },
+      {
+        "id": "modules_7_plus",
+        "label": "7+ modules",
+        "value": "36",
+        "unit": "%",
+        "currency": null,
+        "comparison": "eq",
+        "literal": "36%",
+        "basis": "unspecified",
+        "notes": [
+          "+2pp Y/Y"
+        ],
+        "quote": "Customers with\n7+ modules 36% +2pp Y/Y",
+        "anchor": {
+          "type": "image-box",
+          "box": [
+            190,
+            1143,
+            519,
+            143
+          ]
+        }
+      }
+    ],
+    "notes": [
+      "Operating expense components and total are rounded independently. The source’s year-over-year operating margin change differs from the change implied by the company’s reported GAAP results."
+    ],
+    "i18n": {
+      "zh": {
+        "period": "2027 财年第三季度",
+        "periodNote": "截至 2026 年 10 月",
+        "revenue": {
+          "notes": [
+            "同比 +28%"
+          ],
+          "items": [
+            {
+              "id": "subscription",
+              "label": "订阅",
+              "notes": [
+                "同比 +29%"
+              ]
+            },
+            {
+              "id": "professional_services",
+              "label": "专业服务",
+              "notes": [
+                "同比 +23%"
+              ]
+            }
+          ]
+        },
+        "costs": {
+          "costOfRevenue": {
+            "id": "cost_of_revenue",
+            "label": "收入成本",
+            "notes": []
+          },
+          "operatingExpenses": {
+            "items": [
+              {
+                "id": "sm",
+                "label": "销售与营销",
+                "notes": [
+                  "占收入 35%",
+                  "同比 (4 个百分点)"
+                ]
+              },
+              {
+                "id": "rnd",
+                "label": "研发",
+                "notes": [
+                  "占收入 28%",
+                  "同比 +0 个百分点"
+                ]
+              },
+              {
+                "id": "ga",
+                "label": "一般及行政",
+                "notes": [
+                  "占收入 12%",
+                  "同比 (1 个百分点)"
+                ]
+              }
+            ]
+          }
+        },
+        "profit": {
+          "gross": {
+            "id": "gross_profit",
+            "label": "毛利润",
+            "notes": [
+              "毛利率 76%",
+              "同比 +1 个百分点"
+            ]
+          },
+          "operating": {
+            "id": "operating_loss",
+            "label": "营业亏损",
+            "notes": [
+              "营业利润率 (0%)",
+              "同比 +6 个百分点"
+            ]
+          },
+          "net": {
+            "label": "未报告净利润",
+            "notes": [
+              "来源图止于营业亏损。"
+            ]
+          }
+        },
+        "operatingMetrics": [
+          {
+            "id": "arr",
+            "label": "ARR",
+            "notes": [
+              "同比 +27%"
+            ]
+          },
+          {
+            "id": "modules_6_plus",
+            "label": "使用至少 6 个模块的客户占比",
+            "notes": [
+              "同比 +3 个百分点"
+            ]
+          },
+          {
+            "id": "modules_7_plus",
+            "label": "使用至少 7 个模块的客户占比",
+            "notes": [
+              "同比 +2 个百分点"
+            ]
+          }
+        ],
+        "notes": [
+          "营业费用总额和各明细分别取整。原图标注的营业利润率同比变化，与公司公布的 GAAP 数据推算有出入。"
+        ]
+      }
+    }
   }
 ]);
 })(window);

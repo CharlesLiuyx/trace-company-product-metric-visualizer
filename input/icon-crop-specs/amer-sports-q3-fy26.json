@@ -1,0 +1,22 @@
+{
+  "source": "input/processed/amer-sports-q3-fy26.png",
+  "outputDir": "data/assets/icon-references/amer-sports",
+  "runtimeOutputDir": "data/assets/raster-annotations/amer-sports",
+  "validationSheetDir": "data/assets/icon-references/amer-sports/validation-sheets",
+  "report": "crop-report-q3-fy26.json",
+  "background": [242, 242, 242],
+  "backgroundRemoval": {"enabled": true, "mode": "edge-connected", "tolerance": 8},
+  "crops": [
+    {
+      "key": "outdoor-performance-atomic-q3-fy26",
+      "output": "crops/outdoor-performance-atomic-q3-fy26.png",
+      "searchBox": {"x": 22, "y": 918, "width": 209, "height": 92},
+      "cropBox": {"x": 20, "y": 917, "width": 213, "height": 95},
+      "excludeBoxes": [{"relativeTo": "crop", "x": 175, "y": 0, "width": 38, "height": 24}],
+      "threshold": 18,
+      "minComponentArea": 20,
+      "validation": {"borderBand": 0, "maxCenterOffset": 0.2, "maxForbiddenForegroundPixels": 0},
+      "note": "Preserve both complete Atomic skis and the wordmark. Mask the adjacent Outdoor Performance label at the upper-right edge."
+    }
+  ]
+}

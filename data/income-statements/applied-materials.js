@@ -1141,5 +1141,280 @@
         }
       }
     }
+  },
+  {
+    "key": "applied-materials-q4-fy26",
+    "company": "Applied Materials",
+    "period": "Q4 FY26",
+    "periodNote": "Ending Oct. 2026",
+    "currency": "$",
+    "unit": "B",
+    "decimals": 1,
+    "sourceImage": "input/processed/applied-materials-q4-fy26.png",
+    "roundingTolerance": 0.005,
+    "revenue": {
+      "notes": [
+        "+53% Y/Y"
+      ],
+      "items": [
+        {
+          "id": "semiconductor_systems",
+          "label": "Semiconductor Systems",
+          "value": 7.996,
+          "notes": [
+            "+64% Y/Y"
+          ],
+          "children": [
+            {
+              "id": "foundry_logic_other",
+              "label": "Foundry, logic and other",
+              "value": 4.63768,
+              "notes": [
+                "(11%) Y/Y"
+              ]
+            },
+            {
+              "id": "dram",
+              "label": "DRAM",
+              "value": 2.63868,
+              "notes": [
+                "+93% Y/Y"
+              ]
+            },
+            {
+              "id": "flash_memory",
+              "label": "Flash memory",
+              "value": 0.71964,
+              "notes": [
+                "+146% Y/Y"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "applied_global_services",
+          "label": "Applied Global Services",
+          "value": 1.896,
+          "notes": [
+            "+26% Y/Y"
+          ]
+        },
+        {
+          "id": "other_revenue",
+          "label": "Other",
+          "value": 0.517
+        }
+      ],
+      "total": 10.409
+    },
+    "costs": {
+      "costOfRevenue": {
+        "id": "cost_of_revenue",
+        "label": "Cost of revenue",
+        "value": 5.158
+      },
+      "operatingExpenses": {
+        "items": [
+          {
+            "id": "rnd",
+            "label": "R&D",
+            "value": 1.129,
+            "notes": [
+              "11% of revenue",
+              "(3pp) Y/Y"
+            ]
+          },
+          {
+            "id": "marketing_selling",
+            "label": "Marketing & selling",
+            "value": 0.25,
+            "notes": [
+              "2% of revenue",
+              "(1pp) Y/Y"
+            ]
+          },
+          {
+            "id": "ga",
+            "label": "G&A",
+            "value": 0.218,
+            "notes": [
+              "2% of revenue",
+              "(1pp) Y/Y"
+            ]
+          }
+        ],
+        "total": 1.593
+      },
+      "tax": {
+        "id": "tax",
+        "label": "Tax",
+        "value": 0.359
+      }
+    },
+    "otherExpenses": {
+      "items": [
+        {
+          "id": "other_expenses",
+          "label": "Other",
+          "value": 0.581
+        }
+      ],
+      "total": 0.581
+    },
+    "profit": {
+      "gross": {
+        "id": "gross_profit",
+        "label": "Gross profit",
+        "value": 5.251,
+        "notes": [
+          "50% margin",
+          "+2pp Y/Y"
+        ]
+      },
+      "operating": {
+        "id": "operating_profit",
+        "label": "Operating profit",
+        "value": 3.658,
+        "notes": [
+          "35% margin",
+          "+10pp Y/Y"
+        ]
+      },
+      "net": {
+        "id": "net_profit",
+        "label": "Net profit",
+        "value": 2.718,
+        "notes": [
+          "26% margin",
+          "(2pp) Y/Y"
+        ]
+      }
+    },
+    "i18n": {
+      "zh": {
+        "period": "2026 财年第四季度",
+        "periodNote": "截至 2026 年 10 月",
+        "revenue": {
+          "notes": [
+            "同比 +53%"
+          ],
+          "items": [
+            {
+              "id": "semiconductor_systems",
+              "label": "半导体系统",
+              "notes": [
+                "同比 +64%"
+              ],
+              "children": [
+                {
+                  "id": "foundry_logic_other",
+                  "label": "代工、逻辑及其他",
+                  "notes": [
+                    "同比 (11%)"
+                  ]
+                },
+                {
+                  "id": "dram",
+                  "label": "DRAM",
+                  "notes": [
+                    "同比 +93%"
+                  ]
+                },
+                {
+                  "id": "flash_memory",
+                  "label": "闪存",
+                  "notes": [
+                    "同比 +146%"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "applied_global_services",
+              "label": "应用全球服务",
+              "notes": [
+                "同比 +26%"
+              ]
+            },
+            {
+              "id": "other_revenue",
+              "label": "其他"
+            }
+          ]
+        },
+        "costs": {
+          "costOfRevenue": {
+            "id": "cost_of_revenue",
+            "label": "收入成本"
+          },
+          "operatingExpenses": {
+            "items": [
+              {
+                "id": "rnd",
+                "label": "研发",
+                "notes": [
+                  "占收入 11%",
+                  "同比 (3 个百分点)"
+                ]
+              },
+              {
+                "id": "marketing_selling",
+                "label": "营销与销售",
+                "notes": [
+                  "占收入 2%",
+                  "同比 (1 个百分点)"
+                ]
+              },
+              {
+                "id": "ga",
+                "label": "管理费用",
+                "notes": [
+                  "占收入 2%",
+                  "同比 (1 个百分点)"
+                ]
+              }
+            ]
+          },
+          "tax": {
+            "id": "tax",
+            "label": "税费"
+          }
+        },
+        "otherExpenses": {
+          "items": [
+            {
+              "id": "other_expenses",
+              "label": "其他"
+            }
+          ]
+        },
+        "profit": {
+          "gross": {
+            "id": "gross_profit",
+            "label": "毛利润",
+            "notes": [
+              "利润率 50%",
+              "同比 +2 个百分点"
+            ]
+          },
+          "operating": {
+            "id": "operating_profit",
+            "label": "营业利润",
+            "notes": [
+              "利润率 35%",
+              "同比 +10 个百分点"
+            ]
+          },
+          "net": {
+            "id": "net_profit",
+            "label": "净利润",
+            "notes": [
+              "利润率 26%",
+              "同比 (2 个百分点)"
+            ]
+          }
+        }
+      }
+    }
   }
 ]); })(window);

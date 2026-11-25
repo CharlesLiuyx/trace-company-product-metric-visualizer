@@ -553,4 +553,372 @@
       }
     }
   }
-});})(window);
+});
+/* Source contribution: chime-q3-fy26. */
+global.INCOME_STATEMENT_SSOT.records.push({
+  "key": "chime-q3-fy26",
+  "company": "Chime",
+  "period": "Q3 FY26",
+  "currency": "$",
+  "unit": "M",
+  "decimals": 0,
+  "sourceImage": "input/processed/chime-q3-fy26.png",
+  "notes": [
+    "Payment revenue growth follows the infographic. Chime reports a different growth rate in its quarterly filing.",
+    "Other is the inflow shown in the infographic. Chime presents other income and tax expense separately."
+  ],
+  "revenue": {
+    "items": [
+      {
+        "id": "payment_revenue",
+        "label": "Payment revenue",
+        "notes": [
+          "+21% Y/Y",
+          "Interchange-based fees"
+        ],
+        "value": 444
+      },
+      {
+        "id": "platform_related_revenue",
+        "label": "Platform-related revenue",
+        "notes": [
+          "+52% Y/Y",
+          "Credit Builder, MyPay, SpotMe"
+        ],
+        "value": 274
+      }
+    ],
+    "notes": [
+      "+32% Y/Y"
+    ],
+    "total": 718
+  },
+  "costs": {
+    "costOfRevenue": {
+      "id": "cost_of_revenue",
+      "label": "Cost of revenue",
+      "notes": [],
+      "value": 72
+    },
+    "operatingExpenses": {
+      "items": [
+        {
+          "id": "marketing",
+          "label": "Marketing",
+          "notes": [
+            "23% of revenue",
+            "(5pp) Y/Y"
+          ],
+          "value": 168
+        },
+        {
+          "id": "technology",
+          "label": "Technology",
+          "notes": [
+            "17% of revenue",
+            "(6pp) Y/Y"
+          ],
+          "value": 119
+        },
+        {
+          "id": "operations",
+          "label": "Operations",
+          "notes": [
+            "15% of revenue",
+            "(1pp) Y/Y"
+          ],
+          "value": 105
+        },
+        {
+          "id": "transaction_risk_losses",
+          "label": "Transaction and risk losses",
+          "notes": [
+            "16% of revenue",
+            "(2pp) Y/Y"
+          ],
+          "value": 116
+        },
+        {
+          "id": "ga",
+          "label": "G&A",
+          "notes": [
+            "14% of revenue",
+            "(0pp) Y/Y"
+          ],
+          "value": 99
+        },
+        {
+          "id": "da",
+          "label": "D&A",
+          "notes": [
+            "1% of revenue",
+            "(0pp) Y/Y"
+          ],
+          "value": 5
+        }
+      ],
+      "total": 612
+    }
+  },
+  "otherIncome": {
+    "items": [
+      {
+        "id": "other",
+        "label": "Other",
+        "notes": [],
+        "value": 10
+      }
+    ],
+    "total": 10
+  },
+  "profit": {
+    "gross": {
+      "id": "gross_profit",
+      "label": "Gross profit",
+      "notes": [
+        "90% margin",
+        "+3pp Y/Y"
+      ],
+      "value": 646
+    },
+    "operating": {
+      "id": "operating_profit",
+      "label": "Operating profit",
+      "notes": [
+        "5% margin",
+        "+17pp Y/Y"
+      ],
+      "value": 34
+    },
+    "net": {
+      "id": "net_profit",
+      "label": "Net profit",
+      "notes": [
+        "6% margin",
+        "+16pp Y/Y"
+      ],
+      "value": 44
+    }
+  },
+  "operatingMetrics": [
+    {
+      "id": "transaction_margin",
+      "label": "Transaction Margin",
+      "value": "74",
+      "unit": "%",
+      "currency": null,
+      "comparison": "eq",
+      "literal": "74%",
+      "basis": "unspecified",
+      "notes": [
+        "+5pp Y/Y"
+      ],
+      "quote": "Transaction Margin\n74%\n+5pp Y/Y",
+      "anchor": {
+        "type": "image-box",
+        "box": [
+          36,
+          1164,
+          379,
+          149
+        ]
+      }
+    },
+    {
+      "id": "active_members",
+      "label": "Active Members",
+      "value": "10900000",
+      "unit": "count",
+      "currency": null,
+      "comparison": "eq",
+      "literal": "10.9M",
+      "basis": "unspecified",
+      "notes": [
+        "+20% Y/Y"
+      ],
+      "quote": "Active Members\n10.9M\n+20% Y/Y",
+      "anchor": {
+        "type": "image-box",
+        "box": [
+          428,
+          1164,
+          346,
+          149
+        ]
+      }
+    },
+    {
+      "id": "arpam",
+      "label": "ARPAM",
+      "value": "0.270",
+      "unit": "K",
+      "currency": "USD",
+      "comparison": "eq",
+      "literal": "$270",
+      "basis": "unspecified",
+      "notes": [
+        "+10% Y/Y"
+      ],
+      "quote": "ARPAM\n$270\n+10% Y/Y",
+      "anchor": {
+        "type": "image-box",
+        "box": [
+          786,
+          1164,
+          148,
+          149
+        ]
+      }
+    }
+  ],
+  "i18n": {
+    "zh": {
+      "period": "2026 财年第三季度",
+      "notes": [
+        "支付收入同比增速按原图录入。Chime 的季度报告披露了不同的增速。",
+        "“其他”沿用原图的流入画法。Chime 将其他收入和所得税费用分开披露。"
+      ],
+      "revenue": {
+        "items": [
+          {
+            "id": "payment_revenue",
+            "label": "支付收入",
+            "notes": [
+              "同比 +21%",
+              "交换手续费"
+            ]
+          },
+          {
+            "id": "platform_related_revenue",
+            "label": "平台相关收入",
+            "notes": [
+              "同比 +52%",
+              "信用建设服务、MyPay、SpotMe"
+            ]
+          }
+        ],
+        "notes": [
+          "同比 +32%"
+        ]
+      },
+      "costs": {
+        "costOfRevenue": {
+          "id": "cost_of_revenue",
+          "label": "收入成本",
+          "notes": []
+        },
+        "operatingExpenses": {
+          "items": [
+            {
+              "id": "marketing",
+              "label": "市场营销",
+              "notes": [
+                "占收入 23%",
+                "同比下降 5 个百分点"
+              ]
+            },
+            {
+              "id": "technology",
+              "label": "技术",
+              "notes": [
+                "占收入 17%",
+                "同比下降 6 个百分点"
+              ]
+            },
+            {
+              "id": "operations",
+              "label": "运营",
+              "notes": [
+                "占收入 15%",
+                "同比下降 1 个百分点"
+              ]
+            },
+            {
+              "id": "transaction_risk_losses",
+              "label": "交易和风险损失",
+              "notes": [
+                "占收入 16%",
+                "同比下降 2 个百分点"
+              ]
+            },
+            {
+              "id": "ga",
+              "label": "一般及行政费用",
+              "notes": [
+                "占收入 14%",
+                "同比下降 0 个百分点"
+              ]
+            },
+            {
+              "id": "da",
+              "label": "折旧及摊销",
+              "notes": [
+                "占收入 1%",
+                "同比下降 0 个百分点"
+              ]
+            }
+          ]
+        }
+      },
+      "otherIncome": {
+        "items": [
+          {
+            "id": "other",
+            "label": "其他",
+            "notes": []
+          }
+        ]
+      },
+      "profit": {
+        "gross": {
+          "id": "gross_profit",
+          "label": "毛利润",
+          "notes": [
+            "毛利率 90%",
+            "同比 +3 个百分点"
+          ]
+        },
+        "operating": {
+          "id": "operating_profit",
+          "label": "营业利润",
+          "notes": [
+            "营业利润率 5%",
+            "同比 +17 个百分点"
+          ]
+        },
+        "net": {
+          "id": "net_profit",
+          "label": "净利润",
+          "notes": [
+            "净利率 6%",
+            "同比 +16 个百分点"
+          ]
+        }
+      },
+      "operatingMetrics": [
+        {
+          "id": "transaction_margin",
+          "label": "交易利润率",
+          "notes": [
+            "同比 +5 个百分点"
+          ]
+        },
+        {
+          "id": "active_members",
+          "label": "活跃会员",
+          "notes": [
+            "同比 +20%"
+          ]
+        },
+        {
+          "id": "arpam",
+          "label": "ARPAM",
+          "notes": [
+            "同比 +10%"
+          ]
+        }
+      ]
+    }
+  }
+});
+})(window);

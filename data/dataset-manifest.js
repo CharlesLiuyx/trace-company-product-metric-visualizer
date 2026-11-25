@@ -48269,6 +48269,2445 @@
             }
           }
         }
+      },
+      {
+        "key": "affirm-q1-fy27",
+        "src": "data/datasets/affirm-q1-fy27.js",
+        "data": {
+          "name": "Affirm · Q1 FY27",
+          "company": "Affirm",
+          "meta": {
+            "title": "Affirm Q1 FY27 Income Statement",
+            "period": "Q1 FY27",
+            "periodNote": "Ending Sep. 2026"
+          },
+          "i18n": {
+            "zh": {
+              "name": "Affirm · 2027 财年第一季度",
+              "meta": {
+                "title": "Affirm 2027 财年第一季度利润表",
+                "period": "2027 财年第一季度",
+                "periodNote": "截至 2026 年 9 月"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "airbnb-q3-fy26",
+        "src": "data/datasets/airbnb-q3-fy26.js",
+        "data": {
+          "name": "Airbnb · Q3 FY26",
+          "company": "Airbnb",
+          "meta": {
+            "title": "Airbnb Q3 FY26 Income Statement",
+            "period": "Q3 FY26"
+          },
+          "i18n": {
+            "zh": {
+              "name": "Airbnb · 2026 财年第三季度",
+              "meta": {
+                "title": "Airbnb 2026 财年第三季度利润表",
+                "period": "2026 财年第三季度"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "alibaba-q2-fy27",
+        "src": "data/datasets/alibaba-q2-fy27.js",
+        "data": {
+          "name": "Alibaba · Q2 FY27",
+          "company": "Alibaba",
+          "meta": {
+            "title": "Alibaba Q2 FY27 Income Statement",
+            "period": "Q2 FY27",
+            "periodNote": "Ending Sept. 2026"
+          },
+          "i18n": {
+            "zh": {
+              "name": "Alibaba · 2027 财年第二季度",
+              "meta": {
+                "title": "Alibaba 2027 财年第二季度利润表",
+                "period": "2027 财年第二季度",
+                "periodNote": "截至 2026 年 9 月"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "amc-q3-fy26",
+        "src": "data/datasets/amc-q3-fy26.js",
+        "data": {
+          "name": "AMC Entertainment · Q3 FY26",
+          "company": "AMC Entertainment",
+          "meta": {
+            "title": "AMC Q3 FY26 Income Statement",
+            "period": "Q3 FY26",
+            "periodNote": "Three months ended Sep. 30, 2026"
+          },
+          "i18n": {
+            "zh": {
+              "name": "AMC 娱乐 · 2026 财年第三季度",
+              "meta": {
+                "title": "AMC 娱乐 2026 财年第三季度利润表",
+                "period": "2026 财年第三季度",
+                "periodNote": "截至 2026 年 9 月 30 日的三个月"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "amd-q3-fy26",
+        "src": "data/datasets/amd-q3-fy26.js",
+        "data": {
+          "name": "AMD · Q3 FY26",
+          "company": "AMD",
+          "meta": {
+            "title": "AMD Q3 FY26 Income Statement",
+            "period": "Q3 FY26"
+          },
+          "i18n": {
+            "zh": {
+              "name": "AMD · 2026 财年第三季度",
+              "meta": {
+                "title": "AMD 2026 财年第三季度利润表",
+                "period": "2026 财年第三季度"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "amer-sports-q3-fy26",
+        "src": "data/datasets/amer-sports-q3-fy26.js",
+        "data": {
+          "name": "Amer Sports · Q3 FY26",
+          "company": "Amer Sports",
+          "meta": {
+            "title": "Amer Sports Q3 FY26 Income Statement",
+            "period": "Q3 FY26"
+          },
+          "i18n": {
+            "zh": {
+              "name": "亚玛芬体育 · 2026 财年第三季度",
+              "meta": {
+                "title": "亚玛芬体育 2026 财年第三季度利润表",
+                "period": "2026 财年第三季度"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "amgen-q3-fy26",
+        "src": "data/datasets/amgen-q3-fy26.js",
+        "data": {
+          "name": "Amgen · Q3 FY26",
+          "company": "Amgen",
+          "meta": {
+            "title": "Amgen Q3 FY26 Income Statement",
+            "period": "Q3 FY26",
+            "periodNote": "Ending Sep. 2026"
+          },
+          "i18n": {
+            "zh": {
+              "name": "安进 · 2026 财年第三季度",
+              "meta": {
+                "title": "安进 2026 财年第三季度利润表",
+                "period": "2026 财年第三季度",
+                "periodNote": "截至 2026 年 9 月"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "analog-devices-q4-fy26",
+        "src": "data/datasets/analog-devices-q4-fy26.js",
+        "data": {
+          "name": "Analog Devices · Q4 FY26",
+          "company": "Analog Devices",
+          "meta": {
+            "title": "Analog Devices Q4 FY26 Income Statement",
+            "period": "Q4 FY26",
+            "periodNote": "Ending Oct. 2026"
+          },
+          "i18n": {
+            "zh": {
+              "name": "Analog Devices · 2026 财年第四季度",
+              "meta": {
+                "title": "Analog Devices 2026 财年第四季度利润表",
+                "period": "2026 财年第四季度",
+                "periodNote": "截至 2026 年 10 月"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "anthropic-q3-fy26",
+        "src": "data/datasets/anthropic-q3-fy26.js",
+        "data": {
+          "name": "Anthropic · Q3 FY26",
+          "company": "Anthropic",
+          "meta": {
+            "title": "Anthropic Q3 FY26 Income Statement",
+            "period": "Q3 FY26",
+            "periodNote": "Ending September 2026"
+          },
+          "i18n": {
+            "zh": {
+              "name": "Anthropic · 2026 财年第三季度",
+              "meta": {
+                "title": "Anthropic 2026 财年第三季度利润表",
+                "period": "2026 财年第三季度",
+                "periodNote": "截至 2026 年 9 月"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "apple-q4-fy26",
+        "src": "data/datasets/apple-q4-fy26.js",
+        "data": {
+          "name": "Apple · Q4 FY26",
+          "company": "Apple",
+          "meta": {
+            "title": "Apple Q4 FY26 Income Statement",
+            "period": "Q4 FY26",
+            "periodNote": "Ending Sep. 2026"
+          },
+          "i18n": {
+            "zh": {
+              "name": "Apple · 2026 财年第四季度",
+              "meta": {
+                "title": "Apple 2026 财年第四季度利润表",
+                "period": "2026 财年第四季度",
+                "periodNote": "截至 2026 年 9 月"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "applied-materials-q4-fy26",
+        "src": "data/datasets/applied-materials-q4-fy26.js",
+        "data": {
+          "name": "Applied Materials · Q4 FY26",
+          "company": "Applied Materials",
+          "meta": {
+            "title": "Applied Materials Q4 FY26 Income Statement",
+            "period": "Q4 FY26",
+            "periodNote": "Ending Oct. 2026"
+          },
+          "i18n": {
+            "zh": {
+              "name": "Applied Materials · 2026 财年第四季度",
+              "meta": {
+                "title": "Applied Materials 2026 财年第四季度利润表",
+                "period": "2026 财年第四季度",
+                "periodNote": "截至 2026 年 10 月"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "applovin-q3-fy26",
+        "src": "data/datasets/applovin-q3-fy26.js",
+        "data": {
+          "name": "AppLovin · Q3 FY26",
+          "company": "AppLovin",
+          "meta": {
+            "title": "AppLovin Q3 FY26 Income Statement",
+            "period": "Q3 FY26",
+            "periodNote": "Quarter ended Sep. 30, 2026"
+          },
+          "i18n": {
+            "zh": {
+              "name": "AppLovin · 2026 财年第三季度",
+              "meta": {
+                "title": "AppLovin 2026 财年第三季度利润表",
+                "period": "2026 财年第三季度",
+                "periodNote": "截至 2026 年 9 月 30 日的季度"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "aramco-q3-fy26",
+        "src": "data/datasets/aramco-q3-fy26.js",
+        "data": {
+          "name": "Saudi Aramco · Q3 FY26",
+          "company": "Saudi Aramco",
+          "meta": {
+            "title": "Aramco Q3 FY26 Income Statement",
+            "period": "Q3 FY26",
+            "periodNote": "Ending Sep. 2026"
+          },
+          "i18n": {
+            "zh": {
+              "name": "沙特阿美 · 2026 财年第三季度",
+              "meta": {
+                "title": "沙特阿美 2026 财年第三季度利润表"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "arista-q3-fy26",
+        "src": "data/datasets/arista-q3-fy26.js",
+        "data": {
+          "name": "Arista · Q3 FY26",
+          "company": "Arista",
+          "meta": {
+            "title": "Arista Q3 FY26 Income Statement",
+            "period": "Q3 FY26"
+          },
+          "i18n": {
+            "zh": {
+              "name": "阿里斯塔网络 · 2026 财年第三季度",
+              "meta": {
+                "title": "阿里斯塔网络 2026 财年第三季度利润表",
+                "period": "2026 财年第三季度"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "arm-q2-fy27",
+        "src": "data/datasets/arm-q2-fy27.js",
+        "data": {
+          "name": "Arm Holdings · Q2 FY27",
+          "company": "Arm Holdings",
+          "meta": {
+            "title": "Arm Holdings Q2 FY27 Income Statement",
+            "period": "Q2 FY27",
+            "periodNote": "Ending Sep. 2026"
+          },
+          "i18n": {
+            "zh": {
+              "name": "Arm Holdings · 2027 财年第二季度",
+              "meta": {
+                "title": "Arm Holdings 2027 财年第二季度利润表",
+                "period": "2027 财年第二季度",
+                "periodNote": "截至 2026 年 9 月"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "astera-labs-q3-fy26",
+        "src": "data/datasets/astera-labs-q3-fy26.js",
+        "data": {
+          "name": "Astera Labs · Q3 FY26",
+          "company": "Astera Labs",
+          "meta": {
+            "title": "Astera Labs Q3 FY26 Income Statement",
+            "period": "Q3 FY26"
+          },
+          "i18n": {
+            "zh": {
+              "name": "Astera Labs · 2026 财年第三季度",
+              "meta": {
+                "title": "Astera Labs 2026 财年第三季度利润表",
+                "period": "2026 财年第三季度"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "atlassian-q1-fy27",
+        "src": "data/datasets/atlassian-q1-fy27.js",
+        "data": {
+          "name": "Atlassian · Q1 FY27",
+          "company": "Atlassian",
+          "meta": {
+            "title": "Atlassian Q1 FY27 Income Statement",
+            "period": "Q1 FY27",
+            "periodNote": "Ending Sept. 2026"
+          },
+          "i18n": {
+            "zh": {
+              "name": "Atlassian · 2027 财年第一季度",
+              "meta": {
+                "title": "Atlassian 2027 财年第一季度利润表",
+                "period": "2027 财年第一季度",
+                "periodNote": "截至 2026 年 9 月"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "autodesk-q3-fy27",
+        "src": "data/datasets/autodesk-q3-fy27.js",
+        "data": {
+          "name": "Autodesk · Q3 FY27",
+          "company": "Autodesk",
+          "meta": {
+            "title": "Autodesk Q3 FY27 Income Statement",
+            "period": "Q3 FY27",
+            "periodNote": "Ending Oct. 2026"
+          },
+          "i18n": {
+            "zh": {
+              "name": "Autodesk · 2027 财年第三季度",
+              "meta": {
+                "title": "Autodesk 2027 财年第三季度利润表",
+                "period": "2027 财年第三季度",
+                "periodNote": "截至 2026 年 10 月"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "axon-q3-fy26",
+        "src": "data/datasets/axon-q3-fy26.js",
+        "data": {
+          "name": "Axon · Q3 FY26",
+          "company": "Axon",
+          "meta": {
+            "title": "AXON Q3 FY26 Income Statement",
+            "period": "Q3 FY26",
+            "periodNote": "Ending Sep. 2026"
+          },
+          "i18n": {
+            "zh": {
+              "name": "Axon · 2026 财年第三季度",
+              "meta": {
+                "title": "Axon 2026 财年第三季度利润表",
+                "period": "2026 财年第三季度",
+                "periodNote": "截至 2026 年 9 月"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "bending-spoons-q3-fy26",
+        "src": "data/datasets/bending-spoons-q3-fy26.js",
+        "data": {
+          "name": "Bending Spoons · Q3 FY26",
+          "company": "Bending Spoons",
+          "meta": {
+            "title": "Bending Spoons Q3 FY26 Income Statement",
+            "period": "Q3 FY26"
+          },
+          "i18n": {
+            "zh": {
+              "name": "Bending Spoons · 2026 财年第三季度",
+              "meta": {
+                "title": "Bending Spoons 2026 财年第三季度利润表",
+                "period": "2026 财年第三季度"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "best-buy-q3-fy27",
+        "src": "data/datasets/best-buy-q3-fy27.js",
+        "data": {
+          "name": "Best Buy · Q3 FY27",
+          "company": "Best Buy",
+          "meta": {
+            "title": "Best Buy Q3 FY27 Income Statement",
+            "period": "Q3 FY27",
+            "periodNote": "Ending Oct. 2026"
+          },
+          "i18n": {
+            "zh": {
+              "name": "百思买 · 2027 财年第三季度",
+              "meta": {
+                "title": "百思买 2027 财年第三季度利润表",
+                "period": "2027 财年第三季度",
+                "periodNote": "截至 2026 年 10 月"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "block-q3-fy26",
+        "src": "data/datasets/block-q3-fy26.js",
+        "data": {
+          "name": "Block · Q3 FY26",
+          "company": "Block",
+          "meta": {
+            "title": "Block Q3 FY26 Income Statement",
+            "period": "Q3 FY26"
+          },
+          "i18n": {
+            "zh": {
+              "name": "Block · 2026 财年第三季度",
+              "meta": {
+                "title": "Block 2026 财年第三季度损益表",
+                "period": "2026 财年第三季度"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "booking-q3-fy26",
+        "src": "data/datasets/booking-q3-fy26.js",
+        "data": {
+          "name": "Booking Holdings · Q3 FY26",
+          "company": "Booking Holdings",
+          "meta": {
+            "title": "Booking Q3 FY26 Income Statement",
+            "period": "Q3 FY26",
+            "periodNote": "Quarter ended September 30, 2026"
+          },
+          "i18n": {
+            "zh": {
+              "name": "缤客控股 · 2026 财年第三季度",
+              "meta": {
+                "title": "缤客控股 2026 财年第三季度利润表",
+                "period": "2026 财年第三季度",
+                "periodNote": "截至 2026 年 9 月 30 日的季度"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "celsius-q3-fy26",
+        "src": "data/datasets/celsius-q3-fy26.js",
+        "data": {
+          "name": "Celsius · Q3 FY26",
+          "company": "Celsius",
+          "meta": {
+            "title": "Celsius Q3 FY26 Income Statement",
+            "period": "Q3 FY26"
+          },
+          "i18n": {
+            "zh": {
+              "name": "Celsius · 2026 财年第三季度",
+              "meta": {
+                "title": "Celsius 2026 财年第三季度利润表",
+                "period": "2026 财年第三季度"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "cerebras-q3-fy26",
+        "src": "data/datasets/cerebras-q3-fy26.js",
+        "data": {
+          "name": "Cerebras · Q3 FY26",
+          "company": "Cerebras",
+          "meta": {
+            "title": "Cerebras Q3 FY26 Income Statement",
+            "period": "Q3 FY26"
+          },
+          "i18n": {
+            "zh": {
+              "name": "Cerebras · 2026 财年第三季度",
+              "meta": {
+                "title": "Cerebras 2026 财年第三季度利润表",
+                "period": "2026 财年第三季度"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "chime-q3-fy26",
+        "src": "data/datasets/chime-q3-fy26.js",
+        "data": {
+          "name": "Chime · Q3 FY26",
+          "company": "Chime",
+          "meta": {
+            "title": "Chime Q3 FY26 Income Statement",
+            "period": "Q3 FY26"
+          },
+          "i18n": {
+            "zh": {
+              "name": "Chime · 2026 财年第三季度",
+              "meta": {
+                "title": "Chime 2026 财年第三季度利润表",
+                "period": "2026 财年第三季度"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "circle-q3-fy26",
+        "src": "data/datasets/circle-q3-fy26.js",
+        "data": {
+          "name": "Circle · Q3 FY26",
+          "company": "Circle",
+          "meta": {
+            "title": "Circle Q3 FY26 Income Statement",
+            "period": "Q3 FY26"
+          },
+          "i18n": {
+            "zh": {
+              "name": "Circle · 2026 财年第三季度",
+              "meta": {
+                "title": "Circle 2026 财年第三季度利润表",
+                "period": "2026 财年第三季度"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "cisco-q1-fy27",
+        "src": "data/datasets/cisco-q1-fy27.js",
+        "data": {
+          "name": "Cisco · Q1 FY27",
+          "company": "Cisco",
+          "meta": {
+            "title": "Cisco Q1 FY27 Income Statement",
+            "period": "Q1 FY27",
+            "periodNote": "Ending Oct. 2026"
+          },
+          "i18n": {
+            "zh": {
+              "name": "思科 · 2027 财年第一季度",
+              "meta": {
+                "title": "思科 2027 财年第一季度利润表",
+                "period": "2027 财年第一季度",
+                "periodNote": "截至 2026 年 10 月"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "cloudflare-q3-fy26",
+        "src": "data/datasets/cloudflare-q3-fy26.js",
+        "data": {
+          "name": "Cloudflare · Q3 FY26",
+          "company": "Cloudflare",
+          "meta": {
+            "title": "Cloudflare Q3 FY26 Income Statement",
+            "period": "Q3 FY26",
+            "periodNote": "Quarter ended Sep. 30, 2026"
+          },
+          "i18n": {
+            "zh": {
+              "name": "Cloudflare · 2026 财年第三季度",
+              "meta": {
+                "title": "Cloudflare 2026 财年第三季度利润表",
+                "period": "2026 财年第三季度",
+                "periodNote": "截至 2026 年 9 月 30 日"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "coreweave-q3-fy26",
+        "src": "data/datasets/coreweave-q3-fy26.js",
+        "data": {
+          "name": "CoreWeave · Q3 FY26",
+          "company": "CoreWeave",
+          "meta": {
+            "title": "CoreWeave Q3 FY26 Income Statement",
+            "period": "Q3 FY26"
+          },
+          "i18n": {
+            "zh": {
+              "name": "CoreWeave · 2026 财年第三季度",
+              "meta": {
+                "title": "CoreWeave 2026 财年第三季度利润表",
+                "period": "2026 财年第三季度"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "coupang-q3-fy26",
+        "src": "data/datasets/coupang-q3-fy26.js",
+        "data": {
+          "name": "Coupang · Q3 FY26",
+          "company": "Coupang",
+          "meta": {
+            "title": "Coupang Q3 FY26 Income Statement",
+            "period": "Q3 FY26",
+            "periodNote": "Q3 FY26 (Source-stated)"
+          },
+          "i18n": {
+            "zh": {
+              "name": "酷澎 · 2026 财年第三季度",
+              "meta": {
+                "title": "酷澎 2026 财年第三季度利润表",
+                "period": "2026 财年第三季度",
+                "periodNote": "2026 财年第三季度（原图标注）"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "crowdstrike-q3-fy27",
+        "src": "data/datasets/crowdstrike-q3-fy27.js",
+        "data": {
+          "name": "CrowdStrike · Q3 FY27",
+          "company": "CrowdStrike",
+          "meta": {
+            "title": "CrowdStrike Q3 FY27 Income Statement",
+            "period": "Q3 FY27",
+            "periodNote": "Ending Oct. 2026"
+          },
+          "i18n": {
+            "zh": {
+              "name": "CrowdStrike · 2027 财年第三季度",
+              "meta": {
+                "title": "CrowdStrike 2027 财年第三季度利润表",
+                "period": "2027 财年第三季度",
+                "periodNote": "截至 2026 年 10 月"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "datadog-q3-fy26",
+        "src": "data/datasets/datadog-q3-fy26.js",
+        "data": {
+          "name": "Datadog · Q3 FY26",
+          "company": "Datadog",
+          "meta": {
+            "title": "Datadog Q3 FY26 Income Statement",
+            "period": "Q3 FY26",
+            "periodNote": "Quarter ended Sep. 30, 2026"
+          },
+          "i18n": {
+            "zh": {
+              "name": "Datadog · 2026 财年第三季度",
+              "meta": {
+                "title": "Datadog 2026 财年第三季度利润表",
+                "period": "2026 财年第三季度",
+                "periodNote": "截至 2026 年 9 月 30 日的季度"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "dell-q3-fy27",
+        "src": "data/datasets/dell-q3-fy27.js",
+        "data": {
+          "name": "Dell · Q3 FY27",
+          "company": "Dell",
+          "meta": {
+            "title": "DELL Q3 FY27 Income Statement",
+            "period": "Q3 FY27",
+            "periodNote": "Ending Oct. 2026"
+          },
+          "i18n": {
+            "zh": {
+              "name": "Dell · 2027 财年第三季度",
+              "meta": {
+                "title": "Dell 2027 财年第三季度利润表",
+                "period": "2027 财年第三季度",
+                "periodNote": "截至 2026 年 10 月"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "digital-ocean-q3-fy26",
+        "src": "data/datasets/digital-ocean-q3-fy26.js",
+        "data": {
+          "name": "DigitalOcean · Q3 FY26",
+          "company": "DigitalOcean",
+          "meta": {
+            "title": "DigitalOcean Q3 FY26 Income Statement",
+            "period": "Q3 FY26"
+          },
+          "i18n": {
+            "zh": {
+              "name": "DigitalOcean · 2026 财年第三季度",
+              "meta": {
+                "title": "DigitalOcean 2026 财年第三季度利润表",
+                "period": "2026 财年第三季度"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "dlocal-q3-fy26",
+        "src": "data/datasets/dlocal-q3-fy26.js",
+        "data": {
+          "name": "dLocal · Q3 FY26",
+          "company": "dLocal",
+          "meta": {
+            "title": "dLocal Q3 FY26 Income Statement",
+            "period": "Q3 FY26"
+          },
+          "i18n": {
+            "zh": {
+              "name": "dLocal · 2026 财年第三季度",
+              "meta": {
+                "title": "dLocal 2026 财年第三季度利润表",
+                "period": "2026 财年第三季度"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "docebo-q3-fy26",
+        "src": "data/datasets/docebo-q3-fy26.js",
+        "data": {
+          "name": "Docebo · Q3 FY26",
+          "company": "Docebo",
+          "meta": {
+            "title": "Docebo Q3 FY26 Income Statement",
+            "period": "Q3 FY26"
+          },
+          "i18n": {
+            "zh": {
+              "name": "Docebo · 2026 财年第三季度",
+              "meta": {
+                "title": "Docebo 2026 财年第三季度利润表",
+                "period": "2026 财年第三季度"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "doordash-q3-fy26",
+        "src": "data/datasets/doordash-q3-fy26.js",
+        "data": {
+          "name": "DoorDash · Q3 FY26",
+          "company": "DoorDash",
+          "meta": {
+            "title": "DoorDash Q3 FY26 Income Statement",
+            "period": "Q3 FY26"
+          },
+          "i18n": {
+            "zh": {
+              "name": "DoorDash · 2026 财年第三季度",
+              "meta": {
+                "title": "DoorDash 2026 财年第三季度利润表",
+                "period": "2026 财年第三季度"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "draftkings-q3-fy26",
+        "src": "data/datasets/draftkings-q3-fy26.js",
+        "data": {
+          "name": "DraftKings · Q3 FY26",
+          "company": "DraftKings",
+          "meta": {
+            "title": "DraftKings Q3 FY26 Income Statement",
+            "period": "Q3 FY26"
+          },
+          "i18n": {
+            "zh": {
+              "name": "DraftKings · 2026 财年第三季度",
+              "meta": {
+                "title": "DraftKings 2026 财年第三季度利润表",
+                "period": "2026 财年第三季度"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "duolingo-q3-fy26",
+        "src": "data/datasets/duolingo-q3-fy26.js",
+        "data": {
+          "name": "Duolingo · Q3 FY26",
+          "company": "Duolingo",
+          "meta": {
+            "title": "Duolingo Q3 FY26 Income Statement",
+            "period": "Q3 FY26"
+          },
+          "i18n": {
+            "zh": {
+              "name": "Duolingo · 2026 财年第三季度",
+              "meta": {
+                "title": "Duolingo 2026 财年第三季度利润表",
+                "period": "2026 财年第三季度"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "dynatrace-q2-fy27",
+        "src": "data/datasets/dynatrace-q2-fy27.js",
+        "data": {
+          "name": "Dynatrace · Q2 FY27",
+          "company": "Dynatrace",
+          "meta": {
+            "title": "Dynatrace Q2 FY27 Income Statement",
+            "period": "Q2 FY27",
+            "periodNote": "Ending Sep. 2026"
+          },
+          "i18n": {
+            "zh": {
+              "name": "Dynatrace · 2027 财年第二季度",
+              "meta": {
+                "title": "Dynatrace 2027 财年第二季度利润表",
+                "period": "2027 财年第二季度",
+                "periodNote": "截至 2026 年 9 月"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "elastic-q2-fy27",
+        "src": "data/datasets/elastic-q2-fy27.js",
+        "data": {
+          "name": "Elastic · Q2 FY27",
+          "company": "Elastic",
+          "meta": {
+            "title": "Elastic Q2 FY27 Income Statement",
+            "period": "Q2 FY27",
+            "periodNote": "Ending Oct. 2026"
+          },
+          "i18n": {
+            "zh": {
+              "name": "Elastic · 2027 财年第二季度",
+              "meta": {
+                "title": "Elastic 2027 财年第二季度利润表",
+                "period": "2027 财年第二季度",
+                "periodNote": "截至 2026 年 10 月"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "expedia-q3-fy26",
+        "src": "data/datasets/expedia-q3-fy26.js",
+        "data": {
+          "name": "Expedia · Q3 FY26",
+          "company": "Expedia",
+          "meta": {
+            "title": "Expedia Q3 FY26 Income Statement",
+            "period": "Q3 FY26"
+          },
+          "i18n": {
+            "zh": {
+              "name": "Expedia · 2026 财年第三季度",
+              "meta": {
+                "title": "Expedia 2026 财年第三季度利润表",
+                "period": "2026 财年第三季度"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "ferrari-q3-fy26",
+        "src": "data/datasets/ferrari-q3-fy26.js",
+        "data": {
+          "name": "Ferrari · Q3 FY26",
+          "company": "Ferrari",
+          "meta": {
+            "title": "Ferrari Q3 FY26 Income Statement"
+          },
+          "i18n": {
+            "zh": {
+              "name": "法拉利 · 2026 财年第三季度",
+              "meta": {
+                "title": "法拉利 2026 财年第三季度利润表"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "figma-q3-fy26",
+        "src": "data/datasets/figma-q3-fy26.js",
+        "data": {
+          "name": "Figma · Q3 FY26",
+          "company": "Figma",
+          "meta": {
+            "title": "Figma Q3 FY26 Income Statement",
+            "period": "Q3 FY26"
+          },
+          "i18n": {
+            "zh": {
+              "name": "Figma · 2026 财年第三季度",
+              "meta": {
+                "title": "Figma 2026 财年第三季度利润表",
+                "period": "2026 财年第三季度"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "fiserv-q3-fy26",
+        "src": "data/datasets/fiserv-q3-fy26.js",
+        "data": {
+          "name": "Fiserv · Q3 FY26",
+          "company": "Fiserv",
+          "meta": {
+            "title": "Fiserv Q3 FY26 Income Statement",
+            "period": "Q3 FY26"
+          },
+          "i18n": {
+            "zh": {
+              "name": "Fiserv · 2026 财年第三季度",
+              "meta": {
+                "title": "Fiserv 2026 财年第三季度利润表",
+                "period": "2026 财年第三季度"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "flutter-q3-fy26",
+        "src": "data/datasets/flutter-q3-fy26.js",
+        "data": {
+          "name": "Flutter Entertainment · Q3 FY26",
+          "company": "Flutter Entertainment",
+          "meta": {
+            "title": "Flutter Q3 FY26 Income Statement",
+            "period": "Q3 FY26"
+          },
+          "i18n": {
+            "zh": {
+              "name": "Flutter Entertainment · 2026 财年第三季度",
+              "meta": {
+                "title": "Flutter 2026 财年第三季度利润表",
+                "period": "2026 财年第三季度"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "fox-q1-fy27",
+        "src": "data/datasets/fox-q1-fy27.js",
+        "data": {
+          "name": "FOX · Q1 FY27",
+          "company": "FOX",
+          "meta": {
+            "title": "FOX Q1 FY27 Income Statement",
+            "period": "Q1 FY27",
+            "periodNote": "Ending Sep. 2026"
+          },
+          "i18n": {
+            "zh": {
+              "name": "FOX · 2027 财年第一季度",
+              "meta": {
+                "title": "FOX 2027 财年第一季度利润表",
+                "period": "2027 财年第一季度",
+                "periodNote": "截至 2026 年 9 月"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "global-e-q3-fy26",
+        "src": "data/datasets/global-e-q3-fy26.js",
+        "data": {
+          "name": "Global-e · Q3 FY26",
+          "company": "Global-e",
+          "meta": {
+            "title": "Global-e Q3 FY26 Income Statement",
+            "period": "Q3 FY26"
+          },
+          "i18n": {
+            "zh": {
+              "name": "Global-e · 2026 财年第三季度",
+              "meta": {
+                "title": "Global-e 2026 财年第三季度利润表",
+                "period": "2026 财年第三季度"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "global-payments-q3-fy26",
+        "src": "data/datasets/global-payments-q3-fy26.js",
+        "data": {
+          "name": "Global Payments · Q3 FY26",
+          "company": "Global Payments",
+          "meta": {
+            "title": "Global Payment Q3 FY26 Income Statement",
+            "period": "Q3 FY26",
+            "periodNote": "Ending Sep. 2026"
+          },
+          "i18n": {
+            "zh": {
+              "name": "Global Payments · 2026 财年第三季度",
+              "meta": {
+                "title": "Global Payments 2026 财年第三季度利润表",
+                "period": "2026 财年第三季度",
+                "periodNote": "截至 2026 年 9 月"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "grab-q3-fy26",
+        "src": "data/datasets/grab-q3-fy26.js",
+        "data": {
+          "name": "Grab · Q3 FY26",
+          "company": "Grab",
+          "meta": {
+            "title": "Grab Q3 FY26 Income Statement",
+            "period": "Q3 FY26"
+          },
+          "i18n": {
+            "zh": {
+              "name": "Grab · 2026 财年第三季度",
+              "meta": {
+                "title": "Grab 2026 财年第三季度利润表",
+                "period": "2026 财年第三季度"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "hims-hers-q3-fy26",
+        "src": "data/datasets/hims-hers-q3-fy26.js",
+        "data": {
+          "name": "Hims & Hers · Q3 FY26",
+          "company": "Hims & Hers",
+          "meta": {
+            "title": "Hims & Hers Q3 FY26 Income Statement",
+            "period": "Q3 FY26",
+            "periodNote": "Quarter ended Sep. 30, 2026"
+          },
+          "i18n": {
+            "zh": {
+              "name": "Hims & Hers · 2026 财年第三季度",
+              "meta": {
+                "title": "Hims & Hers 2026 财年第三季度利润表",
+                "period": "2026 财年第三季度",
+                "periodNote": "截至 2026 年 9 月 30 日"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "home-depot-q3-fy26",
+        "src": "data/datasets/home-depot-q3-fy26.js",
+        "data": {
+          "name": "Home Depot · Q3 FY26",
+          "company": "Home Depot",
+          "meta": {
+            "title": "Home Depot Q3 FY26 Income Statement",
+            "period": "Q3 FY26",
+            "periodNote": "Ending Oct. 2026"
+          },
+          "i18n": {
+            "zh": {
+              "name": "家得宝 · 2026 财年第三季度",
+              "meta": {
+                "title": "家得宝 2026 财年第三季度利润表",
+                "period": "2026 财年第三季度",
+                "periodNote": "截至 2026 年 10 月"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "hp-q4-fy26",
+        "src": "data/datasets/hp-q4-fy26.js",
+        "data": {
+          "name": "HP - Q4 FY26",
+          "company": "HP",
+          "meta": {
+            "title": "HP Q4 FY26 Income Statement",
+            "period": "Q4 FY26",
+            "periodNote": "Ending Oct. 2026"
+          },
+          "i18n": {
+            "zh": {
+              "name": "惠普 · 2026 财年第四季度",
+              "meta": {
+                "title": "HP 2026 财年第四季度利润表",
+                "period": "2026 财年第四季度",
+                "periodNote": "截至 2026 年 10 月"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "hpe-q4-fy26",
+        "src": "data/datasets/hpe-q4-fy26.js",
+        "data": {
+          "name": "HPE · Q4 FY26",
+          "company": "HPE",
+          "meta": {
+            "title": "HPE Q4 FY26 Income Statement",
+            "period": "Q4 FY26",
+            "periodNote": "Ending Oct. 2026"
+          },
+          "i18n": {
+            "zh": {
+              "name": "HPE · 2026 财年第四季度",
+              "meta": {
+                "title": "HPE 2026 财年第四季度利润表",
+                "period": "2026 财年第四季度",
+                "periodNote": "截至 2026 年 10 月"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "hubspot-q3-fy26",
+        "src": "data/datasets/hubspot-q3-fy26.js",
+        "data": {
+          "name": "HubSpot · Q3 FY26",
+          "company": "HubSpot",
+          "meta": {
+            "title": "HubSpot Q3 FY26 Income Statement",
+            "period": "Q3 FY26",
+            "periodNote": "Ending Sep. 2026"
+          },
+          "i18n": {
+            "zh": {
+              "name": "HubSpot · 2026 财年第三季度",
+              "meta": {
+                "title": "HubSpot 2026 财年第三季度利润表",
+                "period": "2026 财年第三季度",
+                "periodNote": "截至 2026 年 9 月"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "instacart-q3-fy26",
+        "src": "data/datasets/instacart-q3-fy26.js",
+        "data": {
+          "name": "Instacart · Q3 FY26",
+          "company": "Instacart",
+          "meta": {
+            "title": "Instacart Q3 FY26 Income Statement",
+            "period": "Q3 FY26",
+            "periodNote": "Ending Sep. 2026"
+          },
+          "i18n": {
+            "zh": {
+              "name": "Instacart · 2026 财年第三季度",
+              "meta": {
+                "title": "Instacart 2026 财年第三季度利润表",
+                "period": "2026 财年第三季度",
+                "periodNote": "截至 2026 年 9 月"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "intuit-q1-fy27",
+        "src": "data/datasets/intuit-q1-fy27.js",
+        "data": {
+          "name": "Intuit · Q1 FY27",
+          "company": "Intuit",
+          "meta": {
+            "title": "Intuit Q1 FY27 Income Statement",
+            "period": "Q1 FY27",
+            "periodNote": "Ending Oct. 2026"
+          },
+          "i18n": {
+            "zh": {
+              "name": "Intuit · 2027 财年第一季度",
+              "meta": {
+                "title": "Intuit 2027 财年第一季度利润表",
+                "period": "2027 财年第一季度",
+                "periodNote": "截至 2026 年 10 月"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "jd-com-q3-fy26",
+        "src": "data/datasets/jd-com-q3-fy26.js",
+        "data": {
+          "name": "JD.com · Q3 FY26",
+          "company": "JD.com",
+          "meta": {
+            "title": "JD.com Q3 FY26 Income Statement",
+            "period": "Q3 FY26"
+          },
+          "i18n": {
+            "zh": {
+              "name": "JD.com · 2026 财年第三季度",
+              "meta": {
+                "title": "JD.com 2026 财年第三季度利润表",
+                "period": "2026 财年第三季度"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "klarna-q3-fy26",
+        "src": "data/datasets/klarna-q3-fy26.js",
+        "data": {
+          "name": "Klarna · Q3 FY26",
+          "company": "Klarna",
+          "meta": {
+            "title": "Klarna Q3 FY26 Income Statement",
+            "period": "Q3 FY26"
+          },
+          "i18n": {
+            "zh": {
+              "name": "Klarna · 2026 财年第三季度",
+              "meta": {
+                "title": "Klarna 2026 财年第三季度利润表",
+                "period": "2026 财年第三季度"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "klaviyo-q3-fy26",
+        "src": "data/datasets/klaviyo-q3-fy26.js",
+        "data": {
+          "name": "Klaviyo · Q3 FY26",
+          "company": "Klaviyo",
+          "meta": {
+            "title": "Klaviyo Q3 FY26 Income Statement",
+            "period": "Q3 FY26"
+          },
+          "i18n": {
+            "zh": {
+              "name": "Klaviyo · 2026 财年第三季度",
+              "meta": {
+                "title": "Klaviyo 2026 财年第三季度利润表",
+                "period": "2026 财年第三季度"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "kraft-heinz-q3-fy26",
+        "src": "data/datasets/kraft-heinz-q3-fy26.js",
+        "data": {
+          "name": "Kraft Heinz · Q3 FY26",
+          "company": "Kraft Heinz",
+          "meta": {
+            "title": "Kraft Heinz Q3 FY26 Income Statement",
+            "period": "Q3 FY26"
+          },
+          "i18n": {
+            "zh": {
+              "name": "卡夫亨氏 · 2026 财年第三季度",
+              "meta": {
+                "title": "卡夫亨氏 2026 财年第三季度利润表",
+                "period": "2026 财年第三季度"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "lenovo-q2-fy27",
+        "src": "data/datasets/lenovo-q2-fy27.js",
+        "data": {
+          "name": "Lenovo · Q2 FY27",
+          "company": "Lenovo",
+          "meta": {
+            "title": "Lenovo Q2 FY27 Income Statement",
+            "period": "Q2 FY27",
+            "periodNote": "Ending Sept. 2026"
+          },
+          "i18n": {
+            "zh": {
+              "name": "联想 · 2027 财年第二季度",
+              "meta": {
+                "title": "联想 2027 财年第二季度利润表",
+                "period": "2027 财年第二季度",
+                "periodNote": "截至 2026 年 9 月"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "live-nation-q3-fy26",
+        "src": "data/datasets/live-nation-q3-fy26.js",
+        "data": {
+          "name": "Live Nation · Q3 FY26",
+          "company": "Live Nation",
+          "meta": {
+            "title": "Live Nation Q3 FY26 Income Statement",
+            "period": "Q3 FY26",
+            "periodNote": "Ending Sep. 2026"
+          },
+          "i18n": {
+            "zh": {
+              "name": "Live Nation · 2026 财年第三季度",
+              "meta": {
+                "title": "Live Nation 2026 财年第三季度利润表",
+                "period": "2026 财年第三季度",
+                "periodNote": "截至 2026 年 9 月"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "marriott-q3-fy26",
+        "src": "data/datasets/marriott-q3-fy26.js",
+        "data": {
+          "name": "Marriott · Q3 FY26",
+          "company": "Marriott",
+          "meta": {
+            "title": "Marriott Q3 FY26 Income Statement",
+            "period": "Q3 FY26",
+            "periodNote": "Quarter ended Sep. 30, 2026"
+          },
+          "i18n": {
+            "zh": {
+              "name": "Marriott · 2026 财年第三季度",
+              "meta": {
+                "title": "Marriott 2026 财年第三季度利润表",
+                "period": "2026 财年第三季度",
+                "periodNote": "截至 2026 年 9 月 30 日的季度"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "match-group-q3-fy26",
+        "src": "data/datasets/match-group-q3-fy26.js",
+        "data": {
+          "name": "Match Group · Q3 FY26",
+          "company": "Match Group",
+          "meta": {
+            "title": "Match Group Q3 FY26 Income Statement",
+            "period": "Q3 FY26",
+            "periodNote": "Ending Sep. 2026"
+          },
+          "i18n": {
+            "zh": {
+              "name": "Match Group · 2026 财年第三季度",
+              "meta": {
+                "title": "Match Group 2026 财年第三季度利润表",
+                "period": "2026 财年第三季度",
+                "periodNote": "截至 2026 年 9 月"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "mcdonald-s-q3-fy26",
+        "src": "data/datasets/mcdonald-s-q3-fy26.js",
+        "data": {
+          "name": "McDonald's · Q3 FY26",
+          "company": "McDonald's",
+          "meta": {
+            "title": "McDonald’s Q3 FY26 Income Statement",
+            "period": "Q3 FY26"
+          },
+          "i18n": {
+            "zh": {
+              "name": "麦当劳 · 2026 财年第三季度",
+              "meta": {
+                "title": "麦当劳 2026 财年第三季度利润表",
+                "period": "2026 财年第三季度"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "mercadolibre-q3-fy26",
+        "src": "data/datasets/mercadolibre-q3-fy26.js",
+        "data": {
+          "name": "MercadoLibre Q3 FY26 Income Statement",
+          "company": "MercadoLibre",
+          "meta": {
+            "title": "MercadoLibre Q3 FY26 Income Statement",
+            "period": "Q3 FY26"
+          },
+          "i18n": {
+            "zh": {
+              "name": "美客多 · 2026 财年第三季度",
+              "meta": {
+                "title": "美客多 2026 财年第三季度利润表",
+                "period": "2026 财年第三季度"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "monday-com-q3-fy26",
+        "src": "data/datasets/monday-com-q3-fy26.js",
+        "data": {
+          "name": "Monday.com · Q3 FY26",
+          "company": "Monday.com",
+          "meta": {
+            "title": "Monday.com Q3 FY26 Income Statement",
+            "period": "Q3 FY26"
+          },
+          "i18n": {
+            "zh": {
+              "name": "Monday.com · 2026 财年第三季度",
+              "meta": {
+                "title": "Monday.com 2026 财年第三季度利润表",
+                "period": "2026 财年第三季度"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "nebius-q3-fy26",
+        "src": "data/datasets/nebius-q3-fy26.js",
+        "data": {
+          "name": "Nebius · Q3 FY26",
+          "company": "Nebius",
+          "meta": {
+            "title": "Nebius Q3 FY26 Income Statement",
+            "period": "Q3 FY26"
+          },
+          "i18n": {
+            "zh": {
+              "name": "Nebius · 2026 财年第三季度",
+              "meta": {
+                "title": "Nebius 2026 财年第三季度利润表",
+                "period": "2026 财年第三季度"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "netease-q3-fy26",
+        "src": "data/datasets/netease-q3-fy26.js",
+        "data": {
+          "name": "NetEase · Q3 FY26",
+          "company": "NetEase",
+          "meta": {
+            "title": "NetEase Q3 FY26 Income Statement",
+            "period": "Q3 FY26",
+            "periodNote": "Ending Sep. 2026"
+          },
+          "i18n": {
+            "zh": {
+              "name": "网易 · 2026 财年第三季度",
+              "meta": {
+                "title": "NetEase 2026 财年第三季度利润表",
+                "period": "2026 财年第三季度",
+                "periodNote": "截至 2026 年 9 月"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "nintendo-h1-fy27",
+        "src": "data/datasets/nintendo-h1-fy27.js",
+        "data": {
+          "name": "Nintendo · H1 FY27",
+          "company": "Nintendo",
+          "meta": {
+            "title": "Nintendo H1 FY27 Income Statement",
+            "period": "H1 FY27",
+            "periodNote": "Ending Sept. 2026"
+          },
+          "i18n": {
+            "zh": {
+              "name": "Nintendo · 2027 财年上半年",
+              "meta": {
+                "title": "Nintendo 2027 财年上半年利润表",
+                "period": "2027 财年上半年",
+                "periodNote": "截至 2026 年 9 月"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "novo-nordisk-q3-fy26",
+        "src": "data/datasets/novo-nordisk-q3-fy26.js",
+        "data": {
+          "name": "Novo Nordisk · Q3 FY26",
+          "company": "Novo Nordisk",
+          "meta": {
+            "title": "Novo Nordisk Q3 FY26 Income Statement",
+            "period": "in DKK"
+          },
+          "i18n": {
+            "zh": {
+              "name": "诺和诺德 · 2026 财年第三季度",
+              "meta": {
+                "title": "诺和诺德 2026 财年第三季度利润表",
+                "period": "单位：丹麦克朗"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "nu-q3-fy26",
+        "src": "data/datasets/nu-q3-fy26.js",
+        "data": {
+          "name": "Nu · Q3 FY26",
+          "company": "Nu",
+          "meta": {
+            "title": "Nu Q3 FY26 Income Statement",
+            "period": "Q3 FY26",
+            "periodNote": "Ending Sep. 2026"
+          },
+          "i18n": {
+            "zh": {
+              "name": "Nu · 2026 财年第三季度",
+              "meta": {
+                "title": "Nu 2026 财年第三季度利润表",
+                "period": "2026 财年第三季度",
+                "periodNote": "截至 2026 年 9 月"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "nutanix-q1-fy27",
+        "src": "data/datasets/nutanix-q1-fy27.js",
+        "data": {
+          "name": "Nutanix · Q1 FY27",
+          "company": "Nutanix",
+          "meta": {
+            "title": "Nutanix Q1 FY27 Income Statement",
+            "period": "Q1 FY27",
+            "periodNote": "Ending Oct. 2026"
+          },
+          "i18n": {
+            "zh": {
+              "name": "Nutanix · 2027 财年第一季度",
+              "meta": {
+                "title": "Nutanix 2027 财年第一季度利润表",
+                "period": "2027 财年第一季度",
+                "periodNote": "截至 2026 年 10 月"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "nvidia-q3-fy27",
+        "src": "data/datasets/nvidia-q3-fy27.js",
+        "data": {
+          "name": "NVIDIA · Q3 FY27",
+          "company": "NVIDIA",
+          "meta": {
+            "title": "NVIDIA Q3 FY27 Income Statement",
+            "period": "Q3 FY27",
+            "periodNote": "Ending Oct. 2026"
+          },
+          "i18n": {
+            "zh": {
+              "name": "NVIDIA · 2027 财年第三季度",
+              "meta": {
+                "title": "NVIDIA 2027 财年第三季度利润表",
+                "period": "2027 财年第三季度",
+                "periodNote": "截至 2026 年 10 月"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "nyt-q3-fy26",
+        "src": "data/datasets/nyt-q3-fy26.js",
+        "data": {
+          "name": "The NYT · Q3 FY26",
+          "company": "The New York Times Company",
+          "meta": {
+            "title": "The NYT Q3 FY26 Income Statement",
+            "period": "Q3 FY26"
+          },
+          "i18n": {
+            "zh": {
+              "name": "The NYT · 2026 财年第三季度",
+              "meta": {
+                "title": "The NYT 2026 财年第三季度利润表",
+                "period": "2026 财年第三季度"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "on-q3-fy26",
+        "src": "data/datasets/on-q3-fy26.js",
+        "data": {
+          "name": "On · Q3 FY26",
+          "company": "On",
+          "meta": {
+            "title": "On Q3 FY26 Income Statement",
+            "period": "Q3 FY26",
+            "periodNote": "Ending Sep. 2026"
+          },
+          "i18n": {
+            "zh": {
+              "name": "On · 2026 财年第三季度",
+              "meta": {
+                "title": "On 2026 财年第三季度利润表",
+                "period": "2026 财年第三季度",
+                "periodNote": "截至 2026 年 9 月"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "palantir-q3-fy26",
+        "src": "data/datasets/palantir-q3-fy26.js",
+        "data": {
+          "name": "Palantir · Q3 FY26",
+          "company": "Palantir",
+          "meta": {
+            "title": "Palantir Q3 FY26 Income Statement",
+            "period": "Q3 FY26",
+            "periodNote": "Ending Sep. 2026"
+          },
+          "i18n": {
+            "zh": {
+              "name": "Palantir · 2026 财年第三季度",
+              "meta": {
+                "title": "Palantir 2026 财年第三季度利润表",
+                "period": "2026 财年第三季度",
+                "periodNote": "截至 2026 年 9 月"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "palo-alto-q1-fy27",
+        "src": "data/datasets/palo-alto-q1-fy27.js",
+        "data": {
+          "name": "Palo Alto Networks · Q1 FY27",
+          "company": "Palo Alto Networks",
+          "meta": {
+            "title": "Palo Alto Q1 FY27 Income Statement",
+            "period": "Q1 FY27",
+            "periodNote": "Ending Oct. 2026"
+          },
+          "i18n": {
+            "zh": {
+              "name": "帕洛阿尔托网络 · 2027 财年第一季度",
+              "meta": {
+                "title": "帕洛阿尔托网络 2027 财年第一季度利润表",
+                "period": "2027 财年第一季度",
+                "periodNote": "截至 2026 年 10 月"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "paramount-q3-fy26",
+        "src": "data/datasets/paramount-q3-fy26.js",
+        "data": {
+          "name": "Paramount · Q3 FY26",
+          "company": "Paramount",
+          "meta": {
+            "title": "Paramount Q3 FY26 Income Statement",
+            "period": "Q3 FY26",
+            "periodNote": "Quarter ended Sep. 30, 2026"
+          },
+          "i18n": {
+            "zh": {
+              "name": "Paramount · 2026 财年第三季度",
+              "meta": {
+                "title": "Paramount 2026 财年第三季度利润表",
+                "period": "2026 财年第三季度",
+                "periodNote": "截至 2026 年 9 月 30 日的季度"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "paycom-q3-fy26",
+        "src": "data/datasets/paycom-q3-fy26.js",
+        "data": {
+          "name": "Paycom · Q3 FY26",
+          "company": "Paycom",
+          "meta": {
+            "title": "Paycom Q3 FY26 Income Statement",
+            "period": "Q3 FY26",
+            "periodNote": "Ending Sep. 2026"
+          },
+          "i18n": {
+            "zh": {
+              "name": "Paycom · 2026 财年第三季度",
+              "meta": {
+                "title": "Paycom 2026 财年第三季度利润表",
+                "period": "2026 财年第三季度",
+                "periodNote": "截至 2026 年 9 月"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "pdd-holdings-q3-fy26",
+        "src": "data/datasets/pdd-holdings-q3-fy26.js",
+        "data": {
+          "name": "PDD Holdings · Q3 FY26",
+          "company": "PDD Holdings",
+          "meta": {
+            "title": "PDD Holdings Q3 FY26 Income Statement",
+            "period": "Q3 FY26"
+          },
+          "i18n": {
+            "zh": {
+              "name": "PDD Holdings · 2026 财年第三季度",
+              "meta": {
+                "title": "PDD Holdings 2026 财年第三季度利润表",
+                "period": "2026 财年第三季度"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "peloton-q1-fy27",
+        "src": "data/datasets/peloton-q1-fy27.js",
+        "data": {
+          "name": "Peloton · Q1 FY27",
+          "company": "Peloton",
+          "meta": {
+            "title": "Peloton Q1 FY27 Income Statement",
+            "period": "Q1 FY27",
+            "periodNote": "Ending Sep. 2026"
+          },
+          "i18n": {
+            "zh": {
+              "name": "Peloton · 2027 财年第一季度",
+              "meta": {
+                "title": "Peloton 2027 财年第一季度利润表",
+                "period": "2027 财年第一季度",
+                "periodNote": "截至 2026 年 9 月"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "pfizer-q3-fy26",
+        "src": "data/datasets/pfizer-q3-fy26.js",
+        "data": {
+          "name": "Pfizer · Q3 FY26",
+          "company": "Pfizer",
+          "meta": {
+            "title": "Pfizer Q3 FY26 Income Statement",
+            "period": "Q3 FY26",
+            "periodNote": "Quarter ended Sep. 27, 2026"
+          },
+          "i18n": {
+            "zh": {
+              "name": "辉瑞 · 2026 财年第三季度",
+              "meta": {
+                "title": "辉瑞 2026 财年第三季度利润表",
+                "period": "2026 财年第三季度",
+                "periodNote": "截至 2026 年 9 月 27 日"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "procore-q3-fy26",
+        "src": "data/datasets/procore-q3-fy26.js",
+        "data": {
+          "name": "Procore · Q3 FY26",
+          "company": "Procore",
+          "meta": {
+            "title": "Procore Q3 FY26 Income Statement",
+            "period": "Q3 FY26",
+            "periodNote": "Ending Sep. 2026"
+          },
+          "i18n": {
+            "zh": {
+              "name": "Procore · 2026 财年第三季度",
+              "meta": {
+                "title": "Procore 2026 财年第三季度利润表",
+                "period": "2026 财年第三季度",
+                "periodNote": "截至 2026 年 9 月"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "qualcomm-q4-fy26",
+        "src": "data/datasets/qualcomm-q4-fy26.js",
+        "data": {
+          "name": "Qualcomm · Q4 FY26",
+          "company": "Qualcomm",
+          "meta": {
+            "title": "Qualcomm Q4 FY26 Income Statement",
+            "period": "Q4 FY26",
+            "periodNote": "Ending Sep. 2026"
+          },
+          "i18n": {
+            "zh": {
+              "name": "Qualcomm · 2026 财年第四季度",
+              "meta": {
+                "title": "Qualcomm 2026 财年第四季度利润表",
+                "period": "2026 财年第四季度",
+                "periodNote": "截至 2026 年 9 月"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "rbi-q3-fy26",
+        "src": "data/datasets/rbi-q3-fy26.js",
+        "data": {
+          "name": "RBI · Q3 FY26",
+          "company": "Restaurant Brands International",
+          "meta": {
+            "title": "RBI Q3 FY26 Income Statement",
+            "period": "Q3 FY26"
+          },
+          "i18n": {
+            "zh": {
+              "name": "RBI · 2026 财年第三季度",
+              "meta": {
+                "title": "RBI 2026 财年第三季度利润表",
+                "period": "2026 财年第三季度"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "sea-q3-fy26",
+        "src": "data/datasets/sea-q3-fy26.js",
+        "data": {
+          "name": "Sea · Q3 FY26",
+          "company": "Sea",
+          "meta": {
+            "title": "Sea Q3 FY26 Income Statement",
+            "period": "Q3 FY26",
+            "periodNote": "Ending Sep. 2026"
+          },
+          "i18n": {
+            "zh": {
+              "name": "Sea · 2026 财年第三季度",
+              "meta": {
+                "title": "Sea 2026 财年第三季度利润表",
+                "period": "2026 财年第三季度",
+                "periodNote": "截至 2026 年 9 月"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "shopify-q3-fy26",
+        "src": "data/datasets/shopify-q3-fy26.js",
+        "data": {
+          "name": "Shopify · Q3 FY26",
+          "company": "Shopify",
+          "meta": {
+            "title": "Shopify Q3 FY26 Income Statement",
+            "period": "Q3 FY26",
+            "periodNote": "Quarter ended Sep. 30, 2026"
+          },
+          "i18n": {
+            "zh": {
+              "name": "Shopify · 2026 财年第三季度",
+              "meta": {
+                "title": "Shopify 2026 财年第三季度利润表",
+                "period": "2026 财年第三季度",
+                "periodNote": "截至 2026 年 9 月 30 日的季度"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "snap-q3-fy26",
+        "src": "data/datasets/snap-q3-fy26.js",
+        "data": {
+          "name": "Snap · Q3 FY26",
+          "company": "Snap",
+          "meta": {
+            "title": "Snap Q3 FY26 Income Statement",
+            "period": "Q3 FY26",
+            "periodNote": "Ending Sep. 2026"
+          },
+          "i18n": {
+            "zh": {
+              "name": "Snap · 2026 财年第三季度",
+              "meta": {
+                "title": "Snap 2026 财年第三季度利润表",
+                "period": "2026 财年第三季度",
+                "periodNote": "截至 2026 年 9 月"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "sony-q2-fy26",
+        "src": "data/datasets/sony-q2-fy26.js",
+        "data": {
+          "name": "Sony · Q2 FY26",
+          "company": "Sony",
+          "meta": {
+            "title": "Sony Q2 FY26 Income Statement",
+            "period": "Q2 FY26",
+            "periodNote": "Ending Sep. 2026"
+          },
+          "i18n": {
+            "zh": {
+              "name": "Sony · 2026 财年第二季度",
+              "meta": {
+                "title": "Sony 2026 财年第二季度利润表",
+                "period": "2026 财年第二季度",
+                "periodNote": "截至 2026 年 9 月"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "starbucks-q4-fy26",
+        "src": "data/datasets/starbucks-q4-fy26.js",
+        "data": {
+          "name": "Starbucks - Q4 FY26",
+          "company": "Starbucks",
+          "meta": {
+            "title": "Starbucks Q4 FY26 Income Statement",
+            "period": "Q4 FY26",
+            "periodNote": "Ending Sep. 2026"
+          },
+          "i18n": {
+            "zh": {
+              "name": "Starbucks · 2026 财年第四季度",
+              "meta": {
+                "title": "Starbucks 2026 财年第四季度利润表",
+                "period": "2026 财年第四季度",
+                "periodNote": "截至 2026 年 9 月"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "stoneco-q3-fy26",
+        "src": "data/datasets/stoneco-q3-fy26.js",
+        "data": {
+          "name": "StoneCo · Q3 FY26",
+          "company": "StoneCo",
+          "meta": {
+            "title": "StoneCo Q3 FY26 Income Statement",
+            "period": "Q3 FY26",
+            "periodNote": "Ending Sep. 2026"
+          },
+          "i18n": {
+            "zh": {
+              "name": "StoneCo · 2026 财年第三季度",
+              "meta": {
+                "title": "StoneCo 2026 财年第三季度利润表",
+                "period": "2026 财年第三季度",
+                "periodNote": "截至 2026 年 9 月"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "take-two-q2-fy27",
+        "src": "data/datasets/take-two-q2-fy27.js",
+        "data": {
+          "name": "Take-Two · Q2 FY27",
+          "company": "Take-Two",
+          "meta": {
+            "title": "Take-Two Q2 FY27 Income Statement",
+            "period": "Q2 FY27",
+            "periodNote": "Ending Sep. 2026"
+          },
+          "i18n": {
+            "zh": {
+              "name": "Take-Two · 2027 财年第二季度",
+              "meta": {
+                "title": "Take-Two 2027 财年第二季度利润表",
+                "period": "2027 财年第二季度",
+                "periodNote": "截至 2026 年 9 月"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "target-q3-fy26",
+        "src": "data/datasets/target-q3-fy26.js",
+        "data": {
+          "name": "Target · Q3 FY26",
+          "company": "Target",
+          "meta": {
+            "title": "Target Q3 FY26 Income Statement",
+            "period": "Q3 FY26",
+            "periodNote": "Ending Oct. 31, 2026"
+          },
+          "i18n": {
+            "zh": {
+              "name": "塔吉特 · 2026 财年第三季度",
+              "meta": {
+                "title": "塔吉特 2026 财年第三季度利润表",
+                "period": "2026 财年第三季度",
+                "periodNote": "截至 2026 年 10 月 31 日"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "tempus-ai-q3-fy26",
+        "src": "data/datasets/tempus-ai-q3-fy26.js",
+        "data": {
+          "name": "Tempus AI · Q3 FY26",
+          "company": "Tempus AI",
+          "meta": {
+            "title": "Tempus AI Q3 FY26 Income Statement",
+            "period": "Q3 FY26",
+            "periodNote": "Ending Sep. 2026"
+          },
+          "i18n": {
+            "zh": {
+              "name": "Tempus AI · 2026 财年第三季度",
+              "meta": {
+                "title": "Tempus AI 2026 财年第三季度利润表",
+                "period": "2026 财年第三季度",
+                "periodNote": "截至 2026 年 9 月"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "tencent-q3-fy26",
+        "src": "data/datasets/tencent-q3-fy26.js",
+        "data": {
+          "name": "Tencent · Q3 FY26",
+          "company": "Tencent",
+          "meta": {
+            "title": "Tencent Q3 FY26 Income Statement",
+            "period": "Q3 FY26",
+            "periodNote": "Ending Sep. 2026"
+          },
+          "i18n": {
+            "zh": {
+              "name": "Tencent · 2026 财年第三季度",
+              "meta": {
+                "title": "Tencent 2026 财年第三季度利润表",
+                "period": "2026 财年第三季度",
+                "periodNote": "截至 2026 年 9 月"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "the-trade-desk-q3-fy26",
+        "src": "data/datasets/the-trade-desk-q3-fy26.js",
+        "data": {
+          "name": "The Trade Desk · Q3 FY26",
+          "company": "The Trade Desk",
+          "meta": {
+            "title": "The Trade Desk Q3 FY26 Income Statement",
+            "period": "Q3 FY26"
+          },
+          "i18n": {
+            "zh": {
+              "name": "The Trade Desk · 2026 财年第三季度",
+              "meta": {
+                "title": "The Trade Desk 2026 财年第三季度利润表",
+                "period": "2026 财年第三季度"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "toast-q3-fy26",
+        "src": "data/datasets/toast-q3-fy26.js",
+        "data": {
+          "name": "Toast · Q3 FY26",
+          "company": "Toast",
+          "meta": {
+            "title": "Toast Q3 FY26 Income Statement",
+            "period": "Q3 FY26",
+            "periodNote": "Ending Sep. 2026"
+          },
+          "i18n": {
+            "zh": {
+              "name": "Toast · 2026 财年第三季度",
+              "meta": {
+                "title": "Toast 2026 财年第三季度利润表",
+                "period": "2026 财年第三季度",
+                "periodNote": "截至 2026 年 9 月"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "tripadvisor-q3-fy26",
+        "src": "data/datasets/tripadvisor-q3-fy26.js",
+        "data": {
+          "name": "Tripadvisor · Q3 FY26",
+          "company": "Tripadvisor",
+          "meta": {
+            "title": "Tripadvisor Q3 FY26 Income Statement",
+            "period": "Q3 FY26"
+          },
+          "i18n": {
+            "zh": {
+              "name": "猫途鹰 · 2026 财年第三季度",
+              "meta": {
+                "title": "猫途鹰 2026 财年第三季度利润表",
+                "period": "2026 财年第三季度"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "twilio-q3-fy26",
+        "src": "data/datasets/twilio-q3-fy26.js",
+        "data": {
+          "name": "Twilio · Q3 FY26",
+          "company": "Twilio",
+          "meta": {
+            "title": "Twilio Q3 FY26 Income Statement",
+            "period": "Q3 FY26"
+          },
+          "i18n": {
+            "zh": {
+              "name": "Twilio · 2026 财年第三季度",
+              "meta": {
+                "title": "Twilio 2026 财年第三季度利润表",
+                "period": "2026 财年第三季度"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "uber-q3-fy26",
+        "src": "data/datasets/uber-q3-fy26.js",
+        "data": {
+          "name": "Uber - Q3 FY26",
+          "company": "Uber",
+          "meta": {
+            "title": "Uber Q3 FY26 Income Statement"
+          },
+          "i18n": {
+            "zh": {
+              "name": "Uber · 2026 财年第三季度",
+              "meta": {
+                "title": "Uber 2026 财年第三季度利润表"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "ubisoft-h1-fy27",
+        "src": "data/datasets/ubisoft-h1-fy27.js",
+        "data": {
+          "name": "Ubisoft · H1 FY27",
+          "company": "Ubisoft",
+          "meta": {
+            "title": "Ubisoft H1 FY27 Income Statement",
+            "period": "H1 FY27",
+            "periodNote": "Ending Sept. 2026"
+          },
+          "i18n": {
+            "zh": {
+              "name": "育碧 · 2027 财年上半年",
+              "meta": {
+                "title": "育碧 2027 财年上半年利润表",
+                "period": "2027 财年上半年",
+                "periodNote": "截至 2026 年 9 月"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "walmart-q3-fy27",
+        "src": "data/datasets/walmart-q3-fy27.js",
+        "data": {
+          "name": "Walmart - Q3 FY27",
+          "company": "Walmart",
+          "meta": {
+            "title": "Walmart Q3 FY27 Income Statement",
+            "period": "Q3 FY27",
+            "periodNote": "Ending Oct. 2026"
+          },
+          "i18n": {
+            "zh": {
+              "name": "沃尔玛 · 2027 财年第三季度",
+              "meta": {
+                "title": "沃尔玛 2027 财年第三季度利润表",
+                "period": "2027 财年第三季度",
+                "periodNote": "截至 2026 年 10 月"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "workday-q3-fy27",
+        "src": "data/datasets/workday-q3-fy27.js",
+        "data": {
+          "name": "Workday · Q3 FY27",
+          "company": "Workday",
+          "meta": {
+            "title": "Workday Q3 FY27 Income Statement",
+            "period": "Q3 FY27",
+            "periodNote": "Ending Oct. 2026"
+          },
+          "i18n": {
+            "zh": {
+              "name": "Workday · 2027 财年第三季度",
+              "meta": {
+                "title": "Workday 2027 财年第三季度利润表",
+                "periodNote": "截至 2026 年 10 月"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "yum-brands-q3-fy26",
+        "src": "data/datasets/yum-brands-q3-fy26.js",
+        "data": {
+          "name": "Yum! Brands · Q3 FY26",
+          "company": "Yum! Brands",
+          "meta": {
+            "title": "Yum! Brands Q3 FY26 Income Statement",
+            "period": "Q3 FY26",
+            "periodNote": "Ending Sep. 2026"
+          },
+          "i18n": {
+            "zh": {
+              "name": "Yum! Brands · 2026 财年第三季度",
+              "meta": {
+                "title": "Yum! Brands 2026 财年第三季度利润表",
+                "period": "2026 财年第三季度",
+                "periodNote": "截至 2026 年 9 月"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "zillow-q3-fy26",
+        "src": "data/datasets/zillow-q3-fy26.js",
+        "data": {
+          "name": "Zillow · Q3 FY26",
+          "company": "Zillow",
+          "meta": {
+            "title": "Zillow Q3 FY26 Income Statement",
+            "period": "Q3 FY26"
+          },
+          "i18n": {
+            "zh": {
+              "name": "Zillow · 2026 财年第三季度",
+              "meta": {
+                "title": "Zillow 2026 财年第三季度利润表",
+                "period": "2026 财年第三季度"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "zoom-q3-fy27",
+        "src": "data/datasets/zoom-q3-fy27.js",
+        "data": {
+          "name": "Zoom · Q3 FY27",
+          "company": "Zoom",
+          "meta": {
+            "title": "Zoom Q3 FY27 Income Statement",
+            "period": "Q3 FY27",
+            "periodNote": "Ending Oct. 2026"
+          },
+          "i18n": {
+            "zh": {
+              "name": "Zoom · 2027 财年第三季度",
+              "meta": {
+                "title": "Zoom 2027 财年第三季度利润表",
+                "period": "2027 财年第三季度",
+                "periodNote": "截至 2026 年 10 月"
+              }
+            }
+          }
+        }
+      },
+      {
+        "key": "zscaler-q1-fy27",
+        "src": "data/datasets/zscaler-q1-fy27.js",
+        "data": {
+          "name": "Zscaler · Q1 FY27",
+          "company": "Zscaler",
+          "meta": {
+            "title": "Zscaler Q1 FY27 Income Statement",
+            "period": "Q1 FY27",
+            "periodNote": "Ending Oct. 2026"
+          },
+          "i18n": {
+            "zh": {
+              "name": "Zscaler · 2027 财年第一季度",
+              "meta": {
+                "title": "Zscaler 2027 财年第一季度利润表",
+                "period": "2027 财年第一季度",
+                "periodNote": "截至 2026 年 10 月"
+              }
+            }
+          }
+        }
       }
     ]
   };

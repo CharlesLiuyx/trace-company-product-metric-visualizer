@@ -1,4 +1,13 @@
-(function(){window.INCOME_STATEMENT_SSOT=window.INCOME_STATEMENT_SSOT||{schemaVersion:1,records:[]};window.INCOME_STATEMENT_SSOT.records.push(...[
+/* Pure income-statement SSOT records. Format: data/schema/income-statement.md. */
+(function (global) {
+  'use strict';
+
+  const ssot = (global.INCOME_STATEMENT_SSOT = global.INCOME_STATEMENT_SSOT || {
+    schemaVersion: 1,
+    records: [],
+  });
+
+  ssot.records.push(...[
   {
     "key": "tencent-q4-fy22",
     "company": "Tencent",
@@ -4300,5 +4309,294 @@
         }
       }
     }
+  },
+  {
+    "key": "tencent-q3-fy26",
+    "company": "Tencent",
+    "period": "Q3 FY26",
+    "periodNote": "Ending Sep. 2026",
+    "currency": "RMB",
+    "unit": "B",
+    "decimals": 1,
+    "sourceImage": "input/processed/tencent-q3-fy26.png",
+    "roundingTolerance": 0.15,
+    "revenue": {
+      "total": 207.3,
+      "notes": [
+        "+7% Y/Y",
+        "Source annotation: +7% Y/Y. Tencent filing: +8% Y/Y."
+      ],
+      "items": [
+        {
+          "id": "gaming",
+          "label": "Gaming",
+          "value": 66.5,
+          "notes": [
+            "+5% Y/Y"
+          ]
+        },
+        {
+          "id": "social_networks",
+          "label": "Social Networks",
+          "value": 31.8,
+          "notes": [
+            "(2%) Y/Y",
+            "Source annotation: (2%) Y/Y. Tencent filing: (1%) Y/Y."
+          ]
+        },
+        {
+          "id": "marketing_services",
+          "label": "Marketing Services",
+          "value": 43.0,
+          "notes": [
+            "+19% Y/Y"
+          ]
+        },
+        {
+          "id": "fintech_business_services",
+          "label": "FinTech & Business Services",
+          "value": 63.7,
+          "notes": [
+            "+9% Y/Y"
+          ]
+        },
+        {
+          "id": "others",
+          "label": "Others",
+          "value": 2.3,
+          "notes": [
+            "(12%) Y/Y",
+            "Source annotation: (12%) Y/Y. Tencent filing: (11%) Y/Y."
+          ]
+        }
+      ]
+    },
+    "costs": {
+      "costOfRevenue": {
+        "id": "cost_of_revenue",
+        "label": "Cost of revenue",
+        "value": 91.4
+      },
+      "operatingExpenses": {
+        "total": 56.7,
+        "items": [
+          {
+            "id": "rnd",
+            "label": "Research & development",
+            "value": 32.4,
+            "notes": [
+              "16% of revenue",
+              "+4pp Y/Y"
+            ]
+          },
+          {
+            "id": "sm",
+            "label": "Sales & marketing",
+            "value": 12.1,
+            "notes": [
+              "6% of revenue",
+              "(0pp) Y/Y"
+            ]
+          },
+          {
+            "id": "ga",
+            "label": "General & admin",
+            "value": 11.7,
+            "notes": [
+              "6% of revenue",
+              "(0pp) Y/Y"
+            ]
+          },
+          {
+            "id": "operating_other_net_loss",
+            "label": "Other net operating loss (filing)",
+            "value": 0.543,
+            "notes": [
+              "Tencent Q3 2026 results, p. 5. Included in the source operating expense bridge and omitted from its branch labels. https://www.tencent.com/wp-content/uploads/2026/11/E700_3Qresults.pdf"
+            ]
+          }
+        ]
+      },
+      "tax": {
+        "id": "tax",
+        "label": "Tax",
+        "value": 9.1
+      }
+    },
+    "otherIncome": {
+      "total": 15,
+      "items": [
+        {
+          "id": "investments",
+          "label": "Investments",
+          "value": 15.0,
+          "notes": [
+            "Net non-operating bridge combining investment gains, interest income, finance costs and associate/JV results. The named investment line alone is RMB10.057B."
+          ]
+        }
+      ]
+    },
+    "otherExpenses": {
+      "total": 0,
+      "items": []
+    },
+    "profit": {
+      "gross": {
+        "id": "gross_profit",
+        "label": "Gross profit",
+        "value": 115.9,
+        "notes": [
+          "56% margin",
+          "(1pp) Y/Y"
+        ]
+      },
+      "operating": {
+        "id": "operating_profit",
+        "label": "Operating profit",
+        "value": 59.1,
+        "notes": [
+          "29% margin",
+          "(4pp) Y/Y"
+        ]
+      },
+      "net": {
+        "id": "net_profit",
+        "label": "Net profit",
+        "value": 65.1,
+        "notes": [
+          "31% margin",
+          "(2pp) Y/Y"
+        ]
+      }
+    },
+    "i18n": {
+      "zh": {
+        "period": "2026 财年第三季度",
+        "periodNote": "截至 2026 年 9 月",
+        "revenue": {
+          "notes": [
+            "同比 +7%",
+            "原图标注同比 +7%。腾讯财报披露同比 +8%。"
+          ],
+          "items": [
+            {
+              "id": "gaming",
+              "label": "游戏",
+              "notes": [
+                "同比 +5%"
+              ]
+            },
+            {
+              "id": "social_networks",
+              "label": "社交网络",
+              "notes": [
+                "同比 (2%)",
+                "原图标注同比 (2%)。腾讯财报披露同比 (1%)。"
+              ]
+            },
+            {
+              "id": "marketing_services",
+              "label": "营销服务",
+              "notes": [
+                "同比 +19%"
+              ]
+            },
+            {
+              "id": "fintech_business_services",
+              "label": "金融科技与企业服务",
+              "notes": [
+                "同比 +9%"
+              ]
+            },
+            {
+              "id": "others",
+              "label": "其他",
+              "notes": [
+                "同比 (12%)",
+                "原图标注同比 (12%)。腾讯财报披露同比 (11%)。"
+              ]
+            }
+          ]
+        },
+        "costs": {
+          "costOfRevenue": {
+            "label": "收入成本"
+          },
+          "operatingExpenses": {
+            "items": [
+              {
+                "id": "rnd",
+                "label": "研发",
+                "notes": [
+                  "占收入 16%",
+                  "同比 +4 个百分点"
+                ]
+              },
+              {
+                "id": "sm",
+                "label": "销售与市场",
+                "notes": [
+                  "占收入 6%",
+                  "同比 (0 个百分点)"
+                ]
+              },
+              {
+                "id": "ga",
+                "label": "管理费用",
+                "notes": [
+                  "占收入 6%",
+                  "同比 (0 个百分点)"
+                ]
+              },
+              {
+                "id": "operating_other_net_loss",
+                "label": "营业内其他净损失（财报）",
+                "notes": [
+                  "见腾讯 2026 年第三季度业绩公告第 5 页。该损失包含在原图的运营费用总额中，原图未画出独立分支。"
+                ]
+              }
+            ]
+          },
+          "tax": {
+            "label": "税费"
+          }
+        },
+        "otherIncome": {
+          "items": [
+            {
+              "id": "investments",
+              "label": "投资收益",
+              "notes": [
+                "营业外净收益合计，包含投资收益、利息收入、财务成本和联营及合营企业损益。财报单列的投资及其他净收益为人民币 10.057B。"
+              ]
+            }
+          ]
+        },
+        "profit": {
+          "gross": {
+            "label": "毛利润",
+            "notes": [
+              "利润率 56%",
+              "同比 (1 个百分点)"
+            ]
+          },
+          "operating": {
+            "label": "营业利润",
+            "notes": [
+              "利润率 29%",
+              "同比 (4 个百分点)"
+            ]
+          },
+          "net": {
+            "label": "净利润",
+            "notes": [
+              "利润率 31%",
+              "同比 (2 个百分点)"
+            ]
+          }
+        }
+      }
+    }
   }
-]);})();
+]);
+})(window);

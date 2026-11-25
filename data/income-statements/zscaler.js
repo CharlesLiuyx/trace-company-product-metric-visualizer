@@ -277,7 +277,335 @@
           },
         },
       },
-    }
+    },
+    {
+      "key": "zscaler-q1-fy27",
+      "company": "Zscaler",
+      "period": "Q1 FY27",
+      "periodNote": "Ending Oct. 2026",
+      "currency": "$",
+      "unit": "M",
+      "decimals": 0,
+      "sourceImage": "input/processed/zscaler-q1-fy27.png",
+      "roundingTolerance": 0.5,
+      "revenue": {
+        "notes": [
+          "+20% Y/Y",
+          "Regional revenue retains the Source display precision."
+        ],
+        "items": [
+          {
+            "id": "americas",
+            "label": "Americas",
+            "value": 541,
+            "notes": [
+              "+20% Y/Y"
+            ]
+          },
+          {
+            "id": "emea",
+            "label": "EMEA",
+            "value": 256,
+            "notes": [
+              "+16% Y/Y"
+            ]
+          },
+          {
+            "id": "asia_pacific",
+            "label": "Asia Pacific Japan",
+            "value": 152,
+            "notes": [
+              "+28% Y/Y"
+            ]
+          }
+        ],
+        "total": 949.326
+      },
+      "costs": {
+        "costOfRevenue": {
+          "id": "cost_of_revenue",
+          "label": "Cost of revenue",
+          "value": 217.592
+        },
+        "operatingExpenses": {
+          "items": [
+            {
+              "id": "sm",
+              "label": "S&M",
+              "value": 425.708,
+              "notes": [
+                "45% of revenue",
+                "(3pp) Y/Y"
+              ]
+            },
+            {
+              "id": "rnd",
+              "label": "R&D",
+              "value": 263.847,
+              "notes": [
+                "28% of revenue",
+                "+2pp Y/Y"
+              ]
+            },
+            {
+              "id": "ga",
+              "label": "G&A",
+              "value": 75.421,
+              "notes": [
+                "8% of revenue",
+                "(0pp) Y/Y"
+              ]
+            }
+          ],
+          "total": 764.976
+        }
+      },
+      "profit": {
+        "gross": {
+          "id": "gross_profit",
+          "label": "Gross profit",
+          "value": 731.734,
+          "notes": [
+            "77% margin",
+            "+1pp Y/Y"
+          ]
+        },
+        "operating": {
+          "id": "operating_loss",
+          "label": "Operating loss",
+          "value": -33.242,
+          "notes": [
+            "(4%) margin",
+            "+1pp Y/Y"
+          ]
+        },
+        "net": {
+          "label": "Net result not reported",
+          "notes": [
+            "The Source ends at operating loss."
+          ],
+          "availability": "not-reported",
+          "value": null
+        }
+      },
+      "operatingMetrics": [
+        {
+          "id": "arr",
+          "label": "ARR",
+          "value": "3.9",
+          "unit": "B",
+          "currency": "USD",
+          "comparison": "eq",
+          "literal": "$3.9B",
+          "basis": "unspecified",
+          "notes": [
+            "+21% Y/Y"
+          ],
+          "quote": "ARR\n$3.9B\n+21% Y/Y",
+          "anchor": {
+            "type": "image-box",
+            "box": [
+              73,
+              1115,
+              211,
+              150
+            ]
+          }
+        },
+        {
+          "id": "rpo",
+          "label": "RPO",
+          "value": "7.3",
+          "unit": "B",
+          "currency": "USD",
+          "comparison": "eq",
+          "literal": "$7.3B",
+          "basis": "unspecified",
+          "notes": [
+            "+23% Y/Y"
+          ],
+          "quote": "RPO\n$7.3B\n+23% Y/Y",
+          "anchor": {
+            "type": "image-box",
+            "box": [
+              294,
+              1117,
+              210,
+              150
+            ]
+          }
+        },
+        {
+          "id": "customers_gt_100k",
+          "label": "Customers > $100K",
+          "value": "4250",
+          "unit": "count",
+          "currency": null,
+          "comparison": "eq",
+          "literal": "4,250",
+          "basis": "unspecified",
+          "notes": [
+            "+13% Y/Y"
+          ],
+          "quote": "Customers > $100K 4,250 +13% Y/Y",
+          "anchor": {
+            "type": "image-box",
+            "box": [
+              535,
+              1177,
+              309,
+              33
+            ]
+          }
+        },
+        {
+          "id": "customers_gt_1m",
+          "label": "Customers > $1M",
+          "value": "803",
+          "unit": "count",
+          "currency": null,
+          "comparison": "eq",
+          "literal": "803",
+          "basis": "unspecified",
+          "notes": [
+            "+15% Y/Y"
+          ],
+          "quote": "Customers > $1M 803 +15% Y/Y",
+          "anchor": {
+            "type": "image-box",
+            "box": [
+              563,
+              1215,
+              264,
+              33
+            ]
+          }
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "period": "2027 财年第一季度",
+          "periodNote": "截至 2026 年 10 月",
+          "revenue": {
+            "notes": [
+              "同比 +20%",
+              "地区收入保留原图显示精度。"
+            ],
+            "items": [
+              {
+                "id": "americas",
+                "label": "美洲",
+                "notes": [
+                  "同比 +20%"
+                ]
+              },
+              {
+                "id": "emea",
+                "label": "欧洲、中东和非洲",
+                "notes": [
+                  "同比 +16%"
+                ]
+              },
+              {
+                "id": "asia_pacific",
+                "label": "亚太及日本",
+                "notes": [
+                  "同比 +28%"
+                ]
+              }
+            ]
+          },
+          "costs": {
+            "costOfRevenue": {
+              "id": "cost_of_revenue",
+              "label": "收入成本"
+            },
+            "operatingExpenses": {
+              "items": [
+                {
+                  "id": "sm",
+                  "label": "销售与市场",
+                  "notes": [
+                    "占收入 45%",
+                    "同比 (3 个百分点)"
+                  ]
+                },
+                {
+                  "id": "rnd",
+                  "label": "研发",
+                  "notes": [
+                    "占收入 28%",
+                    "同比 +2 个百分点"
+                  ]
+                },
+                {
+                  "id": "ga",
+                  "label": "管理费用",
+                  "notes": [
+                    "占收入 8%",
+                    "同比 (0 个百分点)"
+                  ]
+                }
+              ]
+            }
+          },
+          "profit": {
+            "gross": {
+              "id": "gross_profit",
+              "label": "毛利润",
+              "notes": [
+                "毛利率 77%",
+                "同比 +1 个百分点"
+              ]
+            },
+            "operating": {
+              "id": "operating_loss",
+              "label": "营业亏损",
+              "notes": [
+                "利润率 (4%)",
+                "同比 +1 个百分点"
+              ]
+            },
+            "net": {
+              "label": "原图未列净损益",
+              "notes": [
+                "原图的最后一项利润指标为营业亏损。"
+              ]
+            }
+          },
+          "operatingMetrics": [
+            {
+              "id": "arr",
+              "label": "年度经常性收入",
+              "notes": [
+                "同比 +21%"
+              ]
+            },
+            {
+              "id": "rpo",
+              "label": "剩余履约义务",
+              "notes": [
+                "同比 +23%"
+              ]
+            },
+            {
+              "id": "customers_gt_100k",
+              "label": "ARR 超过 $100K 的客户",
+              "notes": [
+                "同比 +13%"
+              ]
+            },
+            {
+              "id": "customers_gt_1m",
+              "label": "ARR 超过 $1M 的客户",
+              "notes": [
+                "同比 +15%"
+              ]
+            }
+          ]
+        }
+      }
+    },
   );
 })(window);
 

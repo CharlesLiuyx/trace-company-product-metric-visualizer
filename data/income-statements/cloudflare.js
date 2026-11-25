@@ -4646,6 +4646,304 @@
         }
       }
     ]
+  },
+{
+  "key": "cloudflare-q3-fy26",
+  "company": "Cloudflare",
+  "period": "Q3 FY26",
+  "currency": "$",
+  "unit": "M",
+  "decimals": 0,
+  "sourceImage": "input/processed/cloudflare-q3-fy26.png",
+  "roundingTolerance": 0.001,
+  "revenue": {
+    "items": [
+      {
+        "id": "united_states",
+        "label": "United States",
+        "value": 407.912,
+        "notes": [
+          "+44% Y/Y"
+        ]
+      },
+      {
+        "id": "emea",
+        "label": "EMEA",
+        "value": 202.235,
+        "notes": [
+          "+32% Y/Y"
+        ]
+      },
+      {
+        "id": "apac",
+        "label": "APAC",
+        "value": 111.655,
+        "notes": [
+          "+32% Y/Y"
+        ]
+      },
+      {
+        "id": "other",
+        "label": "Other",
+        "value": 60.711,
+        "notes": [
+          "+46% Y/Y"
+        ]
+      }
+    ],
+    "notes": [
+      "+39% Y/Y"
+    ],
+    "total": 782.513
+  },
+  "costs": {
+    "costOfRevenue": {
+      "id": "cost_of_revenue",
+      "label": "Cost of revenue",
+      "value": 225.279,
+      "notes": []
+    },
+    "operatingExpenses": {
+      "items": [
+        {
+          "id": "sm",
+          "label": "S&M",
+          "value": 337.987,
+          "notes": [
+            "43% of revenue",
+            "+1pp Y/Y"
+          ]
+        },
+        {
+          "id": "rnd",
+          "label": "R&D",
+          "value": 168.204,
+          "notes": [
+            "21% of revenue",
+            "(0pp) Y/Y"
+          ]
+        },
+        {
+          "id": "ga",
+          "label": "G&A",
+          "value": 107.951,
+          "notes": [
+            "14% of revenue",
+            "(3pp) Y/Y"
+          ]
+        },
+        {
+          "id": "restructuring",
+          "label": "Restructuring",
+          "value": 11.018,
+          "notes": [
+            "1% of revenue",
+            "+1pp Y/Y"
+          ]
+        }
+      ],
+      "total": 625.16
+    }
+  },
+  "profit": {
+    "gross": {
+      "id": "gross_profit",
+      "label": "Gross profit",
+      "value": 557.234,
+      "notes": [
+        "71% margin",
+        "(3pp) Y/Y"
+      ]
+    },
+    "operating": {
+      "id": "operating_loss",
+      "label": "Operating loss",
+      "value": -67.926,
+      "notes": [
+        "(9%) margin",
+        "(2pp) Y/Y"
+      ]
+    },
+    "net": {
+      "label": "Net result not reported",
+      "notes": [
+        "Source ends at operating loss."
+      ],
+      "availability": "not-reported",
+      "value": null
+    }
+  },
+  "operatingMetrics": [
+    {
+      "id": "dbnr",
+      "label": "DBNR",
+      "value": "122",
+      "unit": "%",
+      "currency": null,
+      "comparison": "eq",
+      "literal": "122%",
+      "basis": "unspecified",
+      "notes": [
+        "+3pp Y/Y"
+      ],
+      "quote": "DBNR\n122%\n+3pp Y/Y",
+      "anchor": {
+        "type": "image-box",
+        "box": [
+          110,
+          1154,
+          165,
+          166
+        ]
+      }
+    },
+    {
+      "id": "customers_over_100k",
+      "label": "Customers > $100K",
+      "value": "5006",
+      "unit": "count",
+      "currency": null,
+      "comparison": "eq",
+      "literal": "5,006",
+      "basis": "unspecified",
+      "notes": [
+        "+25% Y/Y"
+      ],
+      "quote": "Customers > $100K\n5,006\n+25% Y/Y",
+      "anchor": {
+        "type": "image-box",
+        "box": [
+          277,
+          1152,
+          348,
+          165
+        ]
+      }
+    }
+  ],
+  "i18n": {
+    "zh": {
+      "period": "2026 财年第三季度",
+      "revenue": {
+        "items": [
+          {
+            "id": "united_states",
+            "label": "美国",
+            "notes": [
+              "同比 +44%"
+            ]
+          },
+          {
+            "id": "emea",
+            "label": "欧洲、中东和非洲",
+            "notes": [
+              "同比 +32%"
+            ]
+          },
+          {
+            "id": "apac",
+            "label": "亚太",
+            "notes": [
+              "同比 +32%"
+            ]
+          },
+          {
+            "id": "other",
+            "label": "其他",
+            "notes": [
+              "同比 +46%"
+            ]
+          }
+        ],
+        "notes": [
+          "同比 +39%"
+        ]
+      },
+      "costs": {
+        "costOfRevenue": {
+          "id": "cost_of_revenue",
+          "label": "收入成本",
+          "notes": []
+        },
+        "operatingExpenses": {
+          "items": [
+            {
+              "id": "sm",
+              "label": "销售与营销",
+              "notes": [
+                "占收入 43%",
+                "同比 +1 个百分点"
+              ]
+            },
+            {
+              "id": "rnd",
+              "label": "研发",
+              "notes": [
+                "占收入 21%",
+                "同比 0 个百分点"
+              ]
+            },
+            {
+              "id": "ga",
+              "label": "管理费用",
+              "notes": [
+                "占收入 14%",
+                "同比 −3 个百分点"
+              ]
+            },
+            {
+              "id": "restructuring",
+              "label": "重组费用",
+              "notes": [
+                "占收入 1%",
+                "同比 +1 个百分点"
+              ]
+            }
+          ]
+        }
+      },
+      "profit": {
+        "gross": {
+          "id": "gross_profit",
+          "label": "毛利润",
+          "notes": [
+            "利润率 71%",
+            "同比 −3 个百分点"
+          ]
+        },
+        "operating": {
+          "id": "operating_loss",
+          "label": "营业亏损",
+          "notes": [
+            "利润率 (9%)",
+            "同比 −2 个百分点"
+          ]
+        },
+        "net": {
+          "label": "原图未列示净利润",
+          "notes": [
+            "原图止于营业亏损。"
+          ]
+        }
+      },
+      "operatingMetrics": [
+        {
+          "id": "dbnr",
+          "label": "美元净留存率",
+          "notes": [
+            "同比 +3 个百分点"
+          ]
+        },
+        {
+          "id": "customers_over_100k",
+          "label": "年化收入超 10 万美元的付费客户",
+          "notes": [
+            "同比 +25%"
+          ]
+        }
+      ]
+    }
   }
+}
 ]);
 })(window);

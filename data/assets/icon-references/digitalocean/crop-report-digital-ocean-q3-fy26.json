@@ -1,0 +1,124 @@
+{
+  "source": "input/processing/digital-ocean-q3-fy26.png",
+  "spec": "input/icon-crop-specs/digital-ocean-q3-fy26-company-logo.json",
+  "background": [
+    242,
+    242,
+    242
+  ],
+  "generatedAt": "2026-11-25T21:15:47.917609+00:00",
+  "compression": {
+    "enabled": true,
+    "paletteColors": [
+      256,
+      192,
+      128,
+      96,
+      64,
+      48,
+      32,
+      24,
+      16
+    ],
+    "limits": {
+      "maxMeanAbsoluteError": 1.2,
+      "maxRootMeanSquareError": 3.0,
+      "maxP99AbsoluteError": 12.0,
+      "maxMaxChannelDiff": 72
+    }
+  },
+  "backgroundRemoval": {
+    "enabled": true,
+    "mode": "edge-connected",
+    "tolerance": 8
+  },
+  "runtimeOutputDir": "data/assets/raster-annotations/digitalocean",
+  "crops": [
+    {
+      "key": "digital-ocean-q3-fy26-company-logo",
+      "output": "data/assets/icon-references/digitalocean/crops/company-logo-digital-ocean-q3-fy26.png",
+      "compression": {
+        "enabled": true,
+        "mode": "palette",
+        "colors": 16,
+        "bytes": 4192,
+        "losslessBytes": 20428,
+        "savingsVsLossless": 0.7948,
+        "metrics": {
+          "meanAbsoluteError": 0.2761,
+          "rootMeanSquareError": 1.5848,
+          "p99AbsoluteError": 8.0,
+          "maxChannelDiff": 33,
+          "changedPixelRatio": 0.2478
+        }
+      },
+      "backgroundRemoval": {
+        "enabled": true,
+        "mode": "edge-connected",
+        "tolerance": 8,
+        "background": [
+          242,
+          242,
+          242
+        ],
+        "transparentPixels": 87528,
+        "transparentPixelRatio": 0.7569
+      },
+      "searchBox": {
+        "x": 665,
+        "y": 222,
+        "width": 392,
+        "height": 295
+      },
+      "componentCount": 15,
+      "subjectBox": {
+        "x0": 669,
+        "y0": 228,
+        "x1": 1050,
+        "y1": 512
+      },
+      "cropBox": {
+        "x0": 665,
+        "y0": 222,
+        "x1": 1057,
+        "y1": 517
+      },
+      "validation": {
+        "width": 392,
+        "height": 295,
+        "foregroundPixels": 26159,
+        "edgeForegroundPixels": 0,
+        "forbiddenForegroundPixels": 0,
+        "sourceIsolationBands": [],
+        "margins": {
+          "left": 4,
+          "right": 7,
+          "top": 6,
+          "bottom": 5
+        },
+        "centerOffset": {
+          "x": -0.0038,
+          "y": 0.0017
+        },
+        "passes": true
+      },
+      "note": "Only the company wordmark and its integral symbol; excludes financial values, labels, flows, and publisher content.",
+      "runtimeOutput": "data/assets/raster-annotations/digitalocean/company-logo-digital-ocean-q3-fy26.png",
+      "runtimeCompression": {
+        "enabled": true,
+        "mode": "palette",
+        "colors": 16,
+        "bytes": 4192,
+        "losslessBytes": 20428,
+        "savingsVsLossless": 0.7948,
+        "metrics": {
+          "meanAbsoluteError": 0.2761,
+          "rootMeanSquareError": 1.5848,
+          "p99AbsoluteError": 8.0,
+          "maxChannelDiff": 33,
+          "changedPixelRatio": 0.2478
+        }
+      }
+    }
+  ]
+}

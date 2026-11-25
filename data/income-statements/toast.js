@@ -541,4 +541,316 @@
     }
   ]
 });
+  ssot.records.push({
+  "key": "toast-q3-fy26",
+  "company": "Toast",
+  "period": "Q3 FY26",
+  "periodNote": "Ending Sep. 2026",
+  "currency": "$",
+  "unit": "M",
+  "decimals": 0,
+  "sourceImage": "input/processed/toast-q3-fy26.png",
+  "roundingTolerance": 1.1,
+  "revenue": {
+    "total": 1981,
+    "notes": [
+      "+21% Y/Y"
+    ],
+    "items": [
+      {
+        "id": "subscription_services",
+        "label": "Subscription services",
+        "value": 317,
+        "notes": [
+          "+30% Y/Y"
+        ]
+      },
+      {
+        "id": "financial_technology_solutions",
+        "label": "Financial technology solutions",
+        "value": 1619,
+        "notes": [
+          "+20% Y/Y"
+        ]
+      },
+      {
+        "id": "hardware_professional_services",
+        "label": "Hardware and professional services",
+        "value": 45,
+        "notes": [
+          "+2% Y/Y"
+        ]
+      }
+    ]
+  },
+  "costs": {
+    "costOfRevenue": {
+      "id": "cost_of_revenue",
+      "label": "Cost of revenue",
+      "value": 1438
+    },
+    "operatingExpenses": {
+      "total": 378,
+      "items": [
+        {
+          "id": "sm",
+          "label": "Sales & marketing",
+          "value": 171,
+          "notes": [
+            "9% of revenue",
+            "(0pp) Y/Y"
+          ]
+        },
+        {
+          "id": "rnd",
+          "label": "Research & development",
+          "value": 103,
+          "notes": [
+            "5% of revenue",
+            "(1pp) Y/Y"
+          ]
+        },
+        {
+          "id": "ga",
+          "label": "General & administrative",
+          "value": 98,
+          "notes": [
+            "5% of revenue",
+            "(1pp) Y/Y"
+          ]
+        },
+        {
+          "id": "restructuring",
+          "label": "Restructuring",
+          "value": 6,
+          "notes": [
+            "0% of revenue",
+            "New"
+          ]
+        }
+      ]
+    },
+    "tax": {
+      "id": "tax",
+      "label": "Tax",
+      "value": 7
+    }
+  },
+  "otherIncome": {
+    "total": 11,
+    "items": [
+      {
+        "id": "other",
+        "label": "Other",
+        "value": 11
+      }
+    ]
+  },
+  "otherExpenses": {
+    "total": 0,
+    "items": []
+  },
+  "profit": {
+    "gross": {
+      "id": "gross_profit",
+      "label": "Gross profit",
+      "value": 543,
+      "notes": [
+        "27% margin",
+        "+1pp Y/Y"
+      ]
+    },
+    "operating": {
+      "id": "operating_profit",
+      "label": "Operating profit",
+      "value": 165,
+      "notes": [
+        "8% margin",
+        "+3pp Y/Y"
+      ]
+    },
+    "net": {
+      "id": "net_profit",
+      "label": "Net profit",
+      "value": 168,
+      "notes": [
+        "8% margin",
+        "+2pp Y/Y"
+      ]
+    }
+  },
+  "operatingMetrics": [
+    {
+      "id": "arr",
+      "label": "ARR",
+      "value": "2.5",
+      "unit": "B",
+      "currency": "USD",
+      "comparison": "eq",
+      "literal": "$2.5B",
+      "basis": "unspecified",
+      "notes": [
+        "+24% Y/Y"
+      ],
+      "quote": "ARR\n$2.5B\n+24% Y/Y",
+      "anchor": {
+        "type": "image-box",
+        "box": [
+          193,
+          1157,
+          221,
+          151
+        ]
+      }
+    },
+    {
+      "id": "locations",
+      "label": "Locations",
+      "value": "189000",
+      "unit": "count",
+      "currency": null,
+      "comparison": "eq",
+      "literal": "189,000",
+      "basis": "unspecified",
+      "notes": [
+        "+21% Y/Y"
+      ],
+      "quote": "Locations\n189,000\n+21% Y/Y",
+      "anchor": {
+        "type": "image-box",
+        "box": [
+          436,
+          1157,
+          240,
+          151
+        ]
+      }
+    }
+  ],
+  "i18n": {
+    "zh": {
+      "period": "2026 财年第三季度",
+      "periodNote": "截至 2026 年 9 月",
+      "revenue": {
+        "notes": [
+          "同比 +21%"
+        ],
+        "items": [
+          {
+            "id": "subscription_services",
+            "label": "订阅服务",
+            "notes": [
+              "同比 +30%"
+            ]
+          },
+          {
+            "id": "financial_technology_solutions",
+            "label": "金融科技解决方案",
+            "notes": [
+              "同比 +20%"
+            ]
+          },
+          {
+            "id": "hardware_professional_services",
+            "label": "硬件与专业服务",
+            "notes": [
+              "同比 +2%"
+            ]
+          }
+        ]
+      },
+      "costs": {
+        "costOfRevenue": {
+          "label": "收入成本"
+        },
+        "operatingExpenses": {
+          "items": [
+            {
+              "id": "sm",
+              "label": "销售与营销",
+              "notes": [
+                "占收入 9%",
+                "同比 0 个百分点"
+              ]
+            },
+            {
+              "id": "rnd",
+              "label": "研发",
+              "notes": [
+                "占收入 5%",
+                "同比减少 1 个百分点"
+              ]
+            },
+            {
+              "id": "ga",
+              "label": "一般及行政",
+              "notes": [
+                "占收入 5%",
+                "同比减少 1 个百分点"
+              ]
+            },
+            {
+              "id": "restructuring",
+              "label": "重组费用",
+              "notes": [
+                "占收入 0%",
+                "新增"
+              ]
+            }
+          ]
+        },
+        "tax": {
+          "label": "税费"
+        }
+      },
+      "otherIncome": {
+        "items": [
+          {
+            "id": "other",
+            "label": "其他"
+          }
+        ]
+      },
+      "profit": {
+        "gross": {
+          "label": "毛利润",
+          "notes": [
+            "利润率 27%",
+            "同比 +1 个百分点"
+          ]
+        },
+        "operating": {
+          "label": "营业利润",
+          "notes": [
+            "利润率 8%",
+            "同比 +3 个百分点"
+          ]
+        },
+        "net": {
+          "label": "净利润",
+          "notes": [
+            "利润率 8%",
+            "同比 +2 个百分点"
+          ]
+        }
+      },
+      "operatingMetrics": [
+        {
+          "id": "arr",
+          "label": "ARR",
+          "notes": [
+            "同比 +24%"
+          ]
+        },
+        {
+          "id": "locations",
+          "label": "门店数",
+          "notes": [
+            "同比 +21%"
+          ]
+        }
+      ]
+    }
+  }
+});
 })(window);

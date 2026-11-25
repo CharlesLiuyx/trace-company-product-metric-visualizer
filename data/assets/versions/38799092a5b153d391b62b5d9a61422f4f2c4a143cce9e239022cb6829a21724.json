@@ -1,0 +1,23 @@
+{
+  "protocol": "asset-version/v1",
+  "subject": "Bending Spoons company wordmark",
+  "artifact": {
+    "path": "data/assets/raster-annotations/bending-spoons/company-wordmark-q3-fy26.png",
+    "digest": "sha256:732138a670df06887b13c0a5098134b0d9ed20300f9d9b7a6aa2e9831fdb2efd"
+  },
+  "recipe": {
+    "path": "input/icon-crop-specs/bending-spoons-q3-fy26.json",
+    "digest": "sha256:8af79d2eafc0720d826d962229def701bc0277fa6c4521718043978771a238ee"
+  },
+  "source": {
+    "path": "input/processed/bending-spoons-q3-fy26.png",
+    "digest": "sha256:7debf1460df7f942d2464ce178686ab9f4c2e806e214bda659e48a72a9e4ded5"
+  },
+  "review": {
+    "reviewer": "codex-page-0134-Bending-Spoons-Q3-FY26-Income-Statement",
+    "decision": "accepted",
+    "artifactDigest": "sha256:732138a670df06887b13c0a5098134b0d9ed20300f9d9b7a6aa2e9831fdb2efd",
+    "note": "Compared the isolated crop with the native reference. Both wordmark lines and the integral infinity mark are complete, centered and clear of labels, flows, and publisher marks."
+  },
+  "versionDigest": "sha256:38799092a5b153d391b62b5d9a61422f4f2c4a143cce9e239022cb6829a21724"
+}

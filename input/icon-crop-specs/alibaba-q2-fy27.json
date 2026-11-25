@@ -1,0 +1,188 @@
+{
+  "source": "input/processed/alibaba-q2-fy27.png",
+  "outputDir": "data/assets/icon-references/alibaba/alibaba-q2-fy27",
+  "runtimeOutputDir": "data/assets/raster-annotations/alibaba",
+  "validationSheetDir": "data/assets/icon-references/alibaba/alibaba-q2-fy27/validation-sheets",
+  "background": [
+    242,
+    242,
+    242
+  ],
+  "crops": [
+    {
+      "key": "company-logo",
+      "output": "crops/company-logo-alibaba-q2-fy27.png",
+      "runtimeOutput": "company-logo-alibaba-q2-fy27.png",
+      "searchBox": {
+        "x": 672,
+        "y": 311,
+        "width": 680,
+        "height": 102
+      },
+      "cropBox": {
+        "x": 672,
+        "y": 311,
+        "width": 680,
+        "height": 102
+      },
+      "threshold": 18,
+      "minComponentArea": 8,
+      "validation": {
+        "borderBand": 0,
+        "maxCenterOffset": 0.3,
+        "maxForbiddenForegroundPixels": 0
+      },
+      "note": "Alibaba brand cluster from the Alibaba Q2 FY27 source."
+    },
+    {
+      "key": "china-ecommerce-brands",
+      "output": "crops/china-ecommerce-brands-alibaba-q2-fy27.png",
+      "runtimeOutput": "china-ecommerce-brands-alibaba-q2-fy27.png",
+      "searchBox": {
+        "x": 7,
+        "y": 464,
+        "width": 137,
+        "height": 118
+      },
+      "cropBox": {
+        "x": 7,
+        "y": 464,
+        "width": 137,
+        "height": 118
+      },
+      "threshold": 18,
+      "minComponentArea": 8,
+      "validation": {
+        "borderBand": 0,
+        "maxCenterOffset": 0.3,
+        "maxForbiddenForegroundPixels": 0
+      },
+      "note": "Taobao and Tmall brand cluster from the Alibaba Q2 FY27 source."
+    },
+    {
+      "key": "china-quick-commerce-brand",
+      "output": "crops/china-quick-commerce-brand-alibaba-q2-fy27.png",
+      "runtimeOutput": "china-quick-commerce-brand-alibaba-q2-fy27.png",
+      "searchBox": {
+        "x": 5,
+        "y": 594,
+        "width": 137,
+        "height": 64
+      },
+      "cropBox": {
+        "x": 5,
+        "y": 594,
+        "width": 137,
+        "height": 64
+      },
+      "threshold": 18,
+      "minComponentArea": 8,
+      "validation": {
+        "borderBand": 0,
+        "maxCenterOffset": 0.3,
+        "maxForbiddenForegroundPixels": 0
+      },
+      "note": "Freshippo brand cluster from the Alibaba Q2 FY27 source."
+    },
+    {
+      "key": "international-brands",
+      "output": "crops/international-brands-alibaba-q2-fy27.png",
+      "runtimeOutput": "international-brands-alibaba-q2-fy27.png",
+      "searchBox": {
+        "x": 3,
+        "y": 798,
+        "width": 155,
+        "height": 128
+      },
+      "cropBox": {
+        "x": 3,
+        "y": 798,
+        "width": 155,
+        "height": 128
+      },
+      "threshold": 18,
+      "minComponentArea": 8,
+      "validation": {
+        "borderBand": 0,
+        "maxCenterOffset": 0.3,
+        "maxForbiddenForegroundPixels": 0
+      },
+      "note": "Lazada, AliExpress and Trendyol brand cluster from the Alibaba Q2 FY27 source."
+    },
+    {
+      "key": "cloud-logo",
+      "output": "crops/cloud-logo-alibaba-q2-fy27.png",
+      "runtimeOutput": "cloud-logo-alibaba-q2-fy27.png",
+      "searchBox": {
+        "x": 5,
+        "y": 1048,
+        "width": 146,
+        "height": 30
+      },
+      "cropBox": {
+        "x": 5,
+        "y": 1048,
+        "width": 146,
+        "height": 30
+      },
+      "threshold": 18,
+      "minComponentArea": 8,
+      "validation": {
+        "borderBand": 0,
+        "maxCenterOffset": 0.3,
+        "maxForbiddenForegroundPixels": 0
+      },
+      "note": "Alibaba Cloud brand cluster from the Alibaba Q2 FY27 source."
+    },
+    {
+      "key": "ai-apps-brands",
+      "output": "crops/ai-apps-brands-alibaba-q2-fy27.png",
+      "runtimeOutput": "ai-apps-brands-alibaba-q2-fy27.png",
+      "searchBox": {
+        "x": 8,
+        "y": 1208,
+        "width": 195,
+        "height": 90
+      },
+      "cropBox": {
+        "x": 8,
+        "y": 1208,
+        "width": 195,
+        "height": 90
+      },
+      "threshold": 18,
+      "minComponentArea": 8,
+      "validation": {
+        "borderBand": 0,
+        "maxCenterOffset": 0.3,
+        "maxForbiddenForegroundPixels": 0
+      },
+      "note": "Youku, Cainiao, Qwen and Amap brand cluster from the Alibaba Q2 FY27 source."
+    },
+    {
+      "key": "amap-logo",
+      "output": "crops/amap-logo-alibaba-q2-fy27.png",
+      "runtimeOutput": "amap-logo-alibaba-q2-fy27.png",
+      "searchBox": {
+        "x": 27,
+        "y": 1297,
+        "width": 57,
+        "height": 49
+      },
+      "cropBox": {
+        "x": 27,
+        "y": 1297,
+        "width": 57,
+        "height": 49
+      },
+      "threshold": 18,
+      "minComponentArea": 8,
+      "validation": {
+        "borderBand": 0,
+        "maxCenterOffset": 0.3,
+        "maxForbiddenForegroundPixels": 0
+      },
+      "note": "Amap brand cluster from the Alibaba Q2 FY27 source."
+    }
+  ]
+}

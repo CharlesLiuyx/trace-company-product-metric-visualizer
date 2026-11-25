@@ -300,6 +300,342 @@
       },
     }
   );
+  ssot.records.push({
+  "key": "peloton-q1-fy27",
+  "company": "Peloton",
+  "period": "Q1 FY27",
+  "periodNote": "Ending Sep. 2026",
+  "currency": "$",
+  "unit": "M",
+  "decimals": 0,
+  "sourceImage": "input/processed/peloton-q1-fy27.png",
+  "roundingTolerance": 1.1,
+  "revenue": {
+    "total": 559,
+    "notes": [
+      "+2% Y/Y"
+    ],
+    "items": [
+      {
+        "id": "connected_fitness_products",
+        "label": "Connected Fitness Products",
+        "value": 149,
+        "notes": [
+          "(3%) Y/Y",
+          "33% gross margin"
+        ]
+      },
+      {
+        "id": "subscriptions",
+        "label": "Subscriptions",
+        "value": 411,
+        "notes": [
+          "+3% Y/Y",
+          "71% gross margin"
+        ]
+      }
+    ]
+  },
+  "costs": {
+    "costOfRevenue": {
+      "id": "cost_of_revenue",
+      "label": "Cost of revenue",
+      "value": 217
+    },
+    "operatingExpenses": {
+      "total": 226,
+      "items": [
+        {
+          "id": "ga",
+          "label": "G&A",
+          "value": 92,
+          "notes": [
+            "17% of revenue",
+            "(2pp) Y/Y"
+          ]
+        },
+        {
+          "id": "sm",
+          "label": "S&M",
+          "value": 77,
+          "notes": [
+            "14% of revenue",
+            "+2pp Y/Y"
+          ]
+        },
+        {
+          "id": "rnd",
+          "label": "R&D",
+          "value": 57,
+          "notes": [
+            "10% of revenue",
+            "(1pp) Y/Y"
+          ]
+        }
+      ]
+    }
+  },
+  "otherExpenses": {
+    "total": 20,
+    "items": [
+      {
+        "id": "other_expense",
+        "label": "Other",
+        "value": 20
+      }
+    ]
+  },
+  "profit": {
+    "gross": {
+      "id": "gross_profit",
+      "label": "Gross profit",
+      "value": 343,
+      "notes": [
+        "61% margin",
+        "+10pp Y/Y"
+      ]
+    },
+    "operating": {
+      "id": "operating_profit",
+      "label": "Operating profit",
+      "value": 116,
+      "notes": [
+        "21% margin",
+        "+13pp Y/Y"
+      ]
+    },
+    "net": {
+      "id": "net_profit",
+      "label": "Net profit",
+      "value": 96,
+      "notes": [
+        "17% margin",
+        "+15pp Y/Y"
+      ]
+    }
+  },
+  "operatingMetrics": [
+    {
+      "id": "members",
+      "label": "Members",
+      "value": "5300000",
+      "unit": "count",
+      "currency": null,
+      "comparison": "eq",
+      "literal": "5.3M",
+      "basis": "unspecified",
+      "notes": [
+        "(11%) Y/Y"
+      ],
+      "quote": "Members\n5.3M\n(11%) Y/Y",
+      "anchor": {
+        "type": "image-box",
+        "box": [
+          21,
+          1160,
+          240,
+          166
+        ]
+      }
+    },
+    {
+      "id": "connected-subscriptions",
+      "label": "Subscriptions",
+      "value": "2500000",
+      "unit": "count",
+      "currency": null,
+      "comparison": "eq",
+      "literal": "2.5M",
+      "basis": "unspecified",
+      "notes": [
+        "(9%) Y/Y"
+      ],
+      "quote": "Subscriptions\n2.5M\n(9%) Y/Y",
+      "anchor": {
+        "type": "image-box",
+        "box": [
+          284,
+          1208,
+          455,
+          36
+        ]
+      }
+    },
+    {
+      "id": "app-subscriptions",
+      "label": "App Subscriptions",
+      "value": "500000",
+      "unit": "count",
+      "currency": null,
+      "comparison": "eq",
+      "literal": "0.5M",
+      "basis": "unspecified",
+      "notes": [
+        "(10%) Y/Y"
+      ],
+      "quote": "App Subscriptions\n0.5M\n(10%) Y/Y",
+      "anchor": {
+        "type": "image-box",
+        "box": [
+          283,
+          1250,
+          500,
+          38
+        ]
+      }
+    },
+    {
+      "id": "net-monthly-churn",
+      "label": "Net Monthly Churn",
+      "value": "1.7",
+      "unit": "%",
+      "currency": null,
+      "comparison": "eq",
+      "literal": "1.7%",
+      "basis": "unspecified",
+      "notes": [
+        "+10bps Y/Y"
+      ],
+      "quote": "Net Monthly Churn\n1.7%\n+10bps Y/Y",
+      "anchor": {
+        "type": "image-box",
+        "box": [
+          802,
+          1160,
+          414,
+          169
+        ]
+      }
+    }
+  ],
+  "i18n": {
+    "zh": {
+      "period": "2027 财年第一季度",
+      "periodNote": "截至 2026 年 9 月",
+      "revenue": {
+        "notes": [
+          "同比 +2%"
+        ],
+        "items": [
+          {
+            "id": "connected_fitness_products",
+            "label": "互联健身产品",
+            "notes": [
+              "同比 (3%)",
+              "毛利率 33%"
+            ]
+          },
+          {
+            "id": "subscriptions",
+            "label": "订阅",
+            "notes": [
+              "同比 +3%",
+              "毛利率 71%"
+            ]
+          }
+        ]
+      },
+      "costs": {
+        "costOfRevenue": {
+          "id": "cost_of_revenue",
+          "label": "收入成本"
+        },
+        "operatingExpenses": {
+          "items": [
+            {
+              "id": "ga",
+              "label": "管理费用",
+              "notes": [
+                "占收入 17%",
+                "同比 (2 个百分点)"
+              ]
+            },
+            {
+              "id": "sm",
+              "label": "销售与营销",
+              "notes": [
+                "占收入 14%",
+                "同比 +2 个百分点"
+              ]
+            },
+            {
+              "id": "rnd",
+              "label": "研发",
+              "notes": [
+                "占收入 10%",
+                "同比 (1 个百分点)"
+              ]
+            }
+          ]
+        }
+      },
+      "otherExpenses": {
+        "items": [
+          {
+            "id": "other_expense",
+            "label": "其他"
+          }
+        ]
+      },
+      "profit": {
+        "gross": {
+          "id": "gross_profit",
+          "label": "毛利润",
+          "notes": [
+            "利润率 61%",
+            "同比 +10 个百分点"
+          ]
+        },
+        "operating": {
+          "id": "operating_profit",
+          "label": "营业利润",
+          "notes": [
+            "利润率 21%",
+            "同比 +13 个百分点"
+          ]
+        },
+        "net": {
+          "id": "net_profit",
+          "label": "净利润",
+          "notes": [
+            "利润率 17%",
+            "同比 +15 个百分点"
+          ]
+        }
+      },
+      "operatingMetrics": [
+        {
+          "id": "members",
+          "label": "会员数",
+          "notes": [
+            "同比 (11%)"
+          ]
+        },
+        {
+          "id": "connected-subscriptions",
+          "label": "订阅数",
+          "notes": [
+            "同比 (9%)"
+          ]
+        },
+        {
+          "id": "app-subscriptions",
+          "label": "App 订阅数",
+          "notes": [
+            "同比 (10%)"
+          ]
+        },
+        {
+          "id": "net-monthly-churn",
+          "label": "月度净流失率",
+          "notes": [
+            "同比 +10 个基点"
+          ]
+        }
+      ]
+    }
+  }
+});
 })(window);
 
 window.INCOME_STATEMENT_SSOT.records.push({

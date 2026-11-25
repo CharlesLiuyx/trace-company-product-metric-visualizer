@@ -4233,6 +4233,308 @@
         }
       }
     ]
+  },
+  {
+    "key": "datadog-q3-fy26",
+    "company": "Datadog",
+    "period": "Q3 FY26",
+    "periodNote": "Quarter ended Sep. 30, 2026",
+    "currency": "$",
+    "unit": "M",
+    "decimals": 0,
+    "sourceImage": "input/processed/datadog-q3-fy26.png",
+    "roundingTolerance": 1,
+    "revenue": {
+      "total": 1197,
+      "notes": [
+        "+35% Y/Y"
+      ],
+      "items": [
+        {
+          "id": "north_america",
+          "label": "North America",
+          "value": 881,
+          "notes": [
+            "+39% Y/Y"
+          ]
+        },
+        {
+          "id": "international",
+          "label": "International",
+          "value": 316,
+          "notes": [
+            "+25% Y/Y"
+          ]
+        }
+      ]
+    },
+    "costs": {
+      "costOfRevenue": {
+        "id": "cost_of_revenue",
+        "label": "Cost of revenue",
+        "value": 237
+      },
+      "operatingExpenses": {
+        "total": 885,
+        "items": [
+          {
+            "id": "rnd",
+            "label": "R&D",
+            "value": 492,
+            "notes": [
+              "41% of revenue",
+              "(4pp) Y/Y"
+            ]
+          },
+          {
+            "id": "sm",
+            "label": "S&M",
+            "value": 303,
+            "notes": [
+              "25% of revenue",
+              "(1pp) Y/Y"
+            ]
+          },
+          {
+            "id": "ga",
+            "label": "G&A",
+            "value": 90,
+            "notes": [
+              "8% of revenue",
+              "(1pp) Y/Y"
+            ]
+          }
+        ]
+      },
+      "tax": {
+        "id": "tax",
+        "label": "Tax",
+        "value": 6
+      }
+    },
+    "otherIncome": {
+      "total": 50,
+      "items": [
+        {
+          "id": "other",
+          "label": "Other",
+          "value": 50
+        }
+      ]
+    },
+    "profit": {
+      "gross": {
+        "id": "gross_profit",
+        "label": "Gross profit",
+        "value": 960,
+        "notes": [
+          "80% margin",
+          "+0pp Y/Y"
+        ]
+      },
+      "operating": {
+        "id": "operating_profit",
+        "label": "Operating profit",
+        "value": 75,
+        "notes": [
+          "6% margin",
+          "+7pp Y/Y"
+        ]
+      },
+      "net": {
+        "id": "net_profit",
+        "label": "Net profit",
+        "value": 118,
+        "notes": [
+          "10% margin",
+          "+10pp Y/Y"
+        ]
+      }
+    },
+    "operatingMetrics": [
+      {
+        "id": "dbnr",
+        "label": "DBNR",
+        "value": "120",
+        "unit": "%",
+        "currency": null,
+        "comparison": "gt",
+        "literal": ">120%",
+        "basis": "unspecified",
+        "notes": [],
+        "quote": "DBNR\n>120%",
+        "anchor": {
+          "type": "image-box",
+          "box": [
+            100,
+            1142,
+            209,
+            169
+          ]
+        }
+      },
+      {
+        "id": "customers",
+        "label": "Customers",
+        "value": "33400",
+        "unit": "count",
+        "currency": null,
+        "comparison": "eq",
+        "literal": "33,400",
+        "basis": "unspecified",
+        "notes": [
+          "+5% Y/Y"
+        ],
+        "quote": "Customers 33,400 +5% Y/Y",
+        "anchor": {
+          "type": "image-box",
+          "box": [
+            320,
+            1179,
+            518,
+            50
+          ]
+        }
+      },
+      {
+        "id": "customers_over_100k",
+        "label": "> $100K",
+        "value": "4860",
+        "unit": "count",
+        "currency": null,
+        "comparison": "eq",
+        "literal": "4,860",
+        "basis": "unspecified",
+        "notes": [
+          "+20% Y/Y"
+        ],
+        "quote": "> $100K 4,860+20% Y/Y",
+        "anchor": {
+          "type": "image-box",
+          "box": [
+            320,
+            1228,
+            518,
+            49
+          ]
+        }
+      }
+    ],
+    "i18n": {
+      "zh": {
+        "period": "2026 财年第三季度",
+        "periodNote": "截至 2026 年 9 月 30 日的季度",
+        "revenue": {
+          "notes": [
+            "同比 +35%"
+          ],
+          "items": [
+            {
+              "id": "north_america",
+              "label": "北美",
+              "notes": [
+                "同比 +39%"
+              ]
+            },
+            {
+              "id": "international",
+              "label": "国际",
+              "notes": [
+                "同比 +25%"
+              ]
+            }
+          ]
+        },
+        "costs": {
+          "costOfRevenue": {
+            "id": "cost_of_revenue",
+            "label": "收入成本"
+          },
+          "operatingExpenses": {
+            "items": [
+              {
+                "id": "rnd",
+                "label": "研发",
+                "notes": [
+                  "占收入 41%",
+                  "同比 (4 个百分点)"
+                ]
+              },
+              {
+                "id": "sm",
+                "label": "销售与营销",
+                "notes": [
+                  "占收入 25%",
+                  "同比 (1 个百分点)"
+                ]
+              },
+              {
+                "id": "ga",
+                "label": "管理费用",
+                "notes": [
+                  "占收入 8%",
+                  "同比 (1 个百分点)"
+                ]
+              }
+            ]
+          },
+          "tax": {
+            "id": "tax",
+            "label": "税费"
+          }
+        },
+        "otherIncome": {
+          "items": [
+            {
+              "id": "other",
+              "label": "其他"
+            }
+          ]
+        },
+        "operatingMetrics": [
+          {
+            "id": "customers",
+            "label": "客户数",
+            "notes": [
+              "同比 +5%"
+            ]
+          },
+          {
+            "id": "customers_over_100k",
+            "label": "> $100K 客户",
+            "notes": [
+              "同比 +20%"
+            ]
+          }
+        ],
+        "profit": {
+          "gross": {
+            "id": "gross_profit",
+            "label": "毛利润",
+            "notes": [
+              "利润率 80%",
+              "同比 +0 个百分点"
+            ]
+          },
+          "operating": {
+            "id": "operating_profit",
+            "label": "营业利润",
+            "notes": [
+              "利润率 6%",
+              "同比 +7 个百分点"
+            ]
+          },
+          "net": {
+            "id": "net_profit",
+            "label": "净利润",
+            "notes": [
+              "利润率 10%",
+              "同比 +10 个百分点"
+            ]
+          }
+        }
+      }
+    }
   }
 ]);
 })(window);

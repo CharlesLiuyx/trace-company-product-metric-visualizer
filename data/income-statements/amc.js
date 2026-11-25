@@ -400,4 +400,336 @@
       },
     },
   });
+  ssot.records.push({
+    "key": "amc-q3-fy26",
+    "company": "AMC Entertainment",
+    "currency": "$",
+    "unit": "M",
+    "decimals": 0,
+    "sourceImage": "input/processed/amc-q3-fy26.png",
+    "roundingTolerance": 1.5,
+    "period": "Q3 FY26",
+    "periodNote": "Three months ended Sep. 30, 2026",
+    "revenue": {
+      "notes": [
+        "+32% Y/Y"
+      ],
+      "items": [
+        {
+          "id": "admissions",
+          "label": "Admissions",
+          "value": 954,
+          "notes": [
+            "+33% Y/Y"
+          ]
+        },
+        {
+          "id": "food_beverage",
+          "label": "Food & Beverage",
+          "value": 589,
+          "notes": [
+            "+30% Y/Y"
+          ]
+        },
+        {
+          "id": "other_theatre",
+          "label": "Other theatre",
+          "value": 168,
+          "notes": [
+            "+26% Y/Y",
+            "Gift Cards, Package tickets, Advertising, Retail, Rentals"
+          ]
+        }
+      ],
+      "total": 1711
+    },
+    "costs": {
+      "costOfRevenue": {
+        "label": "Cost of revenue",
+        "items": [
+          {
+            "id": "film_exhibition_costs",
+            "label": "Film exhibition costs",
+            "value": 477
+          },
+          {
+            "id": "food_beverage_costs",
+            "label": "Food & Beverage costs",
+            "value": 107
+          }
+        ],
+        "value": 584
+      },
+      "operatingExpenses": {
+        "items": [
+          {
+            "id": "operating",
+            "label": "Operating",
+            "value": 502,
+            "notes": [
+              "29% of revenue",
+              "(6pp) Y/Y"
+            ]
+          },
+          {
+            "id": "rent",
+            "label": "Rent",
+            "value": 221,
+            "notes": [
+              "13% of revenue",
+              "(4pp) Y/Y"
+            ]
+          },
+          {
+            "id": "ga",
+            "label": "G&A",
+            "value": 80,
+            "notes": [
+              "5% of revenue",
+              "+0pp Y/Y"
+            ]
+          },
+          {
+            "id": "depreciation_amortization",
+            "label": "D&A",
+            "value": 76,
+            "notes": [
+              "4% of revenue",
+              "(2pp) Y/Y"
+            ]
+          }
+        ],
+        "total": 879
+      }
+    },
+    "otherExpenses": {
+      "items": [
+        {
+          "id": "tax_other",
+          "label": "Tax & other",
+          "value": 140,
+          "notes": [
+            "Source combines income tax and other net expense in one terminal; $140M equals the difference between the two rounded profit amounts."
+          ]
+        }
+      ],
+      "total": 140
+    },
+    "profit": {
+      "gross": {
+        "id": "gross_profit",
+        "label": "Gross profit",
+        "value": 1128,
+        "notes": [
+          "66% margin",
+          "(0pp) Y/Y"
+        ]
+      },
+      "operating": {
+        "id": "operating_profit",
+        "label": "Operating profit",
+        "value": 249,
+        "notes": [
+          "15% margin",
+          "+12pp Y/Y"
+        ]
+      },
+      "net": {
+        "id": "net_profit",
+        "label": "Net profit",
+        "value": 109,
+        "notes": [
+          "6% margin",
+          "+29pp Y/Y"
+        ]
+      }
+    },
+    "operatingMetrics": [
+      {
+        "id": "attendance",
+        "label": "Attendance",
+        "value": "75000000",
+        "unit": "count",
+        "currency": null,
+        "literal": "75M",
+        "comparison": "eq",
+        "basis": "unspecified",
+        "notes": [
+          "+28% Y/Y"
+        ],
+        "quote": "Attendance 75M  +28% Y/Y",
+        "anchor": {
+          "type": "image-box",
+          "box": [
+            220,
+            1245,
+            398,
+            31
+          ]
+        }
+      },
+      {
+        "id": "food_beverage_per_patron",
+        "label": "Food & Beverage per patron",
+        "value": "0.00787",
+        "unit": "K",
+        "currency": "USD",
+        "literal": "$7.87",
+        "comparison": "eq",
+        "basis": "unspecified",
+        "notes": [
+          "+2% Y/Y"
+        ],
+        "quote": "Food & Beverage per patron $7.87 +2% Y/Y",
+        "anchor": {
+          "type": "image-box",
+          "box": [
+            103,
+            1285,
+            635,
+            31
+          ]
+        }
+      }
+    ],
+    "i18n": {
+      "zh": {
+        "period": "2026 财年第三季度",
+        "periodNote": "截至 2026 年 9 月 30 日的三个月",
+        "revenue": {
+          "notes": [
+            "同比 +32%"
+          ],
+          "items": [
+            {
+              "id": "admissions",
+              "label": "影院票务",
+              "notes": [
+                "同比 +33%"
+              ]
+            },
+            {
+              "id": "food_beverage",
+              "label": "餐饮",
+              "notes": [
+                "同比 +30%"
+              ]
+            },
+            {
+              "id": "other_theatre",
+              "label": "影院其他收入",
+              "notes": [
+                "同比 +26%",
+                "礼品卡、套餐票、广告、零售、场地租赁"
+              ]
+            }
+          ]
+        },
+        "costs": {
+          "costOfRevenue": {
+            "label": "收入成本",
+            "items": [
+              {
+                "id": "film_exhibition_costs",
+                "label": "电影放映成本"
+              },
+              {
+                "id": "food_beverage_costs",
+                "label": "餐饮成本"
+              }
+            ]
+          },
+          "operatingExpenses": {
+            "items": [
+              {
+                "id": "operating",
+                "label": "影院运营",
+                "notes": [
+                  "占收入 29%",
+                  "同比 (6 个百分点)"
+                ]
+              },
+              {
+                "id": "rent",
+                "label": "租金",
+                "notes": [
+                  "占收入 13%",
+                  "同比 (4 个百分点)"
+                ]
+              },
+              {
+                "id": "ga",
+                "label": "一般及行政费用",
+                "notes": [
+                  "占收入 5%",
+                  "同比 +0 个百分点"
+                ]
+              },
+              {
+                "id": "depreciation_amortization",
+                "label": "折旧及摊销",
+                "notes": [
+                  "占收入 4%",
+                  "同比 (2 个百分点)"
+                ]
+              }
+            ]
+          }
+        },
+        "otherExpenses": {
+          "items": [
+            {
+              "id": "tax_other",
+              "label": "税费及其他",
+              "notes": [
+                "原图将所得税与其他净费用合并，1.40 亿美元为图中两个舍入后利润数字之差。"
+              ]
+            }
+          ]
+        },
+        "profit": {
+          "gross": {
+            "id": "gross_profit",
+            "label": "毛利润",
+            "notes": [
+              "利润率 66%",
+              "同比 (0 个百分点)"
+            ]
+          },
+          "operating": {
+            "id": "operating_profit",
+            "label": "营业利润",
+            "notes": [
+              "利润率 15%",
+              "同比 +12 个百分点"
+            ]
+          },
+          "net": {
+            "id": "net_profit",
+            "label": "净利润",
+            "notes": [
+              "利润率 6%",
+              "同比 +29 个百分点"
+            ]
+          }
+        },
+        "operatingMetrics": [
+          {
+            "id": "attendance",
+            "label": "观影人次",
+            "notes": [
+              "同比 +28%"
+            ]
+          },
+          {
+            "id": "food_beverage_per_patron",
+            "label": "人均餐饮消费",
+            "notes": [
+              "同比 +2%"
+            ]
+          }
+        ]
+      }
+    }
+  });
 })(window);

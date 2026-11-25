@@ -1156,6 +1156,312 @@
           }
         }
       }
+    },
+    {
+      "key": "intuit-q1-fy27",
+      "company": "Intuit",
+      "period": "Q1 FY27",
+      "periodNote": "Ending Oct. 2026",
+      "currency": "$",
+      "unit": "B",
+      "decimals": 1,
+      "sourceImage": "input/processed/intuit-q1-fy27.png",
+      "roundingTolerance": 0.15,
+      "revenue": {
+        "notes": [
+          "+12% Y/Y"
+        ],
+        "items": [
+          {
+            "id": "gbs",
+            "label": "Global Business Solutions",
+            "value": 3.1,
+            "notes": [
+              "+15% Y/Y",
+              "76% segment margin",
+              "(2pp) Y/Y"
+            ]
+          },
+          {
+            "id": "consumer",
+            "label": "Consumer",
+            "value": 0.9,
+            "notes": [
+              "+14% Y/Y",
+              "66% segment margin",
+              "+0pp Y/Y"
+            ],
+            "children": [
+              {
+                "id": "turbotax",
+                "label": "TurboTax",
+                "value": 0.2,
+                "notes": [
+                  "+1% Y/Y"
+                ]
+              },
+              {
+                "id": "credit_karma",
+                "label": "Credit Karma",
+                "value": 0.7,
+                "notes": [
+                  "+9% Y/Y"
+                ]
+              },
+              {
+                "id": "protax",
+                "label": "ProTax",
+                "value": 0.1,
+                "notes": [
+                  "+13% Y/Y"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "mailchimp",
+            "label": "Mailchimp",
+            "value": 0.3,
+            "notes": [
+              "(1%) Y/Y"
+            ]
+          }
+        ],
+        "total": 4.4
+      },
+      "costs": {
+        "costOfRevenue": {
+          "id": "cost_of_revenue",
+          "label": "Cost of revenue",
+          "value": 1.1
+        },
+        "operatingExpenses": {
+          "items": [
+            {
+              "id": "sm",
+              "label": "S&M",
+              "value": 1.1,
+              "notes": [
+                "26% of revenue",
+                "(2pp) Y/Y"
+              ]
+            },
+            {
+              "id": "rd",
+              "label": "R&D",
+              "value": 0.8,
+              "notes": [
+                "18% of revenue",
+                "(4pp) Y/Y"
+              ]
+            },
+            {
+              "id": "ga",
+              "label": "G&A",
+              "value": 0.4,
+              "notes": [
+                "9% of revenue",
+                "(2pp) Y/Y"
+              ]
+            },
+            {
+              "id": "amortization",
+              "label": "Amortization",
+              "value": 0.1,
+              "notes": [
+                "3% of revenue",
+                "(0pp) Y/Y"
+              ]
+            }
+          ],
+          "total": 2.4
+        },
+        "tax": {
+          "id": "tax",
+          "label": "Tax",
+          "value": 0.3
+        }
+      },
+      "otherIncome": {
+        "items": [
+          {
+            "id": "other",
+            "label": "Other",
+            "value": 0.1
+          }
+        ],
+        "total": 0.1
+      },
+      "profit": {
+        "gross": {
+          "id": "gross_profit",
+          "label": "Gross profit",
+          "value": 3.3,
+          "notes": [
+            "76% margin",
+            "(1pp) Y/Y"
+          ]
+        },
+        "operating": {
+          "id": "operating_profit",
+          "label": "Operating profit",
+          "value": 0.9,
+          "notes": [
+            "20% margin",
+            "+6pp Y/Y"
+          ]
+        },
+        "net": {
+          "id": "net_profit",
+          "label": "Net profit",
+          "value": 0.7,
+          "notes": [
+            "16% margin",
+            "+4pp Y/Y"
+          ]
+        }
+      },
+      "i18n": {
+        "zh": {
+          "period": "2027 财年第一季度",
+          "periodNote": "截至 2026 年 10 月",
+          "revenue": {
+            "notes": [
+              "同比 +12%"
+            ],
+            "items": [
+              {
+                "id": "gbs",
+                "label": "全球商业解决方案",
+                "notes": [
+                  "同比 +15%",
+                  "分部利润率 76%",
+                  "同比 (2 个百分点)"
+                ]
+              },
+              {
+                "id": "consumer",
+                "label": "消费者",
+                "notes": [
+                  "同比 +14%",
+                  "分部利润率 66%",
+                  "同比 +0 个百分点"
+                ],
+                "children": [
+                  {
+                    "id": "turbotax",
+                    "label": "TurboTax",
+                    "notes": [
+                      "同比 +1%"
+                    ]
+                  },
+                  {
+                    "id": "credit_karma",
+                    "label": "Credit Karma",
+                    "notes": [
+                      "同比 +9%"
+                    ]
+                  },
+                  {
+                    "id": "protax",
+                    "label": "ProTax",
+                    "notes": [
+                      "同比 +13%"
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "mailchimp",
+                "label": "Mailchimp",
+                "notes": [
+                  "同比 (1%)"
+                ]
+              }
+            ]
+          },
+          "costs": {
+            "costOfRevenue": {
+              "id": "cost_of_revenue",
+              "label": "收入成本"
+            },
+            "operatingExpenses": {
+              "items": [
+                {
+                  "id": "sm",
+                  "label": "销售与市场",
+                  "notes": [
+                    "占收入 26%",
+                    "同比 (2 个百分点)"
+                  ]
+                },
+                {
+                  "id": "rd",
+                  "label": "研发",
+                  "notes": [
+                    "占收入 18%",
+                    "同比 (4 个百分点)"
+                  ]
+                },
+                {
+                  "id": "ga",
+                  "label": "管理费用",
+                  "notes": [
+                    "占收入 9%",
+                    "同比 (2 个百分点)"
+                  ]
+                },
+                {
+                  "id": "amortization",
+                  "label": "摊销",
+                  "notes": [
+                    "占收入 3%",
+                    "同比 (0 个百分点)"
+                  ]
+                }
+              ]
+            },
+            "tax": {
+              "id": "tax",
+              "label": "税费"
+            }
+          },
+          "otherIncome": {
+            "items": [
+              {
+                "id": "other",
+                "label": "其他"
+              }
+            ]
+          },
+          "profit": {
+            "gross": {
+              "id": "gross_profit",
+              "label": "毛利润",
+              "notes": [
+                "利润率 76%",
+                "同比 (1 个百分点)"
+              ]
+            },
+            "operating": {
+              "id": "operating_profit",
+              "label": "营业利润",
+              "notes": [
+                "利润率 20%",
+                "同比 +6 个百分点"
+              ]
+            },
+            "net": {
+              "id": "net_profit",
+              "label": "净利润",
+              "notes": [
+                "利润率 16%",
+                "同比 +4 个百分点"
+              ]
+            }
+          }
+        }
+      }
     }
   );
 })(window);

@@ -549,4 +549,247 @@
       }
     }
   }
-});})(window);
+});
+
+global.INCOME_STATEMENT_SSOT.records.push({
+  "key": "circle-q3-fy26",
+  "company": "Circle",
+  "period": "Q3 FY26",
+  "periodNote": "Ending Sep. 2026",
+  "currency": "$",
+  "unit": "M",
+  "decimals": 0,
+  "sourceImage": "input/processed/circle-q3-fy26.png",
+  "roundingTolerance": 0.5,
+  "notes": [
+    "The source does not specify the denominator behind its printed margins. The USDC card amount corresponds to the quarterly average in Circle’s earnings release."
+  ],
+  "revenue": {
+    "notes": [
+      "+17% Y/Y"
+    ],
+    "items": [
+      {
+        "id": "reserve_income",
+        "label": "Reserve income",
+        "value": 658,
+        "notes": [
+          "(8%) Y/Y"
+        ]
+      },
+      {
+        "id": "other_revenue",
+        "label": "Other revenue",
+        "value": 207,
+        "notes": [
+          "+627% Y/Y"
+        ]
+      }
+    ],
+    "total": 865
+  },
+  "costs": {
+    "costOfRevenue": {
+      "id": "distribution_costs",
+      "label": "Distribution and transaction costs",
+      "value": 412
+    },
+    "operatingExpenses": {
+      "items": [
+        {
+          "id": "compensation",
+          "label": "Compensation",
+          "value": 124
+        },
+        {
+          "id": "ga",
+          "label": "General & admin",
+          "value": 60
+        },
+        {
+          "id": "da",
+          "label": "Depreciation & amortization",
+          "value": 34
+        },
+        {
+          "id": "it_infrastructure",
+          "label": "IT Infrastructure",
+          "value": 18
+        },
+        {
+          "id": "marketing_other",
+          "label": "Marketing & other",
+          "value": 9
+        }
+      ],
+      "total": 245
+    },
+    "tax": {
+      "id": "tax",
+      "label": "Tax",
+      "value": 2
+    }
+  },
+  "otherIncome": {
+    "items": [
+      {
+        "id": "other",
+        "label": "Other",
+        "value": 20
+      }
+    ],
+    "total": 20
+  },
+  "profit": {
+    "gross": {
+      "label": "Revenue less distribution and transaction costs (derived)",
+      "value": 453
+    },
+    "operating": {
+      "id": "operating_profit",
+      "label": "Operating profit",
+      "value": 208,
+      "notes": [
+        "12% margin",
+        "+6pp Y/Y"
+      ]
+    },
+    "net": {
+      "id": "net_profit",
+      "label": "Net profit",
+      "value": 226,
+      "notes": [
+        "13% margin",
+        "(3pp) Y/Y"
+      ]
+    }
+  },
+  "operatingMetrics": [
+    {
+      "id": "usdc_circulation",
+      "label": "USDC in circulation",
+      "currency": "USD",
+      "unit": "B",
+      "value": "73.3",
+      "comparison": "eq",
+      "literal": "$73.3B",
+      "quote": "USDC in circulation\n$73.3B\n+8% Y/Y",
+      "basis": "unspecified",
+      "notes": [
+        "+8% Y/Y"
+      ],
+      "anchor": {
+        "type": "image-box",
+        "box": [
+          129,
+          1167,
+          381,
+          166
+        ]
+      }
+    }
+  ],
+  "i18n": {
+    "zh": {
+      "period": "2026 财年第三季度",
+      "periodNote": "截至 2026 年 9 月",
+      "notes": [
+        "原图未说明利润率的计算分母。USDC 卡片金额对应 Circle 财报中的季度平均流通量。"
+      ],
+      "revenue": {
+        "notes": [
+          "同比 +17%"
+        ],
+        "items": [
+          {
+            "id": "reserve_income",
+            "label": "储备金收入",
+            "notes": [
+              "同比 (8%)"
+            ]
+          },
+          {
+            "id": "other_revenue",
+            "label": "其他收入",
+            "notes": [
+              "同比 +627%"
+            ]
+          }
+        ]
+      },
+      "costs": {
+        "costOfRevenue": {
+          "id": "distribution_costs",
+          "label": "分销与交易成本"
+        },
+        "operatingExpenses": {
+          "items": [
+            {
+              "id": "compensation",
+              "label": "薪酬"
+            },
+            {
+              "id": "ga",
+              "label": "一般及行政费用"
+            },
+            {
+              "id": "da",
+              "label": "折旧与摊销"
+            },
+            {
+              "id": "it_infrastructure",
+              "label": "信息技术基础设施"
+            },
+            {
+              "id": "marketing_other",
+              "label": "营销及其他"
+            }
+          ]
+        },
+        "tax": {
+          "id": "tax",
+          "label": "税费"
+        }
+      },
+      "otherIncome": {
+        "items": [
+          {
+            "id": "other",
+            "label": "其他"
+          }
+        ]
+      },
+      "profit": {
+        "gross": {
+          "label": "收入扣除分销与交易成本（推导值）"
+        },
+        "operating": {
+          "id": "operating_profit",
+          "label": "营业利润",
+          "notes": [
+            "利润率 12%",
+            "同比 +6 个百分点"
+          ]
+        },
+        "net": {
+          "id": "net_profit",
+          "label": "净利润",
+          "notes": [
+            "利润率 13%",
+            "同比 (3 个百分点)"
+          ]
+        }
+      },
+      "operatingMetrics": [
+        {
+          "id": "usdc_circulation",
+          "label": "USDC 流通量",
+          "notes": [
+            "同比 +8%"
+          ]
+        }
+      ]
+    }
+  }
+});
+})(window);

@@ -477,4 +477,279 @@ ssot.records.push({
     }
   }
 });
+ssot.records.push({
+  "key": "novo-nordisk-q3-fy26",
+  "company": "Novo Nordisk",
+  "period": "Q3 FY26",
+  "periodNote": "",
+  "currency": "DKK",
+  "unit": "B",
+  "decimals": 1,
+  "sourceImage": "input/processed/novo-nordisk-q3-fy26.png",
+  "roundingTolerance": 0.15,
+  "revenue": {
+    "total": 79.2,
+    "notes": [
+      "+6% Y/Y"
+    ],
+    "items": [
+      {
+        "id": "diabetes_care",
+        "label": "Diabetes care",
+        "value": 47.5,
+        "notes": [
+          "(3%) Y/Y"
+        ],
+        "children": [
+          {
+            "id": "glp1",
+            "label": "GLP-1",
+            "value": 34.7,
+            "notes": [
+              "(5%) Y/Y"
+            ]
+          },
+          {
+            "id": "insulin",
+            "label": "Insulin",
+            "value": 12.3,
+            "notes": [
+              "+2% Y/Y"
+            ]
+          },
+          {
+            "id": "other_diabetes",
+            "label": "Other diabetes",
+            "value": 0.5,
+            "notes": [
+              "+26% Y/Y"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "obesity_care",
+        "label": "Obesity care",
+        "value": 26.1,
+        "notes": [
+          "+24% Y/Y"
+        ]
+      },
+      {
+        "id": "rare_disease",
+        "label": "Rare disease",
+        "value": 5.5,
+        "notes": [
+          "+17% Y/Y"
+        ]
+      }
+    ]
+  },
+  "costs": {
+    "costOfRevenue": {
+      "id": "cost_of_sales",
+      "label": "Cost of sales",
+      "value": 18.2
+    },
+    "operatingExpenses": {
+      "total": 37.9,
+      "items": [
+        {
+          "id": "sales_distribution",
+          "label": "Sales & Distribution",
+          "value": 15,
+          "notes": [
+            "19% of revenue",
+            "(2pp) Y/Y"
+          ]
+        },
+        {
+          "id": "rnd",
+          "label": "R&D",
+          "value": 19.9,
+          "notes": [
+            "25% of revenue",
+            "+5pp Y/Y"
+          ]
+        },
+        {
+          "id": "admin_other",
+          "label": "Admin & Other",
+          "value": 3
+        }
+      ]
+    },
+    "tax": {
+      "id": "tax",
+      "label": "Tax",
+      "value": 4.7
+    }
+  },
+  "otherIncome": {
+    "total": 0,
+    "items": []
+  },
+  "otherExpenses": {
+    "total": 1.6,
+    "items": [
+      {
+        "id": "other_expense",
+        "label": "Other",
+        "value": 1.6
+      }
+    ]
+  },
+  "profit": {
+    "gross": {
+      "id": "gross_profit",
+      "label": "Gross profit",
+      "value": 61,
+      "notes": [
+        "77% margin",
+        "+1pp Y/Y"
+      ]
+    },
+    "operating": {
+      "id": "operating_profit",
+      "label": "Operating profit",
+      "value": 23,
+      "notes": [
+        "29% margin",
+        "(3pp) Y/Y"
+      ]
+    },
+    "net": {
+      "id": "net_profit",
+      "label": "Net profit",
+      "value": 16.7,
+      "notes": [
+        "21% margin",
+        "(6pp) Y/Y"
+      ]
+    }
+  },
+  "i18n": {
+    "zh": {
+      "period": "2026 财年第三季度",
+      "periodNote": "",
+      "revenue": {
+        "notes": [
+          "同比 +6%"
+        ],
+        "items": [
+          {
+            "id": "diabetes_care",
+            "label": "糖尿病护理",
+            "notes": [
+              "同比 (3%)"
+            ],
+            "children": [
+              {
+                "id": "glp1",
+                "label": "GLP-1",
+                "notes": [
+                  "同比 (5%)"
+                ]
+              },
+              {
+                "id": "insulin",
+                "label": "胰岛素",
+                "notes": [
+                  "同比 +2%"
+                ]
+              },
+              {
+                "id": "other_diabetes",
+                "label": "其他糖尿病业务",
+                "notes": [
+                  "同比 +26%"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "obesity_care",
+            "label": "肥胖症护理",
+            "notes": [
+              "同比 +24%"
+            ]
+          },
+          {
+            "id": "rare_disease",
+            "label": "罕见病",
+            "notes": [
+              "同比 +17%"
+            ]
+          }
+        ]
+      },
+      "costs": {
+        "costOfRevenue": {
+          "label": "销售成本"
+        },
+        "operatingExpenses": {
+          "items": [
+            {
+              "id": "sales_distribution",
+              "label": "销售与分销",
+              "notes": [
+                "占收入 19%",
+                "同比 (2 个百分点)"
+              ]
+            },
+            {
+              "id": "rnd",
+              "label": "研发",
+              "notes": [
+                "占收入 25%",
+                "同比 +5 个百分点"
+              ]
+            },
+            {
+              "id": "admin_other",
+              "label": "管理及其他"
+            }
+          ]
+        },
+        "tax": {
+          "label": "税费"
+        }
+      },
+      "otherIncome": {
+        "items": []
+      },
+      "profit": {
+        "gross": {
+          "label": "毛利润",
+          "notes": [
+            "利润率 77%",
+            "同比 +1 个百分点"
+          ]
+        },
+        "operating": {
+          "label": "营业利润",
+          "notes": [
+            "利润率 29%",
+            "同比 (3 个百分点)"
+          ]
+        },
+        "net": {
+          "label": "净利润",
+          "notes": [
+            "利润率 21%",
+            "同比 (6 个百分点)"
+          ]
+        }
+      },
+      "otherExpenses": {
+        "items": [
+          {
+            "id": "other_expense",
+            "label": "其他"
+          }
+        ]
+      }
+    }
+  }
+});
 })(window);

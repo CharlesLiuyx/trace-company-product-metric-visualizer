@@ -1,0 +1,354 @@
+{
+  "source": "input/processing/nyt-q3-fy26.png",
+  "spec": "input/icon-crop-specs/nyt-q3-fy26.json",
+  "background": [
+    242,
+    242,
+    242
+  ],
+  "generatedAt": "2026-11-25T20:55:12.953010+00:00",
+  "compression": {
+    "enabled": true,
+    "paletteColors": [
+      256,
+      192,
+      128,
+      96,
+      64,
+      48,
+      32,
+      24,
+      16
+    ],
+    "limits": {
+      "maxMeanAbsoluteError": 1.2,
+      "maxRootMeanSquareError": 3.0,
+      "maxP99AbsoluteError": 12.0,
+      "maxMaxChannelDiff": 72
+    }
+  },
+  "backgroundRemoval": {
+    "enabled": true,
+    "mode": "edge-connected",
+    "tolerance": 6
+  },
+  "runtimeOutputDir": "data/assets/raster-annotations/nyt",
+  "crops": [
+    {
+      "key": "company-wordmark-q3-fy26",
+      "output": "data/assets/icon-references/nyt/crops/company-wordmark-q3-fy26.png",
+      "compression": {
+        "enabled": true,
+        "mode": "palette",
+        "colors": 24,
+        "bytes": 7557,
+        "losslessBytes": 38368,
+        "savingsVsLossless": 0.803,
+        "metrics": {
+          "meanAbsoluteError": 0.4116,
+          "rootMeanSquareError": 1.5363,
+          "p99AbsoluteError": 7.0,
+          "maxChannelDiff": 15,
+          "changedPixelRatio": 0.1427
+        }
+      },
+      "backgroundRemoval": {
+        "enabled": true,
+        "mode": "edge-connected",
+        "tolerance": 6,
+        "background": [
+          242,
+          242,
+          242
+        ],
+        "transparentPixels": 66501,
+        "transparentPixelRatio": 0.7176
+      },
+      "searchBox": {
+        "x": 963,
+        "y": 242,
+        "width": 358,
+        "height": 252
+      },
+      "componentCount": 16,
+      "subjectBox": {
+        "x0": 970,
+        "y0": 245,
+        "x1": 1315,
+        "y1": 491
+      },
+      "cropBox": {
+        "x0": 961,
+        "y0": 240,
+        "x1": 1323,
+        "y1": 496
+      },
+      "validation": {
+        "width": 362,
+        "height": 256,
+        "foregroundPixels": 23270,
+        "edgeForegroundPixels": 0,
+        "forbiddenForegroundPixels": 0,
+        "sourceIsolationBands": [],
+        "margins": {
+          "left": 9,
+          "right": 8,
+          "top": 5,
+          "bottom": 5
+        },
+        "centerOffset": {
+          "x": 0.0014,
+          "y": 0.0
+        },
+        "passes": true
+      },
+      "note": "",
+      "runtimeOutput": "data/assets/raster-annotations/nyt/company-wordmark-q3-fy26.png",
+      "runtimeCompression": {
+        "enabled": true,
+        "mode": "palette",
+        "colors": 24,
+        "bytes": 7557,
+        "losslessBytes": 38368,
+        "savingsVsLossless": 0.803,
+        "metrics": {
+          "meanAbsoluteError": 0.4116,
+          "rootMeanSquareError": 1.5363,
+          "p99AbsoluteError": 7.0,
+          "maxChannelDiff": 15,
+          "changedPixelRatio": 0.1427
+        }
+      }
+    },
+    {
+      "key": "business-digital-device-q3-fy26",
+      "output": "data/assets/icon-references/nyt/crops/business-digital-device-q3-fy26.png",
+      "compression": {
+        "enabled": true,
+        "mode": "rgba-lossless",
+        "colors": null,
+        "bytes": 13929,
+        "losslessBytes": 13929,
+        "savingsVsLossless": 0.0
+      },
+      "backgroundRemoval": {
+        "enabled": true,
+        "mode": "edge-connected",
+        "tolerance": 6,
+        "background": [
+          242,
+          242,
+          242
+        ],
+        "transparentPixels": 6092,
+        "transparentPixelRatio": 0.3341
+      },
+      "searchBox": {
+        "x": 17,
+        "y": 474,
+        "width": 168,
+        "height": 102
+      },
+      "componentCount": 36,
+      "subjectBox": {
+        "x0": 22,
+        "y0": 480,
+        "x1": 180,
+        "y1": 572
+      },
+      "cropBox": {
+        "x0": 15,
+        "y0": 472,
+        "x1": 187,
+        "y1": 578
+      },
+      "validation": {
+        "width": 172,
+        "height": 106,
+        "foregroundPixels": 7022,
+        "edgeForegroundPixels": 0,
+        "forbiddenForegroundPixels": 0,
+        "sourceIsolationBands": [],
+        "margins": {
+          "left": 7,
+          "right": 7,
+          "top": 8,
+          "bottom": 6
+        },
+        "centerOffset": {
+          "x": 0.0,
+          "y": 0.0094
+        },
+        "passes": true
+      },
+      "note": "",
+      "runtimeOutput": "data/assets/raster-annotations/nyt/business-digital-device-q3-fy26.png",
+      "runtimeCompression": {
+        "enabled": true,
+        "mode": "rgba-lossless",
+        "colors": null,
+        "bytes": 13929,
+        "losslessBytes": 13929,
+        "savingsVsLossless": 0.0
+      }
+    },
+    {
+      "key": "business-print-newspapers-q3-fy26",
+      "output": "data/assets/icon-references/nyt/crops/business-print-newspapers-q3-fy26.png",
+      "compression": {
+        "enabled": true,
+        "mode": "rgba-lossless",
+        "colors": null,
+        "bytes": 35494,
+        "losslessBytes": 35494,
+        "savingsVsLossless": 0.0
+      },
+      "backgroundRemoval": {
+        "enabled": true,
+        "mode": "edge-connected",
+        "tolerance": 6,
+        "background": [
+          242,
+          242,
+          242
+        ],
+        "transparentPixels": 7819,
+        "transparentPixelRatio": 0.3538
+      },
+      "searchBox": {
+        "x": 14,
+        "y": 797,
+        "width": 166,
+        "height": 126
+      },
+      "componentCount": 1,
+      "subjectBox": {
+        "x0": 19,
+        "y0": 801,
+        "x1": 175,
+        "y1": 918
+      },
+      "cropBox": {
+        "x0": 12,
+        "y0": 795,
+        "x1": 182,
+        "y1": 925
+      },
+      "validation": {
+        "width": 170,
+        "height": 130,
+        "foregroundPixels": 12462,
+        "edgeForegroundPixels": 0,
+        "forbiddenForegroundPixels": 0,
+        "sourceIsolationBands": [],
+        "margins": {
+          "left": 7,
+          "right": 7,
+          "top": 6,
+          "bottom": 7
+        },
+        "centerOffset": {
+          "x": 0.0,
+          "y": -0.0038
+        },
+        "passes": true
+      },
+      "note": "",
+      "runtimeOutput": "data/assets/raster-annotations/nyt/business-print-newspapers-q3-fy26.png",
+      "runtimeCompression": {
+        "enabled": true,
+        "mode": "rgba-lossless",
+        "colors": null,
+        "bytes": 35494,
+        "losslessBytes": 35494,
+        "savingsVsLossless": 0.0
+      }
+    },
+    {
+      "key": "business-wirecutter-wordmark-q3-fy26",
+      "output": "data/assets/icon-references/nyt/crops/business-wirecutter-wordmark-q3-fy26.png",
+      "compression": {
+        "enabled": true,
+        "mode": "palette",
+        "colors": 16,
+        "bytes": 1733,
+        "losslessBytes": 7955,
+        "savingsVsLossless": 0.7821,
+        "metrics": {
+          "meanAbsoluteError": 0.5663,
+          "rootMeanSquareError": 2.1325,
+          "p99AbsoluteError": 9.0,
+          "maxChannelDiff": 24,
+          "changedPixelRatio": 0.1792
+        }
+      },
+      "backgroundRemoval": {
+        "enabled": true,
+        "mode": "edge-connected",
+        "tolerance": 6,
+        "background": [
+          242,
+          242,
+          242
+        ],
+        "transparentPixels": 9417,
+        "transparentPixelRatio": 0.616
+      },
+      "searchBox": {
+        "x": 205,
+        "y": 1103,
+        "width": 308,
+        "height": 45
+      },
+      "componentCount": 10,
+      "subjectBox": {
+        "x0": 212,
+        "y0": 1107,
+        "x1": 505,
+        "y1": 1144
+      },
+      "cropBox": {
+        "x0": 203,
+        "y0": 1101,
+        "x1": 515,
+        "y1": 1150
+      },
+      "validation": {
+        "width": 312,
+        "height": 49,
+        "foregroundPixels": 5629,
+        "edgeForegroundPixels": 0,
+        "forbiddenForegroundPixels": 0,
+        "sourceIsolationBands": [],
+        "margins": {
+          "left": 9,
+          "right": 10,
+          "top": 6,
+          "bottom": 6
+        },
+        "centerOffset": {
+          "x": -0.0016,
+          "y": 0.0
+        },
+        "passes": true
+      },
+      "note": "",
+      "runtimeOutput": "data/assets/raster-annotations/nyt/business-wirecutter-wordmark-q3-fy26.png",
+      "runtimeCompression": {
+        "enabled": true,
+        "mode": "palette",
+        "colors": 16,
+        "bytes": 1733,
+        "losslessBytes": 7955,
+        "savingsVsLossless": 0.7821,
+        "metrics": {
+          "meanAbsoluteError": 0.5663,
+          "rootMeanSquareError": 2.1325,
+          "p99AbsoluteError": 9.0,
+          "maxChannelDiff": 24,
+          "changedPixelRatio": 0.1792
+        }
+      }
+    }
+  ]
+}

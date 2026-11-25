@@ -4761,6 +4761,398 @@
         }
       }
     ]
+  },
+  {
+    "key": "snap-q3-fy26",
+    "company": "Snap",
+    "period": "Q3 FY26",
+    "periodNote": "Ending Sep. 2026",
+    "currency": "$",
+    "unit": "M",
+    "decimals": 0,
+    "sourceImage": "input/processed/snap-q3-fy26.png",
+    "roundingTolerance": 1.1,
+    "revenue": {
+      "total": 1723,
+      "notes": [
+        "+14% Y/Y"
+      ],
+      "items": [
+        {
+          "id": "north_america",
+          "label": "North America",
+          "value": 1014,
+          "notes": [
+            "+13% Y/Y"
+          ]
+        },
+        {
+          "id": "europe",
+          "label": "Europe",
+          "value": 363,
+          "notes": [
+            "+22% Y/Y"
+          ]
+        },
+        {
+          "id": "rest_of_world",
+          "label": "Rest of world",
+          "value": 345,
+          "notes": [
+            "+11% Y/Y"
+          ]
+        }
+      ]
+    },
+    "costs": {
+      "costOfRevenue": {
+        "id": "cost_of_revenue",
+        "label": "Cost of revenue",
+        "value": 649,
+        "notes": []
+      },
+      "operatingExpenses": {
+        "total": 996,
+        "items": [
+          {
+            "id": "rnd",
+            "label": "R&D",
+            "value": 478,
+            "notes": [
+              "28% of revenue",
+              "(2pp) Y/Y"
+            ]
+          },
+          {
+            "id": "sm",
+            "label": "S&M",
+            "value": 298,
+            "notes": [
+              "17% of revenue",
+              "+0pp Y/Y"
+            ]
+          },
+          {
+            "id": "ga",
+            "label": "G&A",
+            "value": 221,
+            "notes": [
+              "13% of revenue",
+              "(4pp) Y/Y"
+            ]
+          }
+        ]
+      },
+      "tax": {
+        "id": "tax",
+        "label": "Tax",
+        "value": 11,
+        "notes": []
+      }
+    },
+    "otherExpenses": {
+      "total": 11,
+      "items": [
+        {
+          "id": "other",
+          "label": "Other",
+          "value": 11,
+          "notes": []
+        }
+      ]
+    },
+    "profit": {
+      "gross": {
+        "id": "gross_profit",
+        "label": "Gross profit",
+        "value": 1073,
+        "notes": [
+          "62% margin",
+          "+7pp Y/Y"
+        ]
+      },
+      "operating": {
+        "id": "operating_profit",
+        "label": "Operating profit",
+        "value": 77,
+        "notes": [
+          "4% margin",
+          "+13pp Y/Y"
+        ]
+      },
+      "net": {
+        "id": "net_profit",
+        "label": "Net profit",
+        "value": 56,
+        "notes": [
+          "3% margin",
+          "+0pp Y/Y"
+        ]
+      }
+    },
+    "operatingMetrics": [
+      {
+        "id": "dau",
+        "value": "495000000",
+        "unit": "count",
+        "currency": null,
+        "literal": "495M",
+        "comparison": "eq",
+        "label": "DAU",
+        "basis": "unspecified",
+        "notes": [
+          "+4% Y/Y"
+        ],
+        "quote": "DAU\n495M\n+4% Y/Y",
+        "anchor": {
+          "type": "image-box",
+          "box": [
+            34,
+            207,
+            188,
+            168
+          ]
+        }
+      },
+      {
+        "id": "dau_north_america",
+        "value": "92000000",
+        "unit": "count",
+        "currency": null,
+        "literal": "92M",
+        "comparison": "eq",
+        "label": "North America DAU",
+        "basis": "unspecified",
+        "notes": [
+          "(6%) Y/Y"
+        ],
+        "quote": "North America DAU\n92M\n(6%) Y/Y",
+        "anchor": {
+          "type": "image-box",
+          "box": [
+            60,
+            456,
+            132,
+            90
+          ]
+        }
+      },
+      {
+        "id": "dau_europe",
+        "value": "98000000",
+        "unit": "count",
+        "currency": null,
+        "literal": "98M",
+        "comparison": "eq",
+        "label": "Europe DAU",
+        "basis": "unspecified",
+        "notes": [
+          "(1%) Y/Y"
+        ],
+        "quote": "Europe DAU\n98M\n(1%) Y/Y",
+        "anchor": {
+          "type": "image-box",
+          "box": [
+            60,
+            772,
+            132,
+            92
+          ]
+        }
+      },
+      {
+        "id": "dau_rest_of_world",
+        "value": "305000000",
+        "unit": "count",
+        "currency": null,
+        "literal": "305M",
+        "comparison": "eq",
+        "label": "Rest of world DAU",
+        "basis": "unspecified",
+        "notes": [
+          "+9% Y/Y"
+        ],
+        "quote": "Rest of world DAU\n305M\n+9% Y/Y",
+        "anchor": {
+          "type": "image-box",
+          "box": [
+            60,
+            1012,
+            132,
+            91
+          ]
+        }
+      },
+      {
+        "id": "arpu",
+        "value": "0.00348",
+        "unit": "K",
+        "currency": "USD",
+        "literal": "$3.48",
+        "comparison": "eq",
+        "label": "ARPU",
+        "basis": "unspecified",
+        "notes": [
+          "+10% Y/Y"
+        ],
+        "quote": "ARPU\n$3.48\n+10% Y/Y",
+        "anchor": {
+          "type": "image-box",
+          "box": [
+            331,
+            1130,
+            211,
+            151
+          ]
+        }
+      }
+    ],
+    "i18n": {
+      "zh": {
+        "period": "2026 财年第三季度",
+        "periodNote": "截至 2026 年 9 月",
+        "revenue": {
+          "notes": [
+            "同比 +14%"
+          ],
+          "items": [
+            {
+              "id": "north_america",
+              "label": "北美",
+              "notes": [
+                "同比 +13%"
+              ]
+            },
+            {
+              "id": "europe",
+              "label": "欧洲",
+              "notes": [
+                "同比 +22%"
+              ]
+            },
+            {
+              "id": "rest_of_world",
+              "label": "世界其他地区",
+              "notes": [
+                "同比 +11%"
+              ]
+            }
+          ]
+        },
+        "costs": {
+          "costOfRevenue": {
+            "id": "cost_of_revenue",
+            "label": "收入成本",
+            "notes": []
+          },
+          "operatingExpenses": {
+            "items": [
+              {
+                "id": "rnd",
+                "label": "研发",
+                "notes": [
+                  "占收入 28%",
+                  "同比 (2 个百分点)"
+                ]
+              },
+              {
+                "id": "sm",
+                "label": "销售与营销",
+                "notes": [
+                  "占收入 17%",
+                  "同比 +0 个百分点"
+                ]
+              },
+              {
+                "id": "ga",
+                "label": "管理费用",
+                "notes": [
+                  "占收入 13%",
+                  "同比 (4 个百分点)"
+                ]
+              }
+            ]
+          },
+          "tax": {
+            "id": "tax",
+            "label": "所得税",
+            "notes": []
+          }
+        },
+        "otherExpenses": {
+          "items": [
+            {
+              "id": "other",
+              "label": "其他",
+              "notes": []
+            }
+          ]
+        },
+        "profit": {
+          "gross": {
+            "id": "gross_profit",
+            "label": "毛利润",
+            "notes": [
+              "利润率 62%",
+              "同比 +7 个百分点"
+            ]
+          },
+          "operating": {
+            "id": "operating_profit",
+            "label": "营业利润",
+            "notes": [
+              "利润率 4%",
+              "同比 +13 个百分点"
+            ]
+          },
+          "net": {
+            "id": "net_profit",
+            "label": "净利润",
+            "notes": [
+              "利润率 3%",
+              "同比 +0 个百分点"
+            ]
+          }
+        },
+        "operatingMetrics": [
+          {
+            "id": "dau",
+            "label": "日活跃用户",
+            "notes": [
+              "同比 +4%"
+            ]
+          },
+          {
+            "id": "dau_north_america",
+            "label": "北美日活跃用户",
+            "notes": [
+              "同比 (6%)"
+            ]
+          },
+          {
+            "id": "dau_europe",
+            "label": "欧洲日活跃用户",
+            "notes": [
+              "同比 (1%)"
+            ]
+          },
+          {
+            "id": "dau_rest_of_world",
+            "label": "世界其他地区日活跃用户",
+            "notes": [
+              "同比 +9%"
+            ]
+          },
+          {
+            "id": "arpu",
+            "label": "每用户平均收入",
+            "notes": [
+              "同比 +10%"
+            ]
+          }
+        ]
+      }
+    }
   }
 ]);
 })(window);

@@ -3647,6 +3647,339 @@
         ]
       }
     }
+  },
+{
+  "key": "walmart-q3-fy27",
+  "company": "Walmart",
+  "currency": "$",
+  "unit": "B",
+  "decimals": 1,
+  "sourceImage": "input/processed/walmart-q3-fy27.png",
+  "roundingTolerance": 0.15,
+  "period": "Q3 FY27",
+  "periodNote": "Ending Oct. 2026",
+  "revenue": {
+    "notes": [
+      "+5% Y/Y"
+    ],
+    "items": [
+      {
+        "id": "net_sales",
+        "label": "Net Sales",
+        "value": 186.8,
+        "notes": [
+          "+5% Y/Y"
+        ],
+        "children": [
+          {
+            "id": "walmart_us",
+            "label": "Walmart US",
+            "value": 125.0,
+            "notes": [
+              "+4% Y/Y",
+              "5% operating margin"
+            ]
+          },
+          {
+            "id": "walmart_international",
+            "label": "Walmart International",
+            "value": 35.9,
+            "notes": [
+              "+7% Y/Y",
+              "4% operating margin"
+            ]
+          },
+          {
+            "id": "sams_club",
+            "label": "Sam’s Club",
+            "value": 25.9,
+            "notes": [
+              "+10% Y/Y",
+              "2% operating margin"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "membership_other",
+        "label": "Membership and other",
+        "value": 2.1,
+        "notes": [
+          "+22% Y/Y"
+        ]
+      }
+    ],
+    "total": 188.8
+  },
+  "costs": {
+    "costOfRevenue": {
+      "id": "cost_of_sales",
+      "label": "Cost of sales",
+      "value": 141.0
+    },
+    "operatingExpenses": {
+      "items": [
+        {
+          "id": "operating_expenses",
+          "label": "Operating expenses",
+          "value": 40.1
+        }
+      ],
+      "total": 40.1
+    },
+    "tax": {
+      "id": "tax",
+      "label": "Tax",
+      "value": 1.6
+    }
+  },
+  "otherExpenses": {
+    "items": [
+      {
+        "id": "interest",
+        "label": "Interest",
+        "value": 0.7
+      },
+      {
+        "id": "other",
+        "label": "Other",
+        "value": 0.3
+      }
+    ],
+    "total": 1
+  },
+  "profit": {
+    "gross": {
+      "id": "gross_profit",
+      "label": "Gross profit",
+      "value": 47.8,
+      "notes": [
+        "25% margin",
+        "+0pp Y/Y"
+      ]
+    },
+    "operating": {
+      "id": "operating_profit",
+      "label": "Operating profit",
+      "value": 7.7,
+      "notes": [
+        "4% margin",
+        "+0pp Y/Y"
+      ]
+    },
+    "net": {
+      "id": "net_profit",
+      "label": "Net profit",
+      "value": 5.0,
+      "notes": [
+        "3% margin",
+        "(1pp) Y/Y"
+      ]
+    }
+  },
+  "operatingMetrics": [
+    {
+      "id": "us_comp_sales",
+      "label": "US comp sales",
+      "literal": "+2.9%",
+      "value": "2.9",
+      "unit": "%",
+      "currency": null,
+      "comparison": "eq",
+      "basis": "unspecified",
+      "notes": [
+        "Y/Y"
+      ],
+      "quote": "US comp sales\n+2.9% Y/Y",
+      "anchor": {
+        "type": "image-box",
+        "box": [
+          1864,
+          1193,
+          311,
+          148
+        ]
+      }
+    },
+    {
+      "id": "ecommerce_growth",
+      "label": "E-commerce",
+      "literal": "+17%",
+      "value": "17",
+      "unit": "%",
+      "currency": null,
+      "comparison": "eq",
+      "basis": "unspecified",
+      "notes": [
+        "Y/Y"
+      ],
+      "quote": "E-commerce +17% Y/Y",
+      "anchor": {
+        "type": "image-box",
+        "box": [
+          2184,
+          1193,
+          354,
+          148
+        ]
+      }
+    },
+    {
+      "id": "advertising_growth",
+      "label": "Advertising",
+      "literal": "+25%",
+      "value": "25",
+      "unit": "%",
+      "currency": null,
+      "comparison": "eq",
+      "basis": "unspecified",
+      "notes": [
+        "Y/Y"
+      ],
+      "quote": "Advertising +25% Y/Y",
+      "anchor": {
+        "type": "image-box",
+        "box": [
+          2184,
+          1193,
+          354,
+          148
+        ]
+      }
+    }
+  ],
+  "i18n": {
+    "zh": {
+      "period": "2027 财年第三季度",
+      "periodNote": "截至 2026 年 10 月",
+      "revenue": {
+        "notes": [
+          "同比 +5%"
+        ],
+        "items": [
+          {
+            "id": "net_sales",
+            "label": "净销售额",
+            "notes": [
+              "同比 +5%"
+            ],
+            "children": [
+              {
+                "id": "walmart_us",
+                "label": "沃尔玛美国",
+                "notes": [
+                  "同比 +4%",
+                  "营业利润率 5%"
+                ]
+              },
+              {
+                "id": "walmart_international",
+                "label": "沃尔玛国际",
+                "notes": [
+                  "同比 +7%",
+                  "营业利润率 4%"
+                ]
+              },
+              {
+                "id": "sams_club",
+                "label": "山姆会员店",
+                "notes": [
+                  "同比 +10%",
+                  "营业利润率 2%"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "membership_other",
+            "label": "会员及其他收入",
+            "notes": [
+              "同比 +22%"
+            ]
+          }
+        ]
+      },
+      "costs": {
+        "costOfRevenue": {
+          "id": "cost_of_sales",
+          "label": "销售成本"
+        },
+        "operatingExpenses": {
+          "items": [
+            {
+              "id": "operating_expenses",
+              "label": "运营费用"
+            }
+          ]
+        },
+        "tax": {
+          "id": "tax",
+          "label": "税费"
+        }
+      },
+      "otherExpenses": {
+        "items": [
+          {
+            "id": "interest",
+            "label": "利息"
+          },
+          {
+            "id": "other",
+            "label": "其他"
+          }
+        ]
+      },
+      "profit": {
+        "gross": {
+          "id": "gross_profit",
+          "label": "毛利润",
+          "notes": [
+            "利润率 25%",
+            "同比持平"
+          ]
+        },
+        "operating": {
+          "id": "operating_profit",
+          "label": "营业利润",
+          "notes": [
+            "利润率 4%",
+            "同比持平"
+          ]
+        },
+        "net": {
+          "id": "net_profit",
+          "label": "净利润",
+          "notes": [
+            "利润率 3%",
+            "同比下降 1 个百分点"
+          ]
+        }
+      },
+      "operatingMetrics": [
+        {
+          "id": "us_comp_sales",
+          "label": "美国同店销售额",
+          "notes": [
+            "同比"
+          ]
+        },
+        {
+          "id": "ecommerce_growth",
+          "label": "电商",
+          "notes": [
+            "同比"
+          ]
+        },
+        {
+          "id": "advertising_growth",
+          "label": "广告",
+          "notes": [
+            "同比"
+          ]
+        }
+      ]
+    }
   }
+}
 ]);
 })(window);

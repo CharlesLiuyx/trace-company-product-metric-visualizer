@@ -936,5 +936,309 @@
         }
       }
     ]
+  },
+  {
+    "key": "figma-q3-fy26",
+    "company": "Figma",
+    "period": "Q3 FY26",
+    "periodNote": "",
+    "currency": "$",
+    "unit": "M",
+    "decimals": 0,
+    "sourceImage": "input/processed/figma-q3-fy26.png",
+    "roundingTolerance": 0.001,
+    "revenue": {
+      "total": 391.415,
+      "notes": [
+        "+43% Y/Y"
+      ],
+      "items": [
+        {
+          "id": "united_states",
+          "label": "United States",
+          "value": 182.786,
+          "notes": [
+            "+44% Y/Y"
+          ]
+        },
+        {
+          "id": "international",
+          "label": "International",
+          "value": 208.629,
+          "notes": [
+            "+42% Y/Y"
+          ]
+        }
+      ]
+    },
+    "costs": {
+      "costOfRevenue": {
+        "id": "cost_of_revenue",
+        "label": "Cost of Revenue",
+        "value": 76.975,
+        "notes": []
+      },
+      "operatingExpenses": {
+        "total": 433.605,
+        "notes": [],
+        "items": [
+          {
+            "id": "rnd",
+            "label": "Research & development",
+            "value": 205.202,
+            "notes": [
+              "52% of revenue",
+              "(196pp) Y/Y"
+            ]
+          },
+          {
+            "id": "sm",
+            "label": "Sales & marketing",
+            "value": 130.655,
+            "notes": [
+              "33% of revenue",
+              "(67pp) Y/Y"
+            ]
+          },
+          {
+            "id": "ga",
+            "label": "General & Admin",
+            "value": 97.748,
+            "notes": [
+              "25% of revenue",
+              "(110pp) Y/Y"
+            ]
+          }
+        ]
+      },
+      "tax": {
+        "label": "Tax",
+        "value": 0,
+        "notes": [
+          "No separate tax line is shown in the source chart."
+        ]
+      }
+    },
+    "otherIncome": {
+      "total": 0,
+      "items": []
+    },
+    "otherExpenses": {
+      "total": 0,
+      "items": []
+    },
+    "profit": {
+      "gross": {
+        "id": "gross_profit",
+        "label": "Gross profit",
+        "value": 314.44,
+        "notes": [
+          "80% margin",
+          "+11pp Y/Y"
+        ]
+      },
+      "operating": {
+        "id": "operating_loss",
+        "label": "Operating loss",
+        "value": -119.165,
+        "notes": [
+          "(30%) margin",
+          "+384pp Y/Y"
+        ]
+      },
+      "net": {
+        "availability": "not-reported",
+        "value": null,
+        "label": "Net result not reported",
+        "notes": [
+          "Source ends at operating loss and does not report net income or net loss."
+        ]
+      }
+    },
+    "i18n": {
+      "zh": {
+        "period": "2026 财年第三季度",
+        "periodNote": "",
+        "revenue": {
+          "notes": [
+            "同比 +43%"
+          ],
+          "items": [
+            {
+              "id": "united_states",
+              "label": "美国",
+              "notes": [
+                "同比 +44%"
+              ]
+            },
+            {
+              "id": "international",
+              "label": "国际",
+              "notes": [
+                "同比 +42%"
+              ]
+            }
+          ]
+        },
+        "costs": {
+          "costOfRevenue": {
+            "label": "收入成本",
+            "notes": []
+          },
+          "operatingExpenses": {
+            "notes": [],
+            "items": [
+              {
+                "id": "rnd",
+                "label": "研发",
+                "notes": [
+                  "占收入 52%",
+                  "同比 (196 个百分点)"
+                ]
+              },
+              {
+                "id": "sm",
+                "label": "销售与营销",
+                "notes": [
+                  "占收入 33%",
+                  "同比 (67 个百分点)"
+                ]
+              },
+              {
+                "id": "ga",
+                "label": "一般及行政",
+                "notes": [
+                  "占收入 25%",
+                  "同比 (110 个百分点)"
+                ]
+              }
+            ]
+          },
+          "tax": {
+            "label": "税费",
+            "notes": [
+              "来源图未显示单独的税费项目。"
+            ]
+          }
+        },
+        "profit": {
+          "gross": {
+            "label": "毛利润",
+            "notes": [
+              "利润率 80%",
+              "同比 +11 个百分点"
+            ]
+          },
+          "operating": {
+            "label": "营业亏损",
+            "notes": [
+              "利润率 (30%)",
+              "同比 +384 个百分点"
+            ]
+          },
+          "net": {
+            "label": "净利润未披露",
+            "notes": [
+              "来源图止于营业亏损，未披露净利润或净亏损。"
+            ]
+          }
+        },
+        "operatingMetrics": [
+          {
+            "id": "ndr",
+            "label": "净美元留存率",
+            "notes": [
+              "环比下降 5 个百分点"
+            ]
+          },
+          {
+            "id": "customers-over-10k",
+            "label": "超过 $10K 的客户",
+            "notes": [
+              "同比 +28%"
+            ]
+          },
+          {
+            "id": "customers-over-100k",
+            "label": "超过 $100K 的客户",
+            "notes": [
+              "同比 +36%"
+            ]
+          }
+        ]
+      }
+    },
+    "notes": [],
+    "operatingMetrics": [
+      {
+        "id": "ndr",
+        "label": "NDR",
+        "value": "131",
+        "unit": "%",
+        "currency": null,
+        "comparison": "eq",
+        "literal": "131%",
+        "basis": "unspecified",
+        "notes": [
+          "(5pp) Q/Q"
+        ],
+        "quote": "NDR 131% (5pp) Q/Q",
+        "anchor": {
+          "type": "image-box",
+          "box": [
+            36,
+            1153,
+            190,
+            166
+          ]
+        }
+      },
+      {
+        "id": "customers-over-10k",
+        "label": "Customers > $10K",
+        "value": "16566",
+        "unit": "count",
+        "currency": null,
+        "comparison": "eq",
+        "literal": "16,566",
+        "basis": "unspecified",
+        "notes": [
+          "+28% Y/Y"
+        ],
+        "quote": "Customers > $10K 16,566 +28% Y/Y",
+        "anchor": {
+          "type": "image-box",
+          "box": [
+            255,
+            1219,
+            350,
+            43
+          ]
+        }
+      },
+      {
+        "id": "customers-over-100k",
+        "label": "Customers > $100K",
+        "value": "1717",
+        "unit": "count",
+        "currency": null,
+        "comparison": "eq",
+        "literal": "1,717",
+        "basis": "unspecified",
+        "notes": [
+          "+36% Y/Y"
+        ],
+        "quote": "Customers > $100K 1,717 +36% Y/Y",
+        "anchor": {
+          "type": "image-box",
+          "box": [
+            255,
+            1262,
+            350,
+            43
+          ]
+        }
+      }
+    ]
   }
 ]);})(window);

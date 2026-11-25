@@ -5256,6 +5256,344 @@
         "periodNote": ""
       }
     }
+  },
+  {
+    "key": "airbnb-q3-fy26",
+    "company": "Airbnb",
+    "period": "Q3 FY26",
+    "periodNote": "",
+    "currency": "$",
+    "unit": "B",
+    "decimals": 1,
+    "sourceImage": "input/processed/airbnb-q3-fy26.png",
+    "roundingTolerance": 0.001,
+    "revenue": {
+      "total": 4.869,
+      "items": [
+        {
+          "id": "north_america",
+          "label": "North America",
+          "value": 1.942,
+          "notes": [
+            "+20% Y/Y"
+          ]
+        },
+        {
+          "id": "emea",
+          "label": "EMEA",
+          "value": 2.298,
+          "notes": [
+            "+17% Y/Y"
+          ]
+        },
+        {
+          "id": "latam",
+          "label": "LATAM",
+          "value": 0.306,
+          "notes": [
+            "+30% Y/Y"
+          ]
+        },
+        {
+          "id": "apac",
+          "label": "APAC",
+          "value": 0.323,
+          "notes": [
+            "+19% Y/Y"
+          ]
+        }
+      ],
+      "notes": [
+        "+19% Y/Y"
+      ]
+    },
+    "costs": {
+      "costOfRevenue": {
+        "id": "cost_of_revenue",
+        "label": "Cost of revenue",
+        "value": 0.651,
+        "notes": []
+      },
+      "operatingExpenses": {
+        "total": 2.197,
+        "items": [
+          {
+            "id": "sm",
+            "label": "S&M",
+            "value": 0.762,
+            "notes": [
+              "16% of revenue",
+              "+0pp Y/Y"
+            ]
+          },
+          {
+            "id": "product",
+            "label": "Product",
+            "value": 0.664,
+            "notes": [
+              "14% of revenue",
+              "(1pp) Y/Y"
+            ]
+          },
+          {
+            "id": "support",
+            "label": "Support",
+            "value": 0.393,
+            "notes": [
+              "8% of revenue",
+              "(1pp) Y/Y"
+            ]
+          },
+          {
+            "id": "ga",
+            "label": "G&A",
+            "value": 0.378,
+            "notes": [
+              "8% of revenue",
+              "(0pp) Y/Y"
+            ]
+          }
+        ]
+      },
+      "tax": {
+        "id": "tax",
+        "label": "Tax",
+        "value": 0.283,
+        "notes": []
+      }
+    },
+    "otherIncome": {
+      "total": 0.152,
+      "items": [
+        {
+          "id": "other_income",
+          "label": "Other",
+          "value": 0.152,
+          "notes": []
+        }
+      ]
+    },
+    "profit": {
+      "gross": {
+        "id": "gross_profit",
+        "label": "Gross profit",
+        "value": 4.218,
+        "notes": [
+          "87% margin",
+          "+0pp Y/Y"
+        ]
+      },
+      "operating": {
+        "id": "operating_profit",
+        "label": "Operating profit",
+        "value": 2.021,
+        "notes": [
+          "42% margin",
+          "+2pp Y/Y"
+        ]
+      },
+      "net": {
+        "id": "net_profit",
+        "label": "Net profit",
+        "value": 1.89,
+        "notes": [
+          "39% margin",
+          "+5pp Y/Y"
+        ]
+      }
+    },
+    "otherExpenses": {
+      "total": 0,
+      "items": []
+    },
+    "operatingMetrics": [
+      {
+        "id": "nights_booked",
+        "label": "Nights booked",
+        "value": "155000000",
+        "unit": "count",
+        "currency": null,
+        "comparison": "eq",
+        "literal": "155M",
+        "basis": "unspecified",
+        "notes": [
+          "+16% Y/Y"
+        ],
+        "quote": "Nights booked\n155M\n+16% Y/Y",
+        "anchor": {
+          "type": "image-box",
+          "box": [
+            102,
+            1173,
+            306,
+            151
+          ]
+        }
+      },
+      {
+        "id": "gbv",
+        "label": "GBV",
+        "value": "27.7",
+        "unit": "B",
+        "currency": "USD",
+        "comparison": "eq",
+        "literal": "$27.7B",
+        "basis": "unspecified",
+        "notes": [
+          "+21% Y/Y"
+        ],
+        "quote": "GBV\n$27.7B\n+21% Y/Y",
+        "anchor": {
+          "type": "image-box",
+          "box": [
+            417,
+            1173,
+            158,
+            152
+          ]
+        }
+      }
+    ],
+    "i18n": {
+      "zh": {
+        "period": "2026 财年第三季度",
+        "periodNote": "",
+        "revenue": {
+          "items": [
+            {
+              "id": "north_america",
+              "label": "北美",
+              "notes": [
+                "同比 +20%"
+              ]
+            },
+            {
+              "id": "emea",
+              "label": "欧洲、中东和非洲",
+              "notes": [
+                "同比 +17%"
+              ]
+            },
+            {
+              "id": "latam",
+              "label": "拉美",
+              "notes": [
+                "同比 +30%"
+              ]
+            },
+            {
+              "id": "apac",
+              "label": "亚太",
+              "notes": [
+                "同比 +19%"
+              ]
+            }
+          ],
+          "notes": [
+            "同比 +19%"
+          ]
+        },
+        "costs": {
+          "costOfRevenue": {
+            "id": "cost_of_revenue",
+            "label": "收入成本",
+            "notes": []
+          },
+          "operatingExpenses": {
+            "items": [
+              {
+                "id": "sm",
+                "label": "销售与市场",
+                "notes": [
+                  "占收入 16%",
+                  "同比 +0 个百分点"
+                ]
+              },
+              {
+                "id": "product",
+                "label": "产品研发",
+                "notes": [
+                  "占收入 14%",
+                  "同比 (1 个百分点)"
+                ]
+              },
+              {
+                "id": "support",
+                "label": "客服支持",
+                "notes": [
+                  "占收入 8%",
+                  "同比 (1 个百分点)"
+                ]
+              },
+              {
+                "id": "ga",
+                "label": "管理费用",
+                "notes": [
+                  "占收入 8%",
+                  "同比 (0 个百分点)"
+                ]
+              }
+            ]
+          },
+          "tax": {
+            "id": "tax",
+            "label": "税费",
+            "notes": []
+          }
+        },
+        "otherIncome": {
+          "items": [
+            {
+              "id": "other_income",
+              "label": "其他",
+              "notes": []
+            }
+          ]
+        },
+        "profit": {
+          "gross": {
+            "id": "gross_profit",
+            "label": "毛利润",
+            "notes": [
+              "利润率 87%",
+              "同比 +0 个百分点"
+            ]
+          },
+          "operating": {
+            "id": "operating_profit",
+            "label": "营业利润",
+            "notes": [
+              "利润率 42%",
+              "同比 +2 个百分点"
+            ]
+          },
+          "net": {
+            "id": "net_profit",
+            "label": "净利润",
+            "notes": [
+              "利润率 39%",
+              "同比 +5 个百分点"
+            ]
+          }
+        },
+        "operatingMetrics": [
+          {
+            "id": "nights_booked",
+            "label": "预订间夜数",
+            "notes": [
+              "同比 +16%"
+            ]
+          },
+          {
+            "id": "gbv",
+            "label": "总预订价值",
+            "notes": [
+              "同比 +21%"
+            ]
+          }
+        ]
+      }
+    }
   }
 ]);
 })(window);

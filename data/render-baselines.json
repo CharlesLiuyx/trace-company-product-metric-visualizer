@@ -13088,6 +13088,666 @@
       "mae": 5.081090863642045,
       "width": 2667,
       "height": 1500
+    },
+    "affirm-q1-fy27": {
+      "similarity": 0.969263567544253,
+      "mae": 7.837790276215473,
+      "width": 2667,
+      "height": 1500
+    },
+    "airbnb-q3-fy26": {
+      "similarity": 0.9771105203352849,
+      "mae": 5.836817314502354,
+      "width": 2667,
+      "height": 1500
+    },
+    "alibaba-q2-fy27": {
+      "similarity": 0.9747321512915461,
+      "mae": 6.443301420655751,
+      "width": 2667,
+      "height": 1500
+    },
+    "amc-q3-fy26": {
+      "similarity": 0.9706399500716005,
+      "mae": 7.486812731741866,
+      "width": 2667,
+      "height": 1500
+    },
+    "amd-q3-fy26": {
+      "similarity": 0.9657063357276419,
+      "mae": 8.744884389451318,
+      "width": 2667,
+      "height": 1500
+    },
+    "amer-sports-q3-fy26": {
+      "similarity": 0.9747870980179765,
+      "mae": 6.429290005415989,
+      "width": 2667,
+      "height": 1500
+    },
+    "amgen-q3-fy26": {
+      "similarity": 0.9713718157779297,
+      "mae": 7.300186976627922,
+      "width": 2667,
+      "height": 1500
+    },
+    "analog-devices-q4-fy26": {
+      "similarity": 0.9780274560451185,
+      "mae": 5.602998708494772,
+      "width": 2667,
+      "height": 1500
+    },
+    "anthropic-q3-fy26": {
+      "similarity": 0.9633689298641591,
+      "mae": 9.34092288463942,
+      "width": 2667,
+      "height": 1500
+    },
+    "apple-q4-fy26": {
+      "similarity": 0.9685156205147559,
+      "mae": 8.02851676873724,
+      "width": 2667,
+      "height": 1500
+    },
+    "applied-materials-q4-fy26": {
+      "similarity": 0.9790403075432564,
+      "mae": 5.344721576469608,
+      "width": 2667,
+      "height": 1500
+    },
+    "applovin-q3-fy26": {
+      "similarity": 0.9799810533487235,
+      "mae": 5.1048313960754905,
+      "width": 2667,
+      "height": 1500
+    },
+    "aramco-q3-fy26": {
+      "similarity": 0.9665524757117778,
+      "mae": 8.529118693496645,
+      "width": 2667,
+      "height": 1500
+    },
+    "arista-q3-fy26": {
+      "similarity": 0.9813984568922349,
+      "mae": 4.743393492480107,
+      "width": 2667,
+      "height": 1500
+    },
+    "arm-q2-fy27": {
+      "similarity": 0.9759004421832892,
+      "mae": 6.145387243261259,
+      "width": 2667,
+      "height": 1500
+    },
+    "astera-labs-q3-fy26": {
+      "similarity": 0.9735857988339693,
+      "mae": 6.735621297337833,
+      "width": 2667,
+      "height": 1500
+    },
+    "atlassian-q1-fy27": {
+      "similarity": 0.9770490388047899,
+      "mae": 5.852495104778569,
+      "width": 2667,
+      "height": 1500
+    },
+    "autodesk-q3-fy27": {
+      "similarity": 0.974851353057992,
+      "mae": 6.412904970212057,
+      "width": 2667,
+      "height": 1500
+    },
+    "axon-q3-fy26": {
+      "similarity": 0.9681904425345524,
+      "mae": 8.111437153689122,
+      "width": 2667,
+      "height": 1500
+    },
+    "bending-spoons-q3-fy26": {
+      "similarity": 0.9786474854041938,
+      "mae": 5.444891221930592,
+      "width": 2667,
+      "height": 1500
+    },
+    "best-buy-q3-fy27": {
+      "similarity": 0.9779750181554103,
+      "mae": 5.616370370370371,
+      "width": 2667,
+      "height": 1500
+    },
+    "block-q3-fy26": {
+      "similarity": 0.963339084901969,
+      "mae": 9.348533349997917,
+      "width": 2667,
+      "height": 1500
+    },
+    "booking-q3-fy26": {
+      "similarity": 0.9762722885129554,
+      "mae": 6.05056642919635,
+      "width": 2667,
+      "height": 1500
+    },
+    "celsius-q3-fy26": {
+      "similarity": 0.9770378643845989,
+      "mae": 5.855344581927259,
+      "width": 2667,
+      "height": 1500
+    },
+    "cerebras-q3-fy26": {
+      "similarity": 0.9801952017435729,
+      "mae": 5.05022355538891,
+      "width": 2667,
+      "height": 1500
+    },
+    "chime-q3-fy26": {
+      "similarity": 0.9765819386955715,
+      "mae": 5.971605632629255,
+      "width": 2667,
+      "height": 1500
+    },
+    "circle-q3-fy26": {
+      "similarity": 0.9808551950614016,
+      "mae": 4.881925259342582,
+      "width": 2667,
+      "height": 1500
+    },
+    "cisco-q1-fy27": {
+      "similarity": 0.9765297880248629,
+      "mae": 5.984904053659959,
+      "width": 2667,
+      "height": 1500
+    },
+    "cloudflare-q3-fy26": {
+      "similarity": 0.9778018218310947,
+      "mae": 5.660535433070866,
+      "width": 2667,
+      "height": 1500
+    },
+    "coreweave-q3-fy26": {
+      "similarity": 0.9655292049278154,
+      "mae": 8.790052743407074,
+      "width": 2667,
+      "height": 1500
+    },
+    "coupang-q3-fy26": {
+      "similarity": 0.980916532492262,
+      "mae": 4.866284214473191,
+      "width": 2667,
+      "height": 1500
+    },
+    "crowdstrike-q3-fy27": {
+      "similarity": 0.9780757663462002,
+      "mae": 5.590679581718952,
+      "width": 2667,
+      "height": 1500
+    },
+    "datadog-q3-fy26": {
+      "similarity": 0.9808637129509138,
+      "mae": 4.879753197516977,
+      "width": 2667,
+      "height": 1500
+    },
+    "dell-q3-fy27": {
+      "similarity": 0.9759060088077226,
+      "mae": 6.143967754030746,
+      "width": 2667,
+      "height": 1500
+    },
+    "digital-ocean-q3-fy26": {
+      "similarity": 0.9784415595109435,
+      "mae": 5.4974023247094115,
+      "width": 2667,
+      "height": 1500
+    },
+    "dlocal-q3-fy26": {
+      "similarity": 0.9787363765803785,
+      "mae": 5.4222239720035,
+      "width": 2667,
+      "height": 1500
+    },
+    "docebo-q3-fy26": {
+      "similarity": 0.9824255131507255,
+      "mae": 4.481494146565013,
+      "width": 2667,
+      "height": 1500
+    },
+    "doordash-q3-fy26": {
+      "similarity": 0.9759694227764013,
+      "mae": 6.127797192017664,
+      "width": 2667,
+      "height": 1500
+    },
+    "draftkings-q3-fy26": {
+      "similarity": 0.9701007543991642,
+      "mae": 7.62430762821314,
+      "width": 2667,
+      "height": 1500
+    },
+    "duolingo-q3-fy26": {
+      "similarity": 0.9831033911610721,
+      "mae": 4.308635253926592,
+      "width": 2667,
+      "height": 1500
+    },
+    "dynatrace-q2-fy27": {
+      "similarity": 0.966806427627919,
+      "mae": 8.46436095488064,
+      "width": 2667,
+      "height": 1500
+    },
+    "elastic-q2-fy27": {
+      "similarity": 0.9758530376513394,
+      "mae": 6.15747539890847,
+      "width": 2667,
+      "height": 1500
+    },
+    "expedia-q3-fy26": {
+      "similarity": 0.9737299154599139,
+      "mae": 6.698871557721952,
+      "width": 2667,
+      "height": 1500
+    },
+    "ferrari-q3-fy26": {
+      "similarity": 0.9771362288864218,
+      "mae": 5.830261633962421,
+      "width": 2667,
+      "height": 1500
+    },
+    "figma-q3-fy26": {
+      "similarity": 0.9797296236663228,
+      "mae": 5.168945965087698,
+      "width": 2667,
+      "height": 1500
+    },
+    "fiserv-q3-fy26": {
+      "similarity": 0.9739572644922653,
+      "mae": 6.640897554472358,
+      "width": 2667,
+      "height": 1500
+    },
+    "flutter-q3-fy26": {
+      "similarity": 0.974812241607054,
+      "mae": 6.422878390201225,
+      "width": 2667,
+      "height": 1500
+    },
+    "fox-q1-fy27": {
+      "similarity": 0.9815524530021983,
+      "mae": 4.704124484439445,
+      "width": 2667,
+      "height": 1500
+    },
+    "global-e-q3-fy26": {
+      "similarity": 0.9755952832693299,
+      "mae": 6.223202766320877,
+      "width": 2667,
+      "height": 1500
+    },
+    "global-payments-q3-fy26": {
+      "similarity": 0.9782472275932829,
+      "mae": 5.546956963712869,
+      "width": 2667,
+      "height": 1500
+    },
+    "grab-q3-fy26": {
+      "similarity": 0.9736833118082462,
+      "mae": 6.710755488897221,
+      "width": 2667,
+      "height": 1500
+    },
+    "hims-hers-q3-fy26": {
+      "similarity": 0.9736292675833822,
+      "mae": 6.724536766237554,
+      "width": 2667,
+      "height": 1500
+    },
+    "home-depot-q3-fy26": {
+      "similarity": 0.9777522319513983,
+      "mae": 5.67318085239345,
+      "width": 2667,
+      "height": 1500
+    },
+    "hp-q4-fy26": {
+      "similarity": 0.9709130280283592,
+      "mae": 7.417177852768404,
+      "width": 2667,
+      "height": 1500
+    },
+    "hpe-q4-fy26": {
+      "similarity": 0.9791234350608135,
+      "mae": 5.323524059492564,
+      "width": 2667,
+      "height": 1500
+    },
+    "hubspot-q3-fy26": {
+      "similarity": 0.9805827889160914,
+      "mae": 4.9513888263967,
+      "width": 2667,
+      "height": 1500
+    },
+    "instacart-q3-fy26": {
+      "similarity": 0.9691452744877479,
+      "mae": 7.867955005624297,
+      "width": 2667,
+      "height": 1500
+    },
+    "intuit-q1-fy27": {
+      "similarity": 0.9738965740393561,
+      "mae": 6.656373619964171,
+      "width": 2667,
+      "height": 1500
+    },
+    "jd-com-q3-fy26": {
+      "similarity": 0.9718879623707167,
+      "mae": 7.1685695954672335,
+      "width": 2667,
+      "height": 1500
+    },
+    "klarna-q3-fy26": {
+      "similarity": 0.9696286591627027,
+      "mae": 7.744691913510811,
+      "width": 2667,
+      "height": 1500
+    },
+    "klaviyo-q3-fy26": {
+      "similarity": 0.9769417332637342,
+      "mae": 5.8798580177477815,
+      "width": 2667,
+      "height": 1500
+    },
+    "kraft-heinz-q3-fy26": {
+      "similarity": 0.9634489139837913,
+      "mae": 9.320526934133234,
+      "width": 2667,
+      "height": 1500
+    },
+    "lenovo-q2-fy27": {
+      "similarity": 0.976178607739392,
+      "mae": 6.074455026455026,
+      "width": 2667,
+      "height": 1500
+    },
+    "live-nation-q3-fy26": {
+      "similarity": 0.9755638228228007,
+      "mae": 6.2312251801858105,
+      "width": 2667,
+      "height": 1500
+    },
+    "marriott-q3-fy26": {
+      "similarity": 0.9764660999074463,
+      "mae": 6.001144523601217,
+      "width": 2667,
+      "height": 1500
+    },
+    "match-group-q3-fy26": {
+      "similarity": 0.9738110376725785,
+      "mae": 6.67818539349248,
+      "width": 2667,
+      "height": 1500
+    },
+    "mcdonald-s-q3-fy26": {
+      "similarity": 0.9695926293527035,
+      "mae": 7.753879515060618,
+      "width": 2667,
+      "height": 1500
+    },
+    "mercadolibre-q3-fy26": {
+      "similarity": 0.9674196117642158,
+      "mae": 8.307999000124985,
+      "width": 2667,
+      "height": 1500
+    },
+    "monday-com-q3-fy26": {
+      "similarity": 0.9793068137724614,
+      "mae": 5.276762488022331,
+      "width": 2667,
+      "height": 1500
+    },
+    "nebius-q3-fy26": {
+      "similarity": 0.9743012741054426,
+      "mae": 6.553175103112111,
+      "width": 2667,
+      "height": 1500
+    },
+    "netease-q3-fy26": {
+      "similarity": 0.9658815383371196,
+      "mae": 8.700207724034495,
+      "width": 2667,
+      "height": 1500
+    },
+    "nintendo-h1-fy27": {
+      "similarity": 0.9793993999116124,
+      "mae": 5.253153022538849,
+      "width": 2667,
+      "height": 1500
+    },
+    "novo-nordisk-q3-fy26": {
+      "similarity": 0.973933638687321,
+      "mae": 6.646922134733158,
+      "width": 2667,
+      "height": 1500
+    },
+    "nu-q3-fy26": {
+      "similarity": 0.96075747753753,
+      "mae": 10.006843227929842,
+      "width": 2667,
+      "height": 1500
+    },
+    "nutanix-q1-fy27": {
+      "similarity": 0.9813556305461817,
+      "mae": 4.75431421072366,
+      "width": 2667,
+      "height": 1500
+    },
+    "nvidia-q3-fy27": {
+      "similarity": 0.9663645050904585,
+      "mae": 8.577051201933092,
+      "width": 2667,
+      "height": 1500
+    },
+    "nyt-q3-fy26": {
+      "similarity": 0.9735376127003732,
+      "mae": 6.747908761404824,
+      "width": 2667,
+      "height": 1500
+    },
+    "on-q3-fy26": {
+      "similarity": 0.9801007008110915,
+      "mae": 5.074321293171687,
+      "width": 2667,
+      "height": 1500
+    },
+    "palantir-q3-fy26": {
+      "similarity": 0.9745812554476442,
+      "mae": 6.481779860850727,
+      "width": 2667,
+      "height": 1500
+    },
+    "palo-alto-q1-fy27": {
+      "similarity": 0.9695796015694117,
+      "mae": 7.757201599800025,
+      "width": 2667,
+      "height": 1500
+    },
+    "paramount-q3-fy26": {
+      "similarity": 0.9663391716558306,
+      "mae": 8.583511227763196,
+      "width": 2667,
+      "height": 1500
+    },
+    "paycom-q3-fy26": {
+      "similarity": 0.9748873400628842,
+      "mae": 6.403728283964504,
+      "width": 2667,
+      "height": 1500
+    },
+    "pdd-holdings-q3-fy26": {
+      "similarity": 0.9681690530513751,
+      "mae": 8.116891471899345,
+      "width": 2667,
+      "height": 1500
+    },
+    "peloton-q1-fy27": {
+      "similarity": 0.9782332417598127,
+      "mae": 5.550523351247761,
+      "width": 2667,
+      "height": 1500
+    },
+    "pfizer-q3-fy26": {
+      "similarity": 0.9635276851831429,
+      "mae": 9.300440278298545,
+      "width": 2667,
+      "height": 1500
+    },
+    "procore-q3-fy26": {
+      "similarity": 0.9798660396208644,
+      "mae": 5.134159896679582,
+      "width": 2667,
+      "height": 1500
+    },
+    "qualcomm-q4-fy26": {
+      "similarity": 0.9752795194718307,
+      "mae": 6.303722534683165,
+      "width": 2667,
+      "height": 1500
+    },
+    "rbi-q3-fy26": {
+      "similarity": 0.9530779972764842,
+      "mae": 11.965110694496522,
+      "width": 2667,
+      "height": 1500
+    },
+    "sea-q3-fy26": {
+      "similarity": 0.9750336469379236,
+      "mae": 6.36642003082948,
+      "width": 2667,
+      "height": 1500
+    },
+    "shopify-q3-fy26": {
+      "similarity": 0.9785273412718835,
+      "mae": 5.475527975669708,
+      "width": 2667,
+      "height": 1500
+    },
+    "snap-q3-fy26": {
+      "similarity": 0.9764125007249911,
+      "mae": 6.014812315127275,
+      "width": 2667,
+      "height": 1500
+    },
+    "sony-q2-fy26": {
+      "similarity": 0.9731624942307048,
+      "mae": 6.84356397117027,
+      "width": 2667,
+      "height": 1500
+    },
+    "starbucks-q4-fy26": {
+      "similarity": 0.968890218788011,
+      "mae": 7.932994209057201,
+      "width": 2667,
+      "height": 1500
+    },
+    "stoneco-q3-fy26": {
+      "similarity": 0.9699467020870757,
+      "mae": 7.663590967795693,
+      "width": 2667,
+      "height": 1500
+    },
+    "take-two-q2-fy27": {
+      "similarity": 0.9639805096258393,
+      "mae": 9.18497004541099,
+      "width": 2667,
+      "height": 1500
+    },
+    "target-q3-fy26": {
+      "similarity": 0.9686219085359428,
+      "mae": 8.001413323334583,
+      "width": 2667,
+      "height": 1500
+    },
+    "tempus-ai-q3-fy26": {
+      "similarity": 0.9746835612868653,
+      "mae": 6.455691871849353,
+      "width": 2667,
+      "height": 1500
+    },
+    "tencent-q3-fy26": {
+      "similarity": 0.972711929963003,
+      "mae": 6.958457859434238,
+      "width": 2667,
+      "height": 1500
+    },
+    "the-trade-desk-q3-fy26": {
+      "similarity": 0.9783730550021117,
+      "mae": 5.514870974461526,
+      "width": 2667,
+      "height": 1500
+    },
+    "toast-q3-fy26": {
+      "similarity": 0.9752491360148609,
+      "mae": 6.311470316210474,
+      "width": 2667,
+      "height": 1500
+    },
+    "tripadvisor-q3-fy26": {
+      "similarity": 0.9687999088349251,
+      "mae": 7.956023247094113,
+      "width": 2667,
+      "height": 1500
+    },
+    "twilio-q3-fy26": {
+      "similarity": 0.9750432718785969,
+      "mae": 6.363965670957797,
+      "width": 2667,
+      "height": 1500
+    },
+    "uber-q3-fy26": {
+      "similarity": 0.9637290384453577,
+      "mae": 9.24909519643378,
+      "width": 2667,
+      "height": 1500
+    },
+    "ubisoft-h1-fy27": {
+      "similarity": 0.9746708582995753,
+      "mae": 6.458931133608299,
+      "width": 2667,
+      "height": 1500
+    },
+    "walmart-q3-fy27": {
+      "similarity": 0.9747710787785514,
+      "mae": 6.433374911469399,
+      "width": 2667,
+      "height": 1500
+    },
+    "workday-q3-fy27": {
+      "similarity": 0.9685448593435625,
+      "mae": 8.021060867391576,
+      "width": 2667,
+      "height": 1500
+    },
+    "yum-brands-q3-fy26": {
+      "similarity": 0.9592827233197158,
+      "mae": 10.382905553472483,
+      "width": 2667,
+      "height": 1500
+    },
+    "zillow-q3-fy26": {
+      "similarity": 0.9713833780581349,
+      "mae": 7.297238595175603,
+      "width": 2667,
+      "height": 1500
+    },
+    "zoom-q3-fy27": {
+      "similarity": 0.981779921300687,
+      "mae": 4.646120068324793,
+      "width": 2667,
+      "height": 1500
+    },
+    "zscaler-q1-fy27": {
+      "similarity": 0.9806858645937232,
+      "mae": 4.925104528600592,
+      "width": 2667,
+      "height": 1500
     }
   }
 }

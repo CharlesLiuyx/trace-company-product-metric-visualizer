@@ -278,6 +278,291 @@
       },
     }
   );
+  ssot.records.push({
+  "key": "flutter-q3-fy26",
+  "company": "Flutter Entertainment",
+  "period": "Q3 FY26",
+  "periodNote": "",
+  "currency": "$",
+  "unit": "B",
+  "decimals": 1,
+  "sourceImage": "input/processed/flutter-q3-fy26.png",
+  "roundingTolerance": 0.100000000000001,
+  "revenue": {
+    "total": 3.9,
+    "notes": [
+      "+2% Y/Y",
+      "Geographic and product-category views show the same revenue."
+    ],
+    "items": [
+      {
+        "id": "us",
+        "label": "US",
+        "value": 1.5,
+        "notes": [
+          "+6% Y/Y"
+        ]
+      },
+      {
+        "id": "international",
+        "label": "International",
+        "value": 2.4,
+        "notes": [
+          "(0%) Y/Y"
+        ]
+      }
+    ],
+    "breakdowns": [
+      {
+        "id": "product_category",
+        "label": "Revenue by product category",
+        "total": 3.9,
+        "items": [
+          {
+            "id": "sportsbook",
+            "label": "Sportsbook",
+            "value": 1.8,
+            "notes": [
+              "+1% Y/Y"
+            ]
+          },
+          {
+            "id": "igaming",
+            "label": "iGaming",
+            "value": 2,
+            "notes": [
+              "+3% Y/Y"
+            ]
+          },
+          {
+            "id": "other_revenue",
+            "label": "Other",
+            "value": 0.1,
+            "notes": [
+              "+10% Y/Y"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "costs": {
+    "costOfRevenue": {
+      "id": "cost_of_sales",
+      "label": "Cost of sales",
+      "value": 2.4
+    },
+    "operatingExpenses": {
+      "total": 2.7,
+      "items": [
+        {
+          "id": "sm",
+          "label": "S&M",
+          "value": 1.2,
+          "notes": [
+            "30% of revenue",
+            "+5pp Y/Y"
+          ]
+        },
+        {
+          "id": "ga",
+          "label": "G&A",
+          "value": 0.7,
+          "notes": [
+            "17% of revenue",
+            "(2pp) Y/Y"
+          ]
+        },
+        {
+          "id": "goodwill",
+          "label": "Goodwill",
+          "value": 0.5,
+          "notes": [
+            "14% of revenue",
+            "+0pp Y/Y"
+          ]
+        },
+        {
+          "id": "rnd",
+          "label": "R&D",
+          "value": 0.4,
+          "notes": [
+            "9% of revenue",
+            "+2pp Y/Y"
+          ]
+        }
+      ]
+    },
+    "tax": {
+      "label": "Tax",
+      "value": 0,
+      "notes": [
+        "The Source chart ends at operating loss."
+      ]
+    }
+  },
+  "otherIncome": {
+    "total": 0,
+    "items": []
+  },
+  "otherExpenses": {
+    "total": 0,
+    "items": []
+  },
+  "profit": {
+    "gross": {
+      "id": "gross_profit",
+      "label": "Gross profit",
+      "value": 1.5,
+      "notes": [
+        "39% margin",
+        "(4pp) Y/Y"
+      ]
+    },
+    "operating": {
+      "id": "operating_loss",
+      "label": "Operating loss",
+      "value": -1.2,
+      "notes": [
+        "(31%) margin",
+        "(9pp) Y/Y"
+      ]
+    },
+    "net": {
+      "availability": "not-reported",
+      "value": null,
+      "label": "Net result not reported",
+      "notes": [
+        "The Source chart ends at operating loss."
+      ]
+    }
+  },
+  "i18n": {
+    "zh": {
+      "period": "2026 财年第三季度",
+      "revenue": {
+        "notes": [
+          "同比 +2%",
+          "地域和产品类别展示同一笔收入。"
+        ],
+        "items": [
+          {
+            "id": "us",
+            "label": "美国",
+            "notes": [
+              "同比 +6%"
+            ]
+          },
+          {
+            "id": "international",
+            "label": "国际业务",
+            "notes": [
+              "同比 (0%)"
+            ]
+          }
+        ],
+        "breakdowns": [
+          {
+            "id": "product_category",
+            "label": "按产品类别划分的收入",
+            "items": [
+              {
+                "id": "sportsbook",
+                "label": "体育博彩",
+                "notes": [
+                  "同比 +1%"
+                ]
+              },
+              {
+                "id": "igaming",
+                "label": "在线博彩",
+                "notes": [
+                  "同比 +3%"
+                ]
+              },
+              {
+                "id": "other_revenue",
+                "label": "其他",
+                "notes": [
+                  "同比 +10%"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "costs": {
+        "costOfRevenue": {
+          "label": "销售成本"
+        },
+        "operatingExpenses": {
+          "items": [
+            {
+              "id": "sm",
+              "label": "销售与营销",
+              "notes": [
+                "占收入 30%",
+                "同比 +5 个百分点"
+              ]
+            },
+            {
+              "id": "ga",
+              "label": "一般及行政",
+              "notes": [
+                "占收入 17%",
+                "同比 (2 个百分点)"
+              ]
+            },
+            {
+              "id": "goodwill",
+              "label": "商誉减值",
+              "notes": [
+                "占收入 14%",
+                "同比 +0 个百分点"
+              ]
+            },
+            {
+              "id": "rnd",
+              "label": "研发",
+              "notes": [
+                "占收入 9%",
+                "同比 +2 个百分点"
+              ]
+            }
+          ]
+        },
+        "tax": {
+          "label": "税费",
+          "notes": [
+            "来源图止于营业亏损。"
+          ]
+        }
+      },
+      "profit": {
+        "gross": {
+          "label": "毛利润",
+          "notes": [
+            "毛利率 39%",
+            "同比 (4 个百分点)"
+          ]
+        },
+        "operating": {
+          "label": "营业亏损",
+          "notes": [
+            "利润率 (31%)",
+            "同比 (9 个百分点)"
+          ]
+        },
+        "net": {
+          "label": "来源未展示净利润",
+          "notes": [
+            "来源图止于营业亏损。"
+          ]
+        }
+      }
+    }
+  }
+});
 })(window);
 
 window.INCOME_STATEMENT_SSOT.records.push({

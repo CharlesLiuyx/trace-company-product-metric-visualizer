@@ -3731,6 +3731,243 @@
         }
       }
     ]
+  },
+  {
+    "key": "the-trade-desk-q3-fy26",
+    "company": "The Trade Desk",
+    "period": "Q3 FY26",
+    "periodNote": "",
+    "currency": "$",
+    "unit": "M",
+    "decimals": 0,
+    "sourceImage": "input/processed/the-trade-desk-q3-fy26.png",
+    "roundingTolerance": 0.001,
+    "revenue": {
+      "total": 735.965,
+      "notes": [
+        "(0%) Y/Y"
+      ],
+      "items": [
+        {
+          "id": "revenue",
+          "label": "Revenue",
+          "value": 735.965,
+          "notes": [
+            "(0%) Y/Y"
+          ]
+        }
+      ]
+    },
+    "costs": {
+      "costOfRevenue": {
+        "id": "platform_operations",
+        "label": "Platform operations",
+        "value": 200.163,
+        "notes": []
+      },
+      "operatingExpenses": {
+        "total": 443.196,
+        "items": [
+          {
+            "id": "sales_marketing",
+            "label": "Sales & marketing",
+            "value": 170.807,
+            "notes": [
+              "23% of revenue",
+              "+2pp Y/Y"
+            ]
+          },
+          {
+            "id": "technology_development",
+            "label": "Technology & development",
+            "value": 147.266,
+            "notes": [
+              "20% of revenue",
+              "+3pp Y/Y"
+            ]
+          },
+          {
+            "id": "general_admin",
+            "label": "General & admin",
+            "value": 125.123,
+            "notes": [
+              "17% of revenue",
+              "(1pp) Y/Y"
+            ]
+          }
+        ]
+      },
+      "tax": {
+        "id": "tax",
+        "label": "Tax",
+        "value": 68.4,
+        "notes": []
+      }
+    },
+    "otherIncome": {
+      "total": 13.844,
+      "items": [
+        {
+          "id": "other_income",
+          "label": "Other",
+          "value": 13.844,
+          "notes": []
+        }
+      ]
+    },
+    "profit": {
+      "gross": {
+        "id": "gross_profit",
+        "label": "Gross profit",
+        "value": 535.802,
+        "notes": [
+          "72% margin",
+          "(5pp) Y/Y"
+        ]
+      },
+      "operating": {
+        "id": "operating_profit",
+        "label": "Operating profit",
+        "value": 92.606,
+        "notes": [
+          "13% margin",
+          "(9pp) Y/Y"
+        ]
+      },
+      "net": {
+        "id": "net_profit",
+        "label": "Net profit",
+        "value": 38.05,
+        "notes": [
+          "5% margin",
+          "(10pp) Y/Y"
+        ]
+      }
+    },
+    "operatingMetrics": [
+      {
+        "id": "customer_retention",
+        "label": "Customer retention",
+        "value": "95",
+        "unit": "%",
+        "currency": null,
+        "comparison": "gt",
+        "literal": "> 95%",
+        "quote": "Customer retention > 95%",
+        "notes": [],
+        "basis": "unspecified",
+        "anchor": {
+          "type": "image-box",
+          "box": [
+            165,
+            1265,
+            544,
+            72
+          ]
+        }
+      }
+    ],
+    "i18n": {
+      "zh": {
+        "period": "2026 财年第三季度",
+        "periodNote": "",
+        "revenue": {
+          "notes": [
+            "同比 (0%)"
+          ],
+          "items": [
+            {
+              "id": "revenue",
+              "label": "收入",
+              "notes": [
+                "同比 (0%)"
+              ]
+            }
+          ]
+        },
+        "costs": {
+          "costOfRevenue": {
+            "id": "platform_operations",
+            "label": "平台运营",
+            "notes": []
+          },
+          "operatingExpenses": {
+            "items": [
+              {
+                "id": "sales_marketing",
+                "label": "销售与营销",
+                "notes": [
+                  "占收入 23%",
+                  "同比 +2 个百分点"
+                ]
+              },
+              {
+                "id": "technology_development",
+                "label": "技术与开发",
+                "notes": [
+                  "占收入 20%",
+                  "同比 +3 个百分点"
+                ]
+              },
+              {
+                "id": "general_admin",
+                "label": "一般与行政",
+                "notes": [
+                  "占收入 17%",
+                  "同比 (1 个百分点)"
+                ]
+              }
+            ]
+          },
+          "tax": {
+            "id": "tax",
+            "label": "税费",
+            "notes": []
+          }
+        },
+        "otherIncome": {
+          "items": [
+            {
+              "id": "other_income",
+              "label": "其他",
+              "notes": []
+            }
+          ]
+        },
+        "profit": {
+          "gross": {
+            "id": "gross_profit",
+            "label": "毛利润",
+            "notes": [
+              "利润率 72%",
+              "同比 (5 个百分点)"
+            ]
+          },
+          "operating": {
+            "id": "operating_profit",
+            "label": "营业利润",
+            "notes": [
+              "利润率 13%",
+              "同比 (9 个百分点)"
+            ]
+          },
+          "net": {
+            "id": "net_profit",
+            "label": "净利润",
+            "notes": [
+              "利润率 5%",
+              "同比 (10 个百分点)"
+            ]
+          }
+        },
+        "operatingMetrics": [
+          {
+            "id": "customer_retention",
+            "label": "客户留存率"
+          }
+        ]
+      }
+    }
   }
 ]);
 })(window);

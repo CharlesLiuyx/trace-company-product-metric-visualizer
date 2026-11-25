@@ -816,5 +816,215 @@
         }
       }
     }
+  },
+  {
+    "key": "amer-sports-q3-fy26",
+    "company": "Amer Sports",
+    "period": "Q3 FY26",
+    "periodNote": "",
+    "currency": "$",
+    "unit": "M",
+    "decimals": 0,
+    "sourceImage": "input/processed/amer-sports-q3-fy26.png",
+    "roundingTolerance": 0.11,
+    "revenue": {
+      "total": 2169.2,
+      "notes": [
+        "+24% Y/Y",
+        "Direct To Consumer 36%; (5pp) Y/Y"
+      ],
+      "items": [
+        {
+          "id": "technical_apparel",
+          "label": "Technical Apparel",
+          "value": 861.2,
+          "notes": [
+            "+26% Y/Y"
+          ]
+        },
+        {
+          "id": "outdoor_performance",
+          "label": "Outdoor Performance",
+          "value": 916.7,
+          "notes": [
+            "+27% Y/Y"
+          ]
+        },
+        {
+          "id": "ball_racquet",
+          "label": "Ball & Racket",
+          "value": 391.3,
+          "notes": [
+            "+12% Y/Y"
+          ]
+        }
+      ]
+    },
+    "costs": {
+      "costOfRevenue": {
+        "id": "cost_of_revenue",
+        "label": "Cost of revenue",
+        "value": 882.5
+      },
+      "operatingExpenses": {
+        "total": 946.3,
+        "items": [
+          {
+            "id": "sga",
+            "label": "SG&A",
+            "value": 946.3
+          }
+        ]
+      },
+      "tax": {
+        "id": "tax",
+        "label": "Tax",
+        "value": 83.9
+      }
+    },
+    "operatingOtherIncome": {
+      "total": 1.9,
+      "items": [
+        {
+          "id": "other",
+          "label": "Other",
+          "value": 1.9
+        }
+      ]
+    },
+    "otherExpenses": {
+      "total": 14.3,
+      "items": [
+        {
+          "id": "finance",
+          "label": "Finance",
+          "value": 14.3
+        }
+      ]
+    },
+    "profit": {
+      "gross": {
+        "id": "gross_profit",
+        "label": "Gross profit",
+        "value": 1286.7,
+        "notes": [
+          "59% margin",
+          "+2pp Y/Y"
+        ]
+      },
+      "operating": {
+        "id": "operating_profit",
+        "label": "Operating profit",
+        "value": 342.3,
+        "notes": [
+          "16% margin",
+          "+3pp Y/Y"
+        ]
+      },
+      "net": {
+        "id": "net_profit",
+        "label": "Net profit",
+        "value": 244.1,
+        "notes": [
+          "11% margin",
+          "+3pp Y/Y"
+        ]
+      }
+    },
+    "i18n": {
+      "zh": {
+        "period": "2026 财年第三季度",
+        "periodNote": "",
+        "revenue": {
+          "notes": [
+            "同比 +24%",
+            "直面消费者销售占比 36%；同比下降 5 个百分点"
+          ],
+          "items": [
+            {
+              "id": "technical_apparel",
+              "label": "技术服饰",
+              "notes": [
+                "同比 +26%"
+              ]
+            },
+            {
+              "id": "outdoor_performance",
+              "label": "户外运动",
+              "notes": [
+                "同比 +27%"
+              ]
+            },
+            {
+              "id": "ball_racquet",
+              "label": "球类与球拍",
+              "notes": [
+                "同比 +12%"
+              ]
+            }
+          ]
+        },
+        "costs": {
+          "costOfRevenue": {
+            "id": "cost_of_revenue",
+            "label": "收入成本"
+          },
+          "operatingExpenses": {
+            "items": [
+              {
+                "id": "sga",
+                "label": "销售及管理费用"
+              }
+            ]
+          },
+          "tax": {
+            "id": "tax",
+            "label": "税费"
+          }
+        },
+        "operatingOtherIncome": {
+          "items": [
+            {
+              "id": "other",
+              "label": "其他"
+            }
+          ]
+        },
+        "otherExpenses": {
+          "items": [
+            {
+              "id": "finance",
+              "label": "财务费用"
+            }
+          ]
+        },
+        "profit": {
+          "gross": {
+            "id": "gross_profit",
+            "label": "毛利润",
+            "notes": [
+              "利润率 59%",
+              "同比 +2 个百分点"
+            ]
+          },
+          "operating": {
+            "id": "operating_profit",
+            "label": "营业利润",
+            "notes": [
+              "利润率 16%",
+              "同比 +3 个百分点"
+            ]
+          },
+          "net": {
+            "id": "net_profit",
+            "label": "净利润",
+            "notes": [
+              "利润率 11%",
+              "同比 +3 个百分点"
+            ]
+          }
+        }
+      }
+    }
   }
 ]); })(window);

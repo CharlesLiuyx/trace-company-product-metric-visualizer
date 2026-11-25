@@ -473,4 +473,315 @@
       }
     }
   }
-});})(window);
+});
+
+  global.INCOME_STATEMENT_SSOT.records.push({
+  "key": "docebo-q3-fy26",
+  "company": "Docebo",
+  "period": "Q3 FY26",
+  "currency": "$",
+  "unit": "M",
+  "decimals": 0,
+  "sourceImage": "input/processed/docebo-q3-fy26.png",
+  "roundingTolerance": 1.1,
+  "notes": [
+    "The operating expense total differs from the sum of the five visible line items. The graphic omits the foreign exchange loss reported by Docebo.",
+    "The customer count differs from the number implied by Docebo’s annual recurring revenue and average contract value.",
+    "The change in share-based compensation as a share of revenue differs from the change calculated from Docebo’s results."
+  ],
+  "revenue": {
+    "notes": [
+      "+14% Y/Y"
+    ],
+    "items": [
+      {
+        "id": "subscription",
+        "label": "Subscription",
+        "value": 65,
+        "notes": [
+          "+12% Y/Y"
+        ]
+      },
+      {
+        "id": "professional_services",
+        "label": "Professional services",
+        "value": 5,
+        "notes": [
+          "+42% Y/Y"
+        ]
+      }
+    ],
+    "total": 70
+  },
+  "costs": {
+    "costOfRevenue": {
+      "id": "cost_of_revenue",
+      "label": "Cost of revenue",
+      "value": 15,
+      "notes": []
+    },
+    "operatingExpenses": {
+      "items": [
+        {
+          "id": "sm",
+          "label": "S&M",
+          "value": 19,
+          "notes": [
+            "27% of revenue",
+            "(2pp) Y/Y"
+          ]
+        },
+        {
+          "id": "rd",
+          "label": "R&D",
+          "value": 12,
+          "notes": [
+            "17% of revenue",
+            "(3pp) Y/Y"
+          ]
+        },
+        {
+          "id": "ga",
+          "label": "G&A",
+          "value": 9,
+          "notes": [
+            "13% of revenue",
+            "(2pp) Y/Y"
+          ]
+        },
+        {
+          "id": "sbc",
+          "label": "SBC",
+          "value": 2,
+          "notes": [
+            "3% of revenue",
+            "+2pp Y/Y"
+          ]
+        },
+        {
+          "id": "depreciation",
+          "label": "Depreciation",
+          "value": 2,
+          "notes": [
+            "3% of revenue",
+            "+2pp Y/Y"
+          ]
+        }
+      ],
+      "total": 45
+    },
+    "tax": {
+      "id": "tax",
+      "label": "Tax & other",
+      "value": 2,
+      "notes": []
+    }
+  },
+  "profit": {
+    "gross": {
+      "id": "gross_profit",
+      "label": "Gross profit",
+      "value": 56,
+      "notes": [
+        "79% margin",
+        "(1pp) Y/Y"
+      ]
+    },
+    "operating": {
+      "id": "operating_profit",
+      "label": "Operating profit",
+      "value": 11,
+      "notes": [
+        "16% margin",
+        "+3pp Y/Y"
+      ]
+    },
+    "net": {
+      "id": "net_profit",
+      "label": "Net profit",
+      "value": 9,
+      "notes": [
+        "13% margin",
+        "+3pp Y/Y"
+      ]
+    }
+  },
+  "operatingMetrics": [
+    {
+      "id": "arr",
+      "label": "ARR",
+      "value": "262",
+      "unit": "M",
+      "currency": "USD",
+      "literal": "$262M",
+      "comparison": "eq",
+      "basis": "unspecified",
+      "notes": [
+        "+11% Y/Y"
+      ],
+      "quote": "ARR\n$262M\n+11% Y/Y",
+      "anchor": {
+        "type": "image-box",
+        "box": [
+          145,
+          1187,
+          160,
+          169
+        ]
+      }
+    },
+    {
+      "id": "customers",
+      "label": "Customers",
+      "value": "3578",
+      "unit": "count",
+      "currency": null,
+      "literal": "3,578",
+      "comparison": "eq",
+      "basis": "unspecified",
+      "notes": [
+        "(10%) Y/Y"
+      ],
+      "quote": "Customers\n3,578\n(10%) Y/Y",
+      "anchor": {
+        "type": "image-box",
+        "box": [
+          315,
+          1189,
+          265,
+          165
+        ]
+      }
+    }
+  ],
+  "i18n": {
+    "zh": {
+      "period": "2026 财年第三季度",
+      "notes": [
+        "图中营业费用合计与所列五个分项之和有差异。图中省略了财报披露的汇兑损失。",
+        "图中客户数与按财报的年度经常性收入和平均合同金额推算的客户数有差异。",
+        "图中股权薪酬占收入比例的同比变动与按财报计算的结果有差异。"
+      ],
+      "revenue": {
+        "notes": [
+          "同比 +14%"
+        ],
+        "items": [
+          {
+            "id": "subscription",
+            "label": "订阅",
+            "notes": [
+              "同比 +12%"
+            ]
+          },
+          {
+            "id": "professional_services",
+            "label": "专业服务",
+            "notes": [
+              "同比 +42%"
+            ]
+          }
+        ]
+      },
+      "costs": {
+        "costOfRevenue": {
+          "id": "cost_of_revenue",
+          "label": "收入成本",
+          "notes": []
+        },
+        "operatingExpenses": {
+          "items": [
+            {
+              "id": "sm",
+              "label": "销售与市场",
+              "notes": [
+                "占收入 27%",
+                "同比 (2 个百分点)"
+              ]
+            },
+            {
+              "id": "rd",
+              "label": "研发",
+              "notes": [
+                "占收入 17%",
+                "同比 (3 个百分点)"
+              ]
+            },
+            {
+              "id": "ga",
+              "label": "管理费用",
+              "notes": [
+                "占收入 13%",
+                "同比 (2 个百分点)"
+              ]
+            },
+            {
+              "id": "sbc",
+              "label": "股权薪酬",
+              "notes": [
+                "占收入 3%",
+                "同比 +2 个百分点"
+              ]
+            },
+            {
+              "id": "depreciation",
+              "label": "折旧",
+              "notes": [
+                "占收入 3%",
+                "同比 +2 个百分点"
+              ]
+            }
+          ]
+        },
+        "tax": {
+          "id": "tax",
+          "label": "税费及其他",
+          "notes": []
+        }
+      },
+      "profit": {
+        "gross": {
+          "id": "gross_profit",
+          "label": "毛利润",
+          "notes": [
+            "利润率 79%",
+            "同比 (1 个百分点)"
+          ]
+        },
+        "operating": {
+          "id": "operating_profit",
+          "label": "营业利润",
+          "notes": [
+            "利润率 16%",
+            "同比 +3 个百分点"
+          ]
+        },
+        "net": {
+          "id": "net_profit",
+          "label": "净利润",
+          "notes": [
+            "利润率 13%",
+            "同比 +3 个百分点"
+          ]
+        }
+      },
+      "operatingMetrics": [
+        {
+          "id": "arr",
+          "label": "ARR",
+          "notes": [
+            "同比 +11%"
+          ]
+        },
+        {
+          "id": "customers",
+          "label": "客户",
+          "notes": [
+            "同比 (10%)"
+          ]
+        }
+      ]
+    }
+  }
+});
+})(window);

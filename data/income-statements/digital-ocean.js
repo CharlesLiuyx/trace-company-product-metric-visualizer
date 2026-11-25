@@ -522,3 +522,315 @@
     }
   }
 });})(window);
+
+/* Source contribution: digital-ocean-q3-fy26. */
+(function (global) {
+  global.INCOME_STATEMENT_SSOT.records.push({
+  "key": "digital-ocean-q3-fy26",
+  "company": "DigitalOcean",
+  "period": "Q3 FY26",
+  "currency": "$",
+  "unit": "M",
+  "decimals": 0,
+  "sourceImage": "input/processed/digital-ocean-q3-fy26.png",
+  "roundingTolerance": 0.5,
+  "notes": [
+    "Europe is displayed as $63M per the Q3 FY26 Form 10-Q. The printed $64M would make the four geographic amounts sum to $322M against $321M revenue.",
+    "Other expense aggregates net non-operating expense and income tax."
+  ],
+  "revenue": {
+    "total": 321,
+    "notes": [
+      "+40% Y/Y"
+    ],
+    "items": [
+      {
+        "id": "north_america",
+        "label": "North America",
+        "value": 157,
+        "notes": [
+          "+73% Y/Y"
+        ]
+      },
+      {
+        "id": "europe",
+        "label": "Europe",
+        "value": 63,
+        "notes": [
+          "+3% Y/Y"
+        ]
+      },
+      {
+        "id": "asia",
+        "label": "Asia",
+        "value": 73,
+        "notes": [
+          "+39% Y/Y"
+        ]
+      },
+      {
+        "id": "other_revenue",
+        "label": "Other",
+        "value": 28,
+        "notes": [
+          "+40% Y/Y"
+        ]
+      }
+    ]
+  },
+  "costs": {
+    "costOfRevenue": {
+      "id": "cost_of_revenue",
+      "label": "Cost of revenue",
+      "value": 160
+    },
+    "operatingExpenses": {
+      "total": 128,
+      "items": [
+        {
+          "id": "rd",
+          "label": "R&D",
+          "value": 59,
+          "notes": [
+            "18% of revenue",
+            "+2pp Y/Y"
+          ]
+        },
+        {
+          "id": "ga",
+          "label": "G&A",
+          "value": 45,
+          "notes": [
+            "14% of revenue",
+            "(0pp) Y/Y"
+          ]
+        },
+        {
+          "id": "sm",
+          "label": "S&M",
+          "value": 24,
+          "notes": [
+            "8% of revenue",
+            "(2pp) Y/Y"
+          ]
+        }
+      ]
+    }
+  },
+  "otherExpenses": {
+    "total": 76,
+    "items": [
+      {
+        "id": "other_expense",
+        "label": "Other",
+        "value": 76
+      }
+    ]
+  },
+  "profit": {
+    "gross": {
+      "id": "gross_profit",
+      "label": "Gross profit",
+      "value": 161,
+      "notes": [
+        "50% margin",
+        "(9pp) Y/Y"
+      ]
+    },
+    "operating": {
+      "id": "operating_profit",
+      "label": "Operating profit",
+      "value": 33,
+      "notes": [
+        "10% margin",
+        "(9pp) Y/Y"
+      ]
+    },
+    "net": {
+      "id": "net_profit",
+      "label": "Net loss",
+      "value": -43,
+      "notes": [
+        "(13%) margin",
+        "(82pp) Y/Y"
+      ]
+    }
+  },
+  "operatingMetrics": [
+    {
+      "id": "arr",
+      "label": "ARR",
+      "literal": "$1,285M",
+      "unit": "M",
+      "value": "1285",
+      "currency": "USD",
+      "comparison": "eq",
+      "notes": [
+        "+14% Y/Y"
+      ],
+      "quote": "ARR\n$1,285M\n+14% Y/Y",
+      "anchor": {
+        "type": "image-box",
+        "box": [
+          118,
+          1143,
+          164,
+          164
+        ]
+      },
+      "basis": "unspecified"
+    },
+    {
+      "id": "customer_arr_threshold",
+      "label": "Customers",
+      "literal": ">$100K",
+      "unit": "K",
+      "value": "100",
+      "currency": "USD",
+      "comparison": "gt",
+      "notes": [
+        "+11% Y/Y"
+      ],
+      "quote": "Customers\n>$100K ARR\n+11% Y/Y",
+      "anchor": {
+        "type": "image-box",
+        "box": [
+          289,
+          1143,
+          275,
+          164
+        ]
+      },
+      "basis": "unspecified"
+    }
+  ],
+  "i18n": {
+    "zh": {
+      "period": "2026 财年第三季度",
+      "notes": [
+        "欧洲收入依据第三季度 10-Q 显示为 $63M。原图的 $64M 会使四个地区合计为 $322M，而总收入是 $321M。",
+        "其他支出合并列示营业外净支出和所得税。"
+      ],
+      "revenue": {
+        "notes": [
+          "同比 +40%"
+        ],
+        "items": [
+          {
+            "id": "north_america",
+            "label": "北美",
+            "notes": [
+              "同比 +73%"
+            ]
+          },
+          {
+            "id": "europe",
+            "label": "欧洲",
+            "notes": [
+              "同比 +3%"
+            ]
+          },
+          {
+            "id": "asia",
+            "label": "亚洲",
+            "notes": [
+              "同比 +39%"
+            ]
+          },
+          {
+            "id": "other_revenue",
+            "label": "其他地区",
+            "notes": [
+              "同比 +40%"
+            ]
+          }
+        ]
+      },
+      "costs": {
+        "costOfRevenue": {
+          "id": "cost_of_revenue",
+          "label": "收入成本"
+        },
+        "operatingExpenses": {
+          "items": [
+            {
+              "id": "rd",
+              "label": "研发",
+              "notes": [
+                "占收入 18%",
+                "同比增加 2 个百分点"
+              ]
+            },
+            {
+              "id": "ga",
+              "label": "一般及行政费用",
+              "notes": [
+                "占收入 14%",
+                "同比持平"
+              ]
+            },
+            {
+              "id": "sm",
+              "label": "销售与营销",
+              "notes": [
+                "占收入 8%",
+                "同比下降 2 个百分点"
+              ]
+            }
+          ]
+        }
+      },
+      "otherExpenses": {
+        "items": [
+          {
+            "id": "other_expense",
+            "label": "其他支出"
+          }
+        ]
+      },
+      "profit": {
+        "gross": {
+          "id": "gross_profit",
+          "label": "毛利润",
+          "notes": [
+            "利润率 50%",
+            "同比下降 9 个百分点"
+          ]
+        },
+        "operating": {
+          "id": "operating_profit",
+          "label": "营业利润",
+          "notes": [
+            "利润率 10%",
+            "同比下降 9 个百分点"
+          ]
+        },
+        "net": {
+          "id": "net_profit",
+          "label": "净亏损",
+          "notes": [
+            "利润率 (13%)",
+            "同比下降 82 个百分点"
+          ]
+        }
+      },
+      "operatingMetrics": [
+        {
+          "id": "arr",
+          "label": "ARR",
+          "notes": [
+            "同比 +14%"
+          ]
+        },
+        {
+          "id": "customer_arr_threshold",
+          "label": "客户",
+          "notes": [
+            "同比 +11%"
+          ]
+        }
+      ]
+    }
+  }
+});
+})(window);

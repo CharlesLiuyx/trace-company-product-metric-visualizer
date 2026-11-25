@@ -5086,6 +5086,323 @@
         }
       }
     ]
+  },
+  {
+    "key": "elastic-q2-fy27",
+    "company": "Elastic",
+    "period": "Q2 FY27",
+    "periodNote": "Ending Oct. 2026",
+    "currency": "$",
+    "unit": "M",
+    "decimals": 3,
+    "sourceImage": "input/processed/elastic-q2-fy27.png",
+    "roundingTolerance": 0.001,
+    "revenue": {
+      "total": 495.947,
+      "notes": [
+        "+17% Y/Y"
+      ],
+      "items": [
+        {
+          "id": "subscription",
+          "label": "Subscription",
+          "value": 465.18,
+          "notes": [
+            "+17% Y/Y"
+          ],
+          "children": [
+            {
+              "id": "cloud",
+              "label": "Cloud",
+              "value": 253.65,
+              "notes": [
+                "+23% Y/Y",
+                "51% of revenue",
+                "+3pp Y/Y"
+              ]
+            },
+            {
+              "id": "other_subscription",
+              "label": "Other subscription",
+              "value": 211.53,
+              "notes": [
+                "+10% Y/Y"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "service",
+          "label": "Service",
+          "value": 30.767,
+          "notes": [
+            "+19% Y/Y"
+          ]
+        }
+      ]
+    },
+    "costs": {
+      "costOfRevenue": {
+        "id": "cost_of_revenue",
+        "label": "Cost of revenue",
+        "value": 119.216
+      },
+      "operatingExpenses": {
+        "total": 354.673,
+        "items": [
+          {
+            "id": "sm",
+            "label": "S&M",
+            "value": 194.929,
+            "notes": [
+              "39% of revenue",
+              "(2pp) Y/Y"
+            ]
+          },
+          {
+            "id": "rnd",
+            "label": "R&D",
+            "value": 106.92,
+            "notes": [
+              "22% of revenue",
+              "(4pp) Y/Y"
+            ]
+          },
+          {
+            "id": "ga",
+            "label": "G&A",
+            "value": 50.439,
+            "notes": [
+              "10% of revenue",
+              "(1pp) Y/Y"
+            ]
+          },
+          {
+            "id": "other",
+            "label": "Other",
+            "value": 2.385,
+            "notes": [
+              "0% of revenue",
+              "+0pp Y/Y"
+            ]
+          }
+        ]
+      },
+      "tax": {
+        "id": "tax_other",
+        "label": "Tax & other",
+        "value": 21.887
+      }
+    },
+    "profit": {
+      "gross": {
+        "id": "gross_profit",
+        "label": "Gross profit",
+        "value": 376.731,
+        "notes": [
+          "76% margin",
+          "+0pp Y/Y"
+        ]
+      },
+      "operating": {
+        "id": "operating_profit",
+        "label": "Operating profit",
+        "value": 22.058,
+        "notes": [
+          "4% margin",
+          "(6pp) Y/Y"
+        ]
+      },
+      "net": {
+        "id": "net_profit",
+        "label": "Net profit",
+        "value": 0.171,
+        "notes": [
+          "0% margin",
+          "(0pp) Y/Y"
+        ]
+      }
+    },
+    "operatingMetrics": [
+      {
+        "id": "dbne",
+        "label": "DBNE",
+        "value": "111",
+        "unit": "%",
+        "currency": null,
+        "comparison": "eq",
+        "literal": "111%",
+        "basis": "unspecified",
+        "notes": [
+          "Flat Q/Q"
+        ],
+        "quote": "DBNE\n111%\nFlat Q/Q",
+        "anchor": {
+          "type": "image-box",
+          "box": [
+            33,
+            1133,
+            180,
+            165
+          ]
+        }
+      },
+      {
+        "id": "customers_over_100k",
+        "label": "Customers > $100K",
+        "value": "1830",
+        "unit": "count",
+        "currency": null,
+        "comparison": "eq",
+        "literal": "1,830",
+        "basis": "unspecified",
+        "notes": [
+          "+14% Y/Y"
+        ],
+        "quote": "Customers > $100K\n1,830\n+14% Y/Y",
+        "anchor": {
+          "type": "image-box",
+          "box": [
+            220,
+            1133,
+            467,
+            165
+          ]
+        }
+      }
+    ],
+    "i18n": {
+      "zh": {
+        "periodNote": "截至 2026 年 10 月",
+        "revenue": {
+          "notes": [
+            "同比 +17%"
+          ],
+          "items": [
+            {
+              "id": "subscription",
+              "label": "订阅",
+              "notes": [
+                "同比 +17%"
+              ],
+              "children": [
+                {
+                  "id": "cloud",
+                  "label": "云",
+                  "notes": [
+                    "同比 +23%",
+                    "占收入 51%",
+                    "同比 +3 个百分点"
+                  ]
+                },
+                {
+                  "id": "other_subscription",
+                  "label": "其他订阅",
+                  "notes": [
+                    "同比 +10%"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "service",
+              "label": "服务",
+              "notes": [
+                "同比 +19%"
+              ]
+            }
+          ]
+        },
+        "costs": {
+          "costOfRevenue": {
+            "id": "cost_of_revenue",
+            "label": "收入成本"
+          },
+          "operatingExpenses": {
+            "items": [
+              {
+                "id": "sm",
+                "label": "销售与市场",
+                "notes": [
+                  "占收入 39%",
+                  "同比 (2 个百分点)"
+                ]
+              },
+              {
+                "id": "rnd",
+                "label": "研发",
+                "notes": [
+                  "占收入 22%",
+                  "同比 (4 个百分点)"
+                ]
+              },
+              {
+                "id": "ga",
+                "label": "管理费用",
+                "notes": [
+                  "占收入 10%",
+                  "同比 (1 个百分点)"
+                ]
+              },
+              {
+                "id": "other",
+                "label": "其他",
+                "notes": [
+                  "占收入 0%",
+                  "同比持平"
+                ]
+              }
+            ]
+          },
+          "tax": {
+            "id": "tax_other",
+            "label": "税费及其他"
+          }
+        },
+        "profit": {
+          "gross": {
+            "id": "gross_profit",
+            "label": "毛利润",
+            "notes": [
+              "利润率 76%",
+              "同比持平"
+            ]
+          },
+          "operating": {
+            "id": "operating_profit",
+            "label": "营业利润",
+            "notes": [
+              "利润率 4%",
+              "同比 (6 个百分点)"
+            ]
+          },
+          "net": {
+            "id": "net_profit",
+            "label": "净利润",
+            "notes": [
+              "利润率 0%",
+              "同比 (0 个百分点)"
+            ]
+          }
+        },
+        "operatingMetrics": [
+          {
+            "id": "dbne",
+            "label": "DBNE",
+            "notes": [
+              "环比持平"
+            ]
+          },
+          {
+            "id": "customers_over_100k",
+            "label": "客户 > $100K",
+            "notes": [
+              "同比 +14%"
+            ]
+          }
+        ]
+      }
+    }
   }
 ]);
 })(window);

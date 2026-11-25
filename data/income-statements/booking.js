@@ -4880,6 +4880,326 @@
     "notes": [
       "Source values are rounded to $0.1B. Operating profit less Other and Tax differs from displayed net profit by $0.1B."
     ]
+  },
+{
+  "key": "booking-q3-fy26",
+  "company": "Booking Holdings",
+  "period": "Q3 FY26",
+  "periodNote": "Quarter ended September 30, 2026",
+  "currency": "$",
+  "unit": "B",
+  "decimals": 3,
+  "sourceImage": "input/processed/booking-q3-fy26.png",
+  "roundingTolerance": 0.023001,
+  "notes": [
+    "Amounts use the official values within the printed rounding intervals.",
+    "The Source calls the $900M FTC-related revenue reduction “Eliminations” and shows it as an outflow from Revenue. The revenue total is net of this reduction.",
+    "Reported operating expenses include $23M of transformation costs not separately drawn. Reported net income includes $5M of net non-operating income not drawn.",
+    "Quarterly results: https://www.sec.gov/Archives/edgar/data/1075531/000107553126000044/q3-26bkngearningsrelease.htm"
+  ],
+  "revenue": {
+    "total": 8.893,
+    "notes": [
+      "(1%) Y/Y"
+    ],
+    "items": [
+      {
+        "id": "merchant",
+        "label": "Merchant",
+        "value": 6.998,
+        "notes": [
+          "+14% Y/Y",
+          "Commissions, payments, insurance"
+        ]
+      },
+      {
+        "id": "agency",
+        "label": "Agency",
+        "value": 2.463,
+        "notes": [
+          "(4%) Y/Y"
+        ]
+      },
+      {
+        "id": "advertising_other",
+        "label": "Advertising & Other",
+        "value": 0.332,
+        "notes": [
+          "+8% Y/Y"
+        ]
+      },
+      {
+        "id": "eliminations",
+        "label": "Eliminations",
+        "value": -0.9,
+        "notes": []
+      }
+    ]
+  },
+  "costs": {
+    "costOfRevenue": {
+      "label": "Cost of revenue",
+      "value": 0,
+      "notes": [
+        "The Source does not show a separate gross profit stage."
+      ]
+    },
+    "operatingExpenses": {
+      "total": 5.475,
+      "items": [
+        {
+          "id": "marketing",
+          "label": "Marketing",
+          "value": 2.588,
+          "notes": []
+        },
+        {
+          "id": "sales",
+          "label": "Sales",
+          "value": 1.097,
+          "notes": []
+        },
+        {
+          "id": "personnel",
+          "label": "Personnel",
+          "value": 0.944,
+          "notes": []
+        },
+        {
+          "id": "ga",
+          "label": "G&A",
+          "value": 0.338,
+          "notes": []
+        },
+        {
+          "id": "info_tech",
+          "label": "Info Tech",
+          "value": 0.302,
+          "notes": []
+        },
+        {
+          "id": "da",
+          "label": "D&A",
+          "value": 0.183,
+          "notes": []
+        }
+      ]
+    },
+    "tax": {
+      "id": "tax",
+      "label": "Tax",
+      "value": 0.706,
+      "notes": []
+    }
+  },
+  "profit": {
+    "gross": {
+      "label": "Gross profit",
+      "value": 8.893,
+      "notes": [
+        "Not separately visualized in the Source."
+      ]
+    },
+    "operating": {
+      "id": "operating_profit",
+      "label": "Operating profit",
+      "value": 3.418,
+      "notes": [
+        "38% margin",
+        "(0pp) Y/Y"
+      ]
+    },
+    "net": {
+      "id": "net_profit",
+      "label": "Net profit",
+      "value": 2.717,
+      "notes": [
+        "31% margin",
+        "+0pp Y/Y"
+      ]
+    }
+  },
+  "operatingMetrics": [
+    {
+      "id": "gross_bookings",
+      "label": "Gross bookings",
+      "value": "54.5",
+      "unit": "B",
+      "currency": "USD",
+      "literal": "$54.5B",
+      "comparison": "eq",
+      "basis": "unspecified",
+      "notes": [
+        "+10% Y/Y"
+      ],
+      "quote": "Gross bookings\n$54.5B\n+10% Y/Y",
+      "anchor": {
+        "type": "image-box",
+        "box": [
+          99,
+          1202,
+          305,
+          150
+        ]
+      }
+    },
+    {
+      "id": "nights_booked",
+      "label": "Nights booked",
+      "value": "345000000",
+      "unit": "count",
+      "currency": null,
+      "literal": "345M",
+      "comparison": "eq",
+      "basis": "unspecified",
+      "notes": [
+        "+7% Y/Y"
+      ],
+      "quote": "Nights booked\n345M\n+7% Y/Y",
+      "anchor": {
+        "type": "image-box",
+        "box": [
+          414,
+          1202,
+          332,
+          152
+        ]
+      }
+    }
+  ],
+  "i18n": {
+    "zh": {
+      "period": "2026 财年第三季度",
+      "periodNote": "截至 2026 年 9 月 30 日的季度",
+      "notes": [
+        "金额采用落在原图舍入区间内的财报精确值。",
+        "原图将 FTC 事项导致的 9 亿美元收入抵减称为“收入抵减”，画作收入的流出。收入合计已经扣除该金额。",
+        "运营费用含 2300 万美元转型费用，净利润含 500 万美元营业外净收益。原图均未单列。",
+        "季度财报：https://www.sec.gov/Archives/edgar/data/1075531/000107553126000044/q3-26bkngearningsrelease.htm"
+      ],
+      "revenue": {
+        "notes": [
+          "同比 (1%)"
+        ],
+        "items": [
+          {
+            "id": "merchant",
+            "label": "商户",
+            "notes": [
+              "同比 +14%",
+              "佣金、支付、保险"
+            ]
+          },
+          {
+            "id": "agency",
+            "label": "代理",
+            "notes": [
+              "同比 (4%)"
+            ]
+          },
+          {
+            "id": "advertising_other",
+            "label": "广告及其他",
+            "notes": [
+              "同比 +8%"
+            ]
+          },
+          {
+            "id": "eliminations",
+            "label": "收入抵减",
+            "notes": []
+          }
+        ]
+      },
+      "costs": {
+        "costOfRevenue": {
+          "label": "收入成本",
+          "notes": [
+            "原图未单列毛利润阶段。"
+          ]
+        },
+        "operatingExpenses": {
+          "items": [
+            {
+              "id": "marketing",
+              "label": "营销",
+              "notes": []
+            },
+            {
+              "id": "sales",
+              "label": "销售",
+              "notes": []
+            },
+            {
+              "id": "personnel",
+              "label": "人员",
+              "notes": []
+            },
+            {
+              "id": "ga",
+              "label": "管理费用",
+              "notes": []
+            },
+            {
+              "id": "info_tech",
+              "label": "信息技术",
+              "notes": []
+            },
+            {
+              "id": "da",
+              "label": "折旧与摊销",
+              "notes": []
+            }
+          ]
+        },
+        "tax": {
+          "id": "tax",
+          "label": "税项",
+          "notes": []
+        }
+      },
+      "profit": {
+        "gross": {
+          "label": "毛利润",
+          "notes": [
+            "原图未单独绘制。"
+          ]
+        },
+        "operating": {
+          "id": "operating_profit",
+          "label": "营业利润",
+          "notes": [
+            "利润率 38%",
+            "同比 (0 个百分点)"
+          ]
+        },
+        "net": {
+          "id": "net_profit",
+          "label": "净利润",
+          "notes": [
+            "利润率 31%",
+            "同比 +0 个百分点"
+          ]
+        }
+      },
+      "operatingMetrics": [
+        {
+          "id": "gross_bookings",
+          "label": "总预订额",
+          "notes": [
+            "同比 +10%"
+          ]
+        },
+        {
+          "id": "nights_booked",
+          "label": "预订间夜数",
+          "notes": [
+            "同比 +7%"
+          ]
+        }
+      ]
+    }
   }
+}
 ]);
 })(window);

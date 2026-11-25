@@ -380,6 +380,267 @@
           },
         },
       },
+    },
+    {
+      "key": "arm-q2-fy27",
+      "company": "Arm Holdings",
+      "period": "Q2 FY27",
+      "periodNote": "Ending Sep. 2026",
+      "currency": "$",
+      "unit": "M",
+      "decimals": 0,
+      "sourceImage": "input/processed/arm-q2-fy27.png",
+      "roundingTolerance": 0.65,
+      "revenue": {
+        "notes": [
+          "+27% Y/Y"
+        ],
+        "items": [
+          {
+            "id": "license_other",
+            "label": "License & Other",
+            "value": 773,
+            "notes": [
+              "+50% Y/Y",
+              "Support & Maintenance"
+            ]
+          },
+          {
+            "id": "royalty",
+            "label": "Royalty",
+            "value": 670,
+            "notes": [
+              "+8% Y/Y",
+              "Percentage or fixed"
+            ]
+          }
+        ],
+        "breakdowns": [
+          {
+            "id": "customer_type",
+            "label": "Revenue by customer type",
+            "items": [
+              {
+                "id": "external_customers",
+                "label": "External Customers",
+                "value": 1019,
+                "notes": [
+                  "+43% Y/Y"
+                ]
+              },
+              {
+                "id": "related_parties",
+                "label": "Related parties",
+                "value": 424,
+                "notes": [
+                  "+0% Y/Y",
+                  "Arm China",
+                  "Equity method investments"
+                ]
+              }
+            ],
+            "total": 1443
+          }
+        ],
+        "total": 1443
+      },
+      "costs": {
+        "costOfRevenue": {
+          "id": "cost_of_sales",
+          "label": "Cost of sales",
+          "value": 42
+        },
+        "operatingExpenses": {
+          "items": [
+            {
+              "id": "rnd",
+              "label": "R&D",
+              "value": 857,
+              "notes": [
+                "59% of revenue",
+                "(1pp) Y/Y"
+              ]
+            },
+            {
+              "id": "sga",
+              "label": "SG&A",
+              "value": 343,
+              "notes": [
+                "24% of revenue",
+                "+2pp Y/Y"
+              ]
+            }
+          ],
+          "total": 1200
+        },
+        "tax": {
+          "id": "tax",
+          "label": "Tax",
+          "value": 78
+        }
+      },
+      "otherIncome": {
+        "items": [
+          {
+            "id": "other_income",
+            "label": "Other",
+            "value": 7,
+            "notes": [
+              "The source groups the non-operating items between operating income and pre-tax income."
+            ]
+          }
+        ],
+        "total": 7
+      },
+      "profit": {
+        "gross": {
+          "id": "gross_profit",
+          "label": "Gross profit",
+          "value": 1401,
+          "notes": [
+            "97% margin",
+            "(0pp) Y/Y"
+          ]
+        },
+        "operating": {
+          "id": "operating_profit",
+          "label": "Operating profit",
+          "value": 201,
+          "notes": [
+            "14% margin",
+            "(0pp) Y/Y"
+          ]
+        },
+        "net": {
+          "id": "net_profit",
+          "label": "Net profit",
+          "value": 130,
+          "notes": [
+            "9% margin",
+            "(12pp) Y/Y"
+          ]
+        }
+      },
+      "i18n": {
+        "zh": {
+          "period": "2027 财年第二季度",
+          "periodNote": "截至 2026 年 9 月",
+          "revenue": {
+            "notes": [
+              "同比 +27%"
+            ],
+            "items": [
+              {
+                "id": "license_other",
+                "label": "授权及其他",
+                "notes": [
+                  "同比 +50%",
+                  "支持与维护"
+                ]
+              },
+              {
+                "id": "royalty",
+                "label": "版税",
+                "notes": [
+                  "同比 +8%",
+                  "按比例或固定金额"
+                ]
+              }
+            ],
+            "breakdowns": [
+              {
+                "id": "customer_type",
+                "label": "按客户类型划分的收入",
+                "items": [
+                  {
+                    "id": "external_customers",
+                    "label": "外部客户",
+                    "notes": [
+                      "同比 +43%"
+                    ]
+                  },
+                  {
+                    "id": "related_parties",
+                    "label": "关联方",
+                    "notes": [
+                      "同比 +0%",
+                      "Arm 中国",
+                      "权益法投资"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "costs": {
+            "costOfRevenue": {
+              "id": "cost_of_sales",
+              "label": "销售成本"
+            },
+            "operatingExpenses": {
+              "items": [
+                {
+                  "id": "rnd",
+                  "label": "研发",
+                  "notes": [
+                    "占收入 59%",
+                    "同比 (1 个百分点)"
+                  ]
+                },
+                {
+                  "id": "sga",
+                  "label": "销售、一般及行政",
+                  "notes": [
+                    "占收入 24%",
+                    "同比 +2 个百分点"
+                  ]
+                }
+              ]
+            },
+            "tax": {
+              "id": "tax",
+              "label": "税项"
+            }
+          },
+          "otherIncome": {
+            "items": [
+              {
+                "id": "other_income",
+                "label": "其他",
+                "notes": [
+                  "原图合并了营业利润与税前利润之间的非经营项目。"
+                ]
+              }
+            ]
+          },
+          "profit": {
+            "gross": {
+              "id": "gross_profit",
+              "label": "毛利润",
+              "notes": [
+                "利润率 97%",
+                "同比 (0 个百分点)"
+              ]
+            },
+            "operating": {
+              "id": "operating_profit",
+              "label": "营业利润",
+              "notes": [
+                "利润率 14%",
+                "同比 (0 个百分点)"
+              ]
+            },
+            "net": {
+              "id": "net_profit",
+              "label": "净利润",
+              "notes": [
+                "利润率 9%",
+                "同比 (12 个百分点)"
+              ]
+            }
+          }
+        }
+      }
     }
   );
 })(window);

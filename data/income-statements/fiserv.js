@@ -476,3 +476,285 @@
     }
   }
 });})(window);
+
+/* Source contribution: fiserv-q3-fy26. */
+(function (global) {
+  global.INCOME_STATEMENT_SSOT.records.push({
+  "key": "fiserv-q3-fy26",
+  "company": "Fiserv",
+  "period": "Q3 FY26",
+  "currency": "$",
+  "unit": "B",
+  "decimals": 1,
+  "sourceImage": "input/processed/fiserv-q3-fy26.png",
+  "roundingTolerance": 0.11,
+  "notes": [
+    "Displayed business revenue amounts are independently rounded.",
+    "The goodwill impairment amount is transcribed from the infographic.",
+    "The organic revenue growth card is transcribed from the infographic. Fiserv reports a different growth rate.",
+    "The printed operating expenses are consistent with the reported expenses after the gain on disposition, which the infographic does not draw separately.",
+    "The Clover GPV card is transcribed from the infographic. The company presentation reports different growth rates.",
+    "GPV = Gross Payment Volume"
+  ],
+  "revenue": {
+    "total": 5.2,
+    "notes": [
+      "(1%) Y/Y"
+    ],
+    "items": [
+      {
+        "id": "merchants_solutions",
+        "label": "Merchants Solutions",
+        "value": 2.5,
+        "notes": [
+          "(3%) Y/Y",
+          "29% operating margin"
+        ]
+      },
+      {
+        "id": "financial_solutions",
+        "label": "Financial Solutions",
+        "value": 2.3,
+        "notes": [
+          "(0%) Y/Y",
+          "38% operating margin"
+        ]
+      },
+      {
+        "id": "corporate",
+        "label": "Corporate",
+        "value": 0.3,
+        "notes": [
+          "Flat Y/Y"
+        ]
+      }
+    ]
+  },
+  "costs": {
+    "costOfRevenue": {
+      "label": "Cost of revenue",
+      "value": 2.4,
+      "items": [
+        {
+          "id": "cost_processing",
+          "label": "Cost of processing",
+          "value": 1.7,
+          "notes": []
+        },
+        {
+          "id": "cost_product",
+          "label": "Cost of product",
+          "value": 0.7,
+          "notes": []
+        }
+      ]
+    },
+    "operatingExpenses": {
+      "total": 8.3,
+      "items": [
+        {
+          "id": "goodwill",
+          "label": "Goodwill",
+          "value": 6.4,
+          "notes": []
+        },
+        {
+          "id": "sga",
+          "label": "SG&A",
+          "value": 1.9,
+          "notes": []
+        }
+      ]
+    }
+  },
+  "profit": {
+    "gross": {
+      "id": "gross_profit",
+      "label": "Gross profit",
+      "value": 2.8,
+      "notes": [
+        "53% margin",
+        "(6pp) Y/Y"
+      ]
+    },
+    "operating": {
+      "id": "operating_loss",
+      "label": "Operating loss",
+      "value": -5.5,
+      "notes": [
+        "(106%) of revenue",
+        "(133pp) Y/Y"
+      ]
+    },
+    "net": {
+      "availability": "not-reported",
+      "value": null,
+      "label": "Net result not reported",
+      "notes": [
+        "Source ends at operating loss."
+      ]
+    }
+  },
+  "operatingMetrics": [
+    {
+      "id": "clover_gpv",
+      "label": "Clover GPV",
+      "value": "12",
+      "unit": "%",
+      "currency": null,
+      "comparison": "eq",
+      "literal": "+12%",
+      "basis": "unspecified",
+      "notes": [
+        "Y/Y"
+      ],
+      "quote": "Clover GPV\n+12% Y/Y",
+      "anchor": {
+        "type": "image-box",
+        "box": [
+          181,
+          1158,
+          275,
+          149
+        ]
+      }
+    },
+    {
+      "id": "organic_revenue_growth",
+      "label": "Organic revenue growth",
+      "value": "-1",
+      "unit": "%",
+      "currency": null,
+      "comparison": "eq",
+      "literal": "(1%)",
+      "basis": "unspecified",
+      "notes": [
+        "Y/Y"
+      ],
+      "quote": "Organic revenue growth\n(1%) Y/Y",
+      "anchor": {
+        "type": "image-box",
+        "box": [
+          479,
+          1158,
+          430,
+          149
+        ]
+      }
+    }
+  ],
+  "i18n": {
+    "zh": {
+      "notes": [
+        "图上各项业务收入单独舍入。",
+        "商誉减值沿用原图金额。",
+        "内生收入增速沿用原图。Fiserv 财报披露的增速与原图有出入。",
+        "图上营业费用总额与扣除资产处置收益后的财报金额相符。图上未单列该收益。",
+        "Clover 支付总额增速沿用原图。公司演示稿披露的增速与原图有出入。",
+        "GPV = 支付总额"
+      ],
+      "operatingMetrics": [
+        {
+          "id": "clover_gpv",
+          "label": "Clover 支付总额",
+          "notes": [
+            "同比"
+          ]
+        },
+        {
+          "id": "organic_revenue_growth",
+          "label": "内生收入增长",
+          "notes": [
+            "同比"
+          ]
+        }
+      ],
+      "revenue": {
+        "notes": [
+          "同比 (1%)"
+        ],
+        "items": [
+          {
+            "id": "merchants_solutions",
+            "label": "商户解决方案",
+            "notes": [
+              "同比 (3%)",
+              "营业利润率 29%"
+            ]
+          },
+          {
+            "id": "financial_solutions",
+            "label": "金融解决方案",
+            "notes": [
+              "同比 (0%)",
+              "营业利润率 38%"
+            ]
+          },
+          {
+            "id": "corporate",
+            "label": "公司业务",
+            "notes": [
+              "同比持平"
+            ]
+          }
+        ]
+      },
+      "costs": {
+        "costOfRevenue": {
+          "label": "营业成本",
+          "items": [
+            {
+              "id": "cost_processing",
+              "label": "处理成本",
+              "notes": []
+            },
+            {
+              "id": "cost_product",
+              "label": "产品成本",
+              "notes": []
+            }
+          ]
+        },
+        "operatingExpenses": {
+          "items": [
+            {
+              "id": "goodwill",
+              "label": "商誉减值",
+              "notes": []
+            },
+            {
+              "id": "sga",
+              "label": "销管费用",
+              "notes": []
+            }
+          ]
+        }
+      },
+      "profit": {
+        "gross": {
+          "id": "gross_profit",
+          "label": "毛利润",
+          "notes": [
+            "毛利率 53%",
+            "同比 (6 个百分点)"
+          ]
+        },
+        "operating": {
+          "id": "operating_loss",
+          "label": "营业亏损",
+          "notes": [
+            "占收入 (106%)",
+            "同比 (133 个百分点)"
+          ]
+        },
+        "net": {
+          "label": "未披露净损益",
+          "notes": [
+            "原图止于营业亏损。"
+          ]
+        }
+      }
+    }
+  }
+});
+})(window);

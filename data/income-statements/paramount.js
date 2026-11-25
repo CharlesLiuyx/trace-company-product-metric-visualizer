@@ -4468,6 +4468,323 @@
         ]
       }
     }
+  },
+{
+  "key": "paramount-q3-fy26",
+  "company": "Paramount",
+  "period": "Q3 FY26",
+  "periodNote": "Quarter ended Sep. 30, 2026",
+  "currency": "$",
+  "unit": "B",
+  "decimals": 3,
+  "sourceImage": "input/processed/paramount-q3-fy26.png",
+  "roundingTolerance": 0.001,
+  "revenue": {
+    "total": 7.025,
+    "notes": [
+      "+5% Y/Y"
+    ],
+    "items": [
+      {
+        "id": "direct_to_consumer",
+        "label": "Direct to consumer",
+        "value": 2.51,
+        "notes": [
+          "+11% Y/Y",
+          "9% adj. margin"
+        ]
+      },
+      {
+        "id": "studios",
+        "label": "Studios",
+        "value": 1.496,
+        "notes": [
+          "+23% Y/Y",
+          "9% adj. margin"
+        ]
+      },
+      {
+        "id": "tv_media",
+        "label": "TV Media",
+        "value": 3.024,
+        "notes": [
+          "(7%) Y/Y",
+          "34% adj. margin"
+        ]
+      },
+      {
+        "id": "eliminations",
+        "label": "Eliminations",
+        "value": -0.005
+      }
+    ]
+  },
+  "costs": {
+    "costOfRevenue": {
+      "label": "Cost of revenue",
+      "value": 0,
+      "notes": [
+        "Source has no gross-profit layer."
+      ]
+    },
+    "operatingExpenses": {
+      "total": 6.657,
+      "items": [
+        {
+          "id": "operating",
+          "label": "Operating",
+          "value": 4.656
+        },
+        {
+          "id": "sga",
+          "label": "SG&A",
+          "value": 1.443
+        },
+        {
+          "id": "amortization",
+          "label": "Amortization",
+          "value": 0.371
+        },
+        {
+          "id": "restructuring",
+          "label": "Restructuring",
+          "value": 0.187
+        }
+      ]
+    }
+  },
+  "otherExpenses": {
+    "total": 0.295,
+    "items": [
+      {
+        "id": "other",
+        "label": "Other",
+        "value": 0.295
+      }
+    ]
+  },
+  "profit": {
+    "gross": {
+      "label": "Gross profit bridge",
+      "value": 7.025,
+      "notes": [
+        "Arithmetic bridge only."
+      ]
+    },
+    "operating": {
+      "id": "operating_profit",
+      "label": "Operating profit",
+      "value": 0.368,
+      "notes": [
+        "5% margin",
+        "+0pp Y/Y"
+      ]
+    },
+    "net": {
+      "id": "net_profit",
+      "label": "Net profit",
+      "value": 0.073,
+      "notes": [
+        "1% margin",
+        "(1pp) Y/Y"
+      ]
+    }
+  },
+  "operatingMetrics": [
+    {
+      "id": "paramount_plus_subscribers",
+      "label": "Subscribers",
+      "value": "82200000",
+      "unit": "count",
+      "currency": null,
+      "comparison": "eq",
+      "literal": "82.2M",
+      "basis": "unspecified",
+      "notes": [
+        "+0.6M Q/Q"
+      ],
+      "quote": "Paramount+\nSubscribers 82.2M (+0.6M Q/Q)",
+      "anchor": {
+        "type": "image-box",
+        "box": [
+          115,
+          1180,
+          444,
+          32
+        ]
+      }
+    },
+    {
+      "id": "paramount_plus_arpu_growth",
+      "label": "ARPU",
+      "value": "14",
+      "unit": "%",
+      "currency": null,
+      "comparison": "eq",
+      "literal": "+14%",
+      "basis": "unspecified",
+      "notes": [
+        "Y/Y"
+      ],
+      "quote": "Paramount+\nARPU +14% Y/Y",
+      "anchor": {
+        "type": "image-box",
+        "box": [
+          225,
+          1221,
+          225,
+          32
+        ]
+      }
+    },
+    {
+      "id": "paramount_plus_revenue",
+      "label": "Revenue",
+      "value": "2.1",
+      "unit": "B",
+      "currency": "USD",
+      "comparison": "eq",
+      "literal": "$2.1B",
+      "basis": "unspecified",
+      "notes": [
+        "+21% Y/Y"
+      ],
+      "quote": "Paramount+\nRevenue $2.1B (+21% Y/Y)",
+      "anchor": {
+        "type": "image-box",
+        "box": [
+          152,
+          1263,
+          370,
+          32
+        ]
+      }
+    }
+  ],
+  "i18n": {
+    "zh": {
+      "period": "2026 财年第三季度",
+      "periodNote": "截至 2026 年 9 月 30 日的季度",
+      "revenue": {
+        "notes": [
+          "同比 +5%"
+        ],
+        "items": [
+          {
+            "id": "direct_to_consumer",
+            "label": "直接面向消费者",
+            "notes": [
+              "同比 +11%",
+              "调整后利润率 9%"
+            ]
+          },
+          {
+            "id": "studios",
+            "label": "制片业务",
+            "notes": [
+              "同比 +23%",
+              "调整后利润率 9%"
+            ]
+          },
+          {
+            "id": "tv_media",
+            "label": "电视媒体",
+            "notes": [
+              "同比 (7%)",
+              "调整后利润率 34%"
+            ]
+          },
+          {
+            "id": "eliminations",
+            "label": "抵销"
+          }
+        ]
+      },
+      "costs": {
+        "costOfRevenue": {
+          "label": "营业成本",
+          "notes": [
+            "原图无毛利润层。"
+          ]
+        },
+        "operatingExpenses": {
+          "items": [
+            {
+              "id": "operating",
+              "label": "运营成本"
+            },
+            {
+              "id": "sga",
+              "label": "销售、一般及行政"
+            },
+            {
+              "id": "amortization",
+              "label": "摊销"
+            },
+            {
+              "id": "restructuring",
+              "label": "重组"
+            }
+          ]
+        }
+      },
+      "otherExpenses": {
+        "items": [
+          {
+            "id": "other",
+            "label": "其他"
+          }
+        ]
+      },
+      "profit": {
+        "gross": {
+          "label": "毛利润过渡项",
+          "notes": [
+            "仅用于计算。"
+          ]
+        },
+        "operating": {
+          "id": "operating_profit",
+          "label": "营业利润",
+          "notes": [
+            "利润率 5%",
+            "同比 +0 个百分点"
+          ]
+        },
+        "net": {
+          "id": "net_profit",
+          "label": "净利润",
+          "notes": [
+            "利润率 1%",
+            "同比 (1 个百分点)"
+          ]
+        }
+      },
+      "operatingMetrics": [
+        {
+          "id": "paramount_plus_subscribers",
+          "label": "Paramount+ 订阅用户",
+          "notes": [
+            "环比 +60 万"
+          ]
+        },
+        {
+          "id": "paramount_plus_arpu_growth",
+          "label": "Paramount+ ARPU 增速",
+          "notes": [
+            "同比"
+          ]
+        },
+        {
+          "id": "paramount_plus_revenue",
+          "label": "Paramount+ 收入",
+          "notes": [
+            "同比 +21%"
+          ]
+        }
+      ]
+    }
   }
+}
 ]);
 })(window);

@@ -481,4 +481,263 @@
   ]
 }
   );
+  ssot.records.push({
+  "key": "global-e-q3-fy26",
+  "company": "Global-e",
+  "period": "Q3 FY26",
+  "periodNote": "",
+  "currency": "$",
+  "unit": "M",
+  "decimals": 0,
+  "sourceImage": "input/processed/global-e-q3-fy26.png",
+  "roundingTolerance": 0.5,
+  "revenue": {
+    "total": 314,
+    "notes": [
+      "+42% Y/Y"
+    ],
+    "items": [
+      {
+        "id": "service_fees",
+        "label": "Service fees",
+        "value": 134,
+        "notes": [
+          "+29% Y/Y"
+        ]
+      },
+      {
+        "id": "fulfillment",
+        "label": "Fulfillment",
+        "value": 180,
+        "notes": [
+          "+54% Y/Y"
+        ]
+      }
+    ]
+  },
+  "costs": {
+    "costOfRevenue": {
+      "id": "cost_of_revenue",
+      "label": "Cost of revenue",
+      "value": 180
+    },
+    "operatingExpenses": {
+      "total": 102,
+      "items": [
+        {
+          "id": "sm",
+          "label": "S&M",
+          "value": 41,
+          "notes": [
+            "13% of revenue",
+            "(4pp) Y/Y"
+          ]
+        },
+        {
+          "id": "rnd",
+          "label": "R&D",
+          "value": 36,
+          "notes": [
+            "11% of revenue",
+            "(2pp) Y/Y"
+          ]
+        },
+        {
+          "id": "ga",
+          "label": "G&A",
+          "value": 25,
+          "notes": [
+            "8% of revenue",
+            "+2pp Y/Y"
+          ]
+        }
+      ]
+    }
+  },
+  "otherIncome": {
+    "total": 51,
+    "items": [
+      {
+        "id": "tax_benefit",
+        "label": "Tax",
+        "value": 51
+      }
+    ]
+  },
+  "otherExpenses": {
+    "total": 2,
+    "items": [
+      {
+        "id": "other",
+        "label": "Other",
+        "value": 2
+      }
+    ]
+  },
+  "profit": {
+    "gross": {
+      "id": "gross_profit",
+      "label": "Gross profit",
+      "value": 134,
+      "notes": [
+        "43% margin",
+        "(2pp) Y/Y"
+      ]
+    },
+    "operating": {
+      "id": "operating_profit",
+      "label": "Operating profit",
+      "value": 32,
+      "notes": [
+        "10% margin",
+        "+2pp Y/Y"
+      ]
+    },
+    "net": {
+      "id": "net_profit",
+      "label": "Net profit",
+      "value": 81,
+      "notes": [
+        "26% margin",
+        "+20pp Y/Y"
+      ]
+    }
+  },
+  "operatingMetrics": [
+    {
+      "id": "gmv",
+      "label": "GMV",
+      "value": "2.0",
+      "unit": "B",
+      "currency": "USD",
+      "comparison": "eq",
+      "literal": "$2.0B",
+      "basis": "unspecified",
+      "notes": [
+        "+35% Y/Y"
+      ],
+      "quote": "GMV\n$2.0B\n+35% Y/Y",
+      "anchor": {
+        "type": "image-box",
+        "box": [
+          217,
+          1158,
+          147,
+          160
+        ]
+      }
+    }
+  ],
+  "i18n": {
+    "zh": {
+      "period": "2026 财年第三季度",
+      "revenue": {
+        "notes": [
+          "同比 +42%"
+        ],
+        "items": [
+          {
+            "id": "service_fees",
+            "label": "服务费",
+            "notes": [
+              "同比 +29%"
+            ]
+          },
+          {
+            "id": "fulfillment",
+            "label": "履约服务",
+            "notes": [
+              "同比 +54%"
+            ]
+          }
+        ]
+      },
+      "costs": {
+        "costOfRevenue": {
+          "id": "cost_of_revenue",
+          "label": "收入成本"
+        },
+        "operatingExpenses": {
+          "items": [
+            {
+              "id": "sm",
+              "label": "销售与营销",
+              "notes": [
+                "占收入 13%",
+                "同比减少 4 个百分点"
+              ]
+            },
+            {
+              "id": "rnd",
+              "label": "研发",
+              "notes": [
+                "占收入 11%",
+                "同比减少 2 个百分点"
+              ]
+            },
+            {
+              "id": "ga",
+              "label": "一般及行政",
+              "notes": [
+                "占收入 8%",
+                "同比增加 2 个百分点"
+              ]
+            }
+          ]
+        }
+      },
+      "otherIncome": {
+        "items": [
+          {
+            "id": "tax_benefit",
+            "label": "税收收益"
+          }
+        ]
+      },
+      "otherExpenses": {
+        "items": [
+          {
+            "id": "other",
+            "label": "其他"
+          }
+        ]
+      },
+      "profit": {
+        "gross": {
+          "id": "gross_profit",
+          "label": "毛利润",
+          "notes": [
+            "利润率 43%",
+            "同比减少 2 个百分点"
+          ]
+        },
+        "operating": {
+          "id": "operating_profit",
+          "label": "营业利润",
+          "notes": [
+            "利润率 10%",
+            "同比增加 2 个百分点"
+          ]
+        },
+        "net": {
+          "id": "net_profit",
+          "label": "净利润",
+          "notes": [
+            "利润率 26%",
+            "同比增加 20 个百分点"
+          ]
+        }
+      },
+      "operatingMetrics": [
+        {
+          "id": "gmv",
+          "label": "GMV",
+          "notes": [
+            "同比 +35%"
+          ]
+        }
+      ]
+    }
+  }
+});
 })(window);

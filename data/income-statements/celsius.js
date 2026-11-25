@@ -316,6 +316,285 @@
       },
     },
   });
+  ssot.records.push({
+    "key": "celsius-q3-fy26",
+    "company": "Celsius",
+    "period": "Q3 FY26",
+    "currency": "$",
+    "unit": "M",
+    "decimals": 0,
+    "sourceImage": "input/processed/celsius-q3-fy26.png",
+    "roundingTolerance": 1,
+    "revenue": {
+      "total": 847,
+      "notes": [
+        "+17% Y/Y"
+      ],
+      "items": [
+        {
+          "id": "revenue_by_customer",
+          "label": "Revenue by customer",
+          "value": 847,
+          "notes": [
+            "+17% Y/Y"
+          ],
+          "children": [
+            {
+              "id": "pepsico",
+              "label": "PepsiCo",
+              "value": 547,
+              "notes": [
+                "+113% Y/Y"
+              ]
+            },
+            {
+              "id": "costco",
+              "label": "Costco",
+              "value": 86,
+              "notes": [
+                "+7% Y/Y"
+              ]
+            },
+            {
+              "id": "all_others",
+              "label": "All Others",
+              "value": 213,
+              "notes": [
+                "(45%) Y/Y"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdowns": [
+        {
+          "id": "geography",
+          "label": "Revenue by geography",
+          "total": 847,
+          "items": [
+            {
+              "id": "north_america",
+              "label": "North America",
+              "value": 806,
+              "notes": [
+                "+15% Y/Y"
+              ]
+            },
+            {
+              "id": "international",
+              "label": "International",
+              "value": 41,
+              "notes": [
+                "+76% Y/Y"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "costs": {
+      "costOfRevenue": {
+        "id": "cost_of_revenue",
+        "label": "Cost of revenue",
+        "value": 451
+      },
+      "operatingExpenses": {
+        "total": 224,
+        "items": [
+          {
+            "id": "sga",
+            "label": "SG&A expenses",
+            "value": 221,
+            "notes": [
+              "26% of revenue",
+              "(2pp) Y/Y"
+            ]
+          },
+          {
+            "id": "distributor_termination_fees",
+            "label": "Distributor termination fees",
+            "value": 4,
+            "notes": [
+              "0% of revenue",
+              "(34pp) Y/Y"
+            ]
+          }
+        ]
+      },
+      "tax": {
+        "id": "tax",
+        "label": "Tax",
+        "value": 36
+      }
+    },
+    "otherExpenses": {
+      "total": 9,
+      "items": [
+        {
+          "id": "other_nonoperating",
+          "label": "Other",
+          "value": 9
+        }
+      ]
+    },
+    "profit": {
+      "gross": {
+        "id": "gross_profit",
+        "label": "Gross profit",
+        "value": 396,
+        "notes": [
+          "47% margin",
+          "(5pp) Y/Y"
+        ]
+      },
+      "operating": {
+        "id": "operating_profit",
+        "label": "Operating profit",
+        "value": 172,
+        "notes": [
+          "20% margin",
+          "+31pp Y/Y"
+        ]
+      },
+      "net": {
+        "id": "net_profit",
+        "label": "Net profit",
+        "value": 127,
+        "notes": [
+          "15% margin",
+          "+23pp Y/Y"
+        ]
+      }
+    },
+    "i18n": {
+      "zh": {
+        "period": "2026 财年第三季度",
+        "revenue": {
+          "notes": [
+            "同比 +17%"
+          ],
+          "items": [
+            {
+              "id": "revenue_by_customer",
+              "label": "按客户划分的收入",
+              "notes": [
+                "同比 +17%"
+              ],
+              "children": [
+                {
+                  "id": "pepsico",
+                  "label": "百事公司",
+                  "notes": [
+                    "同比 +113%"
+                  ]
+                },
+                {
+                  "id": "costco",
+                  "label": "开市客",
+                  "notes": [
+                    "同比 +7%"
+                  ]
+                },
+                {
+                  "id": "all_others",
+                  "label": "其他客户",
+                  "notes": [
+                    "同比 (45%)"
+                  ]
+                }
+              ]
+            }
+          ],
+          "breakdowns": [
+            {
+              "id": "geography",
+              "label": "按地区划分的收入",
+              "items": [
+                {
+                  "id": "north_america",
+                  "label": "北美",
+                  "notes": [
+                    "同比 +15%"
+                  ]
+                },
+                {
+                  "id": "international",
+                  "label": "国际市场",
+                  "notes": [
+                    "同比 +76%"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "costs": {
+          "costOfRevenue": {
+            "id": "cost_of_revenue",
+            "label": "收入成本"
+          },
+          "operatingExpenses": {
+            "items": [
+              {
+                "id": "sga",
+                "label": "销售、一般及行政费用",
+                "notes": [
+                  "占收入 26%",
+                  "同比 (2 个百分点)"
+                ]
+              },
+              {
+                "id": "distributor_termination_fees",
+                "label": "经销商终止费",
+                "notes": [
+                  "占收入 0%",
+                  "同比 (34 个百分点)"
+                ]
+              }
+            ]
+          },
+          "tax": {
+            "id": "tax",
+            "label": "所得税"
+          }
+        },
+        "otherExpenses": {
+          "items": [
+            {
+              "id": "other_nonoperating",
+              "label": "其他"
+            }
+          ]
+        },
+        "profit": {
+          "gross": {
+            "id": "gross_profit",
+            "label": "毛利润",
+            "notes": [
+              "利润率 47%",
+              "同比 (5 个百分点)"
+            ]
+          },
+          "operating": {
+            "id": "operating_profit",
+            "label": "营业利润",
+            "notes": [
+              "利润率 20%",
+              "同比 +31 个百分点"
+            ]
+          },
+          "net": {
+            "id": "net_profit",
+            "label": "净利润",
+            "notes": [
+              "利润率 15%",
+              "同比 +23 个百分点"
+            ]
+          }
+        }
+      }
+    }
+  });
 })(window);
 
 window.INCOME_STATEMENT_SSOT.records.push({

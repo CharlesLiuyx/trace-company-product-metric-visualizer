@@ -600,3 +600,295 @@ window.INCOME_STATEMENT_SSOT.records.push({
     }
   }
 });
+
+/* Source: input/processed/axon-q3-fy26.png */
+window.INCOME_STATEMENT_SSOT.records.push({
+  "key": "axon-q3-fy26",
+  "company": "Axon",
+  "period": "Q3 FY26",
+  "periodNote": "Ending Sep. 2026",
+  "currency": "$",
+  "unit": "M",
+  "decimals": 0,
+  "sourceImage": "input/processed/axon-q3-fy26.png",
+  "roundingTolerance": 1.1,
+  "revenue": {
+    "total": 909,
+    "notes": [
+      "+28% Y/Y"
+    ],
+    "items": [
+      {
+        "id": "connected_devices",
+        "label": "Connected Devices",
+        "value": 472,
+        "notes": [
+          "+16% Y/Y"
+        ],
+        "children": [
+          {
+            "id": "taser",
+            "label": "TASER",
+            "value": 233,
+            "notes": [
+              "(2%) Y/Y"
+            ]
+          },
+          {
+            "id": "personal_sensors",
+            "label": "Personal Sensors",
+            "value": 114,
+            "notes": [
+              "+6% Y/Y"
+            ]
+          },
+          {
+            "id": "platform_solutions",
+            "label": "Plateform Solutions",
+            "value": 125,
+            "notes": [
+              "+106% Y/Y"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "software_services",
+        "label": "Software & Services",
+        "value": 437,
+        "notes": [
+          "+43% Y/Y"
+        ]
+      }
+    ]
+  },
+  "costs": {
+    "costOfRevenue": {
+      "id": "cost_of_revenue",
+      "label": "Cost of revenue",
+      "value": 394,
+      "items": [
+        {
+          "id": "products",
+          "label": "Products",
+          "value": 269,
+          "notes": [
+            "43% gross margin"
+          ]
+        },
+        {
+          "id": "services",
+          "label": "Services",
+          "value": 125,
+          "notes": [
+            "71% gross margin"
+          ]
+        }
+      ]
+    },
+    "operatingExpenses": {
+      "total": 473,
+      "items": [
+        {
+          "id": "sga",
+          "label": "SG&A",
+          "value": 280,
+          "notes": [
+            "31% of revenue",
+            "+6pp Y/Y"
+          ]
+        },
+        {
+          "id": "rnd",
+          "label": "R&D",
+          "value": 192,
+          "notes": [
+            "21% of revenue",
+            "(14pp) Y/Y"
+          ]
+        }
+      ]
+    },
+    "tax": {
+      "id": "tax",
+      "label": "Tax",
+      "value": 22
+    }
+  },
+  "otherIncome": {
+    "total": 37,
+    "items": [
+      {
+        "id": "other",
+        "label": "Other",
+        "value": 37
+      }
+    ]
+  },
+  "otherExpenses": {
+    "total": 0,
+    "items": []
+  },
+  "profit": {
+    "gross": {
+      "id": "gross_profit",
+      "label": "Gross profit",
+      "value": 515,
+      "notes": [
+        "57% margin",
+        "(3pp) Y/Y"
+      ]
+    },
+    "operating": {
+      "id": "operating_profit",
+      "label": "Operating profit",
+      "value": 42,
+      "notes": [
+        "5% margin",
+        "+5pp Y/Y"
+      ]
+    },
+    "net": {
+      "id": "net_profit",
+      "label": "Net profit",
+      "value": 57,
+      "notes": [
+        "6% margin",
+        "+8pp Y/Y"
+      ]
+    }
+  },
+  "i18n": {
+    "zh": {
+      "period": "2026 财年第三季度",
+      "periodNote": "截至 2026 年 9 月",
+      "revenue": {
+        "notes": [
+          "同比 +28%"
+        ],
+        "items": [
+          {
+            "id": "connected_devices",
+            "label": "联网设备",
+            "notes": [
+              "同比 +16%"
+            ],
+            "children": [
+              {
+                "id": "taser",
+                "label": "TASER",
+                "notes": [
+                  "同比 (2%)"
+                ]
+              },
+              {
+                "id": "personal_sensors",
+                "label": "个人传感器",
+                "notes": [
+                  "同比 +6%"
+                ]
+              },
+              {
+                "id": "platform_solutions",
+                "label": "平台解决方案",
+                "notes": [
+                  "同比 +106%"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "software_services",
+            "label": "软件与服务",
+            "notes": [
+              "同比 +43%"
+            ]
+          }
+        ]
+      },
+      "costs": {
+        "costOfRevenue": {
+          "id": "cost_of_revenue",
+          "label": "收入成本",
+          "items": [
+            {
+              "id": "products",
+              "label": "产品",
+              "notes": [
+                "毛利率 43%"
+              ]
+            },
+            {
+              "id": "services",
+              "label": "服务",
+              "notes": [
+                "毛利率 71%"
+              ]
+            }
+          ]
+        },
+        "operatingExpenses": {
+          "items": [
+            {
+              "id": "sga",
+              "label": "销售、一般及行政费用",
+              "notes": [
+                "占收入 31%",
+                "同比 +6 个百分点"
+              ]
+            },
+            {
+              "id": "rnd",
+              "label": "研发",
+              "notes": [
+                "占收入 21%",
+                "同比 (14 个百分点)"
+              ]
+            }
+          ]
+        },
+        "tax": {
+          "id": "tax",
+          "label": "税费"
+        }
+      },
+      "otherIncome": {
+        "items": [
+          {
+            "id": "other",
+            "label": "其他"
+          }
+        ]
+      },
+      "otherExpenses": {
+        "items": []
+      },
+      "profit": {
+        "gross": {
+          "id": "gross_profit",
+          "label": "毛利润",
+          "notes": [
+            "利润率 57%",
+            "同比 (3 个百分点)"
+          ]
+        },
+        "operating": {
+          "id": "operating_profit",
+          "label": "营业利润",
+          "notes": [
+            "利润率 5%",
+            "同比 +5 个百分点"
+          ]
+        },
+        "net": {
+          "id": "net_profit",
+          "label": "净利润",
+          "notes": [
+            "利润率 6%",
+            "同比 +8 个百分点"
+          ]
+        }
+      }
+    }
+  }
+});

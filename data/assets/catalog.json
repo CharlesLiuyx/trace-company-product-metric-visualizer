@@ -704,9 +704,11 @@
         }
       ],
       "directConsumers": [
+        "affirm-q1-fy27",
         "affirm-q4-fy26"
       ],
       "consumers": [
+        "affirm-q1-fy27",
         "affirm-q4-fy26"
       ],
       "acceptedVersions": [
@@ -774,6 +776,7 @@
         "airbnb-q2-fy25",
         "airbnb-q2-fy26",
         "airbnb-q3-fy24",
+        "airbnb-q3-fy26",
         "airbnb-q4-fy24"
       ],
       "consumers": [
@@ -785,6 +788,7 @@
         "airbnb-q2-fy25",
         "airbnb-q2-fy26",
         "airbnb-q3-fy24",
+        "airbnb-q3-fy26",
         "airbnb-q4-fy24"
       ],
       "acceptedVersions": [
@@ -812,6 +816,7 @@
         "airbnb-q2-fy25",
         "airbnb-q2-fy26",
         "airbnb-q3-fy24",
+        "airbnb-q3-fy26",
         "airbnb-q4-fy24"
       ],
       "consumers": [
@@ -823,6 +828,7 @@
         "airbnb-q2-fy25",
         "airbnb-q2-fy26",
         "airbnb-q3-fy24",
+        "airbnb-q3-fy26",
         "airbnb-q4-fy24"
       ],
       "acceptedVersions": [
@@ -850,6 +856,7 @@
         "airbnb-q2-fy25",
         "airbnb-q2-fy26",
         "airbnb-q3-fy24",
+        "airbnb-q3-fy26",
         "airbnb-q4-fy24"
       ],
       "consumers": [
@@ -861,6 +868,7 @@
         "airbnb-q2-fy25",
         "airbnb-q2-fy26",
         "airbnb-q3-fy24",
+        "airbnb-q3-fy26",
         "airbnb-q4-fy24"
       ],
       "acceptedVersions": [
@@ -890,6 +898,7 @@
         "airbnb-q2-fy26",
         "airbnb-q3-fy22",
         "airbnb-q3-fy24",
+        "airbnb-q3-fy26",
         "airbnb-q4-fy22",
         "airbnb-q4-fy24"
       ],
@@ -904,6 +913,7 @@
         "airbnb-q2-fy26",
         "airbnb-q3-fy22",
         "airbnb-q3-fy24",
+        "airbnb-q3-fy26",
         "airbnb-q4-fy22",
         "airbnb-q4-fy24"
       ],
@@ -932,6 +942,7 @@
         "airbnb-q2-fy25",
         "airbnb-q2-fy26",
         "airbnb-q3-fy24",
+        "airbnb-q3-fy26",
         "airbnb-q4-fy24"
       ],
       "consumers": [
@@ -943,6 +954,7 @@
         "airbnb-q2-fy25",
         "airbnb-q2-fy26",
         "airbnb-q3-fy24",
+        "airbnb-q3-fy26",
         "airbnb-q4-fy24"
       ],
       "acceptedVersions": [
@@ -1194,6 +1206,146 @@
       "reusable": false
     },
     {
+      "path": "data/assets/raster-annotations/alibaba/ai-apps-brands-alibaba-q2-fy27.png",
+      "digest": "sha256:37b001beed34a98d55c4123c25cde20c2b54cf093a65460dfabbb928963aca19",
+      "provenance": [
+        {
+          "recipe": "input/icon-crop-specs/alibaba-q2-fy27.json",
+          "recipeDigest": "sha256:84fa7eb408742ca4bd6fd15ef1564f6133f9161cfdab8fd4639d81f5d998e42d",
+          "source": "input/processed/alibaba-q2-fy27.png",
+          "cropKey": "ai-apps-brands"
+        }
+      ],
+      "directConsumers": [
+        "alibaba-q2-fy27"
+      ],
+      "consumers": [
+        "alibaba-q2-fy27"
+      ],
+      "acceptedVersions": [],
+      "reusable": false
+    },
+    {
+      "path": "data/assets/raster-annotations/alibaba/amap-logo-alibaba-q2-fy27.png",
+      "digest": "sha256:f0e33ae2c228bc0cab874b0ed2bc22229c3f17e5cee78c426435cfa2a27954f7",
+      "provenance": [
+        {
+          "recipe": "input/icon-crop-specs/alibaba-q2-fy27.json",
+          "recipeDigest": "sha256:84fa7eb408742ca4bd6fd15ef1564f6133f9161cfdab8fd4639d81f5d998e42d",
+          "source": "input/processed/alibaba-q2-fy27.png",
+          "cropKey": "amap-logo"
+        }
+      ],
+      "directConsumers": [
+        "alibaba-q2-fy27"
+      ],
+      "consumers": [
+        "alibaba-q2-fy27"
+      ],
+      "acceptedVersions": [],
+      "reusable": false
+    },
+    {
+      "path": "data/assets/raster-annotations/alibaba/china-ecommerce-brands-alibaba-q2-fy27.png",
+      "digest": "sha256:ad571d7bc001ccb5b3b0420c2bf284eace162d653e1ce479bc76687f8ba0f107",
+      "provenance": [
+        {
+          "recipe": "input/icon-crop-specs/alibaba-q2-fy27.json",
+          "recipeDigest": "sha256:84fa7eb408742ca4bd6fd15ef1564f6133f9161cfdab8fd4639d81f5d998e42d",
+          "source": "input/processed/alibaba-q2-fy27.png",
+          "cropKey": "china-ecommerce-brands"
+        }
+      ],
+      "directConsumers": [
+        "alibaba-q2-fy27"
+      ],
+      "consumers": [
+        "alibaba-q2-fy27"
+      ],
+      "acceptedVersions": [],
+      "reusable": false
+    },
+    {
+      "path": "data/assets/raster-annotations/alibaba/china-quick-commerce-brand-alibaba-q2-fy27.png",
+      "digest": "sha256:a92595fac8ea03e6b0d38a4b15e0abfbbc19dc0eede4e4d73c7165d5c64c4f1d",
+      "provenance": [
+        {
+          "recipe": "input/icon-crop-specs/alibaba-q2-fy27.json",
+          "recipeDigest": "sha256:84fa7eb408742ca4bd6fd15ef1564f6133f9161cfdab8fd4639d81f5d998e42d",
+          "source": "input/processed/alibaba-q2-fy27.png",
+          "cropKey": "china-quick-commerce-brand"
+        }
+      ],
+      "directConsumers": [
+        "alibaba-q2-fy27"
+      ],
+      "consumers": [
+        "alibaba-q2-fy27"
+      ],
+      "acceptedVersions": [],
+      "reusable": false
+    },
+    {
+      "path": "data/assets/raster-annotations/alibaba/cloud-logo-alibaba-q2-fy27.png",
+      "digest": "sha256:d692c821502f09c0bc33a4dd2c04586c116765cf7a61b512f6b9538d53edea7e",
+      "provenance": [
+        {
+          "recipe": "input/icon-crop-specs/alibaba-q2-fy27.json",
+          "recipeDigest": "sha256:84fa7eb408742ca4bd6fd15ef1564f6133f9161cfdab8fd4639d81f5d998e42d",
+          "source": "input/processed/alibaba-q2-fy27.png",
+          "cropKey": "cloud-logo"
+        }
+      ],
+      "directConsumers": [
+        "alibaba-q2-fy27"
+      ],
+      "consumers": [
+        "alibaba-q2-fy27"
+      ],
+      "acceptedVersions": [],
+      "reusable": false
+    },
+    {
+      "path": "data/assets/raster-annotations/alibaba/company-logo-alibaba-q2-fy27.png",
+      "digest": "sha256:e6521ce5b22d0f81b6f2d4dd1171a11704e5df37f8eb91bf29ca988259e5b880",
+      "provenance": [
+        {
+          "recipe": "input/icon-crop-specs/alibaba-q2-fy27.json",
+          "recipeDigest": "sha256:84fa7eb408742ca4bd6fd15ef1564f6133f9161cfdab8fd4639d81f5d998e42d",
+          "source": "input/processed/alibaba-q2-fy27.png",
+          "cropKey": "company-logo"
+        }
+      ],
+      "directConsumers": [
+        "alibaba-q2-fy27"
+      ],
+      "consumers": [
+        "alibaba-q2-fy27"
+      ],
+      "acceptedVersions": [],
+      "reusable": false
+    },
+    {
+      "path": "data/assets/raster-annotations/alibaba/international-brands-alibaba-q2-fy27.png",
+      "digest": "sha256:20a9292d12ef5d5ec15da2e50b93e3dafb1c6337a30c5581a293769d569f934e",
+      "provenance": [
+        {
+          "recipe": "input/icon-crop-specs/alibaba-q2-fy27.json",
+          "recipeDigest": "sha256:84fa7eb408742ca4bd6fd15ef1564f6133f9161cfdab8fd4639d81f5d998e42d",
+          "source": "input/processed/alibaba-q2-fy27.png",
+          "cropKey": "international-brands"
+        }
+      ],
+      "directConsumers": [
+        "alibaba-q2-fy27"
+      ],
+      "consumers": [
+        "alibaba-q2-fy27"
+      ],
+      "acceptedVersions": [],
+      "reusable": false
+    },
+    {
       "path": "data/assets/raster-annotations/align/align-company-wordmark.png",
       "digest": "sha256:d632686b62af48d343c060877f409c42b1ce7fa8605c40a6fe06d3871474b2e3",
       "provenance": [
@@ -1353,12 +1505,14 @@
         "amc-q1-fy26",
         "amc-q2-fy26",
         "amc-q3-fy25",
+        "amc-q3-fy26",
         "amc-q4-fy25"
       ],
       "consumers": [
         "amc-q1-fy26",
         "amc-q2-fy26",
         "amc-q3-fy25",
+        "amc-q3-fy26",
         "amc-q4-fy25"
       ],
       "acceptedVersions": [],
@@ -1372,12 +1526,14 @@
         "amc-q1-fy26",
         "amc-q2-fy26",
         "amc-q3-fy25",
+        "amc-q3-fy26",
         "amc-q4-fy25"
       ],
       "consumers": [
         "amc-q1-fy26",
         "amc-q2-fy26",
         "amc-q3-fy25",
+        "amc-q3-fy26",
         "amc-q4-fy25"
       ],
       "acceptedVersions": [],
@@ -1391,12 +1547,14 @@
         "amc-q1-fy26",
         "amc-q2-fy26",
         "amc-q3-fy25",
+        "amc-q3-fy26",
         "amc-q4-fy25"
       ],
       "consumers": [
         "amc-q1-fy26",
         "amc-q2-fy26",
         "amc-q3-fy25",
+        "amc-q3-fy26",
         "amc-q4-fy25"
       ],
       "acceptedVersions": [],
@@ -1410,12 +1568,14 @@
         "amer-sports-q1-fy26",
         "amer-sports-q2-fy26",
         "amer-sports-q3-fy25",
+        "amer-sports-q3-fy26",
         "amer-sports-q4-fy25"
       ],
       "consumers": [
         "amer-sports-q1-fy26",
         "amer-sports-q2-fy26",
         "amer-sports-q3-fy25",
+        "amer-sports-q3-fy26",
         "amer-sports-q4-fy25"
       ],
       "acceptedVersions": [],
@@ -1429,13 +1589,28 @@
         "amer-sports-q1-fy26",
         "amer-sports-q2-fy26",
         "amer-sports-q3-fy25",
+        "amer-sports-q3-fy26",
         "amer-sports-q4-fy25"
       ],
       "consumers": [
         "amer-sports-q1-fy26",
         "amer-sports-q2-fy26",
         "amer-sports-q3-fy25",
+        "amer-sports-q3-fy26",
         "amer-sports-q4-fy25"
+      ],
+      "acceptedVersions": [],
+      "reusable": false
+    },
+    {
+      "path": "data/assets/raster-annotations/amer-sports/outdoor-performance-atomic-q3-fy26.png",
+      "digest": "sha256:70987788973f55272f043081d61a832b552d5e272f154e0f56cb7ff81bf8735c",
+      "provenance": [],
+      "directConsumers": [
+        "amer-sports-q3-fy26"
+      ],
+      "consumers": [
+        "amer-sports-q3-fy26"
       ],
       "acceptedVersions": [],
       "reusable": false
@@ -1467,12 +1642,14 @@
         "amer-sports-q1-fy26",
         "amer-sports-q2-fy26",
         "amer-sports-q3-fy25",
+        "amer-sports-q3-fy26",
         "amer-sports-q4-fy25"
       ],
       "consumers": [
         "amer-sports-q1-fy26",
         "amer-sports-q2-fy26",
         "amer-sports-q3-fy25",
+        "amer-sports-q3-fy26",
         "amer-sports-q4-fy25"
       ],
       "acceptedVersions": [],
@@ -1486,12 +1663,14 @@
         "amer-sports-q1-fy26",
         "amer-sports-q2-fy26",
         "amer-sports-q3-fy25",
+        "amer-sports-q3-fy26",
         "amer-sports-q4-fy25"
       ],
       "consumers": [
         "amer-sports-q1-fy26",
         "amer-sports-q2-fy26",
         "amer-sports-q3-fy25",
+        "amer-sports-q3-fy26",
         "amer-sports-q4-fy25"
       ],
       "acceptedVersions": [],
@@ -1544,12 +1723,14 @@
         "amgen-q1-fy26",
         "amgen-q2-fy26",
         "amgen-q3-fy25",
+        "amgen-q3-fy26",
         "amgen-q4-fy25"
       ],
       "consumers": [
         "amgen-q1-fy26",
         "amgen-q2-fy26",
         "amgen-q3-fy25",
+        "amgen-q3-fy26",
         "amgen-q4-fy25"
       ],
       "acceptedVersions": [],
@@ -1570,12 +1751,14 @@
         "amgen-q1-fy26",
         "amgen-q2-fy26",
         "amgen-q3-fy25",
+        "amgen-q3-fy26",
         "amgen-q4-fy25"
       ],
       "consumers": [
         "amgen-q1-fy26",
         "amgen-q2-fy26",
         "amgen-q3-fy25",
+        "amgen-q3-fy26",
         "amgen-q4-fy25"
       ],
       "acceptedVersions": [],
@@ -1596,12 +1779,14 @@
         "amgen-q1-fy26",
         "amgen-q2-fy26",
         "amgen-q3-fy25",
+        "amgen-q3-fy26",
         "amgen-q4-fy25"
       ],
       "consumers": [
         "amgen-q1-fy26",
         "amgen-q2-fy26",
         "amgen-q3-fy25",
+        "amgen-q3-fy26",
         "amgen-q4-fy25"
       ],
       "acceptedVersions": [],
@@ -1622,12 +1807,14 @@
         "amgen-q1-fy26",
         "amgen-q2-fy26",
         "amgen-q3-fy25",
+        "amgen-q3-fy26",
         "amgen-q4-fy25"
       ],
       "consumers": [
         "amgen-q1-fy26",
         "amgen-q2-fy26",
         "amgen-q3-fy25",
+        "amgen-q3-fy26",
         "amgen-q4-fy25"
       ],
       "acceptedVersions": [],
@@ -1648,12 +1835,14 @@
         "amgen-q1-fy26",
         "amgen-q2-fy26",
         "amgen-q3-fy25",
+        "amgen-q3-fy26",
         "amgen-q4-fy25"
       ],
       "consumers": [
         "amgen-q1-fy26",
         "amgen-q2-fy26",
         "amgen-q3-fy25",
+        "amgen-q3-fy26",
         "amgen-q4-fy25"
       ],
       "acceptedVersions": [],
@@ -1674,12 +1863,14 @@
         "amgen-q1-fy26",
         "amgen-q2-fy26",
         "amgen-q3-fy25",
+        "amgen-q3-fy26",
         "amgen-q4-fy25"
       ],
       "consumers": [
         "amgen-q1-fy26",
         "amgen-q2-fy26",
         "amgen-q3-fy25",
+        "amgen-q3-fy26",
         "amgen-q4-fy25"
       ],
       "acceptedVersions": [],
@@ -1700,12 +1891,14 @@
         "amgen-q1-fy26",
         "amgen-q2-fy26",
         "amgen-q3-fy25",
+        "amgen-q3-fy26",
         "amgen-q4-fy25"
       ],
       "consumers": [
         "amgen-q1-fy26",
         "amgen-q2-fy26",
         "amgen-q3-fy25",
+        "amgen-q3-fy26",
         "amgen-q4-fy25"
       ],
       "acceptedVersions": [],
@@ -1720,6 +1913,19 @@
       ],
       "consumers": [
         "anthropic-h1-fy26"
+      ],
+      "acceptedVersions": [],
+      "reusable": false
+    },
+    {
+      "path": "data/assets/raster-annotations/anthropic/claude-logo-q3-fy26.png",
+      "digest": "sha256:5ede810787557b9502c1421a957c1c0f4b385cbc9d1b4a76c90620eb946276bf",
+      "provenance": [],
+      "directConsumers": [
+        "anthropic-q3-fy26"
+      ],
+      "consumers": [
+        "anthropic-q3-fy26"
       ],
       "acceptedVersions": [],
       "reusable": false
@@ -1788,10 +1994,12 @@
         }
       ],
       "directConsumers": [
-        "aramco-q3-fy24"
+        "aramco-q3-fy24",
+        "aramco-q3-fy26"
       ],
       "consumers": [
-        "aramco-q3-fy24"
+        "aramco-q3-fy24",
+        "aramco-q3-fy26"
       ],
       "acceptedVersions": [
         "sha256:59146b18d3fa42ecb9fca447345880beafb56a74d2fd453289d442fa12296d52"
@@ -1864,10 +2072,12 @@
         }
       ],
       "directConsumers": [
-        "arm-holdings-q2-fy26"
+        "arm-holdings-q2-fy26",
+        "arm-q2-fy27"
       ],
       "consumers": [
-        "arm-holdings-q2-fy26"
+        "arm-holdings-q2-fy26",
+        "arm-q2-fy27"
       ],
       "acceptedVersions": [],
       "reusable": false
@@ -1897,10 +2107,12 @@
         }
       ],
       "directConsumers": [
-        "astera-labs-q2-fy26"
+        "astera-labs-q2-fy26",
+        "astera-labs-q3-fy26"
       ],
       "consumers": [
-        "astera-labs-q2-fy26"
+        "astera-labs-q2-fy26",
+        "astera-labs-q3-fy26"
       ],
       "acceptedVersions": [],
       "reusable": false
@@ -2017,6 +2229,26 @@
       "reusable": false
     },
     {
+      "path": "data/assets/raster-annotations/autodesk/company-logo-autodesk-q3-fy27.png",
+      "digest": "sha256:89bdc3e5db5abce71d66390b3f20e5615cd8b3f00481bcf7ffe4c26d2fc225dd",
+      "provenance": [
+        {
+          "recipe": "input/icon-crop-specs/autodesk-q3-fy27-company-logo.json",
+          "recipeDigest": "sha256:62e5e7e2559189ec72e758d8ef5501e3591758802cb3936ffb1d309de9d3eb76",
+          "source": "input/processed/autodesk-q3-fy27.png",
+          "cropKey": "autodesk-q3-fy27-company-logo"
+        }
+      ],
+      "directConsumers": [
+        "autodesk-q3-fy27"
+      ],
+      "consumers": [
+        "autodesk-q3-fy27"
+      ],
+      "acceptedVersions": [],
+      "reusable": false
+    },
+    {
       "path": "data/assets/raster-annotations/axon/business-personal-sensors-taser-cluster-q4-fy25.png",
       "digest": "sha256:1743d7c21a717b60367411b6ca553f8e3a80e3f84224924a1489e91060e9c3e1",
       "provenance": [
@@ -2031,12 +2263,14 @@
         "axon-q1-fy26",
         "axon-q2-fy26",
         "axon-q3-fy25",
+        "axon-q3-fy26",
         "axon-q4-fy25"
       ],
       "consumers": [
         "axon-q1-fy26",
         "axon-q2-fy26",
         "axon-q3-fy25",
+        "axon-q3-fy26",
         "axon-q4-fy25"
       ],
       "acceptedVersions": [
@@ -2059,12 +2293,14 @@
         "axon-q1-fy26",
         "axon-q2-fy26",
         "axon-q3-fy25",
+        "axon-q3-fy26",
         "axon-q4-fy25"
       ],
       "consumers": [
         "axon-q1-fy26",
         "axon-q2-fy26",
         "axon-q3-fy25",
+        "axon-q3-fy26",
         "axon-q4-fy25"
       ],
       "acceptedVersions": [
@@ -2087,12 +2323,14 @@
         "axon-q1-fy26",
         "axon-q2-fy26",
         "axon-q3-fy25",
+        "axon-q3-fy26",
         "axon-q4-fy25"
       ],
       "consumers": [
         "axon-q1-fy26",
         "axon-q2-fy26",
         "axon-q3-fy25",
+        "axon-q3-fy26",
         "axon-q4-fy25"
       ],
       "acceptedVersions": [
@@ -2119,6 +2357,28 @@
       ],
       "acceptedVersions": [],
       "reusable": false
+    },
+    {
+      "path": "data/assets/raster-annotations/bending-spoons/company-wordmark-q3-fy26.png",
+      "digest": "sha256:732138a670df06887b13c0a5098134b0d9ed20300f9d9b7a6aa2e9831fdb2efd",
+      "provenance": [
+        {
+          "recipe": "input/icon-crop-specs/bending-spoons-q3-fy26.json",
+          "recipeDigest": "sha256:8af79d2eafc0720d826d962229def701bc0277fa6c4521718043978771a238ee",
+          "source": "input/processed/bending-spoons-q3-fy26.png",
+          "cropKey": "bending-spoons-wordmark-q3-fy26"
+        }
+      ],
+      "directConsumers": [
+        "bending-spoons-q3-fy26"
+      ],
+      "consumers": [
+        "bending-spoons-q3-fy26"
+      ],
+      "acceptedVersions": [
+        "sha256:38799092a5b153d391b62b5d9a61422f4f2c4a143cce9e239022cb6829a21724"
+      ],
+      "reusable": true
     },
     {
       "path": "data/assets/raster-annotations/berkshire-hathaway/business-bhe-logo.png",
@@ -2342,12 +2602,14 @@
       "directConsumers": [
         "block-fy25",
         "block-q1-fy26",
-        "block-q2-fy26"
+        "block-q2-fy26",
+        "block-q3-fy26"
       ],
       "consumers": [
         "block-fy25",
         "block-q1-fy26",
-        "block-q2-fy26"
+        "block-q2-fy26",
+        "block-q3-fy26"
       ],
       "acceptedVersions": [],
       "reusable": false
@@ -2410,12 +2672,14 @@
       "directConsumers": [
         "block-fy25",
         "block-q1-fy26",
-        "block-q2-fy26"
+        "block-q2-fy26",
+        "block-q3-fy26"
       ],
       "consumers": [
         "block-fy25",
         "block-q1-fy26",
-        "block-q2-fy26"
+        "block-q2-fy26",
+        "block-q3-fy26"
       ],
       "acceptedVersions": [],
       "reusable": false
@@ -2445,6 +2709,7 @@
         "block-q3-fy23",
         "block-q3-fy24",
         "block-q3-fy25",
+        "block-q3-fy26",
         "block-q4-fy22",
         "block-q4-fy23",
         "block-q4-fy24"
@@ -2463,6 +2728,7 @@
         "block-q3-fy23",
         "block-q3-fy24",
         "block-q3-fy25",
+        "block-q3-fy26",
         "block-q4-fy22",
         "block-q4-fy23",
         "block-q4-fy24"
@@ -2495,6 +2761,7 @@
         "block-q3-fy23",
         "block-q3-fy24",
         "block-q3-fy25",
+        "block-q3-fy26",
         "block-q4-fy22",
         "block-q4-fy23",
         "block-q4-fy24"
@@ -2513,6 +2780,7 @@
         "block-q3-fy23",
         "block-q3-fy24",
         "block-q3-fy25",
+        "block-q3-fy26",
         "block-q4-fy22",
         "block-q4-fy23",
         "block-q4-fy24"
@@ -2739,6 +3007,7 @@
         "booking-q3-fy23",
         "booking-q3-fy24",
         "booking-q3-fy25",
+        "booking-q3-fy26",
         "booking-q4-fy22",
         "booking-q4-fy23",
         "booking-q4-fy24",
@@ -2757,6 +3026,7 @@
         "booking-q3-fy23",
         "booking-q3-fy24",
         "booking-q3-fy25",
+        "booking-q3-fy26",
         "booking-q4-fy22",
         "booking-q4-fy23",
         "booking-q4-fy24",
@@ -2797,6 +3067,7 @@
         "booking-q3-fy23",
         "booking-q3-fy24",
         "booking-q3-fy25",
+        "booking-q3-fy26",
         "booking-q4-fy22",
         "booking-q4-fy23",
         "booking-q4-fy24",
@@ -2815,6 +3086,7 @@
         "booking-q3-fy23",
         "booking-q3-fy24",
         "booking-q3-fy25",
+        "booking-q3-fy26",
         "booking-q4-fy22",
         "booking-q4-fy23",
         "booking-q4-fy24",
@@ -2849,6 +3121,7 @@
         "booking-q3-fy23",
         "booking-q3-fy24",
         "booking-q3-fy25",
+        "booking-q3-fy26",
         "booking-q4-fy22",
         "booking-q4-fy23",
         "booking-q4-fy24",
@@ -2867,6 +3140,7 @@
         "booking-q3-fy23",
         "booking-q3-fy24",
         "booking-q3-fy25",
+        "booking-q3-fy26",
         "booking-q4-fy22",
         "booking-q4-fy23",
         "booking-q4-fy24",
@@ -2907,6 +3181,7 @@
         "booking-q3-fy23",
         "booking-q3-fy24",
         "booking-q3-fy25",
+        "booking-q3-fy26",
         "booking-q4-fy22",
         "booking-q4-fy23",
         "booking-q4-fy24",
@@ -2925,6 +3200,7 @@
         "booking-q3-fy23",
         "booking-q3-fy24",
         "booking-q3-fy25",
+        "booking-q3-fy26",
         "booking-q4-fy22",
         "booking-q4-fy23",
         "booking-q4-fy24",
@@ -3085,10 +3361,12 @@
         }
       ],
       "directConsumers": [
-        "celsius-q2-fy26"
+        "celsius-q2-fy26",
+        "celsius-q3-fy26"
       ],
       "consumers": [
-        "celsius-q2-fy26"
+        "celsius-q2-fy26",
+        "celsius-q3-fy26"
       ],
       "acceptedVersions": [
         "sha256:814e3370f487031eaeef460abacdaa426db62e8182feac8f2f009423b52d33cf"
@@ -3107,10 +3385,12 @@
         }
       ],
       "directConsumers": [
-        "celsius-q2-fy26"
+        "celsius-q2-fy26",
+        "celsius-q3-fy26"
       ],
       "consumers": [
-        "celsius-q2-fy26"
+        "celsius-q2-fy26",
+        "celsius-q3-fy26"
       ],
       "acceptedVersions": [
         "sha256:939454d70876877bc068f4fed96023d9071e76ff8b4626129872b21ddf53dafb"
@@ -3129,10 +3409,12 @@
         }
       ],
       "directConsumers": [
-        "celsius-q2-fy26"
+        "celsius-q2-fy26",
+        "celsius-q3-fy26"
       ],
       "consumers": [
-        "celsius-q2-fy26"
+        "celsius-q2-fy26",
+        "celsius-q3-fy26"
       ],
       "acceptedVersions": [
         "sha256:8b70d9da9b15b50aebbe288b6aa22ab295494da23e702a8f7854999d2af7f747"
@@ -3151,10 +3433,12 @@
         }
       ],
       "directConsumers": [
-        "celsius-q2-fy26"
+        "celsius-q2-fy26",
+        "celsius-q3-fy26"
       ],
       "consumers": [
-        "celsius-q2-fy26"
+        "celsius-q2-fy26",
+        "celsius-q3-fy26"
       ],
       "acceptedVersions": [
         "sha256:680e2c45f4398e21838209f9bf7489d96b8eb6c97c0634953d4cd6a3f79d3671"
@@ -3336,6 +3620,26 @@
       "reusable": false
     },
     {
+      "path": "data/assets/raster-annotations/chime/company-logo-q3-fy26.png",
+      "digest": "sha256:e20a0741291540929d04d4717078f34172eab2cc213136656f6ef25772f99b36",
+      "provenance": [
+        {
+          "recipe": "input/icon-crop-specs/chime-q3-fy26.json",
+          "recipeDigest": "sha256:203eb406a003996e689bf0f8463437deb9b83a2f6ea4ab351849ff5b9966a4d9",
+          "source": "input/processing/chime-q3-fy26.png",
+          "cropKey": "chime-q3-fy26-company-logo"
+        }
+      ],
+      "directConsumers": [
+        "chime-q3-fy26"
+      ],
+      "consumers": [
+        "chime-q3-fy26"
+      ],
+      "acceptedVersions": [],
+      "reusable": false
+    },
+    {
       "path": "data/assets/raster-annotations/chime/company-wordmark-q4-fy25.png",
       "digest": "sha256:627032b18f0f2c6316cce6dd7582797b115823e0a85a7ea80ad2ffdd42dad701",
       "provenance": [],
@@ -3382,6 +3686,26 @@
       ],
       "consumers": [
         "chime-q3-fy25"
+      ],
+      "acceptedVersions": [],
+      "reusable": false
+    },
+    {
+      "path": "data/assets/raster-annotations/chime/payment-revenue-card-q3-fy26.png",
+      "digest": "sha256:7554f60da0725b2cad9ef26ecdf51d9c115f4fec96f111d727515b36aad3e863",
+      "provenance": [
+        {
+          "recipe": "input/icon-crop-specs/chime-q3-fy26.json",
+          "recipeDigest": "sha256:203eb406a003996e689bf0f8463437deb9b83a2f6ea4ab351849ff5b9966a4d9",
+          "source": "input/processing/chime-q3-fy26.png",
+          "cropKey": "chime-q3-fy26-payment-revenue-card"
+        }
+      ],
+      "directConsumers": [
+        "chime-q3-fy26"
+      ],
+      "consumers": [
+        "chime-q3-fy26"
       ],
       "acceptedVersions": [],
       "reusable": false
@@ -3469,6 +3793,26 @@
       "reusable": false
     },
     {
+      "path": "data/assets/raster-annotations/chime/platform-revenue-phone-q3-fy26.png",
+      "digest": "sha256:f8da4bc147f7756ba56018516fb1aee2b0fd7f39a1524fd58077eb8cadde7c3c",
+      "provenance": [
+        {
+          "recipe": "input/icon-crop-specs/chime-q3-fy26.json",
+          "recipeDigest": "sha256:203eb406a003996e689bf0f8463437deb9b83a2f6ea4ab351849ff5b9966a4d9",
+          "source": "input/processing/chime-q3-fy26.png",
+          "cropKey": "chime-q3-fy26-platform-revenue-phone"
+        }
+      ],
+      "directConsumers": [
+        "chime-q3-fy26"
+      ],
+      "consumers": [
+        "chime-q3-fy26"
+      ],
+      "acceptedVersions": [],
+      "reusable": false
+    },
+    {
       "path": "data/assets/raster-annotations/chipotle/business-digital-sales.png",
       "digest": "sha256:cfcb65bf383f7191b20914be5265fb8822e3393f62b961ddab9639be54b9067a",
       "provenance": [],
@@ -3546,6 +3890,26 @@
       "reusable": false
     },
     {
+      "path": "data/assets/raster-annotations/circle/company-logo-circle-q3-fy26.png",
+      "digest": "sha256:a3e20bf519fba9244e488785a394d44109a4a79dc6c197bc497e5fdabe8fc46f",
+      "provenance": [
+        {
+          "recipe": "input/icon-crop-specs/circle-q3-fy26-company-logo.json",
+          "recipeDigest": "sha256:03c899107d971be599f57e92c7a36d139746dffd26c13e95067abd542f98c630",
+          "source": "input/processing/circle-q3-fy26.png",
+          "cropKey": "circle-q3-fy26-company-logo"
+        }
+      ],
+      "directConsumers": [
+        "circle-q3-fy26"
+      ],
+      "consumers": [
+        "circle-q3-fy26"
+      ],
+      "acceptedVersions": [],
+      "reusable": false
+    },
+    {
       "path": "data/assets/raster-annotations/citigroup/company-logo-q3-fy26.png",
       "digest": "sha256:383dcf59a3046e5e90b4504edccb48a789c26770bec0b32231e58f8aea4c1af1",
       "provenance": [
@@ -3577,10 +3941,12 @@
         }
       ],
       "directConsumers": [
-        "cloudflare-q2-fy26"
+        "cloudflare-q2-fy26",
+        "cloudflare-q3-fy26"
       ],
       "consumers": [
-        "cloudflare-q2-fy26"
+        "cloudflare-q2-fy26",
+        "cloudflare-q3-fy26"
       ],
       "acceptedVersions": [
         "sha256:c7c3d088211e845442a0e63522495ea55151a04198427c4134bcabbd2d02ccd7"
@@ -3599,10 +3965,12 @@
         }
       ],
       "directConsumers": [
-        "cloudflare-q2-fy26"
+        "cloudflare-q2-fy26",
+        "cloudflare-q3-fy26"
       ],
       "consumers": [
-        "cloudflare-q2-fy26"
+        "cloudflare-q2-fy26",
+        "cloudflare-q3-fy26"
       ],
       "acceptedVersions": [
         "sha256:f294ee479e91efe2be576413f5f5be3062975c1ceeb88fea1323dde186afae55"
@@ -4259,6 +4627,7 @@
         "coupang-q3-fy23",
         "coupang-q3-fy24",
         "coupang-q3-fy25",
+        "coupang-q3-fy26",
         "coupang-q4-fy22",
         "coupang-q4-fy23",
         "coupang-q4-fy24",
@@ -4277,10 +4646,24 @@
         "coupang-q3-fy23",
         "coupang-q3-fy24",
         "coupang-q3-fy25",
+        "coupang-q3-fy26",
         "coupang-q4-fy22",
         "coupang-q4-fy23",
         "coupang-q4-fy24",
         "coupang-q4-fy25"
+      ],
+      "acceptedVersions": [],
+      "reusable": false
+    },
+    {
+      "path": "data/assets/raster-annotations/coupang/wordmark-q3-fy26.png",
+      "digest": "sha256:16d2e427f1f1b700173b9c57725d453224feb8cf159ad4953dfd439fe5ae13b3",
+      "provenance": [],
+      "directConsumers": [
+        "coupang-q3-fy26"
+      ],
+      "consumers": [
+        "coupang-q3-fy26"
       ],
       "acceptedVersions": [],
       "reusable": false
@@ -4306,6 +4689,7 @@
         "crowdstrike-q3-fy24",
         "crowdstrike-q3-fy25",
         "crowdstrike-q3-fy26",
+        "crowdstrike-q3-fy27",
         "crowdstrike-q4-fy24",
         "crowdstrike-q4-fy25"
       ],
@@ -4319,6 +4703,7 @@
         "crowdstrike-q3-fy24",
         "crowdstrike-q3-fy25",
         "crowdstrike-q3-fy26",
+        "crowdstrike-q3-fy27",
         "crowdstrike-q4-fy24",
         "crowdstrike-q4-fy25"
       ],
@@ -4446,6 +4831,26 @@
       "reusable": false
     },
     {
+      "path": "data/assets/raster-annotations/datadog/company-wordmark-datadog-q3-fy26.png",
+      "digest": "sha256:c0c53ae83d1dacc6a3bf6a423e82648dbc1fc8467d6d9dd770a3cea72bd4e8bc",
+      "provenance": [
+        {
+          "recipe": "input/icon-crop-specs/datadog-q3-fy26.json",
+          "recipeDigest": "sha256:448b7f09c6141caf1379b4c893d7cb3707b9e2efa44f10760340d6dfa215f0d6",
+          "source": "input/processed/datadog-q3-fy26.png",
+          "cropKey": "datadog-q3-fy26-company-wordmark"
+        }
+      ],
+      "directConsumers": [
+        "datadog-q3-fy26"
+      ],
+      "consumers": [
+        "datadog-q3-fy26"
+      ],
+      "acceptedVersions": [],
+      "reusable": false
+    },
+    {
       "path": "data/assets/raster-annotations/datadog/company-wordmark.png",
       "digest": "sha256:acaadd797140b1ef9488a886857708077784a433756a728dd9dca57b64010d09",
       "provenance": [],
@@ -4537,6 +4942,26 @@
         "didi-q1-fy26",
         "didi-q2-fy26",
         "didi-q4-fy25"
+      ],
+      "acceptedVersions": [],
+      "reusable": false
+    },
+    {
+      "path": "data/assets/raster-annotations/digitalocean/company-logo-digital-ocean-q3-fy26.png",
+      "digest": "sha256:988855daf0a93fc388c16c72aa89af433a87e89498218f33003f3fadbf3a51e2",
+      "provenance": [
+        {
+          "recipe": "input/icon-crop-specs/digital-ocean-q3-fy26-company-logo.json",
+          "recipeDigest": "sha256:846fc6774c3786f1cd396b97fc23926eac4266c6f13c6cc31b8576c3fff062c2",
+          "source": "input/processing/digital-ocean-q3-fy26.png",
+          "cropKey": "digital-ocean-q3-fy26-company-logo"
+        }
+      ],
+      "directConsumers": [
+        "digital-ocean-q3-fy26"
+      ],
+      "consumers": [
+        "digital-ocean-q3-fy26"
       ],
       "acceptedVersions": [],
       "reusable": false
@@ -4730,10 +5155,12 @@
         }
       ],
       "directConsumers": [
-        "docebo-q2-fy26"
+        "docebo-q2-fy26",
+        "docebo-q3-fy26"
       ],
       "consumers": [
-        "docebo-q2-fy26"
+        "docebo-q2-fy26",
+        "docebo-q3-fy26"
       ],
       "acceptedVersions": [],
       "reusable": false
@@ -4770,10 +5197,12 @@
         }
       ],
       "directConsumers": [
-        "doordash-q2-fy26"
+        "doordash-q2-fy26",
+        "doordash-q3-fy26"
       ],
       "consumers": [
-        "doordash-q2-fy26"
+        "doordash-q2-fy26",
+        "doordash-q3-fy26"
       ],
       "acceptedVersions": [],
       "reusable": false
@@ -4790,10 +5219,12 @@
         }
       ],
       "directConsumers": [
-        "doordash-q2-fy26"
+        "doordash-q2-fy26",
+        "doordash-q3-fy26"
       ],
       "consumers": [
-        "doordash-q2-fy26"
+        "doordash-q2-fy26",
+        "doordash-q3-fy26"
       ],
       "acceptedVersions": [],
       "reusable": false
@@ -4810,10 +5241,12 @@
         }
       ],
       "directConsumers": [
-        "doordash-q2-fy26"
+        "doordash-q2-fy26",
+        "doordash-q3-fy26"
       ],
       "consumers": [
-        "doordash-q2-fy26"
+        "doordash-q2-fy26",
+        "doordash-q3-fy26"
       ],
       "acceptedVersions": [],
       "reusable": false
@@ -4830,10 +5263,12 @@
         }
       ],
       "directConsumers": [
-        "draftkings-q2-fy26"
+        "draftkings-q2-fy26",
+        "draftkings-q3-fy26"
       ],
       "consumers": [
-        "draftkings-q2-fy26"
+        "draftkings-q2-fy26",
+        "draftkings-q3-fy26"
       ],
       "acceptedVersions": [
         "sha256:0b572620fb38e5637dd22e75b024f6282b05562330a574243471d2d78d85fc8c"
@@ -4852,10 +5287,12 @@
         }
       ],
       "directConsumers": [
-        "draftkings-q2-fy26"
+        "draftkings-q2-fy26",
+        "draftkings-q3-fy26"
       ],
       "consumers": [
-        "draftkings-q2-fy26"
+        "draftkings-q2-fy26",
+        "draftkings-q3-fy26"
       ],
       "acceptedVersions": [
         "sha256:e97a85dd432b5ff1ba6c39a174d2a4f53888daaef5f98eee58d63e187ac03f45"
@@ -4921,12 +5358,14 @@
         "duolingo-q1-fy26",
         "duolingo-q2-fy26",
         "duolingo-q3-fy25",
+        "duolingo-q3-fy26",
         "duolingo-q4-fy25"
       ],
       "consumers": [
         "duolingo-q1-fy26",
         "duolingo-q2-fy26",
         "duolingo-q3-fy25",
+        "duolingo-q3-fy26",
         "duolingo-q4-fy25"
       ],
       "acceptedVersions": [],
@@ -4940,12 +5379,14 @@
         "duolingo-q1-fy26",
         "duolingo-q2-fy26",
         "duolingo-q3-fy25",
+        "duolingo-q3-fy26",
         "duolingo-q4-fy25"
       ],
       "consumers": [
         "duolingo-q1-fy26",
         "duolingo-q2-fy26",
         "duolingo-q3-fy25",
+        "duolingo-q3-fy26",
         "duolingo-q4-fy25"
       ],
       "acceptedVersions": [],
@@ -4958,12 +5399,14 @@
       "directConsumers": [
         "dynatrace-q1-fy27",
         "dynatrace-q2-fy26",
+        "dynatrace-q2-fy27",
         "dynatrace-q3-fy26",
         "dynatrace-q4-fy26"
       ],
       "consumers": [
         "dynatrace-q1-fy27",
         "dynatrace-q2-fy26",
+        "dynatrace-q2-fy27",
         "dynatrace-q3-fy26",
         "dynatrace-q4-fy26"
       ],
@@ -5990,6 +6433,7 @@
         "ferrari-q2-fy26",
         "ferrari-q3-fy24",
         "ferrari-q3-fy25",
+        "ferrari-q3-fy26",
         "ferrari-q4-fy24",
         "ferrari-q4-fy25"
       ],
@@ -6002,6 +6446,7 @@
         "ferrari-q2-fy26",
         "ferrari-q3-fy24",
         "ferrari-q3-fy25",
+        "ferrari-q3-fy26",
         "ferrari-q4-fy24",
         "ferrari-q4-fy25"
       ],
@@ -6021,6 +6466,7 @@
         "ferrari-q2-fy26",
         "ferrari-q3-fy24",
         "ferrari-q3-fy25",
+        "ferrari-q3-fy26",
         "ferrari-q4-fy24",
         "ferrari-q4-fy25"
       ],
@@ -6033,6 +6479,7 @@
         "ferrari-q2-fy26",
         "ferrari-q3-fy24",
         "ferrari-q3-fy25",
+        "ferrari-q3-fy26",
         "ferrari-q4-fy24",
         "ferrari-q4-fy25"
       ],
@@ -6052,6 +6499,7 @@
         "ferrari-q2-fy26",
         "ferrari-q3-fy24",
         "ferrari-q3-fy25",
+        "ferrari-q3-fy26",
         "ferrari-q4-fy25"
       ],
       "consumers": [
@@ -6063,6 +6511,7 @@
         "ferrari-q2-fy26",
         "ferrari-q3-fy24",
         "ferrari-q3-fy25",
+        "ferrari-q3-fy26",
         "ferrari-q4-fy25"
       ],
       "acceptedVersions": [],
@@ -6081,6 +6530,7 @@
         "ferrari-q2-fy26",
         "ferrari-q3-fy24",
         "ferrari-q3-fy25",
+        "ferrari-q3-fy26",
         "ferrari-q4-fy24",
         "ferrari-q4-fy25"
       ],
@@ -6093,6 +6543,7 @@
         "ferrari-q2-fy26",
         "ferrari-q3-fy24",
         "ferrari-q3-fy25",
+        "ferrari-q3-fy26",
         "ferrari-q4-fy24",
         "ferrari-q4-fy25"
       ],
@@ -6111,10 +6562,12 @@
         }
       ],
       "directConsumers": [
-        "fiserv-q2-fy26"
+        "fiserv-q2-fy26",
+        "fiserv-q3-fy26"
       ],
       "consumers": [
-        "fiserv-q2-fy26"
+        "fiserv-q2-fy26",
+        "fiserv-q3-fy26"
       ],
       "acceptedVersions": [],
       "reusable": false
@@ -6134,12 +6587,14 @@
         "flutter-q1-fy26",
         "flutter-q2-fy26",
         "flutter-q3-fy25",
+        "flutter-q3-fy26",
         "flutter-q4-fy25"
       ],
       "consumers": [
         "flutter-q1-fy26",
         "flutter-q2-fy26",
         "flutter-q3-fy25",
+        "flutter-q3-fy26",
         "flutter-q4-fy25"
       ],
       "acceptedVersions": [],
@@ -6160,12 +6615,14 @@
         "flutter-q1-fy26",
         "flutter-q2-fy26",
         "flutter-q3-fy25",
+        "flutter-q3-fy26",
         "flutter-q4-fy25"
       ],
       "consumers": [
         "flutter-q1-fy26",
         "flutter-q2-fy26",
         "flutter-q3-fy25",
+        "flutter-q3-fy26",
         "flutter-q4-fy25"
       ],
       "acceptedVersions": [],
@@ -6186,12 +6643,14 @@
         "flutter-q1-fy26",
         "flutter-q2-fy26",
         "flutter-q3-fy25",
+        "flutter-q3-fy26",
         "flutter-q4-fy25"
       ],
       "consumers": [
         "flutter-q1-fy26",
         "flutter-q2-fy26",
         "flutter-q3-fy25",
+        "flutter-q3-fy26",
         "flutter-q4-fy25"
       ],
       "acceptedVersions": [],
@@ -6336,6 +6795,26 @@
       "reusable": false
     },
     {
+      "path": "data/assets/raster-annotations/fox/cable-network-cluster-q1-fy27.png",
+      "digest": "sha256:60ca8b368973cbb4e87ac876329bc4877a3fb9959b23a92a036209fe5f4cc2f1",
+      "provenance": [
+        {
+          "recipe": "input/icon-crop-specs/fox-q1-fy27.json",
+          "recipeDigest": "sha256:1ed23569a15ef4beab757d74fff6106225e7398774bab983ca1161354b0c3ebc",
+          "source": "input/processed/fox-q1-fy27.png",
+          "cropKey": "fox-cable-network-cluster-q1-fy27"
+        }
+      ],
+      "directConsumers": [
+        "fox-q1-fy27"
+      ],
+      "consumers": [
+        "fox-q1-fy27"
+      ],
+      "acceptedVersions": [],
+      "reusable": false
+    },
+    {
       "path": "data/assets/raster-annotations/fox/cable-network-cluster.png",
       "digest": "sha256:30d55c0ecaedeccfd34ac79bb247c8d9cb26128ad3fe611dad0889ec7f6c91ac",
       "provenance": [
@@ -6358,6 +6837,26 @@
       "reusable": false
     },
     {
+      "path": "data/assets/raster-annotations/fox/company-wordmark-q1-fy27.png",
+      "digest": "sha256:43833b9d9a6a4977ef3b846574538b9ae948e138a8a6dd544c15e5924a032132",
+      "provenance": [
+        {
+          "recipe": "input/icon-crop-specs/fox-q1-fy27.json",
+          "recipeDigest": "sha256:1ed23569a15ef4beab757d74fff6106225e7398774bab983ca1161354b0c3ebc",
+          "source": "input/processed/fox-q1-fy27.png",
+          "cropKey": "fox-company-wordmark-q1-fy27"
+        }
+      ],
+      "directConsumers": [
+        "fox-q1-fy27"
+      ],
+      "consumers": [
+        "fox-q1-fy27"
+      ],
+      "acceptedVersions": [],
+      "reusable": false
+    },
+    {
       "path": "data/assets/raster-annotations/fox/company-wordmark.png",
       "digest": "sha256:9a3b52f25f76e6bf5cfdc236e83c48af553448282c2c1ff75c9490adabb5b4bd",
       "provenance": [
@@ -6375,6 +6874,26 @@
       "consumers": [
         "fox-q3-fy26",
         "fox-q4-fy26"
+      ],
+      "acceptedVersions": [],
+      "reusable": false
+    },
+    {
+      "path": "data/assets/raster-annotations/fox/television-cluster-q1-fy27.png",
+      "digest": "sha256:25aba231a6bc2b4cabca31a9f15a5f098c82a44728060f9596f10cec073eba1c",
+      "provenance": [
+        {
+          "recipe": "input/icon-crop-specs/fox-q1-fy27.json",
+          "recipeDigest": "sha256:1ed23569a15ef4beab757d74fff6106225e7398774bab983ca1161354b0c3ebc",
+          "source": "input/processed/fox-q1-fy27.png",
+          "cropKey": "fox-television-cluster-q1-fy27"
+        }
+      ],
+      "directConsumers": [
+        "fox-q1-fy27"
+      ],
+      "consumers": [
+        "fox-q1-fy27"
       ],
       "acceptedVersions": [],
       "reusable": false
@@ -7052,6 +7571,86 @@
       "reusable": false
     },
     {
+      "path": "data/assets/raster-annotations/grab-q3-fy26/deliveries.png",
+      "digest": "sha256:f6078802d12b92b902984d81fff275ebf8e1b959d4f5e23da3d7b6a768131146",
+      "provenance": [
+        {
+          "recipe": "input/icon-crop-specs/grab-q3-fy26.json",
+          "recipeDigest": "sha256:d260d03f5f6aebeb09e78fab192df338621c3988852bcf584c98c666e83be42e",
+          "source": "input/processed/grab-q3-fy26.png",
+          "cropKey": "deliveries"
+        }
+      ],
+      "directConsumers": [
+        "grab-q3-fy26"
+      ],
+      "consumers": [
+        "grab-q3-fy26"
+      ],
+      "acceptedVersions": [],
+      "reusable": false
+    },
+    {
+      "path": "data/assets/raster-annotations/grab-q3-fy26/financial_services.png",
+      "digest": "sha256:1c7fd10d65a1c35e54a990393d7ddb9e38af4f7c7d3ac9d60071ae1c65621b6a",
+      "provenance": [
+        {
+          "recipe": "input/icon-crop-specs/grab-q3-fy26.json",
+          "recipeDigest": "sha256:d260d03f5f6aebeb09e78fab192df338621c3988852bcf584c98c666e83be42e",
+          "source": "input/processed/grab-q3-fy26.png",
+          "cropKey": "financial_services"
+        }
+      ],
+      "directConsumers": [
+        "grab-q3-fy26"
+      ],
+      "consumers": [
+        "grab-q3-fy26"
+      ],
+      "acceptedVersions": [],
+      "reusable": false
+    },
+    {
+      "path": "data/assets/raster-annotations/grab-q3-fy26/logo.png",
+      "digest": "sha256:4cbb3a391aedc73e2de30c06fc9b0f17941e8dabf0ed326e16113eee7b2145a4",
+      "provenance": [
+        {
+          "recipe": "input/icon-crop-specs/grab-q3-fy26.json",
+          "recipeDigest": "sha256:d260d03f5f6aebeb09e78fab192df338621c3988852bcf584c98c666e83be42e",
+          "source": "input/processed/grab-q3-fy26.png",
+          "cropKey": "logo"
+        }
+      ],
+      "directConsumers": [
+        "grab-q3-fy26"
+      ],
+      "consumers": [
+        "grab-q3-fy26"
+      ],
+      "acceptedVersions": [],
+      "reusable": false
+    },
+    {
+      "path": "data/assets/raster-annotations/grab-q3-fy26/mobility.png",
+      "digest": "sha256:4ff34d21e95191fc5d5b47a2dca52bb6ac1cb222723d94842228cbe0e4913c66",
+      "provenance": [
+        {
+          "recipe": "input/icon-crop-specs/grab-q3-fy26.json",
+          "recipeDigest": "sha256:d260d03f5f6aebeb09e78fab192df338621c3988852bcf584c98c666e83be42e",
+          "source": "input/processed/grab-q3-fy26.png",
+          "cropKey": "mobility"
+        }
+      ],
+      "directConsumers": [
+        "grab-q3-fy26"
+      ],
+      "consumers": [
+        "grab-q3-fy26"
+      ],
+      "acceptedVersions": [],
+      "reusable": false
+    },
+    {
       "path": "data/assets/raster-annotations/health-equity/company-q3-fy24.png",
       "digest": "sha256:317af9d625a9c74e920f972e6eee4a77bdb2265b34e610078c327171b658c7d1",
       "provenance": [],
@@ -7645,6 +8244,26 @@
       "reusable": false
     },
     {
+      "path": "data/assets/raster-annotations/home-depot/building-materials-icons-q3-fy26.png",
+      "digest": "sha256:edffa807e20dc9398e0881ec92a907d37d6dfc548f174b5784f09eda18ef12c4",
+      "provenance": [
+        {
+          "recipe": "input/icon-crop-specs/home-depot-q3-fy26.json",
+          "recipeDigest": "sha256:749fb160aebc70a83ca37e4ef64df3f83d8c090a3350a8daa9bb3ab06f713a11",
+          "source": "input/processed/home-depot-q3-fy26.png",
+          "cropKey": "home-depot-building-materials-icons"
+        }
+      ],
+      "directConsumers": [
+        "home-depot-q3-fy26"
+      ],
+      "consumers": [
+        "home-depot-q3-fy26"
+      ],
+      "acceptedVersions": [],
+      "reusable": false
+    },
+    {
       "path": "data/assets/raster-annotations/home-depot/company-logo-q1-fy26.png",
       "digest": "sha256:4923f236c4f3c7fdbd4d299e6d8048fadb40273384065431eb35ab02e74626db",
       "provenance": [
@@ -7703,6 +8322,26 @@
       "reusable": false
     },
     {
+      "path": "data/assets/raster-annotations/home-depot/company-logo-q3-fy26.png",
+      "digest": "sha256:d9df7e8f0543fb9f3a832fc70f7c22eb700b1258337efaa893413d97f637f6a8",
+      "provenance": [
+        {
+          "recipe": "input/icon-crop-specs/home-depot-q3-fy26.json",
+          "recipeDigest": "sha256:749fb160aebc70a83ca37e4ef64df3f83d8c090a3350a8daa9bb3ab06f713a11",
+          "source": "input/processed/home-depot-q3-fy26.png",
+          "cropKey": "home-depot-company-logo"
+        }
+      ],
+      "directConsumers": [
+        "home-depot-q3-fy26"
+      ],
+      "consumers": [
+        "home-depot-q3-fy26"
+      ],
+      "acceptedVersions": [],
+      "reusable": false
+    },
+    {
       "path": "data/assets/raster-annotations/home-depot/decor-icons-q1-fy26.png",
       "digest": "sha256:0929ffa26bda49df3175a1371e2fa7c98aaa9d96dac5046c6d9f87cd59962f4d",
       "provenance": [
@@ -7743,6 +8382,26 @@
       "reusable": false
     },
     {
+      "path": "data/assets/raster-annotations/home-depot/decor-icons-q3-fy26.png",
+      "digest": "sha256:19062d2b9167960963e50856297d36246563d92f4bf3af4c7f3c139047325ca4",
+      "provenance": [
+        {
+          "recipe": "input/icon-crop-specs/home-depot-q3-fy26.json",
+          "recipeDigest": "sha256:749fb160aebc70a83ca37e4ef64df3f83d8c090a3350a8daa9bb3ab06f713a11",
+          "source": "input/processed/home-depot-q3-fy26.png",
+          "cropKey": "home-depot-decor-icons"
+        }
+      ],
+      "directConsumers": [
+        "home-depot-q3-fy26"
+      ],
+      "consumers": [
+        "home-depot-q3-fy26"
+      ],
+      "acceptedVersions": [],
+      "reusable": false
+    },
+    {
       "path": "data/assets/raster-annotations/home-depot/hardlines-icons-q1-fy26.png",
       "digest": "sha256:a3d55e19c7b56d4fed44561da28383770285a986588072247f9a19b8f4216f8b",
       "provenance": [
@@ -7778,6 +8437,26 @@
         "home-depot-q3-fy25",
         "home-depot-q4-fy22",
         "home-depot-q4-fy25"
+      ],
+      "acceptedVersions": [],
+      "reusable": false
+    },
+    {
+      "path": "data/assets/raster-annotations/home-depot/hardlines-icons-q3-fy26.png",
+      "digest": "sha256:1d1e2a18e2c5f1fc2410c6aa813dc8af503173bcab8b0722e6b75deb5d049a31",
+      "provenance": [
+        {
+          "recipe": "input/icon-crop-specs/home-depot-q3-fy26.json",
+          "recipeDigest": "sha256:749fb160aebc70a83ca37e4ef64df3f83d8c090a3350a8daa9bb3ab06f713a11",
+          "source": "input/processed/home-depot-q3-fy26.png",
+          "cropKey": "home-depot-hardlines-icons"
+        }
+      ],
+      "directConsumers": [
+        "home-depot-q3-fy26"
+      ],
+      "consumers": [
+        "home-depot-q3-fy26"
       ],
       "acceptedVersions": [],
       "reusable": false
@@ -7827,6 +8506,26 @@
       "reusable": false
     },
     {
+      "path": "data/assets/raster-annotations/home-depot/other-distributor-logos-q3-fy26.png",
+      "digest": "sha256:9aa0bbbfd142220a3f3fb5a31991df3856b47556a6ec0819d3a4e18d7e700c1f",
+      "provenance": [
+        {
+          "recipe": "input/icon-crop-specs/home-depot-q3-fy26.json",
+          "recipeDigest": "sha256:749fb160aebc70a83ca37e4ef64df3f83d8c090a3350a8daa9bb3ab06f713a11",
+          "source": "input/processed/home-depot-q3-fy26.png",
+          "cropKey": "home-depot-other-distributor-logos"
+        }
+      ],
+      "directConsumers": [
+        "home-depot-q3-fy26"
+      ],
+      "consumers": [
+        "home-depot-q3-fy26"
+      ],
+      "acceptedVersions": [],
+      "reusable": false
+    },
+    {
       "path": "data/assets/raster-annotations/hubspot/company-wordmark.png",
       "digest": "sha256:0763354f2f095fb66560597a0c5df0600866ed260cd6f1297e7cdcbe5e14d49a",
       "provenance": [],
@@ -7843,6 +8542,7 @@
         "hubspot-q3-fy23",
         "hubspot-q3-fy24",
         "hubspot-q3-fy25",
+        "hubspot-q3-fy26",
         "hubspot-q4-fy23",
         "hubspot-q4-fy24",
         "hubspot-q4-fy25"
@@ -7860,6 +8560,7 @@
         "hubspot-q3-fy23",
         "hubspot-q3-fy24",
         "hubspot-q3-fy25",
+        "hubspot-q3-fy26",
         "hubspot-q4-fy23",
         "hubspot-q4-fy24",
         "hubspot-q4-fy25"
@@ -7933,11 +8634,13 @@
       "provenance": [],
       "directConsumers": [
         "intuit-q1-fy26",
+        "intuit-q1-fy27",
         "intuit-q2-fy26",
         "intuit-q3-fy26"
       ],
       "consumers": [
         "intuit-q1-fy26",
+        "intuit-q1-fy27",
         "intuit-q2-fy26",
         "intuit-q3-fy26"
       ],
@@ -8373,6 +9076,7 @@
         "jd-com-q3-fy23",
         "jd-com-q3-fy24",
         "jd-com-q3-fy25",
+        "jd-com-q3-fy26",
         "jd-com-q4-fy22",
         "jd-com-q4-fy23",
         "jd-com-q4-fy24",
@@ -8391,6 +9095,7 @@
         "jd-com-q3-fy23",
         "jd-com-q3-fy24",
         "jd-com-q3-fy25",
+        "jd-com-q3-fy26",
         "jd-com-q4-fy22",
         "jd-com-q4-fy23",
         "jd-com-q4-fy24",
@@ -8416,6 +9121,7 @@
         "jd-com-q3-fy23",
         "jd-com-q3-fy24",
         "jd-com-q3-fy25",
+        "jd-com-q3-fy26",
         "jd-com-q4-fy22",
         "jd-com-q4-fy23",
         "jd-com-q4-fy24",
@@ -8434,6 +9140,7 @@
         "jd-com-q3-fy23",
         "jd-com-q3-fy24",
         "jd-com-q3-fy25",
+        "jd-com-q3-fy26",
         "jd-com-q4-fy22",
         "jd-com-q4-fy23",
         "jd-com-q4-fy24",
@@ -8459,6 +9166,7 @@
         "jd-com-q3-fy23",
         "jd-com-q3-fy24",
         "jd-com-q3-fy25",
+        "jd-com-q3-fy26",
         "jd-com-q4-fy22",
         "jd-com-q4-fy23",
         "jd-com-q4-fy24",
@@ -8477,6 +9185,7 @@
         "jd-com-q3-fy23",
         "jd-com-q3-fy24",
         "jd-com-q3-fy25",
+        "jd-com-q3-fy26",
         "jd-com-q4-fy22",
         "jd-com-q4-fy23",
         "jd-com-q4-fy24",
@@ -8502,6 +9211,7 @@
         "jd-com-q3-fy23",
         "jd-com-q3-fy24",
         "jd-com-q3-fy25",
+        "jd-com-q3-fy26",
         "jd-com-q4-fy22",
         "jd-com-q4-fy23",
         "jd-com-q4-fy24",
@@ -8520,6 +9230,7 @@
         "jd-com-q3-fy23",
         "jd-com-q3-fy24",
         "jd-com-q3-fy25",
+        "jd-com-q3-fy26",
         "jd-com-q4-fy22",
         "jd-com-q4-fy23",
         "jd-com-q4-fy24",
@@ -8545,6 +9256,7 @@
         "jd-com-q3-fy23",
         "jd-com-q3-fy24",
         "jd-com-q3-fy25",
+        "jd-com-q3-fy26",
         "jd-com-q4-fy22",
         "jd-com-q4-fy23",
         "jd-com-q4-fy24",
@@ -8563,6 +9275,7 @@
         "jd-com-q3-fy23",
         "jd-com-q3-fy24",
         "jd-com-q3-fy25",
+        "jd-com-q3-fy26",
         "jd-com-q4-fy22",
         "jd-com-q4-fy23",
         "jd-com-q4-fy24",
@@ -9168,6 +9881,26 @@
       "reusable": false
     },
     {
+      "path": "data/assets/raster-annotations/klarna/company-logo-klarna-q3-fy26.png",
+      "digest": "sha256:a35a3b5edbaa34288e99e27cc976e3eb085f043438a02b3e8f2a8b2a18f7771a",
+      "provenance": [
+        {
+          "recipe": "input/icon-crop-specs/klarna-q3-fy26-company-logo.json",
+          "recipeDigest": "sha256:7de9655940baf49dc4492ab8fa035af5ce38f123e94fbb5b5a3b12dc54cbe494",
+          "source": "input/processing/klarna-q3-fy26.png",
+          "cropKey": "klarna-q3-fy26-company-logo"
+        }
+      ],
+      "directConsumers": [
+        "klarna-q3-fy26"
+      ],
+      "consumers": [
+        "klarna-q3-fy26"
+      ],
+      "acceptedVersions": [],
+      "reusable": false
+    },
+    {
       "path": "data/assets/raster-annotations/klaviyo/company-logo-klaviyo-q2-fy26.png",
       "digest": "sha256:844d9c9b447e00c813ecca2963e7bd2454e3b19346134ed9eb58b1d2c35c9d37",
       "provenance": [
@@ -9179,10 +9912,12 @@
         }
       ],
       "directConsumers": [
-        "klaviyo-q2-fy26"
+        "klaviyo-q2-fy26",
+        "klaviyo-q3-fy26"
       ],
       "consumers": [
-        "klaviyo-q2-fy26"
+        "klaviyo-q2-fy26",
+        "klaviyo-q3-fy26"
       ],
       "acceptedVersions": [],
       "reusable": false
@@ -9242,11 +9977,13 @@
       "directConsumers": [
         "kraft-heinz-q1-fy26",
         "kraft-heinz-q2-fy26",
+        "kraft-heinz-q3-fy26",
         "kraft-heinz-q4-fy25"
       ],
       "consumers": [
         "kraft-heinz-q1-fy26",
         "kraft-heinz-q2-fy26",
+        "kraft-heinz-q3-fy26",
         "kraft-heinz-q4-fy25"
       ],
       "acceptedVersions": [],
@@ -9258,11 +9995,13 @@
       "provenance": [],
       "directConsumers": [
         "kraft-heinz-q1-fy26",
-        "kraft-heinz-q2-fy26"
+        "kraft-heinz-q2-fy26",
+        "kraft-heinz-q3-fy26"
       ],
       "consumers": [
         "kraft-heinz-q1-fy26",
-        "kraft-heinz-q2-fy26"
+        "kraft-heinz-q2-fy26",
+        "kraft-heinz-q3-fy26"
       ],
       "acceptedVersions": [],
       "reusable": false
@@ -9273,11 +10012,13 @@
       "provenance": [],
       "directConsumers": [
         "kraft-heinz-q1-fy26",
-        "kraft-heinz-q2-fy26"
+        "kraft-heinz-q2-fy26",
+        "kraft-heinz-q3-fy26"
       ],
       "consumers": [
         "kraft-heinz-q1-fy26",
-        "kraft-heinz-q2-fy26"
+        "kraft-heinz-q2-fy26",
+        "kraft-heinz-q3-fy26"
       ],
       "acceptedVersions": [],
       "reusable": false
@@ -9288,11 +10029,13 @@
       "provenance": [],
       "directConsumers": [
         "kraft-heinz-q1-fy26",
-        "kraft-heinz-q2-fy26"
+        "kraft-heinz-q2-fy26",
+        "kraft-heinz-q3-fy26"
       ],
       "consumers": [
         "kraft-heinz-q1-fy26",
-        "kraft-heinz-q2-fy26"
+        "kraft-heinz-q2-fy26",
+        "kraft-heinz-q3-fy26"
       ],
       "acceptedVersions": [],
       "reusable": false
@@ -9303,11 +10046,13 @@
       "provenance": [],
       "directConsumers": [
         "kraft-heinz-q1-fy26",
-        "kraft-heinz-q2-fy26"
+        "kraft-heinz-q2-fy26",
+        "kraft-heinz-q3-fy26"
       ],
       "consumers": [
         "kraft-heinz-q1-fy26",
-        "kraft-heinz-q2-fy26"
+        "kraft-heinz-q2-fy26",
+        "kraft-heinz-q3-fy26"
       ],
       "acceptedVersions": [],
       "reusable": false
@@ -9346,13 +10091,15 @@
         "live-nation-fy25",
         "live-nation-q1-fy26",
         "live-nation-q2-fy26",
-        "live-nation-q3-fy25"
+        "live-nation-q3-fy25",
+        "live-nation-q3-fy26"
       ],
       "consumers": [
         "live-nation-fy25",
         "live-nation-q1-fy26",
         "live-nation-q2-fy26",
-        "live-nation-q3-fy25"
+        "live-nation-q3-fy25",
+        "live-nation-q3-fy26"
       ],
       "acceptedVersions": [],
       "reusable": false
@@ -9365,13 +10112,15 @@
         "live-nation-fy25",
         "live-nation-q1-fy26",
         "live-nation-q2-fy26",
-        "live-nation-q3-fy25"
+        "live-nation-q3-fy25",
+        "live-nation-q3-fy26"
       ],
       "consumers": [
         "live-nation-fy25",
         "live-nation-q1-fy26",
         "live-nation-q2-fy26",
-        "live-nation-q3-fy25"
+        "live-nation-q3-fy25",
+        "live-nation-q3-fy26"
       ],
       "acceptedVersions": [],
       "reusable": false
@@ -10125,10 +10874,12 @@
         }
       ],
       "directConsumers": [
-        "marriott-q2-fy26"
+        "marriott-q2-fy26",
+        "marriott-q3-fy26"
       ],
       "consumers": [
-        "marriott-q2-fy26"
+        "marriott-q2-fy26",
+        "marriott-q3-fy26"
       ],
       "acceptedVersions": [
         "sha256:364eeea65f37669ff2d9b819e5680accbdf2274b49dab012a0343d3e005083be"
@@ -10255,12 +11006,14 @@
       "directConsumers": [
         "match-group-q1-fy25",
         "match-group-q1-fy26",
-        "match-group-q2-fy26"
+        "match-group-q2-fy26",
+        "match-group-q3-fy26"
       ],
       "consumers": [
         "match-group-q1-fy25",
         "match-group-q1-fy26",
-        "match-group-q2-fy26"
+        "match-group-q2-fy26",
+        "match-group-q3-fy26"
       ],
       "acceptedVersions": [],
       "reusable": false
@@ -10305,12 +11058,14 @@
       "directConsumers": [
         "match-group-q1-fy25",
         "match-group-q1-fy26",
-        "match-group-q2-fy26"
+        "match-group-q2-fy26",
+        "match-group-q3-fy26"
       ],
       "consumers": [
         "match-group-q1-fy25",
         "match-group-q1-fy26",
-        "match-group-q2-fy26"
+        "match-group-q2-fy26",
+        "match-group-q3-fy26"
       ],
       "acceptedVersions": [],
       "reusable": false
@@ -10451,7 +11206,8 @@
         "match-group-q2-fy26",
         "match-group-q3-fy23",
         "match-group-q3-fy24",
-        "match-group-q3-fy25"
+        "match-group-q3-fy25",
+        "match-group-q3-fy26"
       ],
       "consumers": [
         "match-group-q1-fy25",
@@ -10462,7 +11218,8 @@
         "match-group-q2-fy26",
         "match-group-q3-fy23",
         "match-group-q3-fy24",
-        "match-group-q3-fy25"
+        "match-group-q3-fy25",
+        "match-group-q3-fy26"
       ],
       "acceptedVersions": [],
       "reusable": false
@@ -10510,12 +11267,14 @@
       "directConsumers": [
         "match-group-q1-fy25",
         "match-group-q1-fy26",
-        "match-group-q2-fy26"
+        "match-group-q2-fy26",
+        "match-group-q3-fy26"
       ],
       "consumers": [
         "match-group-q1-fy25",
         "match-group-q1-fy26",
-        "match-group-q2-fy26"
+        "match-group-q2-fy26",
+        "match-group-q3-fy26"
       ],
       "acceptedVersions": [],
       "reusable": false
@@ -10919,12 +11678,14 @@
       "directConsumers": [
         "mercadolibre-q2-fy24",
         "mercadolibre-q2-fy25",
-        "mercadolibre-q2-fy26"
+        "mercadolibre-q2-fy26",
+        "mercadolibre-q3-fy26"
       ],
       "consumers": [
         "mercadolibre-q2-fy24",
         "mercadolibre-q2-fy25",
-        "mercadolibre-q2-fy26"
+        "mercadolibre-q2-fy26",
+        "mercadolibre-q3-fy26"
       ],
       "acceptedVersions": [],
       "reusable": false
@@ -10936,12 +11697,14 @@
       "directConsumers": [
         "mercadolibre-q2-fy24",
         "mercadolibre-q2-fy25",
-        "mercadolibre-q2-fy26"
+        "mercadolibre-q2-fy26",
+        "mercadolibre-q3-fy26"
       ],
       "consumers": [
         "mercadolibre-q2-fy24",
         "mercadolibre-q2-fy25",
-        "mercadolibre-q2-fy26"
+        "mercadolibre-q2-fy26",
+        "mercadolibre-q3-fy26"
       ],
       "acceptedVersions": [],
       "reusable": false
@@ -10952,11 +11715,13 @@
       "provenance": [],
       "directConsumers": [
         "mercadolibre-q2-fy25",
-        "mercadolibre-q2-fy26"
+        "mercadolibre-q2-fy26",
+        "mercadolibre-q3-fy26"
       ],
       "consumers": [
         "mercadolibre-q2-fy25",
-        "mercadolibre-q2-fy26"
+        "mercadolibre-q2-fy26",
+        "mercadolibre-q3-fy26"
       ],
       "acceptedVersions": [],
       "reusable": false
@@ -10968,12 +11733,14 @@
       "directConsumers": [
         "mercadolibre-q2-fy24",
         "mercadolibre-q2-fy25",
-        "mercadolibre-q2-fy26"
+        "mercadolibre-q2-fy26",
+        "mercadolibre-q3-fy26"
       ],
       "consumers": [
         "mercadolibre-q2-fy24",
         "mercadolibre-q2-fy25",
-        "mercadolibre-q2-fy26"
+        "mercadolibre-q2-fy26",
+        "mercadolibre-q3-fy26"
       ],
       "acceptedVersions": [],
       "reusable": false
@@ -10985,12 +11752,14 @@
       "directConsumers": [
         "mercadolibre-q2-fy24",
         "mercadolibre-q2-fy25",
-        "mercadolibre-q2-fy26"
+        "mercadolibre-q2-fy26",
+        "mercadolibre-q3-fy26"
       ],
       "consumers": [
         "mercadolibre-q2-fy24",
         "mercadolibre-q2-fy25",
-        "mercadolibre-q2-fy26"
+        "mercadolibre-q2-fy26",
+        "mercadolibre-q3-fy26"
       ],
       "acceptedVersions": [],
       "reusable": false
@@ -11002,12 +11771,14 @@
       "directConsumers": [
         "mercadolibre-q2-fy24",
         "mercadolibre-q2-fy25",
-        "mercadolibre-q2-fy26"
+        "mercadolibre-q2-fy26",
+        "mercadolibre-q3-fy26"
       ],
       "consumers": [
         "mercadolibre-q2-fy24",
         "mercadolibre-q2-fy25",
-        "mercadolibre-q2-fy26"
+        "mercadolibre-q2-fy26",
+        "mercadolibre-q3-fy26"
       ],
       "acceptedVersions": [],
       "reusable": false
@@ -11377,10 +12148,12 @@
         }
       ],
       "directConsumers": [
-        "nebius-q2-fy26"
+        "nebius-q2-fy26",
+        "nebius-q3-fy26"
       ],
       "consumers": [
-        "nebius-q2-fy26"
+        "nebius-q2-fy26",
+        "nebius-q3-fy26"
       ],
       "acceptedVersions": [],
       "reusable": false
@@ -11784,6 +12557,7 @@
         "netease-q3-fy23",
         "netease-q3-fy24",
         "netease-q3-fy25",
+        "netease-q3-fy26",
         "netease-q4-fy23",
         "netease-q4-fy24",
         "netease-q4-fy25"
@@ -11798,6 +12572,7 @@
         "netease-q3-fy23",
         "netease-q3-fy24",
         "netease-q3-fy25",
+        "netease-q3-fy26",
         "netease-q4-fy23",
         "netease-q4-fy24",
         "netease-q4-fy25"
@@ -11816,6 +12591,7 @@
         "netease-q2-fy26",
         "netease-q3-fy24",
         "netease-q3-fy25",
+        "netease-q3-fy26",
         "netease-q4-fy23",
         "netease-q4-fy24",
         "netease-q4-fy25"
@@ -11827,6 +12603,7 @@
         "netease-q2-fy26",
         "netease-q3-fy24",
         "netease-q3-fy25",
+        "netease-q3-fy26",
         "netease-q4-fy23",
         "netease-q4-fy24",
         "netease-q4-fy25"
@@ -11874,6 +12651,7 @@
         "netease-q3-fy23",
         "netease-q3-fy24",
         "netease-q3-fy25",
+        "netease-q3-fy26",
         "netease-q4-fy23",
         "netease-q4-fy24",
         "netease-q4-fy25"
@@ -11888,6 +12666,7 @@
         "netease-q3-fy23",
         "netease-q3-fy24",
         "netease-q3-fy25",
+        "netease-q3-fy26",
         "netease-q4-fy23",
         "netease-q4-fy24",
         "netease-q4-fy25"
@@ -11909,6 +12688,7 @@
         "netease-q3-fy23",
         "netease-q3-fy24",
         "netease-q3-fy25",
+        "netease-q3-fy26",
         "netease-q4-fy23",
         "netease-q4-fy24",
         "netease-q4-fy25"
@@ -11923,6 +12703,7 @@
         "netease-q3-fy23",
         "netease-q3-fy24",
         "netease-q3-fy25",
+        "netease-q3-fy26",
         "netease-q4-fy23",
         "netease-q4-fy24",
         "netease-q4-fy25"
@@ -11944,6 +12725,7 @@
         "netease-q3-fy23",
         "netease-q3-fy24",
         "netease-q3-fy25",
+        "netease-q3-fy26",
         "netease-q4-fy23",
         "netease-q4-fy24",
         "netease-q4-fy25"
@@ -11958,6 +12740,7 @@
         "netease-q3-fy23",
         "netease-q3-fy24",
         "netease-q3-fy25",
+        "netease-q3-fy26",
         "netease-q4-fy23",
         "netease-q4-fy24",
         "netease-q4-fy25"
@@ -12444,6 +13227,7 @@
         "nintendo-h1-fy24",
         "nintendo-h1-fy25",
         "nintendo-h1-fy26",
+        "nintendo-h1-fy27",
         "nintendo-q1-fy25",
         "nintendo-q1-fy26",
         "nintendo-q1-fy27",
@@ -12460,6 +13244,7 @@
         "nintendo-h1-fy24",
         "nintendo-h1-fy25",
         "nintendo-h1-fy26",
+        "nintendo-h1-fy27",
         "nintendo-q1-fy25",
         "nintendo-q1-fy26",
         "nintendo-q1-fy27",
@@ -12525,6 +13310,26 @@
       "reusable": false
     },
     {
+      "path": "data/assets/raster-annotations/nintendo/mario-h1-fy27.png",
+      "digest": "sha256:567b5a4fcd32fee74ac1aa9588fbfffbc0ec5af8a5c64004cfdcc3826c4c75fe",
+      "provenance": [
+        {
+          "recipe": "input/icon-crop-specs/nintendo-h1-fy27.json",
+          "recipeDigest": "sha256:d55059a1f0d2d6bcc90f6bee31b31d2d4d7dafadbd641dd6ffb55944bd9ecfb9",
+          "source": "input/processed/nintendo-h1-fy27.png",
+          "cropKey": "mario-h1-fy27"
+        }
+      ],
+      "directConsumers": [
+        "nintendo-h1-fy27"
+      ],
+      "consumers": [
+        "nintendo-h1-fy27"
+      ],
+      "acceptedVersions": [],
+      "reusable": false
+    },
+    {
       "path": "data/assets/raster-annotations/nintendo/mobile-store-icons-9m-fy26.png",
       "digest": "sha256:f2c494996c326274c676deb93b86cdf91745cb69c99ebb82544c4f29456462d2",
       "provenance": [
@@ -12538,11 +13343,13 @@
       "directConsumers": [
         "nintendo-9m-fy26",
         "nintendo-h1-fy26",
+        "nintendo-h1-fy27",
         "nintendo-q1-fy26"
       ],
       "consumers": [
         "nintendo-9m-fy26",
         "nintendo-h1-fy26",
+        "nintendo-h1-fy27",
         "nintendo-q1-fy26"
       ],
       "acceptedVersions": [],
@@ -12638,11 +13445,13 @@
       "directConsumers": [
         "nintendo-9m-fy26",
         "nintendo-h1-fy26",
+        "nintendo-h1-fy27",
         "nintendo-q1-fy26"
       ],
       "consumers": [
         "nintendo-9m-fy26",
         "nintendo-h1-fy26",
+        "nintendo-h1-fy27",
         "nintendo-q1-fy26"
       ],
       "acceptedVersions": [],
@@ -12706,6 +13515,7 @@
         "nintendo-h1-fy24",
         "nintendo-h1-fy25",
         "nintendo-h1-fy26",
+        "nintendo-h1-fy27",
         "nintendo-q1-fy25",
         "nintendo-q1-fy26",
         "nintendo-q3-fy25"
@@ -12717,6 +13527,7 @@
         "nintendo-h1-fy24",
         "nintendo-h1-fy25",
         "nintendo-h1-fy26",
+        "nintendo-h1-fy27",
         "nintendo-q1-fy25",
         "nintendo-q1-fy26",
         "nintendo-q3-fy25"
@@ -13018,12 +13829,14 @@
         "novo-nordisk-q1-fy26",
         "novo-nordisk-q2-fy26",
         "novo-nordisk-q3-fy25",
+        "novo-nordisk-q3-fy26",
         "novo-nordisk-q4-fy25"
       ],
       "consumers": [
         "novo-nordisk-q1-fy26",
         "novo-nordisk-q2-fy26",
         "novo-nordisk-q3-fy25",
+        "novo-nordisk-q3-fy26",
         "novo-nordisk-q4-fy25"
       ],
       "acceptedVersions": [],
@@ -13037,12 +13850,14 @@
         "novo-nordisk-q1-fy26",
         "novo-nordisk-q2-fy26",
         "novo-nordisk-q3-fy25",
+        "novo-nordisk-q3-fy26",
         "novo-nordisk-q4-fy25"
       ],
       "consumers": [
         "novo-nordisk-q1-fy26",
         "novo-nordisk-q2-fy26",
         "novo-nordisk-q3-fy25",
+        "novo-nordisk-q3-fy26",
         "novo-nordisk-q4-fy25"
       ],
       "acceptedVersions": [],
@@ -13056,12 +13871,14 @@
         "novo-nordisk-q1-fy26",
         "novo-nordisk-q2-fy26",
         "novo-nordisk-q3-fy25",
+        "novo-nordisk-q3-fy26",
         "novo-nordisk-q4-fy25"
       ],
       "consumers": [
         "novo-nordisk-q1-fy26",
         "novo-nordisk-q2-fy26",
         "novo-nordisk-q3-fy25",
+        "novo-nordisk-q3-fy26",
         "novo-nordisk-q4-fy25"
       ],
       "acceptedVersions": [],
@@ -13081,12 +13898,14 @@
       "directConsumers": [
         "novo-nordisk-q1-fy26",
         "novo-nordisk-q2-fy26",
-        "novo-nordisk-q3-fy25"
+        "novo-nordisk-q3-fy25",
+        "novo-nordisk-q3-fy26"
       ],
       "consumers": [
         "novo-nordisk-q1-fy26",
         "novo-nordisk-q2-fy26",
-        "novo-nordisk-q3-fy25"
+        "novo-nordisk-q3-fy25",
+        "novo-nordisk-q3-fy26"
       ],
       "acceptedVersions": [],
       "reusable": false
@@ -13099,12 +13918,14 @@
         "novo-nordisk-q1-fy26",
         "novo-nordisk-q2-fy26",
         "novo-nordisk-q3-fy25",
+        "novo-nordisk-q3-fy26",
         "novo-nordisk-q4-fy25"
       ],
       "consumers": [
         "novo-nordisk-q1-fy26",
         "novo-nordisk-q2-fy26",
         "novo-nordisk-q3-fy25",
+        "novo-nordisk-q3-fy26",
         "novo-nordisk-q4-fy25"
       ],
       "acceptedVersions": [],
@@ -13118,12 +13939,14 @@
         "novo-nordisk-q1-fy26",
         "novo-nordisk-q2-fy26",
         "novo-nordisk-q3-fy25",
+        "novo-nordisk-q3-fy26",
         "novo-nordisk-q4-fy25"
       ],
       "consumers": [
         "novo-nordisk-q1-fy26",
         "novo-nordisk-q2-fy26",
         "novo-nordisk-q3-fy25",
+        "novo-nordisk-q3-fy26",
         "novo-nordisk-q4-fy25"
       ],
       "acceptedVersions": [],
@@ -13137,12 +13960,14 @@
         "novo-nordisk-q1-fy26",
         "novo-nordisk-q2-fy26",
         "novo-nordisk-q3-fy25",
+        "novo-nordisk-q3-fy26",
         "novo-nordisk-q4-fy25"
       ],
       "consumers": [
         "novo-nordisk-q1-fy26",
         "novo-nordisk-q2-fy26",
         "novo-nordisk-q3-fy25",
+        "novo-nordisk-q3-fy26",
         "novo-nordisk-q4-fy25"
       ],
       "acceptedVersions": [],
@@ -13160,15 +13985,30 @@
         }
       ],
       "directConsumers": [
+        "nutanix-q1-fy27",
         "nutanix-q4-fy26"
       ],
       "consumers": [
+        "nutanix-q1-fy27",
         "nutanix-q4-fy26"
       ],
       "acceptedVersions": [
         "sha256:65292594afde9639f2684e2656ca51ef4bab14eeb927fa6deca64aaeab0cc42d"
       ],
       "reusable": true
+    },
+    {
+      "path": "data/assets/raster-annotations/nyt/business-digital-device-q3-fy26.png",
+      "digest": "sha256:5cf80ea76ce6af82405168b7bf80ee4e3092ec65569709a7ebf5cbddda3f1cad",
+      "provenance": [],
+      "directConsumers": [
+        "nyt-q3-fy26"
+      ],
+      "consumers": [
+        "nyt-q3-fy26"
+      ],
+      "acceptedVersions": [],
+      "reusable": false
     },
     {
       "path": "data/assets/raster-annotations/nyt/business-digital-device.png",
@@ -13181,6 +14021,19 @@
       "consumers": [
         "nyt-q3-fy25",
         "nyt-q4-fy25"
+      ],
+      "acceptedVersions": [],
+      "reusable": false
+    },
+    {
+      "path": "data/assets/raster-annotations/nyt/business-print-newspapers-q3-fy26.png",
+      "digest": "sha256:e7ac6a20db5d1baec884612ceb6af740e9e70dd5697c2329d79dc0ca34ff0253",
+      "provenance": [],
+      "directConsumers": [
+        "nyt-q3-fy26"
+      ],
+      "consumers": [
+        "nyt-q3-fy26"
       ],
       "acceptedVersions": [],
       "reusable": false
@@ -13201,6 +14054,19 @@
       "reusable": false
     },
     {
+      "path": "data/assets/raster-annotations/nyt/business-wirecutter-wordmark-q3-fy26.png",
+      "digest": "sha256:84e2d5504899a00b22f1ce5e9623aa7f526f784348b52402d7d02c687c6c23af",
+      "provenance": [],
+      "directConsumers": [
+        "nyt-q3-fy26"
+      ],
+      "consumers": [
+        "nyt-q3-fy26"
+      ],
+      "acceptedVersions": [],
+      "reusable": false
+    },
+    {
       "path": "data/assets/raster-annotations/nyt/business-wirecutter-wordmark.png",
       "digest": "sha256:9eb3806cf9047c11ad906b8824ed0e2aa73da71f778d4ab6e15f97b38d556d39",
       "provenance": [],
@@ -13211,6 +14077,19 @@
       "consumers": [
         "nyt-q3-fy25",
         "nyt-q4-fy25"
+      ],
+      "acceptedVersions": [],
+      "reusable": false
+    },
+    {
+      "path": "data/assets/raster-annotations/nyt/company-wordmark-q3-fy26.png",
+      "digest": "sha256:f48aa4068497adef0aff6d6b4782f0eb3f4e3d86f76bf9d3e9dc65f57cf47438",
+      "provenance": [],
+      "directConsumers": [
+        "nyt-q3-fy26"
+      ],
+      "consumers": [
+        "nyt-q3-fy26"
       ],
       "acceptedVersions": [],
       "reusable": false
@@ -13268,12 +14147,14 @@
         "on-q1-fy26",
         "on-q2-fy26",
         "on-q3-fy25",
+        "on-q3-fy26",
         "on-q4-fy25"
       ],
       "consumers": [
         "on-q1-fy26",
         "on-q2-fy26",
         "on-q3-fy25",
+        "on-q3-fy26",
         "on-q4-fy25"
       ],
       "acceptedVersions": [],
@@ -13287,12 +14168,14 @@
         "on-q1-fy26",
         "on-q2-fy26",
         "on-q3-fy25",
+        "on-q3-fy26",
         "on-q4-fy25"
       ],
       "consumers": [
         "on-q1-fy26",
         "on-q2-fy26",
         "on-q3-fy25",
+        "on-q3-fy26",
         "on-q4-fy25"
       ],
       "acceptedVersions": [],
@@ -13306,12 +14189,14 @@
         "on-q1-fy26",
         "on-q2-fy26",
         "on-q3-fy25",
+        "on-q3-fy26",
         "on-q4-fy25"
       ],
       "consumers": [
         "on-q1-fy26",
         "on-q2-fy26",
         "on-q3-fy25",
+        "on-q3-fy26",
         "on-q4-fy25"
       ],
       "acceptedVersions": [],
@@ -13325,12 +14210,14 @@
         "on-q1-fy26",
         "on-q2-fy26",
         "on-q3-fy25",
+        "on-q3-fy26",
         "on-q4-fy25"
       ],
       "consumers": [
         "on-q1-fy26",
         "on-q2-fy26",
         "on-q3-fy25",
+        "on-q3-fy26",
         "on-q4-fy25"
       ],
       "acceptedVersions": [],
@@ -13862,6 +14749,7 @@
         "paramount-q3-fy23",
         "paramount-q3-fy24",
         "paramount-q3-fy25",
+        "paramount-q3-fy26",
         "paramount-q4-fy22",
         "paramount-q4-fy23",
         "paramount-q4-fy24",
@@ -13880,6 +14768,7 @@
         "paramount-q3-fy23",
         "paramount-q3-fy24",
         "paramount-q3-fy25",
+        "paramount-q3-fy26",
         "paramount-q4-fy22",
         "paramount-q4-fy23",
         "paramount-q4-fy24",
@@ -13914,6 +14803,7 @@
         "paramount-q3-fy23",
         "paramount-q3-fy24",
         "paramount-q3-fy25",
+        "paramount-q3-fy26",
         "paramount-q4-fy22",
         "paramount-q4-fy23",
         "paramount-q4-fy24",
@@ -13932,6 +14822,7 @@
         "paramount-q3-fy23",
         "paramount-q3-fy24",
         "paramount-q3-fy25",
+        "paramount-q3-fy26",
         "paramount-q4-fy22",
         "paramount-q4-fy23",
         "paramount-q4-fy24",
@@ -13966,6 +14857,7 @@
         "paramount-q3-fy23",
         "paramount-q3-fy24",
         "paramount-q3-fy25",
+        "paramount-q3-fy26",
         "paramount-q4-fy22",
         "paramount-q4-fy23",
         "paramount-q4-fy24",
@@ -13984,6 +14876,7 @@
         "paramount-q3-fy23",
         "paramount-q3-fy24",
         "paramount-q3-fy25",
+        "paramount-q3-fy26",
         "paramount-q4-fy22",
         "paramount-q4-fy23",
         "paramount-q4-fy24",
@@ -14012,6 +14905,7 @@
         "paramount-q2-fy26",
         "paramount-q3-fy22",
         "paramount-q3-fy25",
+        "paramount-q3-fy26",
         "paramount-q4-fy23",
         "paramount-q4-fy25"
       ],
@@ -14022,6 +14916,7 @@
         "paramount-q2-fy26",
         "paramount-q3-fy22",
         "paramount-q3-fy25",
+        "paramount-q3-fy26",
         "paramount-q4-fy23",
         "paramount-q4-fy25"
       ],
@@ -14153,10 +15048,12 @@
         }
       ],
       "directConsumers": [
-        "paycom-q2-fy26"
+        "paycom-q2-fy26",
+        "paycom-q3-fy26"
       ],
       "consumers": [
-        "paycom-q2-fy26"
+        "paycom-q2-fy26",
+        "paycom-q3-fy26"
       ],
       "acceptedVersions": [
         "sha256:928fe519a6ce0c0c6e90d051d5648e48d6f83ac32ff5b1dc2877895dcb870214"
@@ -14355,10 +15252,12 @@
         }
       ],
       "directConsumers": [
+        "peloton-q1-fy27",
         "peloton-q3-fy26",
         "peloton-q4-fy26"
       ],
       "consumers": [
+        "peloton-q1-fy27",
         "peloton-q3-fy26",
         "peloton-q4-fy26"
       ],
@@ -14419,10 +15318,12 @@
         }
       ],
       "directConsumers": [
+        "peloton-q1-fy27",
         "peloton-q3-fy26",
         "peloton-q4-fy26"
       ],
       "consumers": [
+        "peloton-q1-fy27",
         "peloton-q3-fy26",
         "peloton-q4-fy26"
       ],
@@ -14483,10 +15384,12 @@
         }
       ],
       "directConsumers": [
+        "peloton-q1-fy27",
         "peloton-q3-fy26",
         "peloton-q4-fy26"
       ],
       "consumers": [
+        "peloton-q1-fy27",
         "peloton-q3-fy26",
         "peloton-q4-fy26"
       ],
@@ -15507,6 +16410,7 @@
         "pfizer-q2-fy26",
         "pfizer-q3-fy24",
         "pfizer-q3-fy25",
+        "pfizer-q3-fy26",
         "pfizer-q4-fy24",
         "pfizer-q4-fy25"
       ],
@@ -15518,6 +16422,7 @@
         "pfizer-q2-fy26",
         "pfizer-q3-fy24",
         "pfizer-q3-fy25",
+        "pfizer-q3-fy26",
         "pfizer-q4-fy24",
         "pfizer-q4-fy25"
       ],
@@ -15539,11 +16444,13 @@
       ],
       "directConsumers": [
         "pfizer-q2-fy24",
-        "pfizer-q2-fy26"
+        "pfizer-q2-fy26",
+        "pfizer-q3-fy26"
       ],
       "consumers": [
         "pfizer-q2-fy24",
-        "pfizer-q2-fy26"
+        "pfizer-q2-fy26",
+        "pfizer-q3-fy26"
       ],
       "acceptedVersions": [
         "sha256:8b85bf4c7ea117e04b63b10fe3181fe4d0312d1bd60d7fa3f5b057ff3c05a4cb"
@@ -15683,6 +16590,7 @@
         "pfizer-q2-fy26",
         "pfizer-q3-fy24",
         "pfizer-q3-fy25",
+        "pfizer-q3-fy26",
         "pfizer-q4-fy24",
         "pfizer-q4-fy25"
       ],
@@ -15694,6 +16602,7 @@
         "pfizer-q2-fy26",
         "pfizer-q3-fy24",
         "pfizer-q3-fy25",
+        "pfizer-q3-fy26",
         "pfizer-q4-fy24",
         "pfizer-q4-fy25"
       ],
@@ -15721,6 +16630,7 @@
         "pfizer-q2-fy26",
         "pfizer-q3-fy24",
         "pfizer-q3-fy25",
+        "pfizer-q3-fy26",
         "pfizer-q4-fy24",
         "pfizer-q4-fy25"
       ],
@@ -15732,6 +16642,7 @@
         "pfizer-q2-fy26",
         "pfizer-q3-fy24",
         "pfizer-q3-fy25",
+        "pfizer-q3-fy26",
         "pfizer-q4-fy24",
         "pfizer-q4-fy25"
       ],
@@ -15752,10 +16663,12 @@
         }
       ],
       "directConsumers": [
-        "procore-q2-fy26"
+        "procore-q2-fy26",
+        "procore-q3-fy26"
       ],
       "consumers": [
-        "procore-q2-fy26"
+        "procore-q2-fy26",
+        "procore-q3-fy26"
       ],
       "acceptedVersions": [
         "sha256:08240bad13f74eedd7eeea4de21aaa8847cd3e45bd967019d79ffb2ae3862cbb"
@@ -15774,10 +16687,12 @@
         }
       ],
       "directConsumers": [
-        "rbi-q2-fy26"
+        "rbi-q2-fy26",
+        "rbi-q3-fy26"
       ],
       "consumers": [
-        "rbi-q2-fy26"
+        "rbi-q2-fy26",
+        "rbi-q3-fy26"
       ],
       "acceptedVersions": [],
       "reusable": false
@@ -15794,10 +16709,12 @@
         }
       ],
       "directConsumers": [
-        "rbi-q2-fy26"
+        "rbi-q2-fy26",
+        "rbi-q3-fy26"
       ],
       "consumers": [
-        "rbi-q2-fy26"
+        "rbi-q2-fy26",
+        "rbi-q3-fy26"
       ],
       "acceptedVersions": [],
       "reusable": false
@@ -15814,10 +16731,12 @@
         }
       ],
       "directConsumers": [
-        "rbi-q2-fy26"
+        "rbi-q2-fy26",
+        "rbi-q3-fy26"
       ],
       "consumers": [
-        "rbi-q2-fy26"
+        "rbi-q2-fy26",
+        "rbi-q3-fy26"
       ],
       "acceptedVersions": [],
       "reusable": false
@@ -15834,10 +16753,12 @@
         }
       ],
       "directConsumers": [
-        "rbi-q2-fy26"
+        "rbi-q2-fy26",
+        "rbi-q3-fy26"
       ],
       "consumers": [
-        "rbi-q2-fy26"
+        "rbi-q2-fy26",
+        "rbi-q3-fy26"
       ],
       "acceptedVersions": [],
       "reusable": false
@@ -15854,10 +16775,12 @@
         }
       ],
       "directConsumers": [
-        "rbi-q2-fy26"
+        "rbi-q2-fy26",
+        "rbi-q3-fy26"
       ],
       "consumers": [
-        "rbi-q2-fy26"
+        "rbi-q2-fy26",
+        "rbi-q3-fy26"
       ],
       "acceptedVersions": [],
       "reusable": false
@@ -18961,11 +19884,13 @@
       "provenance": [],
       "directConsumers": [
         "sea-q2-fy23",
-        "sea-q2-fy26"
+        "sea-q2-fy26",
+        "sea-q3-fy26"
       ],
       "consumers": [
         "sea-q2-fy23",
-        "sea-q2-fy26"
+        "sea-q2-fy26",
+        "sea-q3-fy26"
       ],
       "acceptedVersions": [],
       "reusable": false
@@ -18975,10 +19900,12 @@
       "digest": "sha256:991726ed70a6efccf59b3420ec3fff8c9278bab142d73004428c11709baa8f59",
       "provenance": [],
       "directConsumers": [
-        "sea-q2-fy26"
+        "sea-q2-fy26",
+        "sea-q3-fy26"
       ],
       "consumers": [
-        "sea-q2-fy26"
+        "sea-q2-fy26",
+        "sea-q3-fy26"
       ],
       "acceptedVersions": [],
       "reusable": false
@@ -18989,11 +19916,13 @@
       "provenance": [],
       "directConsumers": [
         "sea-q2-fy23",
-        "sea-q2-fy26"
+        "sea-q2-fy26",
+        "sea-q3-fy26"
       ],
       "consumers": [
         "sea-q2-fy23",
-        "sea-q2-fy26"
+        "sea-q2-fy26",
+        "sea-q3-fy26"
       ],
       "acceptedVersions": [],
       "reusable": false
@@ -19004,11 +19933,13 @@
       "provenance": [],
       "directConsumers": [
         "sea-q2-fy23",
-        "sea-q2-fy26"
+        "sea-q2-fy26",
+        "sea-q3-fy26"
       ],
       "consumers": [
         "sea-q2-fy23",
-        "sea-q2-fy26"
+        "sea-q2-fy26",
+        "sea-q3-fy26"
       ],
       "acceptedVersions": [],
       "reusable": false
@@ -19019,11 +19950,13 @@
       "provenance": [],
       "directConsumers": [
         "sea-q2-fy23",
-        "sea-q2-fy26"
+        "sea-q2-fy26",
+        "sea-q3-fy26"
       ],
       "consumers": [
         "sea-q2-fy23",
-        "sea-q2-fy26"
+        "sea-q2-fy26",
+        "sea-q3-fy26"
       ],
       "acceptedVersions": [],
       "reusable": false
@@ -19033,10 +19966,12 @@
       "digest": "sha256:cfd5209b0e69ce0a3503e72b2f30753badcd1577130cda429d20a1ebb2aa3e82",
       "provenance": [],
       "directConsumers": [
-        "sea-q2-fy26"
+        "sea-q2-fy26",
+        "sea-q3-fy26"
       ],
       "consumers": [
-        "sea-q2-fy26"
+        "sea-q2-fy26",
+        "sea-q3-fy26"
       ],
       "acceptedVersions": [],
       "reusable": false
@@ -19047,11 +19982,13 @@
       "provenance": [],
       "directConsumers": [
         "sea-q2-fy23",
-        "sea-q2-fy26"
+        "sea-q2-fy26",
+        "sea-q3-fy26"
       ],
       "consumers": [
         "sea-q2-fy23",
-        "sea-q2-fy26"
+        "sea-q2-fy26",
+        "sea-q3-fy26"
       ],
       "acceptedVersions": [],
       "reusable": false
@@ -19209,10 +20146,12 @@
       "digest": "sha256:18beea4582d3bbf6c0c97db33174dfa9820a144a253b0946698509e7e879b861",
       "provenance": [],
       "directConsumers": [
-        "shopify-q2-fy26"
+        "shopify-q2-fy26",
+        "shopify-q3-fy26"
       ],
       "consumers": [
-        "shopify-q2-fy26"
+        "shopify-q2-fy26",
+        "shopify-q3-fy26"
       ],
       "acceptedVersions": [],
       "reusable": false
@@ -19725,6 +20664,7 @@
         "take-two-q2-fy24",
         "take-two-q2-fy25",
         "take-two-q2-fy26",
+        "take-two-q2-fy27",
         "take-two-q3-fy23",
         "take-two-q3-fy24",
         "take-two-q3-fy25",
@@ -19742,6 +20682,7 @@
         "take-two-q2-fy24",
         "take-two-q2-fy25",
         "take-two-q2-fy26",
+        "take-two-q2-fy27",
         "take-two-q3-fy23",
         "take-two-q3-fy24",
         "take-two-q3-fy25",
@@ -19773,6 +20714,7 @@
         "take-two-q2-fy24",
         "take-two-q2-fy25",
         "take-two-q2-fy26",
+        "take-two-q2-fy27",
         "take-two-q3-fy23",
         "take-two-q3-fy24",
         "take-two-q3-fy25",
@@ -19790,6 +20732,7 @@
         "take-two-q2-fy24",
         "take-two-q2-fy25",
         "take-two-q2-fy26",
+        "take-two-q2-fy27",
         "take-two-q3-fy23",
         "take-two-q3-fy24",
         "take-two-q3-fy25",
@@ -19821,6 +20764,7 @@
         "take-two-q2-fy24",
         "take-two-q2-fy25",
         "take-two-q2-fy26",
+        "take-two-q2-fy27",
         "take-two-q3-fy23",
         "take-two-q3-fy24",
         "take-two-q3-fy25",
@@ -19838,6 +20782,7 @@
         "take-two-q2-fy24",
         "take-two-q2-fy25",
         "take-two-q2-fy26",
+        "take-two-q2-fy27",
         "take-two-q3-fy23",
         "take-two-q3-fy24",
         "take-two-q3-fy25",
@@ -19869,6 +20814,7 @@
         "take-two-q2-fy24",
         "take-two-q2-fy25",
         "take-two-q2-fy26",
+        "take-two-q2-fy27",
         "take-two-q3-fy23",
         "take-two-q3-fy24",
         "take-two-q3-fy25",
@@ -19886,6 +20832,7 @@
         "take-two-q2-fy24",
         "take-two-q2-fy25",
         "take-two-q2-fy26",
+        "take-two-q2-fy27",
         "take-two-q3-fy23",
         "take-two-q3-fy24",
         "take-two-q3-fy25",
@@ -19917,6 +20864,7 @@
         "take-two-q2-fy24",
         "take-two-q2-fy25",
         "take-two-q2-fy26",
+        "take-two-q2-fy27",
         "take-two-q3-fy23",
         "take-two-q3-fy24",
         "take-two-q3-fy25",
@@ -19934,6 +20882,7 @@
         "take-two-q2-fy24",
         "take-two-q2-fy25",
         "take-two-q2-fy26",
+        "take-two-q2-fy27",
         "take-two-q3-fy23",
         "take-two-q3-fy24",
         "take-two-q3-fy25",
@@ -20001,6 +20950,7 @@
         "tencent-q3-fy23",
         "tencent-q3-fy24",
         "tencent-q3-fy25",
+        "tencent-q3-fy26",
         "tencent-q4-fy22",
         "tencent-q4-fy23",
         "tencent-q4-fy24",
@@ -20019,6 +20969,7 @@
         "tencent-q3-fy23",
         "tencent-q3-fy24",
         "tencent-q3-fy25",
+        "tencent-q3-fy26",
         "tencent-q4-fy22",
         "tencent-q4-fy23",
         "tencent-q4-fy24",
@@ -20044,6 +20995,7 @@
         "tencent-q3-fy23",
         "tencent-q3-fy24",
         "tencent-q3-fy25",
+        "tencent-q3-fy26",
         "tencent-q4-fy22",
         "tencent-q4-fy23",
         "tencent-q4-fy24",
@@ -20062,6 +21014,7 @@
         "tencent-q3-fy23",
         "tencent-q3-fy24",
         "tencent-q3-fy25",
+        "tencent-q3-fy26",
         "tencent-q4-fy22",
         "tencent-q4-fy23",
         "tencent-q4-fy24",
@@ -20087,6 +21040,7 @@
         "tencent-q3-fy23",
         "tencent-q3-fy24",
         "tencent-q3-fy25",
+        "tencent-q3-fy26",
         "tencent-q4-fy22",
         "tencent-q4-fy23",
         "tencent-q4-fy24",
@@ -20105,6 +21059,7 @@
         "tencent-q3-fy23",
         "tencent-q3-fy24",
         "tencent-q3-fy25",
+        "tencent-q3-fy26",
         "tencent-q4-fy22",
         "tencent-q4-fy23",
         "tencent-q4-fy24",
@@ -20130,6 +21085,7 @@
         "tencent-q3-fy23",
         "tencent-q3-fy24",
         "tencent-q3-fy25",
+        "tencent-q3-fy26",
         "tencent-q4-fy22",
         "tencent-q4-fy23",
         "tencent-q4-fy24",
@@ -20148,6 +21104,7 @@
         "tencent-q3-fy23",
         "tencent-q3-fy24",
         "tencent-q3-fy25",
+        "tencent-q3-fy26",
         "tencent-q4-fy22",
         "tencent-q4-fy23",
         "tencent-q4-fy24",
@@ -20204,6 +21161,7 @@
         "tencent-q2-fy26",
         "tencent-q3-fy22",
         "tencent-q3-fy25",
+        "tencent-q3-fy26",
         "tencent-q4-fy24",
         "tencent-q4-fy25"
       ],
@@ -20215,6 +21173,7 @@
         "tencent-q2-fy26",
         "tencent-q3-fy22",
         "tencent-q3-fy25",
+        "tencent-q3-fy26",
         "tencent-q4-fy24",
         "tencent-q4-fy25"
       ],
@@ -20394,6 +21353,7 @@
         "tripadvisor-q3-fy23",
         "tripadvisor-q3-fy24",
         "tripadvisor-q3-fy25",
+        "tripadvisor-q3-fy26",
         "tripadvisor-q4-fy22",
         "tripadvisor-q4-fy23",
         "tripadvisor-q4-fy24",
@@ -20412,6 +21372,7 @@
         "tripadvisor-q3-fy23",
         "tripadvisor-q3-fy24",
         "tripadvisor-q3-fy25",
+        "tripadvisor-q3-fy26",
         "tripadvisor-q4-fy22",
         "tripadvisor-q4-fy23",
         "tripadvisor-q4-fy24",
@@ -20444,6 +21405,7 @@
         "tripadvisor-q3-fy23",
         "tripadvisor-q3-fy24",
         "tripadvisor-q3-fy25",
+        "tripadvisor-q3-fy26",
         "tripadvisor-q4-fy22",
         "tripadvisor-q4-fy23",
         "tripadvisor-q4-fy24",
@@ -20462,6 +21424,7 @@
         "tripadvisor-q3-fy23",
         "tripadvisor-q3-fy24",
         "tripadvisor-q3-fy25",
+        "tripadvisor-q3-fy26",
         "tripadvisor-q4-fy22",
         "tripadvisor-q4-fy23",
         "tripadvisor-q4-fy24",
@@ -20494,6 +21457,7 @@
         "tripadvisor-q3-fy23",
         "tripadvisor-q3-fy24",
         "tripadvisor-q3-fy25",
+        "tripadvisor-q3-fy26",
         "tripadvisor-q4-fy22",
         "tripadvisor-q4-fy23",
         "tripadvisor-q4-fy24",
@@ -20512,6 +21476,7 @@
         "tripadvisor-q3-fy23",
         "tripadvisor-q3-fy24",
         "tripadvisor-q3-fy25",
+        "tripadvisor-q3-fy26",
         "tripadvisor-q4-fy22",
         "tripadvisor-q4-fy23",
         "tripadvisor-q4-fy24",
@@ -20564,6 +21529,86 @@
         "tripadvisor-q4-fy23",
         "tripadvisor-q4-fy24",
         "tripadvisor-q4-fy25"
+      ],
+      "acceptedVersions": [],
+      "reusable": false
+    },
+    {
+      "path": "data/assets/raster-annotations/ubisoft/company-logo-h1-fy27.png",
+      "digest": "sha256:6fb9fde8932936ba17b86632d0625ad70c52c23d7073f0d024ffb2a099d1d050",
+      "provenance": [
+        {
+          "recipe": "input/icon-crop-specs/ubisoft-h1-fy27.json",
+          "recipeDigest": "sha256:78e746b361dd88049a294551f13e240c286018b83c128ac8687a8ac20e324abd",
+          "source": "input/processed/ubisoft-h1-fy27.png",
+          "cropKey": "ubisoft-company-logo-h1-fy27"
+        }
+      ],
+      "directConsumers": [
+        "ubisoft-h1-fy27"
+      ],
+      "consumers": [
+        "ubisoft-h1-fy27"
+      ],
+      "acceptedVersions": [],
+      "reusable": false
+    },
+    {
+      "path": "data/assets/raster-annotations/ubisoft/console-icons-h1-fy27.png",
+      "digest": "sha256:8b8dfdcd98e76e94b22486fb863b3610acd3fe44a9e39d0c5d371e10e81ef8e8",
+      "provenance": [
+        {
+          "recipe": "input/icon-crop-specs/ubisoft-h1-fy27.json",
+          "recipeDigest": "sha256:78e746b361dd88049a294551f13e240c286018b83c128ac8687a8ac20e324abd",
+          "source": "input/processed/ubisoft-h1-fy27.png",
+          "cropKey": "ubisoft-console-icons-h1-fy27"
+        }
+      ],
+      "directConsumers": [
+        "ubisoft-h1-fy27"
+      ],
+      "consumers": [
+        "ubisoft-h1-fy27"
+      ],
+      "acceptedVersions": [],
+      "reusable": false
+    },
+    {
+      "path": "data/assets/raster-annotations/ubisoft/mobile-icons-h1-fy27.png",
+      "digest": "sha256:deda8877b40db0d8180ee672a452a4fc7ab6805b092f5bd4f5fda2fd0a2eb746",
+      "provenance": [
+        {
+          "recipe": "input/icon-crop-specs/ubisoft-h1-fy27.json",
+          "recipeDigest": "sha256:78e746b361dd88049a294551f13e240c286018b83c128ac8687a8ac20e324abd",
+          "source": "input/processed/ubisoft-h1-fy27.png",
+          "cropKey": "ubisoft-mobile-icons-h1-fy27"
+        }
+      ],
+      "directConsumers": [
+        "ubisoft-h1-fy27"
+      ],
+      "consumers": [
+        "ubisoft-h1-fy27"
+      ],
+      "acceptedVersions": [],
+      "reusable": false
+    },
+    {
+      "path": "data/assets/raster-annotations/ubisoft/pc-icon-h1-fy27.png",
+      "digest": "sha256:dca8302d726d115089f41a0f0ca3a76c2a9f0569342978b58ae15f5a31b51fb2",
+      "provenance": [
+        {
+          "recipe": "input/icon-crop-specs/ubisoft-h1-fy27.json",
+          "recipeDigest": "sha256:78e746b361dd88049a294551f13e240c286018b83c128ac8687a8ac20e324abd",
+          "source": "input/processed/ubisoft-h1-fy27.png",
+          "cropKey": "ubisoft-pc-icon-h1-fy27"
+        }
+      ],
+      "directConsumers": [
+        "ubisoft-h1-fy27"
+      ],
+      "consumers": [
+        "ubisoft-h1-fy27"
       ],
       "acceptedVersions": [],
       "reusable": false
@@ -22010,10 +23055,12 @@
         }
       ],
       "directConsumers": [
-        "workday-q2-fy27"
+        "workday-q2-fy27",
+        "workday-q3-fy27"
       ],
       "consumers": [
-        "workday-q2-fy27"
+        "workday-q2-fy27",
+        "workday-q3-fy27"
       ],
       "acceptedVersions": [
         "sha256:f820f79f537723d9de44b5813a00133332bee9d4a92a9a567bb0e1565cce291f"
@@ -22115,11 +23162,13 @@
       ],
       "directConsumers": [
         "zillow-q1-fy26",
-        "zillow-q2-fy26"
+        "zillow-q2-fy26",
+        "zillow-q3-fy26"
       ],
       "consumers": [
         "zillow-q1-fy26",
-        "zillow-q2-fy26"
+        "zillow-q2-fy26",
+        "zillow-q3-fy26"
       ],
       "acceptedVersions": [
         "sha256:ef5ce24894de8a49c94a50635408c90633e0ea77226f29cfabee5b9194710d22"
@@ -22173,10 +23222,12 @@
         }
       ],
       "directConsumers": [
-        "zillow-q2-fy26"
+        "zillow-q2-fy26",
+        "zillow-q3-fy26"
       ],
       "consumers": [
-        "zillow-q2-fy26"
+        "zillow-q2-fy26",
+        "zillow-q3-fy26"
       ],
       "acceptedVersions": [
         "sha256:5d43e8443460b0fc9bce5fca1a3a9e503fe1e6f307469fcd6ea5d751978e48cb"
@@ -22211,11 +23262,13 @@
       ],
       "directConsumers": [
         "zillow-q1-fy26",
-        "zillow-q2-fy26"
+        "zillow-q2-fy26",
+        "zillow-q3-fy26"
       ],
       "consumers": [
         "zillow-q1-fy26",
-        "zillow-q2-fy26"
+        "zillow-q2-fy26",
+        "zillow-q3-fy26"
       ],
       "acceptedVersions": [
         "sha256:27830cf94ad290b9b163af9df5369a2419b0603f86d2ac1354d1b98d7df8c417"
@@ -22250,11 +23303,13 @@
       ],
       "directConsumers": [
         "zillow-q1-fy26",
-        "zillow-q2-fy26"
+        "zillow-q2-fy26",
+        "zillow-q3-fy26"
       ],
       "consumers": [
         "zillow-q1-fy26",
-        "zillow-q2-fy26"
+        "zillow-q2-fy26",
+        "zillow-q3-fy26"
       ],
       "acceptedVersions": [
         "sha256:0be6f729faf135ac6f2a7eaf7ce4daf25888638cd7b03e56be0b7953b82352eb"
@@ -22298,6 +23353,26 @@
         "zoom-q2-fy27",
         "zoom-q4-fy23",
         "zoom-q4-fy24"
+      ],
+      "acceptedVersions": [],
+      "reusable": false
+    },
+    {
+      "path": "data/assets/raster-annotations/zoom/company-logo-zoom-q3-fy27.png",
+      "digest": "sha256:8fff6158df8b47f6b8197bd3c2fea5b8daf3c95c7383bf4926680493bcd31b8d",
+      "provenance": [
+        {
+          "recipe": "input/icon-crop-specs/zoom-q3-fy27-company-logo.json",
+          "recipeDigest": "sha256:41ef8781b8cb868b8ddd24f35811a9b11d7169c2b4ccc36e02f28334cc3d8616",
+          "source": "input/processing/zoom-q3-fy27.png",
+          "cropKey": "zoom-q3-fy27-company-logo"
+        }
+      ],
+      "directConsumers": [
+        "zoom-q3-fy27"
+      ],
+      "consumers": [
+        "zoom-q3-fy27"
       ],
       "acceptedVersions": [],
       "reusable": false
@@ -22440,6 +23515,11 @@
       "source": "input/processed/alibaba-q1-fy27.png"
     },
     {
+      "path": "input/icon-crop-specs/alibaba-q2-fy27.json",
+      "digest": "sha256:84fa7eb408742ca4bd6fd15ef1564f6133f9161cfdab8fd4639d81f5d998e42d",
+      "source": "input/processed/alibaba-q2-fy27.png"
+    },
+    {
       "path": "input/icon-crop-specs/align-q4-fy25.json",
       "digest": "sha256:26bd5bdb61dab870b4fb6b590dd60388fc57377363fde37499a9f0c490ac8e4a",
       "source": "input/processed/align-q4-fy25.png"
@@ -22465,6 +23545,11 @@
       "source": "input/processed/amd-q1-fy26.png"
     },
     {
+      "path": "input/icon-crop-specs/amer-sports-q3-fy26.json",
+      "digest": "sha256:a573930add12ef10c3b4b599f3f70d1955350f57719f26829d1edd368ef30403",
+      "source": "input/processed/amer-sports-q3-fy26.png"
+    },
+    {
       "path": "input/icon-crop-specs/amer-sports-q4-fy25.json",
       "digest": "sha256:8fb40062ec778e594ee632fe09a48d7e7b185ab185468e7fa54df45de42a70a9",
       "source": "input/processed/amer-sports-q4-fy25.png"
@@ -22483,6 +23568,11 @@
       "path": "input/icon-crop-specs/anthropic-h1-fy26.json",
       "digest": "sha256:86fb2f8182638b9c8c9b1aa324f8137718b810ecafad2caf135e31b3ad77a6c4",
       "source": "input/processed/anthropic-h1-fy26.png"
+    },
+    {
+      "path": "input/icon-crop-specs/anthropic-q3-fy26.json",
+      "digest": "sha256:e74355b724ce5b7752daa7bcabd89d02819088a99a44a43e1bf3226684821ed9",
+      "source": "input/processing/anthropic-q3-fy26.png"
     },
     {
       "path": "input/icon-crop-specs/appfolio-q1-fy26.json",
@@ -22585,6 +23675,11 @@
       "source": "input/processing/autodesk-q2-fy27.png"
     },
     {
+      "path": "input/icon-crop-specs/autodesk-q3-fy27-company-logo.json",
+      "digest": "sha256:62e5e7e2559189ec72e758d8ef5501e3591758802cb3936ffb1d309de9d3eb76",
+      "source": "input/processed/autodesk-q3-fy27.png"
+    },
+    {
       "path": "input/icon-crop-specs/axon-q4-fy25.json",
       "digest": "sha256:084fd23a8603dcb7c7d1a4fd327143819ef255c39439baedfd1f083753ea0df5",
       "source": "input/processed/axon-q4-fy25.png"
@@ -22593,6 +23688,11 @@
       "path": "input/icon-crop-specs/bank-of-america-q3-fy26.json",
       "digest": "sha256:606ac5b9a86ebf4112d1c28fbcb2c4f855ab57630cb49183f027c39a640f2dc2",
       "source": "input/processed/bank-of-america-q3-fy26.png"
+    },
+    {
+      "path": "input/icon-crop-specs/bending-spoons-q3-fy26.json",
+      "digest": "sha256:8af79d2eafc0720d826d962229def701bc0277fa6c4521718043978771a238ee",
+      "source": "input/processed/bending-spoons-q3-fy26.png"
     },
     {
       "path": "input/icon-crop-specs/berkshire-hathaway-q1-fy26.json",
@@ -22720,6 +23820,11 @@
       "source": "input/processed/chime-q3-fy25.png"
     },
     {
+      "path": "input/icon-crop-specs/chime-q3-fy26.json",
+      "digest": "sha256:203eb406a003996e689bf0f8463437deb9b83a2f6ea4ab351849ff5b9966a4d9",
+      "source": "input/processing/chime-q3-fy26.png"
+    },
+    {
       "path": "input/icon-crop-specs/chime-q4-fy25.json",
       "digest": "sha256:4887a9874b926694f407d6a2d5b613adfb40a9c95e40cd11bd028b2fd763aa8d",
       "source": "input/processed/chime-q4-fy25.png"
@@ -22733,6 +23838,11 @@
       "path": "input/icon-crop-specs/circle-q2-fy26-company-logo.json",
       "digest": "sha256:730372086aa1b5e5cb1fa3397455e3bda61007ab3d5e1029b066b6eb4887ce7c",
       "source": "input/processing/circle-q2-fy26.png"
+    },
+    {
+      "path": "input/icon-crop-specs/circle-q3-fy26-company-logo.json",
+      "digest": "sha256:03c899107d971be599f57e92c7a36d139746dffd26c13e95067abd542f98c630",
+      "source": "input/processing/circle-q3-fy26.png"
     },
     {
       "path": "input/icon-crop-specs/cisco-q4-fy26.json",
@@ -22795,6 +23905,11 @@
       "source": "input/processed/costco-q3-fy26.png"
     },
     {
+      "path": "input/icon-crop-specs/coupang-q3-fy26.json",
+      "digest": "sha256:884eb4bb56e8469e8aaa24fe07edbf39f6da3c74d09261328d333691b1bbec7b",
+      "source": "input/processed/coupang-q3-fy26.png"
+    },
+    {
       "path": "input/icon-crop-specs/coupang-q4-fy25.json",
       "digest": "sha256:47f62b15389e433ceb0f2187cbf0ae021ee9b8c64d74efbc41e04783f17e5647",
       "source": "input/processed/coupang-q4-fy25.png"
@@ -22820,6 +23935,11 @@
       "source": "input/processed/datadog-q1-fy26.png"
     },
     {
+      "path": "input/icon-crop-specs/datadog-q3-fy26.json",
+      "digest": "sha256:448b7f09c6141caf1379b4c893d7cb3707b9e2efa44f10760340d6dfa215f0d6",
+      "source": "input/processed/datadog-q3-fy26.png"
+    },
+    {
       "path": "input/icon-crop-specs/dell-q1-fy27.json",
       "digest": "sha256:aa6ba70928fcb4a75368286eea17e1ccc6ff2236a5ec40408cdac7ddee072bfb",
       "source": "input/processed/dell-q1-fy27.png"
@@ -22833,6 +23953,11 @@
       "path": "input/icon-crop-specs/didi-q1-fy26.json",
       "digest": "sha256:dc1df71564dd02d129504d9241c3af6d98590618c9a900b5eccfea360ad49244",
       "source": "input/processed/didi-q1-fy26.png"
+    },
+    {
+      "path": "input/icon-crop-specs/digital-ocean-q3-fy26-company-logo.json",
+      "digest": "sha256:846fc6774c3786f1cd396b97fc23926eac4266c6f13c6cc31b8576c3fff062c2",
+      "source": "input/processing/digital-ocean-q3-fy26.png"
     },
     {
       "path": "input/icon-crop-specs/digitalocean-q2-fy26-company-logo.json",
@@ -23010,6 +24135,11 @@
       "source": "input/processed/ford-q1-fy25.png"
     },
     {
+      "path": "input/icon-crop-specs/fox-q1-fy27.json",
+      "digest": "sha256:1ed23569a15ef4beab757d74fff6106225e7398774bab983ca1161354b0c3ebc",
+      "source": "input/processed/fox-q1-fy27.png"
+    },
+    {
       "path": "input/icon-crop-specs/fox-q3-fy26.json",
       "digest": "sha256:cf54a42eca8ae3cebdbc2103cfc4fded8250d122ffa464c10ba68ddc1414cdad",
       "source": "input/processed/fox-q3-fy26.png"
@@ -23063,6 +24193,11 @@
       "path": "input/icon-crop-specs/grab-q2-fy26.json",
       "digest": "sha256:dc7d66b1c07f2ab457c12c5ed21bb71941ef5a31c18e94d67a9a7ab1c811519f",
       "source": "input/processed/grab-q2-fy26.png"
+    },
+    {
+      "path": "input/icon-crop-specs/grab-q3-fy26.json",
+      "digest": "sha256:d260d03f5f6aebeb09e78fab192df338621c3988852bcf584c98c666e83be42e",
+      "source": "input/processed/grab-q3-fy26.png"
     },
     {
       "path": "input/icon-crop-specs/health-equity-q1-fy24.json",
@@ -23138,6 +24273,11 @@
       "path": "input/icon-crop-specs/home-depot-q3-fy25.json",
       "digest": "sha256:6c18565b59b2d482fee6214a731326d1540cc51bd447944dfa233d097a51fc1a",
       "source": "input/processing/home-depot-q3-fy25.png"
+    },
+    {
+      "path": "input/icon-crop-specs/home-depot-q3-fy26.json",
+      "digest": "sha256:749fb160aebc70a83ca37e4ef64df3f83d8c090a3350a8daa9bb3ab06f713a11",
+      "source": "input/processed/home-depot-q3-fy26.png"
     },
     {
       "path": "input/icon-crop-specs/hp-q2-fy26.json",
@@ -23233,6 +24373,11 @@
       "path": "input/icon-crop-specs/klarna-q2-fy26-company-logo.json",
       "digest": "sha256:a2ab557d9ffc1e78829bbe7107a1c16c04330fc0f570ee78a9bc0ef62ae795ab",
       "source": "input/processing/klarna-q2-fy26.png"
+    },
+    {
+      "path": "input/icon-crop-specs/klarna-q3-fy26-company-logo.json",
+      "digest": "sha256:7de9655940baf49dc4492ab8fa035af5ce38f123e94fbb5b5a3b12dc54cbe494",
+      "source": "input/processing/klarna-q3-fy26.png"
     },
     {
       "path": "input/icon-crop-specs/klaviyo-q1-fy26.json",
@@ -23500,6 +24645,11 @@
       "source": "input/processed/nintendo-fy26.png"
     },
     {
+      "path": "input/icon-crop-specs/nintendo-h1-fy27.json",
+      "digest": "sha256:d55059a1f0d2d6bcc90f6bee31b31d2d4d7dafadbd641dd6ffb55944bd9ecfb9",
+      "source": "input/processed/nintendo-h1-fy27.png"
+    },
+    {
       "path": "input/icon-crop-specs/nintendo-q3-fy23.json",
       "digest": "sha256:02fd70c1cd47b23951b99efb0ec42f6c80f569b80d921dd39b6532bb422f62b2",
       "source": "input/processing/nintendo-q3-fy23.png"
@@ -23548,6 +24698,11 @@
       "path": "input/icon-crop-specs/nyt-q1-fy26.json",
       "digest": "sha256:35586de31d09503e8157512a1a4fd489acf4e20ab0698d0b73bc73caa9ea214c",
       "source": "input/processed/nyt-q1-fy26.png"
+    },
+    {
+      "path": "input/icon-crop-specs/nyt-q3-fy26.json",
+      "digest": "sha256:50bb30125544287fbe51832b8551d5068ee7b8ca49f155542e5d071de9c22a48",
+      "source": "input/processing/nyt-q3-fy26.png"
     },
     {
       "path": "input/icon-crop-specs/okta-q1-fy27.json",
@@ -24055,6 +25210,11 @@
       "source": "input/processed/tsmc-q1-fy26.png"
     },
     {
+      "path": "input/icon-crop-specs/ubisoft-h1-fy27.json",
+      "digest": "sha256:78e746b361dd88049a294551f13e240c286018b83c128ac8687a8ac20e324abd",
+      "source": "input/processed/ubisoft-h1-fy27.png"
+    },
+    {
       "path": "input/icon-crop-specs/uipath-q1-fy27.json",
       "digest": "sha256:88adc00b5ff78a4aaa1322c998e2326be2c74bed5203a40faa2cb97aaabbc5aa",
       "source": "input/processed/uipath-q1-fy27.png"
@@ -24193,6 +25353,11 @@
       "path": "input/icon-crop-specs/zoom-q2-fy27-company-logo.json",
       "digest": "sha256:dee3783d68c0a387780fc84c716c43530882abb08c7db5e7b385b1a6f9c34a54",
       "source": "input/processing/zoom-q2-fy27.png"
+    },
+    {
+      "path": "input/icon-crop-specs/zoom-q3-fy27-company-logo.json",
+      "digest": "sha256:41ef8781b8cb868b8ddd24f35811a9b11d7169c2b4ccc36e02f28334cc3d8616",
+      "source": "input/processing/zoom-q3-fy27.png"
     }
   ]
 }

@@ -502,4 +502,309 @@ ssot.records.push({
     }
   }
 });
+  ssot.records.push({
+    "key": "palo-alto-q1-fy27",
+    "company": "Palo Alto Networks",
+    "period": "Q1 FY27",
+    "periodNote": "Ending Oct. 2026",
+    "currency": "$",
+    "unit": "B",
+    "decimals": 1,
+    "sourceImage": "input/processed/palo-alto-q1-fy27.png",
+    "roundingTolerance": 0.001,
+    "revenue": {
+      "total": 3.445,
+      "notes": [
+        "+39% Y/Y"
+      ],
+      "items": [
+        {
+          "id": "product",
+          "label": "Products",
+          "value": 0.595,
+          "notes": [
+            "+37% Y/Y",
+            "65% gross margin"
+          ]
+        },
+        {
+          "id": "subscription_and_support",
+          "label": "Subscriptions and support",
+          "value": 2.85,
+          "notes": [
+            "+40% Y/Y",
+            "69% gross margin"
+          ]
+        }
+      ]
+    },
+    "costs": {
+      "costOfRevenue": {
+        "id": "cost_of_revenue",
+        "label": "Cost of revenue",
+        "value": 1.103
+      },
+      "operatingExpenses": {
+        "total": 2.246,
+        "items": [
+          {
+            "id": "sm",
+            "label": "S&M",
+            "value": 1.167,
+            "notes": [
+              "34% of revenue",
+              "+1pp Y/Y"
+            ]
+          },
+          {
+            "id": "rnd",
+            "label": "R&D",
+            "value": 0.798,
+            "notes": [
+              "23% of revenue",
+              "+2pp Y/Y"
+            ]
+          },
+          {
+            "id": "ga",
+            "label": "G&A",
+            "value": 0.281,
+            "notes": [
+              "8% of revenue",
+              "+1pp Y/Y"
+            ]
+          }
+        ]
+      },
+      "tax": {
+        "label": "Tax expense",
+        "value": 0,
+        "notes": [
+          "The source shows a separate Tax benefit inflow."
+        ]
+      }
+    },
+    "otherIncome": {
+      "total": 0.457,
+      "items": [
+        {
+          "id": "tax_benefit",
+          "label": "Tax benefit",
+          "value": 0.457
+        }
+      ]
+    },
+    "otherExpenses": {
+      "total": 0.071,
+      "items": [
+        {
+          "id": "other",
+          "label": "Other",
+          "value": 0.071
+        }
+      ]
+    },
+    "profit": {
+      "gross": {
+        "id": "gross_profit",
+        "label": "Gross profit",
+        "value": 2.342,
+        "notes": [
+          "68% margin",
+          "(6pp) Y/Y"
+        ]
+      },
+      "operating": {
+        "id": "operating_profit",
+        "label": "Operating profit",
+        "value": 0.096,
+        "notes": [
+          "3% margin",
+          "(10pp) Y/Y"
+        ]
+      },
+      "net": {
+        "id": "net_profit",
+        "label": "Net income",
+        "value": 0.482,
+        "notes": [
+          "14% margin",
+          "+0pp Y/Y"
+        ]
+      }
+    },
+    "operatingMetrics": [
+      {
+        "id": "rpo",
+        "label": "RPO",
+        "value": "21.0",
+        "unit": "B",
+        "currency": "USD",
+        "comparison": "eq",
+        "literal": "$21.0B",
+        "basis": "unspecified",
+        "notes": [
+          "+35% Y/Y"
+        ],
+        "quote": "RPO\n$21.0B\n+35% Y/Y",
+        "anchor": {
+          "type": "image-box",
+          "box": [
+            238,
+            1096,
+            191,
+            158
+          ]
+        }
+      },
+      {
+        "id": "ngs_arr",
+        "label": "NGS ARR",
+        "value": "9.7",
+        "unit": "B",
+        "currency": "USD",
+        "comparison": "eq",
+        "literal": "$9.7B",
+        "basis": "unspecified",
+        "notes": [
+          "+66% Y/Y"
+        ],
+        "quote": "NGS ARR\n$9.7B\n+66% Y/Y",
+        "anchor": {
+          "type": "image-box",
+          "box": [
+            453,
+            1096,
+            237,
+            158
+          ]
+        }
+      }
+    ],
+    "i18n": {
+      "zh": {
+        "period": "2027 财年第一季度",
+        "periodNote": "截至 2026 年 10 月",
+        "revenue": {
+          "notes": [
+            "同比 +39%"
+          ],
+          "items": [
+            {
+              "id": "product",
+              "label": "产品",
+              "notes": [
+                "同比 +37%",
+                "毛利率 65%"
+              ]
+            },
+            {
+              "id": "subscription_and_support",
+              "label": "订阅和支持",
+              "notes": [
+                "同比 +40%",
+                "毛利率 69%"
+              ]
+            }
+          ]
+        },
+        "costs": {
+          "costOfRevenue": {
+            "id": "cost_of_revenue",
+            "label": "收入成本"
+          },
+          "operatingExpenses": {
+            "items": [
+              {
+                "id": "sm",
+                "label": "销售与市场",
+                "notes": [
+                  "占收入 34%",
+                  "同比 +1 个百分点"
+                ]
+              },
+              {
+                "id": "rnd",
+                "label": "研发",
+                "notes": [
+                  "占收入 23%",
+                  "同比 +2 个百分点"
+                ]
+              },
+              {
+                "id": "ga",
+                "label": "管理费用",
+                "notes": [
+                  "占收入 8%",
+                  "同比 +1 个百分点"
+                ]
+              }
+            ]
+          },
+          "tax": {
+            "label": "所得税费用",
+            "notes": [
+              "原图单列所得税收益流入。"
+            ]
+          }
+        },
+        "otherIncome": {
+          "items": [
+            {
+              "id": "tax_benefit",
+              "label": "所得税收益"
+            }
+          ]
+        },
+        "otherExpenses": {
+          "items": [
+            {
+              "id": "other",
+              "label": "其他"
+            }
+          ]
+        },
+        "profit": {
+          "gross": {
+            "id": "gross_profit",
+            "label": "毛利润",
+            "notes": [
+              "利润率 68%",
+              "同比下降 6 个百分点"
+            ]
+          },
+          "operating": {
+            "id": "operating_profit",
+            "label": "营业利润",
+            "notes": [
+              "利润率 3%",
+              "同比下降 10 个百分点"
+            ]
+          },
+          "net": {
+            "id": "net_profit",
+            "label": "净利润",
+            "notes": [
+              "利润率 14%",
+              "同比 +0 个百分点"
+            ]
+          }
+        },
+        "operatingMetrics": [
+          {
+            "id": "rpo",
+            "notes": [
+              "同比 +35%"
+            ]
+          },
+          {
+            "id": "ngs_arr",
+            "notes": [
+              "同比 +66%"
+            ]
+          }
+        ]
+      }
+    }
+  });
 })(window);

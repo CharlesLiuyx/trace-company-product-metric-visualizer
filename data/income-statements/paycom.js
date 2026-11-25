@@ -257,7 +257,8 @@
   );
 })(window);
 
-(function(){window.INCOME_STATEMENT_SSOT.records.push({
+(function (global) {
+  global.INCOME_STATEMENT_SSOT.records.push({
   "key": "paycom-q2-fy26",
   "company": "Paycom",
   "period": "Q2 FY26",
@@ -477,4 +478,238 @@
       "periodNote": "截至 2026 年 6 月"
     }
   }
-});})();
+},
+{
+  "key": "paycom-q3-fy26",
+  "company": "Paycom",
+  "period": "Q3 FY26",
+  "periodNote": "Ending Sep. 2026",
+  "currency": "$",
+  "unit": "M",
+  "decimals": 0,
+  "sourceImage": "input/processed/paycom-q3-fy26.png",
+  "roundingTolerance": 0.5,
+  "revenue": {
+    "total": 544,
+    "notes": [
+      "+10% Y/Y"
+    ],
+    "items": [
+      {
+        "id": "recurring",
+        "label": "Recurring",
+        "value": 519,
+        "notes": [
+          "+11% Y/Y"
+        ]
+      },
+      {
+        "id": "implementation_other",
+        "label": "Implementation and other",
+        "value": 25,
+        "notes": [
+          "(9%) Y/Y"
+        ]
+      }
+    ]
+  },
+  "costs": {
+    "costOfRevenue": {
+      "id": "cost_of_revenue",
+      "label": "Cost of revenue",
+      "value": 87
+    },
+    "operatingExpenses": {
+      "total": 261,
+      "items": [
+        {
+          "id": "sm",
+          "label": "S&M",
+          "value": 108,
+          "notes": [
+            "20% of revenue",
+            "(6pp) Y/Y"
+          ]
+        },
+        {
+          "id": "ga",
+          "label": "G&A",
+          "value": 88,
+          "notes": [
+            "16% of revenue",
+            "+2pp Y/Y"
+          ]
+        },
+        {
+          "id": "rnd",
+          "label": "R&D",
+          "value": 39,
+          "notes": [
+            "7% of revenue",
+            "(8pp) Y/Y"
+          ]
+        },
+        {
+          "id": "depreciation",
+          "label": "Depreciation",
+          "value": 26
+        }
+      ]
+    },
+    "tax": {
+      "id": "tax",
+      "label": "Tax",
+      "value": 52
+    }
+  },
+  "otherIncome": {
+    "total": 0,
+    "items": []
+  },
+  "otherExpenses": {
+    "total": 11,
+    "items": [
+      {
+        "id": "other",
+        "label": "Other",
+        "value": 11
+      }
+    ]
+  },
+  "profit": {
+    "gross": {
+      "id": "gross_profit",
+      "label": "Gross profit",
+      "value": 457,
+      "notes": [
+        "84% margin",
+        "+1pp Y/Y"
+      ]
+    },
+    "operating": {
+      "id": "operating_profit",
+      "label": "Operating profit",
+      "value": 196,
+      "notes": [
+        "36% margin",
+        "+13pp Y/Y"
+      ]
+    },
+    "net": {
+      "id": "net_profit",
+      "label": "Net profit",
+      "value": 133,
+      "notes": [
+        "24% margin",
+        "+2pp Y/Y"
+      ]
+    }
+  },
+  "i18n": {
+    "zh": {
+      "revenue": {
+        "notes": [
+          "同比 +10%"
+        ],
+        "items": [
+          {
+            "id": "recurring",
+            "label": "经常性收入",
+            "notes": [
+              "同比 +11%"
+            ]
+          },
+          {
+            "id": "implementation_other",
+            "label": "实施及其他",
+            "notes": [
+              "同比下降 9%"
+            ]
+          }
+        ]
+      },
+      "costs": {
+        "costOfRevenue": {
+          "id": "cost_of_revenue",
+          "label": "收入成本"
+        },
+        "operatingExpenses": {
+          "items": [
+            {
+              "id": "sm",
+              "label": "销售与市场",
+              "notes": [
+                "占收入 20%",
+                "同比下降 6 个百分点"
+              ]
+            },
+            {
+              "id": "ga",
+              "label": "一般及行政",
+              "notes": [
+                "占收入 16%",
+                "同比 +2 个百分点"
+              ]
+            },
+            {
+              "id": "rnd",
+              "label": "研发",
+              "notes": [
+                "占收入 7%",
+                "同比下降 8 个百分点"
+              ]
+            },
+            {
+              "id": "depreciation",
+              "label": "折旧"
+            }
+          ]
+        },
+        "tax": {
+          "id": "tax",
+          "label": "税费"
+        }
+      },
+      "otherIncome": {
+        "items": []
+      },
+      "otherExpenses": {
+        "items": [
+          {
+            "id": "other",
+            "label": "其他"
+          }
+        ]
+      },
+      "profit": {
+        "gross": {
+          "id": "gross_profit",
+          "label": "毛利润",
+          "notes": [
+            "毛利率 84%",
+            "同比 +1 个百分点"
+          ]
+        },
+        "operating": {
+          "id": "operating_profit",
+          "label": "营业利润",
+          "notes": [
+            "营业利润率 36%",
+            "同比 +13 个百分点"
+          ]
+        },
+        "net": {
+          "id": "net_profit",
+          "label": "净利润",
+          "notes": [
+            "净利率 24%",
+            "同比 +2 个百分点"
+          ]
+        }
+      },
+      "period": "2026 财年第三季度",
+      "periodNote": "截至 2026 年 9 月"
+    }
+  }
+});
+})(window);

@@ -429,6 +429,289 @@
           },
         },
       },
+    },
+    {
+      "key": "qualcomm-q4-fy26",
+      "company": "Qualcomm",
+      "currency": "$",
+      "unit": "B",
+      "decimals": 1,
+      "sourceImage": "input/processed/qualcomm-q4-fy26.png",
+      "roundingTolerance": 0.05,
+      "period": "Q4 FY26",
+      "periodNote": "Ending Sep. 2026",
+      "revenue": {
+        "notes": [
+          "(8%) Y/Y"
+        ],
+        "items": [
+          {
+            "id": "qct",
+            "label": "QCT",
+            "value": 9.015,
+            "notes": [
+              "(8%) Y/Y",
+              "24% EBIT margin",
+              "CDMA Technologies"
+            ],
+            "children": [
+              {
+                "id": "handsets",
+                "label": "Handsets",
+                "value": 5.137,
+                "notes": [
+                  "(26%) Y/Y"
+                ]
+              },
+              {
+                "id": "automotive",
+                "label": "Automotive",
+                "value": 1.99,
+                "notes": [
+                  "+89% Y/Y"
+                ]
+              },
+              {
+                "id": "iot",
+                "label": "IoT",
+                "value": 1.888,
+                "notes": [
+                  "+4% Y/Y"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "qtl",
+            "label": "QTL",
+            "value": 1.304,
+            "notes": [
+              "(7%) Y/Y",
+              "70% EBIT margin",
+              "Technology Licensing"
+            ]
+          }
+        ],
+        "total": 10.322
+      },
+      "costs": {
+        "costOfRevenue": {
+          "id": "cost_of_revenue",
+          "label": "Cost of revenue",
+          "value": 5.084
+        },
+        "operatingExpenses": {
+          "total": 3.882,
+          "items": [
+            {
+              "id": "rnd",
+              "label": "R&D",
+              "value": 2.684,
+              "notes": [
+                "26% of revenue",
+                "+5pp Y/Y"
+              ]
+            },
+            {
+              "id": "sga",
+              "label": "SG&A",
+              "value": 0.963,
+              "notes": [
+                "9% of revenue",
+                "+1pp Y/Y"
+              ]
+            },
+            {
+              "id": "other_opex",
+              "label": "Other",
+              "value": 0.235,
+              "notes": [
+                "2% of revenue",
+                "+2pp Y/Y"
+              ]
+            }
+          ]
+        }
+      },
+      "otherIncome": {
+        "total": 0.078,
+        "items": [
+          {
+            "id": "tax_benefit",
+            "label": "Tax benefit",
+            "value": 0.078
+          }
+        ]
+      },
+      "otherExpenses": {
+        "total": 0.183,
+        "items": [
+          {
+            "id": "other_non_operating",
+            "label": "Other",
+            "value": 0.183
+          }
+        ]
+      },
+      "profit": {
+        "gross": {
+          "id": "gross_profit",
+          "label": "Gross profit",
+          "value": 5.238,
+          "notes": [
+            "51% margin",
+            "(5pp) Y/Y"
+          ]
+        },
+        "operating": {
+          "id": "operating_profit",
+          "label": "Operating profit",
+          "value": 1.356,
+          "notes": [
+            "13% margin",
+            "(13pp) Y/Y"
+          ]
+        },
+        "net": {
+          "id": "net_profit",
+          "label": "Net profit",
+          "value": 1.251,
+          "notes": [
+            "12% margin",
+            "+40pp Y/Y"
+          ]
+        }
+      },
+      "i18n": {
+        "zh": {
+          "period": "2026 财年第四季度",
+          "periodNote": "截至 2026 年 9 月",
+          "revenue": {
+            "notes": [
+              "同比 (8%)"
+            ],
+            "items": [
+              {
+                "id": "qct",
+                "label": "QCT",
+                "notes": [
+                  "同比 (8%)",
+                  "EBIT 利润率 24%",
+                  "CDMA 技术"
+                ],
+                "children": [
+                  {
+                    "id": "handsets",
+                    "label": "手机",
+                    "notes": [
+                      "同比 (26%)"
+                    ]
+                  },
+                  {
+                    "id": "automotive",
+                    "label": "汽车",
+                    "notes": [
+                      "同比 +89%"
+                    ]
+                  },
+                  {
+                    "id": "iot",
+                    "label": "物联网",
+                    "notes": [
+                      "同比 +4%"
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "qtl",
+                "label": "QTL",
+                "notes": [
+                  "同比 (7%)",
+                  "EBIT 利润率 70%",
+                  "技术授权"
+                ]
+              }
+            ]
+          },
+          "costs": {
+            "costOfRevenue": {
+              "id": "cost_of_revenue",
+              "label": "收入成本"
+            },
+            "operatingExpenses": {
+              "items": [
+                {
+                  "id": "rnd",
+                  "label": "研发",
+                  "notes": [
+                    "占收入 26%",
+                    "同比 +5 个百分点"
+                  ]
+                },
+                {
+                  "id": "sga",
+                  "label": "销售及行政",
+                  "notes": [
+                    "占收入 9%",
+                    "同比 +1 个百分点"
+                  ]
+                },
+                {
+                  "id": "other_opex",
+                  "label": "其他",
+                  "notes": [
+                    "占收入 2%",
+                    "同比 +2 个百分点"
+                  ]
+                }
+              ]
+            }
+          },
+          "otherIncome": {
+            "items": [
+              {
+                "id": "tax_benefit",
+                "label": "税收收益"
+              }
+            ]
+          },
+          "otherExpenses": {
+            "items": [
+              {
+                "id": "other_non_operating",
+                "label": "其他"
+              }
+            ]
+          },
+          "profit": {
+            "gross": {
+              "id": "gross_profit",
+              "label": "毛利润",
+              "notes": [
+                "利润率 51%",
+                "同比 (5 个百分点)"
+              ]
+            },
+            "operating": {
+              "id": "operating_profit",
+              "label": "营业利润",
+              "notes": [
+                "利润率 13%",
+                "同比 (13 个百分点)"
+              ]
+            },
+            "net": {
+              "id": "net_profit",
+              "label": "净利润",
+              "notes": [
+                "利润率 12%",
+                "同比 +40 个百分点"
+              ]
+            }
+          }
+        }
+      }
     }
   );
 })(window);

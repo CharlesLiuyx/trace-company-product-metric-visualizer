@@ -1,0 +1,150 @@
+{
+  "source": "input/processed/ubisoft-h1-fy27.png",
+  "outputDir": "data/assets/icon-references/ubisoft",
+  "runtimeOutputDir": "data/assets/raster-annotations/ubisoft",
+  "report": "crop-report-h1-fy27.json",
+  "backgroundSampleBlocks": [
+    [
+      0,
+      0,
+      80,
+      80
+    ],
+    [
+      2587,
+      0,
+      80,
+      80
+    ]
+  ],
+  "crops": [
+    {
+      "key": "ubisoft-company-logo-h1-fy27",
+      "output": "crops/company-logo-h1-fy27.png",
+      "runtimeOutput": "company-logo-h1-fy27.png",
+      "searchBox": {
+        "x": 607,
+        "y": 239,
+        "width": 302,
+        "height": 273
+      },
+      "cropBox": {
+        "x": 607,
+        "y": 239,
+        "width": 302,
+        "height": 273
+      },
+      "backgroundRemoval": {
+        "color": [
+          242,
+          242,
+          242
+        ],
+        "tolerance": 6
+      },
+      "threshold": 18,
+      "minComponentArea": 10,
+      "validation": {
+        "borderBand": 2,
+        "maxCenterOffset": 0.09,
+        "maxForbiddenForegroundPixels": 0
+      }
+    },
+    {
+      "key": "ubisoft-console-icons-h1-fy27",
+      "output": "crops/console-icons-h1-fy27.png",
+      "runtimeOutput": "console-icons-h1-fy27.png",
+      "searchBox": {
+        "x": 23,
+        "y": 449,
+        "width": 188,
+        "height": 182
+      },
+      "cropBox": {
+        "x": 23,
+        "y": 449,
+        "width": 188,
+        "height": 182
+      },
+      "backgroundRemoval": {
+        "color": [
+          242,
+          242,
+          242
+        ],
+        "tolerance": 6
+      },
+      "threshold": 18,
+      "minComponentArea": 10,
+      "validation": {
+        "borderBand": 2,
+        "maxCenterOffset": 0.09,
+        "maxForbiddenForegroundPixels": 0
+      }
+    },
+    {
+      "key": "ubisoft-pc-icon-h1-fy27",
+      "output": "crops/pc-icon-h1-fy27.png",
+      "runtimeOutput": "pc-icon-h1-fy27.png",
+      "searchBox": {
+        "x": 91,
+        "y": 778,
+        "width": 80,
+        "height": 81
+      },
+      "cropBox": {
+        "x": 91,
+        "y": 778,
+        "width": 80,
+        "height": 81
+      },
+      "backgroundRemoval": {
+        "color": [
+          242,
+          242,
+          242
+        ],
+        "tolerance": 6
+      },
+      "threshold": 18,
+      "minComponentArea": 10,
+      "validation": {
+        "borderBand": 2,
+        "maxCenterOffset": 0.09,
+        "maxForbiddenForegroundPixels": 0
+      }
+    },
+    {
+      "key": "ubisoft-mobile-icons-h1-fy27",
+      "output": "crops/mobile-icons-h1-fy27.png",
+      "runtimeOutput": "mobile-icons-h1-fy27.png",
+      "searchBox": {
+        "x": 55,
+        "y": 967,
+        "width": 179,
+        "height": 94
+      },
+      "cropBox": {
+        "x": 55,
+        "y": 967,
+        "width": 179,
+        "height": 94
+      },
+      "backgroundRemoval": {
+        "color": [
+          242,
+          242,
+          242
+        ],
+        "tolerance": 6
+      },
+      "threshold": 18,
+      "minComponentArea": 10,
+      "validation": {
+        "borderBand": 2,
+        "maxCenterOffset": 0.09,
+        "maxForbiddenForegroundPixels": 0
+      }
+    }
+  ]
+}

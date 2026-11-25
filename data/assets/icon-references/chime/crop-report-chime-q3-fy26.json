@@ -1,0 +1,296 @@
+{
+  "source": "input/processing/chime-q3-fy26.png",
+  "spec": "input/icon-crop-specs/chime-q3-fy26.json",
+  "background": [
+    242,
+    242,
+    242
+  ],
+  "generatedAt": "2026-11-25T21:13:26.395415+00:00",
+  "compression": {
+    "enabled": true,
+    "paletteColors": [
+      256,
+      192,
+      128,
+      96,
+      64,
+      48,
+      32,
+      24,
+      16
+    ],
+    "limits": {
+      "maxMeanAbsoluteError": 1.2,
+      "maxRootMeanSquareError": 3.0,
+      "maxP99AbsoluteError": 12.0,
+      "maxMaxChannelDiff": 72
+    }
+  },
+  "backgroundRemoval": {
+    "enabled": true,
+    "mode": "edge-connected",
+    "tolerance": 8
+  },
+  "runtimeOutputDir": "data/assets/raster-annotations/chime",
+  "crops": [
+    {
+      "key": "chime-q3-fy26-company-logo",
+      "output": "data/assets/icon-references/chime/crops/company-logo-q3-fy26.png",
+      "compression": {
+        "enabled": true,
+        "mode": "palette",
+        "colors": 32,
+        "bytes": 3673,
+        "losslessBytes": 15574,
+        "savingsVsLossless": 0.7642,
+        "metrics": {
+          "meanAbsoluteError": 0.3314,
+          "rootMeanSquareError": 1.0234,
+          "p99AbsoluteError": 5.0,
+          "maxChannelDiff": 18,
+          "changedPixelRatio": 0.4182
+        }
+      },
+      "backgroundRemoval": {
+        "enabled": true,
+        "mode": "edge-connected",
+        "tolerance": 8,
+        "background": [
+          242,
+          242,
+          242
+        ],
+        "transparentPixels": 42815,
+        "transparentPixelRatio": 0.5865
+      },
+      "searchBox": {
+        "x": 653,
+        "y": 291,
+        "width": 500,
+        "height": 146
+      },
+      "componentCount": 7,
+      "subjectBox": {
+        "x0": 659,
+        "y0": 294,
+        "x1": 1150,
+        "y1": 434
+      },
+      "cropBox": {
+        "x0": 653,
+        "y0": 291,
+        "x1": 1153,
+        "y1": 437
+      },
+      "validation": {
+        "width": 500,
+        "height": 146,
+        "foregroundPixels": 29004,
+        "edgeForegroundPixels": 0,
+        "forbiddenForegroundPixels": 0,
+        "sourceIsolationBands": [],
+        "margins": {
+          "left": 6,
+          "right": 3,
+          "top": 3,
+          "bottom": 3
+        },
+        "centerOffset": {
+          "x": 0.003,
+          "y": 0.0
+        },
+        "passes": true
+      },
+      "note": "",
+      "runtimeOutput": "data/assets/raster-annotations/chime/company-logo-q3-fy26.png",
+      "runtimeCompression": {
+        "enabled": true,
+        "mode": "palette",
+        "colors": 32,
+        "bytes": 3673,
+        "losslessBytes": 15574,
+        "savingsVsLossless": 0.7642,
+        "metrics": {
+          "meanAbsoluteError": 0.3314,
+          "rootMeanSquareError": 1.0234,
+          "p99AbsoluteError": 5.0,
+          "maxChannelDiff": 18,
+          "changedPixelRatio": 0.4182
+        }
+      }
+    },
+    {
+      "key": "chime-q3-fy26-payment-revenue-card",
+      "output": "data/assets/icon-references/chime/crops/payment-revenue-card-q3-fy26.png",
+      "compression": {
+        "enabled": true,
+        "mode": "palette",
+        "colors": 48,
+        "bytes": 2157,
+        "losslessBytes": 12388,
+        "savingsVsLossless": 0.8259,
+        "metrics": {
+          "meanAbsoluteError": 0.8469,
+          "rootMeanSquareError": 2.3043,
+          "p99AbsoluteError": 10.0,
+          "maxChannelDiff": 37,
+          "changedPixelRatio": 0.4456
+        }
+      },
+      "backgroundRemoval": {
+        "enabled": true,
+        "mode": "edge-connected",
+        "tolerance": 8,
+        "background": [
+          242,
+          242,
+          242
+        ],
+        "transparentPixels": 10853,
+        "transparentPixelRatio": 0.547
+      },
+      "searchBox": {
+        "x": 122,
+        "y": 424,
+        "width": 160,
+        "height": 124
+      },
+      "componentCount": 1,
+      "subjectBox": {
+        "x0": 126,
+        "y0": 429,
+        "x1": 278,
+        "y1": 543
+      },
+      "cropBox": {
+        "x0": 122,
+        "y0": 424,
+        "x1": 282,
+        "y1": 548
+      },
+      "validation": {
+        "width": 160,
+        "height": 124,
+        "foregroundPixels": 8964,
+        "edgeForegroundPixels": 0,
+        "forbiddenForegroundPixels": 0,
+        "sourceIsolationBands": [],
+        "margins": {
+          "left": 4,
+          "right": 4,
+          "top": 5,
+          "bottom": 5
+        },
+        "centerOffset": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "passes": true
+      },
+      "note": "",
+      "runtimeOutput": "data/assets/raster-annotations/chime/payment-revenue-card-q3-fy26.png",
+      "runtimeCompression": {
+        "enabled": true,
+        "mode": "palette",
+        "colors": 48,
+        "bytes": 2157,
+        "losslessBytes": 12388,
+        "savingsVsLossless": 0.8259,
+        "metrics": {
+          "meanAbsoluteError": 0.8469,
+          "rootMeanSquareError": 2.3043,
+          "p99AbsoluteError": 10.0,
+          "maxChannelDiff": 37,
+          "changedPixelRatio": 0.4456
+        }
+      }
+    },
+    {
+      "key": "chime-q3-fy26-platform-revenue-phone",
+      "output": "data/assets/icon-references/chime/crops/platform-revenue-phone-q3-fy26.png",
+      "compression": {
+        "enabled": true,
+        "mode": "palette",
+        "colors": 64,
+        "bytes": 3680,
+        "losslessBytes": 19076,
+        "savingsVsLossless": 0.8071,
+        "metrics": {
+          "meanAbsoluteError": 1.0017,
+          "rootMeanSquareError": 2.6939,
+          "p99AbsoluteError": 12.0,
+          "maxChannelDiff": 39,
+          "changedPixelRatio": 0.3772
+        }
+      },
+      "backgroundRemoval": {
+        "enabled": true,
+        "mode": "edge-connected",
+        "tolerance": 8,
+        "background": [
+          242,
+          242,
+          242
+        ],
+        "transparentPixels": 11609,
+        "transparentPixelRatio": 0.5335
+      },
+      "searchBox": {
+        "x": 122,
+        "y": 852,
+        "width": 160,
+        "height": 136
+      },
+      "componentCount": 19,
+      "subjectBox": {
+        "x0": 127,
+        "y0": 855,
+        "x1": 277,
+        "y1": 982
+      },
+      "cropBox": {
+        "x0": 122,
+        "y0": 852,
+        "x1": 282,
+        "y1": 988
+      },
+      "validation": {
+        "width": 160,
+        "height": 136,
+        "foregroundPixels": 6976,
+        "edgeForegroundPixels": 0,
+        "forbiddenForegroundPixels": 0,
+        "sourceIsolationBands": [],
+        "margins": {
+          "left": 5,
+          "right": 5,
+          "top": 3,
+          "bottom": 6
+        },
+        "centerOffset": {
+          "x": 0.0,
+          "y": -0.011
+        },
+        "passes": true
+      },
+      "note": "",
+      "runtimeOutput": "data/assets/raster-annotations/chime/platform-revenue-phone-q3-fy26.png",
+      "runtimeCompression": {
+        "enabled": true,
+        "mode": "palette",
+        "colors": 64,
+        "bytes": 3680,
+        "losslessBytes": 19076,
+        "savingsVsLossless": 0.8071,
+        "metrics": {
+          "meanAbsoluteError": 1.0017,
+          "rootMeanSquareError": 2.6939,
+          "p99AbsoluteError": 12.0,
+          "maxChannelDiff": 39,
+          "changedPixelRatio": 0.3772
+        }
+      }
+    }
+  ]
+}

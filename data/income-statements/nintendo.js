@@ -3,6 +3,262 @@
   const target = global.INCOME_STATEMENT_SSOT = global.INCOME_STATEMENT_SSOT || { schemaVersion: 1, records: [] };
   target.records.push(...[
   {
+    "key": "nintendo-h1-fy27",
+    "company": "Nintendo",
+    "period": "H1 FY27",
+    "periodNote": "Ending Sept. 2026",
+    "currency": "¥",
+    "unit": "B",
+    "decimals": 0,
+    "sourceImage": "input/processed/nintendo-h1-fy27.png",
+    "roundingTolerance": 1.2,
+    "revenue": {
+      "notes": [
+        "(12%) Y/Y"
+      ],
+      "items": [
+        {
+          "id": "dedicated_video_game_platform",
+          "label": "Dedicated video game platform",
+          "value": 903,
+          "notes": [
+            "(15%) Y/Y"
+          ],
+          "children": [
+            {
+              "id": "hardware",
+              "label": "Hardware",
+              "value": 492,
+              "notes": [
+                "(37%) Y/Y",
+                "Switch 2",
+                "6.5M units",
+                "(37%) Y/Y",
+                "Switch 1",
+                "1.3M units",
+                "(33%) Y/Y"
+              ]
+            },
+            {
+              "id": "software",
+              "label": "Software",
+              "value": 411,
+              "notes": [
+                "+44% Y/Y",
+                "90M units",
+                "+10% Y/Y",
+                "61% Digital"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "other_revenue",
+          "label": "Other",
+          "value": 63,
+          "notes": [
+            "+89% Y/Y"
+          ]
+        }
+      ],
+      "total": 966
+    },
+    "costs": {
+      "costOfRevenue": {
+        "id": "cost_of_sales",
+        "label": "Cost of sales",
+        "value": 480
+      },
+      "operatingExpenses": {
+        "items": [
+          {
+            "id": "other_sga",
+            "label": "Other SG&A",
+            "value": 120,
+            "notes": [
+              "12% of revenue",
+              "+3pp Y/Y"
+            ]
+          },
+          {
+            "id": "rnd",
+            "label": "R&D",
+            "value": 96,
+            "notes": [
+              "10% of revenue",
+              "+2pp Y/Y"
+            ]
+          },
+          {
+            "id": "advertising",
+            "label": "Advertising",
+            "value": 53,
+            "notes": [
+              "6% of revenue",
+              "(0pp) Y/Y"
+            ]
+          }
+        ],
+        "total": 270
+      },
+      "tax": {
+        "id": "tax",
+        "label": "Tax",
+        "value": 80
+      }
+    },
+    "otherIncome": {
+      "items": [
+        {
+          "id": "other_income",
+          "label": "Other",
+          "value": 84
+        }
+      ],
+      "total": 84
+    },
+    "profit": {
+      "gross": {
+        "id": "gross_profit",
+        "label": "Gross profit",
+        "value": 486,
+        "notes": [
+          "50% margin",
+          "+14pp Y/Y"
+        ]
+      },
+      "operating": {
+        "id": "operating_profit",
+        "label": "Operating profit",
+        "value": 216,
+        "notes": [
+          "22% margin",
+          "+9pp Y/Y"
+        ]
+      },
+      "net": {
+        "id": "net_profit",
+        "label": "Net profit",
+        "value": 221,
+        "notes": [
+          "23% margin",
+          "+5pp Y/Y"
+        ]
+      }
+    },
+    "i18n": {
+      "zh": {
+        "period": "2027 财年上半年",
+        "periodNote": "截至 2026 年 9 月",
+        "revenue": {
+          "notes": [
+            "同比 (12%)"
+          ],
+          "items": [
+            {
+              "label": "专用游戏平台",
+              "notes": [
+                "同比 (15%)"
+              ],
+              "children": [
+                {
+                  "label": "硬件",
+                  "notes": [
+                    "同比 (37%)",
+                    "Switch 2 主机",
+                    "650 万台",
+                    "同比 (37%)",
+                    "Switch 1 主机",
+                    "130 万台",
+                    "同比 (33%)"
+                  ]
+                },
+                {
+                  "label": "软件",
+                  "notes": [
+                    "同比 +44%",
+                    "9,000 万套",
+                    "同比 +10%",
+                    "数字版占 61%"
+                  ]
+                }
+              ]
+            },
+            {
+              "label": "其他",
+              "notes": [
+                "同比 +89%"
+              ]
+            }
+          ]
+        },
+        "costs": {
+          "costOfRevenue": {
+            "label": "销售成本"
+          },
+          "operatingExpenses": {
+            "items": [
+              {
+                "label": "其他销售及管理费用",
+                "notes": [
+                  "占收入 12%",
+                  "同比 +3 个百分点"
+                ]
+              },
+              {
+                "label": "研发",
+                "notes": [
+                  "占收入 10%",
+                  "同比 +2 个百分点"
+                ]
+              },
+              {
+                "label": "广告",
+                "notes": [
+                  "占收入 6%",
+                  "同比 (0 个百分点)"
+                ]
+              }
+            ]
+          },
+          "tax": {
+            "label": "税费"
+          }
+        },
+        "otherIncome": {
+          "items": [
+            {
+              "label": "其他"
+            }
+          ]
+        },
+        "profit": {
+          "gross": {
+            "label": "毛利润",
+            "notes": [
+              "毛利率 50%",
+              "同比 +14 个百分点"
+            ]
+          },
+          "operating": {
+            "label": "营业利润",
+            "notes": [
+              "营业利润率 22%",
+              "同比 +9 个百分点"
+            ]
+          },
+          "net": {
+            "label": "净利润",
+            "notes": [
+              "净利率 23%",
+              "同比 +5 个百分点"
+            ]
+          }
+        }
+      }
+    }
+  },
+  {
     "key": "nintendo-fy26",
     "company": "Nintendo",
     "period": "FY26",

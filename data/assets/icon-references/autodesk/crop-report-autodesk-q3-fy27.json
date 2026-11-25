@@ -1,0 +1,133 @@
+{
+  "source": "input/processed/autodesk-q3-fy27.png",
+  "spec": "input/icon-crop-specs/autodesk-q3-fy27-company-logo.json",
+  "background": [
+    242,
+    242,
+    242
+  ],
+  "generatedAt": "2026-11-25T21:15:07.951384+00:00",
+  "compression": {
+    "enabled": true,
+    "paletteColors": [
+      256,
+      192,
+      128,
+      96,
+      64,
+      48,
+      32,
+      24,
+      16
+    ],
+    "limits": {
+      "maxMeanAbsoluteError": 1.2,
+      "maxRootMeanSquareError": 3.0,
+      "maxP99AbsoluteError": 12.0,
+      "maxMaxChannelDiff": 72
+    }
+  },
+  "backgroundRemoval": {
+    "enabled": true,
+    "mode": "edge-connected",
+    "tolerance": 8
+  },
+  "runtimeOutputDir": "data/assets/raster-annotations/autodesk",
+  "crops": [
+    {
+      "key": "autodesk-q3-fy27-company-logo",
+      "output": "data/assets/icon-references/autodesk/crops/company-logo-autodesk-q3-fy27.png",
+      "compression": {
+        "enabled": true,
+        "mode": "palette",
+        "colors": 24,
+        "bytes": 4354,
+        "losslessBytes": 18708,
+        "savingsVsLossless": 0.7673,
+        "metrics": {
+          "meanAbsoluteError": 0.2537,
+          "rootMeanSquareError": 1.2037,
+          "p99AbsoluteError": 7.0,
+          "maxChannelDiff": 15,
+          "changedPixelRatio": 0.0876
+        }
+      },
+      "backgroundRemoval": {
+        "enabled": true,
+        "mode": "edge-connected",
+        "tolerance": 8,
+        "background": [
+          242,
+          242,
+          242
+        ],
+        "transparentPixels": 68711,
+        "transparentPixelRatio": 0.6854
+      },
+      "searchBox": {
+        "x": 675,
+        "y": 228,
+        "width": 416,
+        "height": 241
+      },
+      "componentCount": 9,
+      "subjectBox": {
+        "x0": 680,
+        "y0": 233,
+        "x1": 1086,
+        "y1": 463
+      },
+      "cropBox": {
+        "x0": 675,
+        "y0": 228,
+        "x1": 1091,
+        "y1": 469
+      },
+      "validation": {
+        "width": 416,
+        "height": 241,
+        "foregroundPixels": 30053,
+        "edgeForegroundPixels": 0,
+        "forbiddenForegroundPixels": 0,
+        "sourceIsolationBands": [],
+        "margins": {
+          "left": 5,
+          "right": 5,
+          "top": 5,
+          "bottom": 6
+        },
+        "centerOffset": {
+          "x": 0.0,
+          "y": -0.0021
+        },
+        "passes": true
+      },
+      "note": "Only the company wordmark and its integral symbol; excludes financial values, labels, flows, and publisher content.",
+      "runtimeOutput": "data/assets/raster-annotations/autodesk/company-logo-autodesk-q3-fy27.png",
+      "runtimeCompression": {
+        "enabled": true,
+        "mode": "palette",
+        "colors": 24,
+        "bytes": 4354,
+        "losslessBytes": 18708,
+        "savingsVsLossless": 0.7673,
+        "metrics": {
+          "meanAbsoluteError": 0.2537,
+          "rootMeanSquareError": 1.2037,
+          "p99AbsoluteError": 7.0,
+          "maxChannelDiff": 15,
+          "changedPixelRatio": 0.0876
+        }
+      },
+      "validationSheet": "data/assets/icon-references/autodesk/validation-sheets/autodesk-q3-fy27/autodesk-q3-fy27-company-logo.png",
+      "validationSheetCompression": {
+        "enabled": true,
+        "mode": "rgb-lossless",
+        "colors": null,
+        "bytes": 248473,
+        "losslessBytes": 248473,
+        "savingsVsLossless": 0.0
+      }
+    }
+  ]
+}

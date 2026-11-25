@@ -2466,6 +2466,317 @@
         }
       }
     }
+  },
+  {
+    "key": "aramco-q3-fy26",
+    "company": "Saudi Aramco",
+    "period": "Q3 FY26",
+    "periodNote": "Ending Sep. 2026",
+    "currency": "SAR",
+    "unit": "B",
+    "decimals": 0,
+    "sourceImage": "input/processed/aramco-q3-fy26.png",
+    "roundingTolerance": 1.1,
+    "revenue": {
+      "notes": [
+        "+26% Y/Y"
+      ],
+      "items": [
+        {
+          "id": "reported_revenue",
+          "label": "Revenue",
+          "value": 464,
+          "notes": [
+            "+20% Y/Y"
+          ],
+          "children": [
+            {
+              "id": "crude_oil",
+              "label": "Crude Oil",
+              "value": 183,
+              "notes": [
+                "+16% Y/Y"
+              ]
+            },
+            {
+              "id": "refined_chemical_products",
+              "label": "Refined & Chemical products",
+              "value": 255,
+              "notes": [
+                "+23% Y/Y"
+              ]
+            },
+            {
+              "id": "natural_gas_ngls",
+              "label": "Natural gas & NGLs",
+              "value": 17,
+              "notes": [
+                "(9%) Y/Y"
+              ]
+            },
+            {
+              "id": "other",
+              "label": "Other",
+              "value": 10,
+              "notes": [
+                "+185% Y/Y"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "other_income_related_sales",
+          "label": "Other income related to sales",
+          "value": 63,
+          "notes": [
+            "+95% Y/Y"
+          ]
+        }
+      ],
+      "total": 527
+    },
+    "costs": {
+      "costOfRevenue": {
+        "label": "Cost of revenue",
+        "notes": [
+          "The source chart does not present a separate cost of revenue."
+        ],
+        "value": 0
+      },
+      "operatingExpenses": {
+        "items": [
+          {
+            "id": "purchases",
+            "label": "Purchases",
+            "value": 170
+          },
+          {
+            "id": "royalties",
+            "label": "Royalties",
+            "value": 61
+          },
+          {
+            "id": "sga",
+            "label": "SG&A",
+            "value": 46
+          },
+          {
+            "id": "producing_manufacturing",
+            "label": "Producing & Manufacturing",
+            "value": 26
+          },
+          {
+            "id": "da",
+            "label": "D&A",
+            "value": 25
+          },
+          {
+            "id": "exploration",
+            "label": "Exploration",
+            "value": 1
+          },
+          {
+            "id": "rnd",
+            "label": "R&D",
+            "value": 1
+          }
+        ],
+        "total": 330
+      },
+      "tax": {
+        "id": "tax",
+        "label": "Tax",
+        "value": 91
+      }
+    },
+    "operatingOtherIncome": {
+      "items": [
+        {
+          "id": "operating_other",
+          "label": "Other",
+          "value": 26
+        }
+      ],
+      "total": 26
+    },
+    "otherIncome": {
+      "items": [
+        {
+          "id": "finance",
+          "label": "Finance",
+          "value": 4
+        }
+      ],
+      "total": 4
+    },
+    "profit": {
+      "gross": {
+        "label": "Revenue and other income related to sales",
+        "notes": [
+          "The source chart does not present a separate gross-profit subtotal."
+        ],
+        "value": 527
+      },
+      "operating": {
+        "id": "operating_profit",
+        "label": "Operating profit",
+        "value": 222,
+        "notes": [
+          "42% margin",
+          "(4pp) Y/Y"
+        ]
+      },
+      "net": {
+        "id": "net_profit",
+        "label": "Net profit",
+        "value": 136,
+        "notes": [
+          "26% margin",
+          "+2pp Y/Y"
+        ]
+      }
+    },
+    "i18n": {
+      "zh": {
+        "period": "2026 财年第三季度",
+        "periodNote": "截至 2026 年 9 月",
+        "revenue": {
+          "notes": [
+            "同比 +26%"
+          ],
+          "items": [
+            {
+              "id": "reported_revenue",
+              "label": "收入",
+              "notes": [
+                "同比 +20%"
+              ],
+              "children": [
+                {
+                  "id": "crude_oil",
+                  "label": "原油",
+                  "notes": [
+                    "同比 +16%"
+                  ]
+                },
+                {
+                  "id": "refined_chemical_products",
+                  "label": "炼油及化工产品",
+                  "notes": [
+                    "同比 +23%"
+                  ]
+                },
+                {
+                  "id": "natural_gas_ngls",
+                  "label": "天然气及天然气液",
+                  "notes": [
+                    "同比 -9%"
+                  ]
+                },
+                {
+                  "id": "other",
+                  "label": "其他",
+                  "notes": [
+                    "同比 +185%"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "other_income_related_sales",
+              "label": "销售相关其他收入",
+              "notes": [
+                "同比 +95%"
+              ]
+            }
+          ]
+        },
+        "costs": {
+          "costOfRevenue": {
+            "label": "收入成本",
+            "notes": [
+              "原图未单列收入成本。"
+            ]
+          },
+          "operatingExpenses": {
+            "items": [
+              {
+                "id": "purchases",
+                "label": "采购"
+              },
+              {
+                "id": "royalties",
+                "label": "特许权使用费"
+              },
+              {
+                "id": "sga",
+                "label": "销售、一般及行政费用"
+              },
+              {
+                "id": "producing_manufacturing",
+                "label": "生产及制造"
+              },
+              {
+                "id": "da",
+                "label": "折旧及摊销"
+              },
+              {
+                "id": "exploration",
+                "label": "勘探"
+              },
+              {
+                "id": "rnd",
+                "label": "研发"
+              }
+            ]
+          },
+          "tax": {
+            "id": "tax",
+            "label": "税费"
+          }
+        },
+        "operatingOtherIncome": {
+          "items": [
+            {
+              "id": "operating_other",
+              "label": "其他"
+            }
+          ]
+        },
+        "otherIncome": {
+          "items": [
+            {
+              "id": "finance",
+              "label": "财务收益"
+            }
+          ]
+        },
+        "profit": {
+          "gross": {
+            "label": "收入与销售相关其他收入",
+            "notes": [
+              "原图未单列毛利润。"
+            ]
+          },
+          "operating": {
+            "id": "operating_profit",
+            "label": "营业利润",
+            "notes": [
+              "利润率 42%",
+              "同比 -4 个百分点"
+            ]
+          },
+          "net": {
+            "id": "net_profit",
+            "label": "净利润",
+            "notes": [
+              "利润率 26%",
+              "同比 +2 个百分点"
+            ]
+          }
+        }
+      }
+    }
   }
 ]);
 })(window);

@@ -876,5 +876,233 @@
     "notes": [
       "Geographic values sum1923 vs1924; expense items203 vs204; operating1494 + other11 - tax239 =1266 vs net1267. Preserve rounded source amounts."
     ]
+  },
+  {
+    "key": "applovin-q3-fy26",
+    "company": "AppLovin",
+    "period": "Q3 FY26",
+    "periodNote": "Quarter ended Sep. 30, 2026",
+    "currency": "$",
+    "unit": "B",
+    "decimals": 6,
+    "sourceImage": "input/processed/applovin-q3-fy26.png",
+    "roundingTolerance": 0.0511,
+    "revenue": {
+      "total": 2.184815,
+      "notes": [
+        "+55% Y/Y"
+      ],
+      "items": [
+        {
+          "id": "united_states",
+          "label": "United States",
+          "value": 1.098063,
+          "notes": [
+            "+60% Y/Y"
+          ]
+        },
+        {
+          "id": "rest_of_world",
+          "label": "Rest of the world",
+          "value": 1.086752,
+          "notes": [
+            "+52% Y/Y"
+          ]
+        }
+      ]
+    },
+    "costs": {
+      "costOfRevenue": {
+        "id": "cost_of_revenue",
+        "label": "Cost of revenue",
+        "value": 0.240765
+      },
+      "operatingExpenses": {
+        "total": 0.235082,
+        "items": [
+          {
+            "id": "rnd",
+            "label": "R&D",
+            "value": 0.101817,
+            "notes": [
+              "5% of revenue",
+              "+2pp Y/Y"
+            ]
+          },
+          {
+            "id": "sm",
+            "label": "S&M",
+            "value": 0.068803,
+            "notes": [
+              "3% of revenue",
+              "(0pp) Y/Y"
+            ]
+          },
+          {
+            "id": "ga",
+            "label": "G&A",
+            "value": 0.064462,
+            "notes": [
+              "3% of revenue",
+              "(1pp) Y/Y"
+            ]
+          }
+        ]
+      },
+      "tax": {
+        "id": "tax",
+        "label": "Tax",
+        "value": 0.305032
+      }
+    },
+    "otherIncome": {
+      "total": 0.086032,
+      "items": [
+        {
+          "id": "other",
+          "label": "Other",
+          "value": 0.086032
+        }
+      ]
+    },
+    "otherExpenses": {
+      "total": 0,
+      "items": []
+    },
+    "profit": {
+      "gross": {
+        "id": "gross_profit",
+        "label": "Gross profit",
+        "value": 1.94405,
+        "notes": [
+          "89% margin",
+          "+1pp Y/Y"
+        ]
+      },
+      "operating": {
+        "id": "operating_profit",
+        "label": "Operating profit",
+        "value": 1.708968,
+        "notes": [
+          "78% margin",
+          "+1pp Y/Y"
+        ]
+      },
+      "net": {
+        "id": "net_profit",
+        "label": "Net profit",
+        "value": 1.438902,
+        "notes": [
+          "66% margin",
+          "+6pp Y/Y"
+        ]
+      }
+    },
+    "notes": [
+      "The two geographic revenue labels print $1.1M. The unit is B per Note 3 of the AppLovin Q3 FY26 Form 10-Q. https://www.sec.gov/Archives/edgar/data/1751008/000175100826000069/app-20260930.htm",
+      "The visible Other label ($0.1B) reconciles to $86.032M of other income before the separately reported $51.066M of interest expense. The Source has no interest face or label. The narrow Other ribbon is consistent with $34.966M of net other income, which falls outside the printed $0.1B interval. The displayed value and the observed geometry are both retained. https://www.sec.gov/Archives/edgar/data/1751008/000175100826000069/app-20260930.htm"
+    ],
+    "i18n": {
+      "zh": {
+        "period": "2026 财年第三季度",
+        "periodNote": "截至 2026 年 9 月 30 日的季度",
+        "revenue": {
+          "notes": [
+            "同比 +55%"
+          ],
+          "items": [
+            {
+              "id": "united_states",
+              "label": "美国",
+              "notes": [
+                "同比 +60%"
+              ]
+            },
+            {
+              "id": "rest_of_world",
+              "label": "世界其他地区",
+              "notes": [
+                "同比 +52%"
+              ]
+            }
+          ]
+        },
+        "costs": {
+          "costOfRevenue": {
+            "id": "cost_of_revenue",
+            "label": "收入成本",
+            "notes": []
+          },
+          "operatingExpenses": {
+            "items": [
+              {
+                "id": "rnd",
+                "label": "研发",
+                "notes": [
+                  "占收入 5%",
+                  "同比 +2 个百分点"
+                ]
+              },
+              {
+                "id": "sm",
+                "label": "销售与市场",
+                "notes": [
+                  "占收入 3%",
+                  "同比 (0 个百分点)"
+                ]
+              },
+              {
+                "id": "ga",
+                "label": "管理费用",
+                "notes": [
+                  "占收入 3%",
+                  "同比 (1 个百分点)"
+                ]
+              }
+            ]
+          },
+          "tax": {
+            "id": "tax",
+            "label": "税费",
+            "notes": []
+          }
+        },
+        "otherIncome": {
+          "items": [
+            {
+              "id": "other",
+              "label": "其他",
+              "notes": []
+            }
+          ]
+        },
+        "profit": {
+          "gross": {
+            "id": "gross_profit",
+            "label": "毛利润",
+            "notes": [
+              "利润率 89%",
+              "同比 +1 个百分点"
+            ]
+          },
+          "operating": {
+            "id": "operating_profit",
+            "label": "营业利润",
+            "notes": [
+              "利润率 78%",
+              "同比 +1 个百分点"
+            ]
+          },
+          "net": {
+            "id": "net_profit",
+            "label": "净利润",
+            "notes": [
+              "利润率 66%",
+              "同比 +6 个百分点"
+            ]
+          }
+        }
+      }
+    }
   }
 ]); })(window);

@@ -5091,6 +5091,364 @@
         "basis": "unspecified"
       }
     ]
+  },
+  {
+    "key": "zoom-q3-fy27",
+    "company": "Zoom",
+    "period": "Q3 FY27",
+    "periodNote": "Ending Oct. 2026",
+    "currency": "$",
+    "unit": "M",
+    "decimals": 0,
+    "sourceImage": "input/processed/zoom-q3-fy27.png",
+    "roundingTolerance": 0,
+    "revenue": {
+      "total": 1291,
+      "notes": [
+        "+5% Y/Y"
+      ],
+      "items": [
+        {
+          "id": "enterprise",
+          "label": "Enterprise",
+          "value": 805,
+          "notes": [
+            "+9% Y/Y"
+          ]
+        },
+        {
+          "id": "online",
+          "label": "Online",
+          "value": 486,
+          "notes": [
+            "(1%) Y/Y"
+          ]
+        }
+      ]
+    },
+    "costs": {
+      "costOfRevenue": {
+        "id": "cost_of_revenue",
+        "label": "Cost of revenue",
+        "value": 268,
+        "notes": []
+      },
+      "tax": {
+        "id": "tax",
+        "label": "Tax",
+        "value": 83,
+        "notes": []
+      },
+      "operatingExpenses": {
+        "total": 705,
+        "items": [
+          {
+            "id": "sm",
+            "label": "S&M",
+            "value": 357,
+            "notes": [
+              "28% of revenue",
+              "(0pp) Y/Y"
+            ]
+          },
+          {
+            "id": "rd",
+            "label": "R&D",
+            "value": 246,
+            "notes": [
+              "19% of revenue",
+              "+2pp Y/Y"
+            ]
+          },
+          {
+            "id": "ga",
+            "label": "G&A",
+            "value": 102,
+            "notes": [
+              "8% of revenue",
+              "+0pp Y/Y"
+            ]
+          }
+        ]
+      }
+    },
+    "otherIncome": {
+      "total": 77,
+      "items": [
+        {
+          "id": "other",
+          "label": "Other",
+          "value": 67,
+          "notes": []
+        },
+        {
+          "id": "investments",
+          "label": "Investments",
+          "value": 10,
+          "notes": []
+        }
+      ]
+    },
+    "profit": {
+      "gross": {
+        "id": "gross_profit",
+        "label": "Gross profit",
+        "value": 1023,
+        "notes": [
+          "79% margin",
+          "+1pp Y/Y"
+        ]
+      },
+      "operating": {
+        "id": "operating_profit",
+        "label": "Operating profit",
+        "value": 318,
+        "notes": [
+          "25% margin",
+          "(1pp) Y/Y"
+        ]
+      },
+      "net": {
+        "id": "net_profit",
+        "label": "Net profit",
+        "value": 312,
+        "notes": [
+          "24% margin",
+          "(26pp) Y/Y"
+        ]
+      }
+    },
+    "operatingMetrics": [
+      {
+        "id": "rpo",
+        "label": "RPO",
+        "value": "4.5",
+        "unit": "B",
+        "currency": "USD",
+        "comparison": "eq",
+        "literal": "$4.5B",
+        "basis": "unspecified",
+        "notes": [
+          "+13% Y/Y"
+        ],
+        "quote": "RPO\n$4.5B\n+13% Y/Y",
+        "anchor": {
+          "type": "image-box",
+          "box": [
+            18,
+            1116,
+            151,
+            169
+          ]
+        }
+      },
+      {
+        "id": "dbne",
+        "label": "DBNE",
+        "value": "100",
+        "unit": "%",
+        "currency": null,
+        "comparison": "eq",
+        "literal": "100%",
+        "basis": "ttm",
+        "notes": [
+          "TTM"
+        ],
+        "quote": "DBNE\n100%\nTTM",
+        "anchor": {
+          "type": "image-box",
+          "box": [
+            171,
+            1118,
+            148,
+            165
+          ]
+        }
+      },
+      {
+        "id": "customers_over_100k",
+        "label": "Customers > $100K",
+        "value": "4732",
+        "unit": "count",
+        "currency": null,
+        "comparison": "eq",
+        "literal": "4,732",
+        "basis": "unspecified",
+        "notes": [
+          "+8% Y/Y to 4,732"
+        ],
+        "quote": "Customers > $100K\n+8% Y/Y to 4,732",
+        "anchor": {
+          "type": "image-box",
+          "box": [
+            322,
+            1118,
+            333,
+            165
+          ]
+        }
+      },
+      {
+        "id": "monthly_churn",
+        "label": "Montly Churn",
+        "value": "2.8",
+        "unit": "%",
+        "currency": null,
+        "comparison": "eq",
+        "literal": "2.8%",
+        "basis": "monthly",
+        "notes": [
+          "+0.1pp Y/Y"
+        ],
+        "quote": "Montly Churn\n2.8%\n+0.1pp Y/Y",
+        "anchor": {
+          "type": "image-box",
+          "box": [
+            658,
+            1118,
+            335,
+            165
+          ]
+        }
+      }
+    ],
+    "i18n": {
+      "zh": {
+        "period": "2027 财年第三季度",
+        "periodNote": "截至 2026 年 10 月",
+        "revenue": {
+          "notes": [
+            "同比 +5%"
+          ],
+          "items": [
+            {
+              "id": "enterprise",
+              "label": "企业客户",
+              "notes": [
+                "同比 +9%"
+              ]
+            },
+            {
+              "id": "online",
+              "label": "在线客户",
+              "notes": [
+                "同比 (1%)"
+              ]
+            }
+          ]
+        },
+        "costs": {
+          "costOfRevenue": {
+            "id": "cost_of_revenue",
+            "label": "收入成本",
+            "notes": []
+          },
+          "tax": {
+            "id": "tax",
+            "label": "所得税",
+            "notes": []
+          },
+          "operatingExpenses": {
+            "items": [
+              {
+                "id": "sm",
+                "label": "销售与营销",
+                "notes": [
+                  "占收入 28%",
+                  "同比 (0 个百分点)"
+                ]
+              },
+              {
+                "id": "rd",
+                "label": "研发",
+                "notes": [
+                  "占收入 19%",
+                  "同比 +2 个百分点"
+                ]
+              },
+              {
+                "id": "ga",
+                "label": "一般及行政",
+                "notes": [
+                  "占收入 8%",
+                  "同比 +0 个百分点"
+                ]
+              }
+            ]
+          }
+        },
+        "otherIncome": {
+          "items": [
+            {
+              "id": "other",
+              "label": "其他收益",
+              "notes": []
+            },
+            {
+              "id": "investments",
+              "label": "投资收益",
+              "notes": []
+            }
+          ]
+        },
+        "profit": {
+          "gross": {
+            "id": "gross_profit",
+            "label": "毛利润",
+            "notes": [
+              "毛利率 79%",
+              "同比 +1 个百分点"
+            ]
+          },
+          "operating": {
+            "id": "operating_profit",
+            "label": "营业利润",
+            "notes": [
+              "营业利润率 25%",
+              "同比 (1 个百分点)"
+            ]
+          },
+          "net": {
+            "id": "net_profit",
+            "label": "净利润",
+            "notes": [
+              "净利率 24%",
+              "同比 (26 个百分点)"
+            ]
+          }
+        },
+        "operatingMetrics": [
+          {
+            "id": "rpo",
+            "label": "RPO",
+            "notes": [
+              "同比 +13%"
+            ]
+          },
+          {
+            "id": "dbne",
+            "label": "DBNE",
+            "notes": [
+              "近 12 个月"
+            ]
+          },
+          {
+            "id": "customers_over_100k",
+            "label": "收入超过 $100K 的客户",
+            "notes": [
+              "同比 +8%，至 4,732"
+            ]
+          },
+          {
+            "id": "monthly_churn",
+            "label": "月流失率",
+            "notes": [
+              "同比 +0.1 个百分点"
+            ]
+          }
+        ]
+      }
+    }
   }
 ]);
 })(window);

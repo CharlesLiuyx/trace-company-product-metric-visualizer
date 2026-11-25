@@ -3012,6 +3012,333 @@
         ]
       }
     }
+  },
+  {
+    "key": "monday-com-q3-fy26",
+    "company": "Monday.com",
+    "period": "Q3 FY26",
+    "currency": "$",
+    "unit": "M",
+    "decimals": 0,
+    "sourceImage": "input/processed/monday-com-q3-fy26.png",
+    "roundingTolerance": 1,
+    "notes": [
+      "Amounts follow the infographic. The company earnings release confirms the rounding intervals, including the $1M difference between displayed revenue and the sum of cost of revenue and gross profit.",
+      "Interest in the infographic corresponds to Financial income, net in the earnings release.",
+      "The infographic reports restructuring expense as +2pp Y/Y; the company figures imply an increase of about 2.64 percentage points.",
+      "The infographic labels the retention cohort 10+ users; the company describes it as customers with more than 10 users.",
+      "https://ir.monday.com/news-and-events/news-releases/news-details/2026/monday-com-Announces-Third-Quarter-2026-Results-new/default.aspx"
+    ],
+    "revenue": {
+      "total": 378.0,
+      "notes": [
+        "+19% Y/Y"
+      ],
+      "items": [
+        {
+          "id": "revenue",
+          "label": "Revenue",
+          "value": 378.0,
+          "notes": [
+            "+19% Y/Y"
+          ]
+        }
+      ]
+    },
+    "costs": {
+      "costOfRevenue": {
+        "id": "cost_of_revenue",
+        "label": "Cost of revenue",
+        "value": 45.0,
+        "notes": []
+      },
+      "operatingExpenses": {
+        "total": 301.0,
+        "items": [
+          {
+            "id": "sm",
+            "label": "S&M",
+            "value": 149.0,
+            "notes": [
+              "40% of revenue",
+              "(13pp) Y/Y"
+            ]
+          },
+          {
+            "id": "rd",
+            "label": "R&D",
+            "value": 86.0,
+            "notes": [
+              "23% of revenue",
+              "(2pp) Y/Y"
+            ]
+          },
+          {
+            "id": "ga",
+            "label": "G&A",
+            "value": 56.0,
+            "notes": [
+              "15% of revenue",
+              "+3pp Y/Y"
+            ]
+          },
+          {
+            "id": "restructuring",
+            "label": "Restructuring",
+            "value": 10.0,
+            "notes": [
+              "3% of revenue",
+              "+2pp Y/Y"
+            ]
+          }
+        ]
+      },
+      "tax": {
+        "id": "tax",
+        "label": "Tax",
+        "value": 9.0,
+        "notes": []
+      }
+    },
+    "otherIncome": {
+      "total": 13.0,
+      "items": [
+        {
+          "id": "interest",
+          "label": "Interest",
+          "value": 13.0,
+          "notes": []
+        }
+      ]
+    },
+    "otherExpenses": {
+      "total": 0,
+      "items": []
+    },
+    "profit": {
+      "gross": {
+        "id": "gross_profit",
+        "label": "Gross profit",
+        "value": 332.0,
+        "notes": [
+          "88% margin",
+          "(1pp) Y/Y"
+        ]
+      },
+      "operating": {
+        "id": "operating_profit",
+        "label": "Operating profit",
+        "value": 31.0,
+        "notes": [
+          "8% margin",
+          "+9pp Y/Y"
+        ]
+      },
+      "net": {
+        "id": "net_profit",
+        "label": "Net profit",
+        "value": 35.0,
+        "notes": [
+          "9% margin",
+          "+5pp Y/Y"
+        ]
+      }
+    },
+    "operatingMetrics": [
+      {
+        "id": "ndr",
+        "label": "NDR",
+        "value": "108",
+        "unit": "%",
+        "currency": null,
+        "comparison": "eq",
+        "literal": "108%",
+        "basis": "unspecified",
+        "notes": [],
+        "quote": "NDR 108%",
+        "anchor": {
+          "type": "image-box",
+          "box": [
+            85,
+            1177,
+            193,
+            42
+          ]
+        }
+      },
+      {
+        "id": "ndr_10_users",
+        "label": "10+ users",
+        "value": "112",
+        "unit": "%",
+        "currency": null,
+        "comparison": "eq",
+        "literal": "112%",
+        "basis": "unspecified",
+        "notes": [],
+        "quote": "10+ users 112%",
+        "anchor": {
+          "type": "image-box",
+          "box": [
+            84,
+            1224,
+            218,
+            38
+          ]
+        }
+      },
+      {
+        "id": "customers_50k",
+        "label": "Customers> $50K+",
+        "value": "5038",
+        "unit": "count",
+        "currency": null,
+        "comparison": "eq",
+        "literal": "5,038",
+        "basis": "unspecified",
+        "notes": [
+          "+26% Y/Y"
+        ],
+        "quote": "Customers> $50K+\n5,038 +26% Y/Y",
+        "anchor": {
+          "type": "image-box",
+          "box": [
+            350,
+            1146,
+            349,
+            151
+          ]
+        }
+      }
+    ],
+    "i18n": {
+      "zh": {
+        "period": "2026 财年第三季度",
+        "notes": [
+          "金额沿用原图。公司财报确认各项均在舍入区间内，收入与收入成本加毛利润之和相差 100 万美元是舍入造成的。",
+          "原图的 Interest 对应财报中的净财务收入。",
+          "原图写重组费用占收入比例同比 +2 个百分点，按财报推算约增加 2.64 个百分点。",
+          "原图写 10+ 用户，公司把这一留存率统计对象表述为用户数超过 10 的客户。",
+          "https://ir.monday.com/news-and-events/news-releases/news-details/2026/monday-com-Announces-Third-Quarter-2026-Results-new/default.aspx"
+        ],
+        "revenue": {
+          "notes": [
+            "同比 +19%"
+          ],
+          "items": [
+            {
+              "id": "revenue",
+              "label": "收入",
+              "notes": [
+                "同比 +19%"
+              ]
+            }
+          ]
+        },
+        "costs": {
+          "costOfRevenue": {
+            "id": "cost_of_revenue",
+            "label": "收入成本",
+            "notes": []
+          },
+          "operatingExpenses": {
+            "items": [
+              {
+                "id": "sm",
+                "label": "销售与市场",
+                "notes": [
+                  "占收入 40%",
+                  "同比 (13 个百分点)"
+                ]
+              },
+              {
+                "id": "rd",
+                "label": "研发",
+                "notes": [
+                  "占收入 23%",
+                  "同比 (2 个百分点)"
+                ]
+              },
+              {
+                "id": "ga",
+                "label": "一般及行政",
+                "notes": [
+                  "占收入 15%",
+                  "同比 +3 个百分点"
+                ]
+              },
+              {
+                "id": "restructuring",
+                "label": "重组",
+                "notes": [
+                  "占收入 3%",
+                  "同比 +2 个百分点"
+                ]
+              }
+            ]
+          },
+          "tax": {
+            "id": "tax",
+            "label": "所得税",
+            "notes": []
+          }
+        },
+        "otherIncome": {
+          "items": [
+            {
+              "id": "interest",
+              "label": "利息收入",
+              "notes": []
+            }
+          ]
+        },
+        "profit": {
+          "gross": {
+            "id": "gross_profit",
+            "label": "毛利润",
+            "notes": [
+              "利润率 88%",
+              "同比 (1 个百分点)"
+            ]
+          },
+          "operating": {
+            "id": "operating_profit",
+            "label": "营业利润",
+            "notes": [
+              "利润率 8%",
+              "同比 +9 个百分点"
+            ]
+          },
+          "net": {
+            "id": "net_profit",
+            "label": "净利润",
+            "notes": [
+              "利润率 9%",
+              "同比 +5 个百分点"
+            ]
+          }
+        },
+        "operatingMetrics": [
+          {
+            "id": "ndr",
+            "label": "净金额留存率",
+            "notes": []
+          },
+          {
+            "id": "ndr_10_users",
+            "label": "10+ 用户",
+            "notes": []
+          },
+          {
+            "id": "customers_50k",
+            "label": "超过 $50K+ 的客户",
+            "notes": [
+              "同比 +26%"
+            ]
+          }
+        ]
+      }
+    }
   }
 ]);
 })(window);

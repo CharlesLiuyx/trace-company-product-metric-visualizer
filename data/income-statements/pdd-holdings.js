@@ -257,6 +257,231 @@
       },
     }
   );
+  ssot.records.push({
+  "key": "pdd-holdings-q3-fy26",
+  "company": "PDD Holdings",
+  "period": "Q3 FY26",
+  "periodNote": "",
+  "currency": "$",
+  "unit": "B",
+  "decimals": 1,
+  "sourceImage": "input/processed/pdd-holdings-q3-fy26.png",
+  "roundingTolerance": 0.15,
+  "revenue": {
+    "total": 16.2,
+    "notes": [
+      "+0% Y/Y"
+    ],
+    "items": [
+      {
+        "id": "online_marketing",
+        "label": "Online Marketing & Others",
+        "value": 8.9,
+        "notes": [
+          "+12% Y/Y",
+          "Performance-based services"
+        ]
+      },
+      {
+        "id": "transaction_services",
+        "label": "Transaction Services",
+        "value": 7.2,
+        "notes": [
+          "(12%) Y/Y",
+          "Merchant fee"
+        ]
+      }
+    ]
+  },
+  "costs": {
+    "costOfRevenue": {
+      "id": "cost_of_revenue",
+      "label": "Cost of revenue",
+      "value": 6.7
+    },
+    "operatingExpenses": {
+      "total": 4.8,
+      "items": [
+        {
+          "id": "sm",
+          "label": "Sales & marketing",
+          "value": 3.8,
+          "notes": [
+            "23% of revenue",
+            "(5pp) Y/Y"
+          ]
+        },
+        {
+          "id": "rnd",
+          "label": "R&D",
+          "value": 0.8,
+          "notes": [
+            "5% of revenue",
+            "+1pp Y/Y"
+          ]
+        },
+        {
+          "id": "ga",
+          "label": "G&A",
+          "value": 0.2,
+          "notes": [
+            "1% of revenue",
+            "(0pp) Y/Y"
+          ]
+        }
+      ]
+    },
+    "tax": {
+      "id": "tax",
+      "label": "Tax",
+      "value": 1.0
+    }
+  },
+  "otherIncome": {
+    "total": 0.7,
+    "items": [
+      {
+        "id": "interest",
+        "label": "Interest & investment",
+        "value": 0.7
+      }
+    ]
+  },
+  "otherExpenses": {
+    "total": 0,
+    "items": []
+  },
+  "profit": {
+    "gross": {
+      "id": "gross_profit",
+      "label": "Gross profit",
+      "value": 9.4,
+      "notes": [
+        "58% margin",
+        "+1pp Y/Y"
+      ]
+    },
+    "operating": {
+      "id": "operating_profit",
+      "label": "Operating profit",
+      "value": 4.6,
+      "notes": [
+        "29% margin",
+        "+6pp Y/Y"
+      ]
+    },
+    "net": {
+      "id": "net_profit",
+      "label": "Net profit",
+      "value": 4.4,
+      "notes": [
+        "27% margin",
+        "+0pp Y/Y"
+      ]
+    }
+  },
+  "i18n": {
+    "zh": {
+      "period": "2026 财年第三季度",
+      "periodNote": "",
+      "revenue": {
+        "notes": [
+          "同比 +0%"
+        ],
+        "items": [
+          {
+            "id": "online_marketing",
+            "label": "在线营销及其他",
+            "notes": [
+              "同比 +12%",
+              "基于绩效的服务"
+            ]
+          },
+          {
+            "id": "transaction_services",
+            "label": "交易服务",
+            "notes": [
+              "同比下降 12%",
+              "商户费用"
+            ]
+          }
+        ]
+      },
+      "costs": {
+        "costOfRevenue": {
+          "id": "cost_of_revenue",
+          "label": "收入成本"
+        },
+        "operatingExpenses": {
+          "items": [
+            {
+              "id": "sm",
+              "label": "销售与营销",
+              "notes": [
+                "占收入 23%",
+                "同比下降 5 个百分点"
+              ]
+            },
+            {
+              "id": "rnd",
+              "label": "研发",
+              "notes": [
+                "占收入 5%",
+                "同比 +1 个百分点"
+              ]
+            },
+            {
+              "id": "ga",
+              "label": "管理费用",
+              "notes": [
+                "占收入 1%",
+                "同比 0 个百分点"
+              ]
+            }
+          ]
+        },
+        "tax": {
+          "id": "tax",
+          "label": "税费"
+        }
+      },
+      "otherIncome": {
+        "items": [
+          {
+            "id": "interest",
+            "label": "利息及投资收益"
+          }
+        ]
+      },
+      "profit": {
+        "gross": {
+          "id": "gross_profit",
+          "label": "毛利润",
+          "notes": [
+            "毛利率 58%",
+            "同比 +1 个百分点"
+          ]
+        },
+        "operating": {
+          "id": "operating_profit",
+          "label": "营业利润",
+          "notes": [
+            "营业利润率 29%",
+            "同比 +6 个百分点"
+          ]
+        },
+        "net": {
+          "id": "net_profit",
+          "label": "净利润",
+          "notes": [
+            "净利率 27%",
+            "同比 +0 个百分点"
+          ]
+        }
+      }
+    }
+  }
+});
 })(window);
 
 window.INCOME_STATEMENT_SSOT.records.push({

@@ -4104,6 +4104,328 @@
         }
       }
     }
+  },
+  {
+    "key": "target-q3-fy26",
+    "company": "Target",
+    "period": "Q3 FY26",
+    "currency": "$",
+    "unit": "B",
+    "decimals": 3,
+    "sourceImage": "input/processed/target-q3-fy26.png",
+    "roundingTolerance": 0.1,
+    "periodNote": "Ending Oct. 31, 2026",
+    "revenue": {
+      "notes": [
+        "+7% Y/Y"
+      ],
+      "items": [
+        {
+          "id": "merchandise_sales",
+          "label": "Merchandise sales",
+          "value": 26.4,
+          "notes": [
+            "+7% Y/Y"
+          ],
+          "children": [
+            {
+              "id": "apparel_accessories",
+              "label": "Apparel & accessories",
+              "value": 3.7,
+              "notes": [
+                "(4%) Y/Y"
+              ]
+            },
+            {
+              "id": "beauty",
+              "label": "Beauty",
+              "value": 3.5,
+              "notes": [
+                "+9% Y/Y"
+              ]
+            },
+            {
+              "id": "food_beverage",
+              "label": "Food & beverage",
+              "value": 6.4,
+              "notes": [
+                "+7% Y/Y"
+              ]
+            },
+            {
+              "id": "hardlines",
+              "label": "Hardlines",
+              "value": 4,
+              "notes": [
+                "+27% Y/Y"
+              ]
+            },
+            {
+              "id": "home_furnishing",
+              "label": "Home furnishing",
+              "value": 4,
+              "notes": [
+                "+3% Y/Y"
+              ]
+            },
+            {
+              "id": "household_essentials",
+              "label": "Household essentials",
+              "value": 4.7,
+              "notes": [
+                "+5% Y/Y"
+              ]
+            },
+            {
+              "id": "other_merchandise",
+              "label": "Other",
+              "value": 0.027,
+              "notes": [
+                "(21%) Y/Y"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "advertising",
+          "label": "Advertising",
+          "value": 0.3,
+          "notes": [
+            "+23% Y/Y"
+          ]
+        },
+        {
+          "id": "credit_card",
+          "label": "Credit card",
+          "value": 0.2,
+          "notes": [
+            "+29% Y/Y"
+          ]
+        },
+        {
+          "id": "other_revenue",
+          "label": "Other",
+          "value": 0.2,
+          "notes": [
+            "+7% Y/Y"
+          ]
+        }
+      ],
+      "total": 27.1
+    },
+    "costs": {
+      "costOfRevenue": {
+        "id": "cost_of_sales",
+        "label": "Cost of sales",
+        "value": 18.8
+      },
+      "operatingExpenses": {
+        "items": [
+          {
+            "id": "sga",
+            "label": "Sales General & admin",
+            "value": 5.9
+          },
+          {
+            "id": "depreciation_amortization",
+            "label": "Depreciation & Amortization",
+            "value": 0.7
+          }
+        ],
+        "total": 6.6
+      },
+      "tax": {
+        "id": "tax",
+        "label": "Tax",
+        "value": 0.4
+      }
+    },
+    "otherExpenses": {
+      "items": [
+        {
+          "id": "interest",
+          "label": "Interest",
+          "value": 0.1
+        }
+      ],
+      "total": 0.1
+    },
+    "profit": {
+      "gross": {
+        "id": "gross_profit",
+        "label": "Gross profit",
+        "value": 8.3,
+        "notes": [
+          "31% margin",
+          "+2pp Y/Y"
+        ]
+      },
+      "operating": {
+        "id": "operating_profit",
+        "label": "Operating profit",
+        "value": 1.7,
+        "notes": [
+          "6% margin",
+          "+2pp Y/Y"
+        ]
+      },
+      "net": {
+        "id": "net_profit",
+        "label": "Net profit",
+        "value": 1.2,
+        "notes": [
+          "4% margin",
+          "+2pp Y/Y"
+        ]
+      }
+    },
+    "i18n": {
+      "zh": {
+        "periodNote": "截至 2026 年 10 月 31 日",
+        "revenue": {
+          "notes": [
+            "同比 +7%"
+          ],
+          "items": [
+            {
+              "id": "merchandise_sales",
+              "label": "商品销售",
+              "notes": [
+                "同比 +7%"
+              ],
+              "children": [
+                {
+                  "id": "apparel_accessories",
+                  "label": "服装及配饰",
+                  "notes": [
+                    "同比 −4%"
+                  ]
+                },
+                {
+                  "id": "beauty",
+                  "label": "美妆",
+                  "notes": [
+                    "同比 +9%"
+                  ]
+                },
+                {
+                  "id": "food_beverage",
+                  "label": "食品与饮料",
+                  "notes": [
+                    "同比 +7%"
+                  ]
+                },
+                {
+                  "id": "hardlines",
+                  "label": "耐用消费品",
+                  "notes": [
+                    "同比 +27%"
+                  ]
+                },
+                {
+                  "id": "home_furnishing",
+                  "label": "家居用品",
+                  "notes": [
+                    "同比 +3%"
+                  ]
+                },
+                {
+                  "id": "household_essentials",
+                  "label": "家庭必需品",
+                  "notes": [
+                    "同比 +5%"
+                  ]
+                },
+                {
+                  "id": "other_merchandise",
+                  "label": "其他",
+                  "notes": [
+                    "同比 −21%"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "advertising",
+              "label": "广告",
+              "notes": [
+                "同比 +23%"
+              ]
+            },
+            {
+              "id": "credit_card",
+              "label": "信用卡",
+              "notes": [
+                "同比 +29%"
+              ]
+            },
+            {
+              "id": "other_revenue",
+              "label": "其他",
+              "notes": [
+                "同比 +7%"
+              ]
+            }
+          ]
+        },
+        "costs": {
+          "costOfRevenue": {
+            "id": "cost_of_sales",
+            "label": "销售成本"
+          },
+          "operatingExpenses": {
+            "items": [
+              {
+                "id": "sga",
+                "label": "销售、一般及 行政费用"
+              },
+              {
+                "id": "depreciation_amortization",
+                "label": "折旧及摊销"
+              }
+            ]
+          },
+          "tax": {
+            "id": "tax",
+            "label": "所得税"
+          }
+        },
+        "otherExpenses": {
+          "items": [
+            {
+              "id": "interest",
+              "label": "利息"
+            }
+          ]
+        },
+        "profit": {
+          "gross": {
+            "id": "gross_profit",
+            "label": "毛利润",
+            "notes": [
+              "利润率 31%",
+              "同比 +2 个百分点"
+            ]
+          },
+          "operating": {
+            "id": "operating_profit",
+            "label": "营业利润",
+            "notes": [
+              "利润率 6%",
+              "同比 +2 个百分点"
+            ]
+          },
+          "net": {
+            "id": "net_profit",
+            "label": "净利润",
+            "notes": [
+              "利润率 4%",
+              "同比 +2 个百分点"
+            ]
+          }
+        }
+      }
+    }
   }
 ]);
 })(window);

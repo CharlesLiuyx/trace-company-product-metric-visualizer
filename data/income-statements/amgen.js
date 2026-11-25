@@ -681,3 +681,349 @@ window.INCOME_STATEMENT_SSOT.records.push({
     }
   }
 });
+
+// Q3 FY26 source record.
+window.INCOME_STATEMENT_SSOT.records.push({
+  "key": "amgen-q3-fy26",
+  "company": "Amgen",
+  "currency": "$",
+  "unit": "B",
+  "decimals": 1,
+  "sourceImage": "input/processed/amgen-q3-fy26.png",
+  "roundingTolerance": 0.05,
+  "period": "Q3 FY26",
+  "periodNote": "Ending Sep. 2026",
+  "revenue": {
+    "total": 10.365,
+    "items": [
+      {
+        "id": "product_sales",
+        "label": "Product sales",
+        "value": 9.883,
+        "notes": [
+          "+8% Y/Y"
+        ],
+        "children": [
+          {
+            "id": "repatha",
+            "label": "Repatha",
+            "value": 1.085,
+            "notes": [
+              "+37% Y/Y"
+            ]
+          },
+          {
+            "id": "prolia",
+            "label": "Prolia",
+            "value": 0.632,
+            "notes": [
+              "(45%) Y/Y"
+            ]
+          },
+          {
+            "id": "evenity",
+            "label": "EVENITY",
+            "value": 0.751,
+            "notes": [
+              "+39% Y/Y"
+            ]
+          },
+          {
+            "id": "blincyto",
+            "label": "BLINCYTO",
+            "value": 0.496,
+            "notes": [
+              "+20% Y/Y"
+            ]
+          },
+          {
+            "id": "tezspire",
+            "label": "Tezspire",
+            "value": 0.538,
+            "notes": [
+              "+48% Y/Y"
+            ]
+          },
+          {
+            "id": "tepezza",
+            "label": "Tepezza",
+            "value": 0.526,
+            "notes": [
+              "(6%) Y/Y"
+            ]
+          },
+          {
+            "id": "other_products",
+            "label": "Other",
+            "value": 5.855,
+            "notes": [
+              "+10% Y/Y"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "other_revenue",
+        "label": "Other",
+        "value": 0.482,
+        "notes": [
+          "+15% Y/Y"
+        ]
+      }
+    ],
+    "notes": [
+      "+8% Y/Y"
+    ]
+  },
+  "costs": {
+    "costOfRevenue": {
+      "id": "cost_of_sales",
+      "label": "Cost of sales",
+      "value": 2.788
+    },
+    "operatingExpenses": {
+      "total": 3.867,
+      "items": [
+        {
+          "id": "rnd",
+          "label": "R&D",
+          "value": 2.111,
+          "notes": [
+            "20% of revenue",
+            "+0pp Y/Y"
+          ]
+        },
+        {
+          "id": "sga",
+          "label": "SG&A",
+          "value": 1.68,
+          "notes": [
+            "16% of revenue",
+            "(2pp) Y/Y"
+          ]
+        },
+        {
+          "id": "other_opex",
+          "label": "Other",
+          "value": 0.076,
+          "notes": [
+            "1% of revenue",
+            "(3pp) Y/Y"
+          ]
+        }
+      ]
+    },
+    "tax": {
+      "id": "tax",
+      "label": "Tax",
+      "value": 0.822
+    }
+  },
+  "otherIncome": {
+    "total": 1.629,
+    "items": [
+      {
+        "id": "other_income",
+        "label": "Other",
+        "value": 1.629
+      }
+    ]
+  },
+  "otherExpenses": {
+    "total": 0.653,
+    "items": [
+      {
+        "id": "interest",
+        "label": "Interest",
+        "value": 0.653
+      }
+    ]
+  },
+  "profit": {
+    "gross": {
+      "id": "gross_profit",
+      "label": "Gross profit",
+      "value": 7.577,
+      "notes": [
+        "73% margin",
+        "+5pp Y/Y"
+      ]
+    },
+    "operating": {
+      "id": "operating_profit",
+      "label": "Operating profit",
+      "value": 3.71,
+      "notes": [
+        "36% margin",
+        "+9pp Y/Y"
+      ]
+    },
+    "net": {
+      "id": "net_profit",
+      "label": "Net profit",
+      "value": 3.864,
+      "notes": [
+        "37% margin",
+        "+4pp Y/Y"
+      ]
+    }
+  },
+  "i18n": {
+    "zh": {
+      "period": "2026 财年第三季度",
+      "periodNote": "截至 2026 年 9 月",
+      "revenue": {
+        "items": [
+          {
+            "id": "product_sales",
+            "label": "产品销售",
+            "notes": [
+              "同比 +8%"
+            ],
+            "children": [
+              {
+                "id": "repatha",
+                "label": "Repatha",
+                "notes": [
+                  "同比 +37%"
+                ]
+              },
+              {
+                "id": "prolia",
+                "label": "Prolia",
+                "notes": [
+                  "同比 (45%)"
+                ]
+              },
+              {
+                "id": "evenity",
+                "label": "EVENITY",
+                "notes": [
+                  "同比 +39%"
+                ]
+              },
+              {
+                "id": "blincyto",
+                "label": "BLINCYTO",
+                "notes": [
+                  "同比 +20%"
+                ]
+              },
+              {
+                "id": "tezspire",
+                "label": "Tezspire",
+                "notes": [
+                  "同比 +48%"
+                ]
+              },
+              {
+                "id": "tepezza",
+                "label": "Tepezza",
+                "notes": [
+                  "同比 (6%)"
+                ]
+              },
+              {
+                "id": "other_products",
+                "label": "其他",
+                "notes": [
+                  "同比 +10%"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "other_revenue",
+            "label": "其他",
+            "notes": [
+              "同比 +15%"
+            ]
+          }
+        ],
+        "notes": [
+          "同比 +8%"
+        ]
+      },
+      "costs": {
+        "costOfRevenue": {
+          "id": "cost_of_sales",
+          "label": "销售成本"
+        },
+        "operatingExpenses": {
+          "items": [
+            {
+              "id": "rnd",
+              "label": "研发",
+              "notes": [
+                "占收入 20%",
+                "同比 +0 个百分点"
+              ]
+            },
+            {
+              "id": "sga",
+              "label": "销售及管理",
+              "notes": [
+                "占收入 16%",
+                "同比 (2 个百分点)"
+              ]
+            },
+            {
+              "id": "other_opex",
+              "label": "其他",
+              "notes": [
+                "占收入 1%",
+                "同比 (3 个百分点)"
+              ]
+            }
+          ]
+        },
+        "tax": {
+          "id": "tax",
+          "label": "税费"
+        }
+      },
+      "otherIncome": {
+        "items": [
+          {
+            "id": "other_income",
+            "label": "其他"
+          }
+        ]
+      },
+      "otherExpenses": {
+        "items": [
+          {
+            "id": "interest",
+            "label": "利息"
+          }
+        ]
+      },
+      "profit": {
+        "gross": {
+          "id": "gross_profit",
+          "label": "毛利润",
+          "notes": [
+            "利润率 73%",
+            "同比 +5 个百分点"
+          ]
+        },
+        "operating": {
+          "id": "operating_profit",
+          "label": "营业利润",
+          "notes": [
+            "利润率 36%",
+            "同比 +9 个百分点"
+          ]
+        },
+        "net": {
+          "id": "net_profit",
+          "label": "净利润",
+          "notes": [
+            "利润率 37%",
+            "同比 +4 个百分点"
+          ]
+        }
+      }
+    }
+  }
+});

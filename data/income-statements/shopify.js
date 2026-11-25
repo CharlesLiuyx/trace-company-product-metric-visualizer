@@ -4733,6 +4733,273 @@
         }
       }
     }
+  },
+  {
+    "key": "shopify-q3-fy26",
+    "company": "Shopify",
+    "period": "Q3 FY26",
+    "periodNote": "Quarter ended Sep. 30, 2026",
+    "currency": "$",
+    "unit": "B",
+    "decimals": 3,
+    "sourceImage": "input/processed/shopify-q3-fy26.png",
+    "roundingTolerance": 0.001,
+    "revenue": {
+      "notes": [
+        "+32% Y/Y"
+      ],
+      "items": [
+        {
+          "id": "merchant_solutions",
+          "label": "Merchant Solutions",
+          "value": 2.906,
+          "notes": [
+            "+35% Y/Y"
+          ]
+        },
+        {
+          "id": "subscription_solutions",
+          "label": "Subscription Solutions",
+          "value": 0.836,
+          "notes": [
+            "+20% Y/Y"
+          ]
+        }
+      ],
+      "total": 3.742
+    },
+    "costs": {
+      "costOfRevenue": {
+        "id": "cost_of_revenue",
+        "label": "Cost of revenue",
+        "value": 1.961,
+        "items": [
+          {
+            "id": "merchant_cost",
+            "label": "Merchant",
+            "value": 1.786,
+            "notes": [
+              "39% gross margin"
+            ]
+          },
+          {
+            "id": "subscription_cost",
+            "label": "Subscription",
+            "value": 0.175,
+            "notes": [
+              "79% gross margin"
+            ]
+          }
+        ]
+      },
+      "operatingExpenses": {
+        "items": [
+          {
+            "id": "rnd",
+            "label": "R&D",
+            "value": 0.497,
+            "notes": [
+              "13% of revenue",
+              "+0pp Y/Y"
+            ]
+          },
+          {
+            "id": "sm",
+            "label": "S&M",
+            "value": 0.466,
+            "notes": [
+              "12% of revenue",
+              "(2pp) Y/Y"
+            ]
+          },
+          {
+            "id": "ga",
+            "label": "G&A",
+            "value": 0.13,
+            "notes": [
+              "3% of revenue",
+              "(1pp) Y/Y"
+            ]
+          },
+          {
+            "id": "loan_losses",
+            "label": "Loan losses",
+            "value": 0.12,
+            "notes": [
+              "3% of revenue",
+              "(2pp) Y/Y"
+            ]
+          }
+        ],
+        "total": 1.213
+      }
+    },
+    "otherExpenses": {
+      "items": [
+        {
+          "id": "other_expense",
+          "label": "Tax & other",
+          "value": 0.128,
+          "notes": [
+            "Implied outflow from operating profit to the net profit displayed in the source. Shopify reports $106M of net other expense including taxes on a GAAP basis."
+          ]
+        }
+      ],
+      "total": 0.128
+    },
+    "profit": {
+      "gross": {
+        "id": "gross_profit",
+        "label": "Gross profit",
+        "value": 1.781,
+        "notes": [
+          "48% margin",
+          "(1pp) Y/Y"
+        ]
+      },
+      "operating": {
+        "id": "operating_profit",
+        "label": "Operating profit",
+        "value": 0.568,
+        "notes": [
+          "15% margin",
+          "+3pp Y/Y"
+        ]
+      },
+      "net": {
+        "id": "net_profit",
+        "label": "Net profit",
+        "value": 0.44,
+        "notes": [
+          "12% margin",
+          "+6pp Y/Y",
+          "The source prints $0.4B, 12% margin and +6pp Y/Y. The chart amount used here is a reconciled estimate within the printed rounding interval. Shopify reports GAAP net income of $462M and $264M a year earlier (about +3pp in net margin), and $584M excluding the impact of equity investments."
+        ]
+      }
+    },
+    "i18n": {
+      "zh": {
+        "period": "2026 财年第三季度",
+        "periodNote": "截至 2026 年 9 月 30 日的季度",
+        "revenue": {
+          "notes": [
+            "同比 +32%"
+          ],
+          "items": [
+            {
+              "id": "merchant_solutions",
+              "label": "商家解决方案",
+              "notes": [
+                "同比 +35%"
+              ]
+            },
+            {
+              "id": "subscription_solutions",
+              "label": "订阅解决方案",
+              "notes": [
+                "同比 +20%"
+              ]
+            }
+          ]
+        },
+        "costs": {
+          "costOfRevenue": {
+            "id": "cost_of_revenue",
+            "label": "收入成本",
+            "items": [
+              {
+                "id": "merchant_cost",
+                "label": "商家",
+                "notes": [
+                  "毛利率 39%"
+                ]
+              },
+              {
+                "id": "subscription_cost",
+                "label": "订阅",
+                "notes": [
+                  "毛利率 79%"
+                ]
+              }
+            ]
+          },
+          "operatingExpenses": {
+            "items": [
+              {
+                "id": "rnd",
+                "label": "研发",
+                "notes": [
+                  "占收入 13%",
+                  "同比 +0 个百分点"
+                ]
+              },
+              {
+                "id": "sm",
+                "label": "销售与市场",
+                "notes": [
+                  "占收入 12%",
+                  "同比下降 2 个百分点"
+                ]
+              },
+              {
+                "id": "ga",
+                "label": "管理费用",
+                "notes": [
+                  "占收入 3%",
+                  "同比下降 1 个百分点"
+                ]
+              },
+              {
+                "id": "loan_losses",
+                "label": "贷款损失",
+                "notes": [
+                  "占收入 3%",
+                  "同比下降 2 个百分点"
+                ]
+              }
+            ]
+          }
+        },
+        "otherExpenses": {
+          "items": [
+            {
+              "id": "other_expense",
+              "label": "税费及其他",
+              "notes": [
+                "金额按营业利润与原图净利润的差额推算。Shopify 单独披露了 GAAP 税费及其他净支出。"
+              ]
+            }
+          ]
+        },
+        "profit": {
+          "gross": {
+            "id": "gross_profit",
+            "label": "毛利润",
+            "notes": [
+              "利润率 48%",
+              "同比下降 1 个百分点"
+            ]
+          },
+          "operating": {
+            "id": "operating_profit",
+            "label": "营业利润",
+            "notes": [
+              "利润率 15%",
+              "同比增加 3 个百分点"
+            ]
+          },
+          "net": {
+            "id": "net_profit",
+            "label": "净利润",
+            "notes": [
+              "利润率 12%",
+              "同比增加 6 个百分点",
+              "金额为原图舍入范围内的对账估计值。Shopify 披露的 GAAP 净利润和剔除股权投资影响后的净利润均超出原图舍入范围，GAAP 净利率的同比变化也与原图有出入。"
+            ]
+          }
+        }
+      }
+    }
   }
 ]);
 })(window);

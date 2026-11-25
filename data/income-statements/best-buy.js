@@ -1011,5 +1011,241 @@
         }
       }
     }
+  },
+  {
+    "key": "best-buy-q3-fy27",
+    "company": "Best Buy",
+    "period": "Q3 FY27",
+    "periodNote": "Ending Oct. 2026",
+    "currency": "$",
+    "unit": "B",
+    "decimals": 1,
+    "sourceImage": "input/processed/best-buy-q3-fy27.png",
+    "roundingTolerance": 0.15,
+    "revenue": {
+      "notes": [
+        "+6% Y/Y"
+      ],
+      "items": [
+        {
+          "id": "domestic",
+          "label": "Domestic",
+          "value": 9.4,
+          "notes": [
+            "+6% Y/Y"
+          ],
+          "children": [
+            {
+              "id": "computing_mobile_phones",
+              "label": "Computing and Mobile Phones",
+              "value": 4.6,
+              "notes": [
+                "+8% Y/Y"
+              ]
+            },
+            {
+              "id": "consumer_electronics",
+              "label": "Consumer Electronics",
+              "value": 2.4,
+              "notes": [
+                "+2% Y/Y"
+              ]
+            },
+            {
+              "id": "appliances",
+              "label": "Appliances",
+              "value": 0.9,
+              "notes": [
+                "(4%) Y/Y"
+              ]
+            },
+            {
+              "id": "entertainment",
+              "label": "Entertainment",
+              "value": 0.8,
+              "notes": [
+                "+6% Y/Y"
+              ]
+            },
+            {
+              "id": "services",
+              "label": "Services",
+              "value": 0.6,
+              "notes": [
+                "+49% Y/Y"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "international",
+          "label": "International",
+          "value": 0.8,
+          "notes": [
+            "+3% Y/Y"
+          ]
+        }
+      ],
+      "total": 10.2
+    },
+    "costs": {
+      "costOfRevenue": {
+        "id": "cost_of_sales",
+        "label": "Cost of sales",
+        "value": 7.8
+      },
+      "operatingExpenses": {
+        "items": [
+          {
+            "id": "operating_expenses",
+            "label": "Operating expenses SG&A",
+            "value": 2.0
+          }
+        ],
+        "total": 2.0
+      },
+      "tax": {
+        "id": "tax",
+        "label": "Tax",
+        "value": 0.1
+      }
+    },
+    "profit": {
+      "gross": {
+        "id": "gross_profit",
+        "label": "Gross profit",
+        "value": 2.4,
+        "notes": [
+          "24% margin",
+          "+1pp Y/Y"
+        ]
+      },
+      "operating": {
+        "id": "operating_profit",
+        "label": "Operating profit",
+        "value": 0.5,
+        "notes": [
+          "4% margin",
+          "+2pp Y/Y"
+        ]
+      },
+      "net": {
+        "id": "net_profit",
+        "label": "Net profit",
+        "value": 0.4,
+        "notes": [
+          "3% margin",
+          "+2pp Y/Y"
+        ]
+      }
+    },
+    "i18n": {
+      "zh": {
+        "period": "2027 财年第三季度",
+        "periodNote": "截至 2026 年 10 月",
+        "revenue": {
+          "notes": [
+            "同比 +6%"
+          ],
+          "items": [
+            {
+              "id": "domestic",
+              "label": "国内",
+              "notes": [
+                "同比 +6%"
+              ],
+              "children": [
+                {
+                  "id": "computing_mobile_phones",
+                  "label": "计算与 手机",
+                  "notes": [
+                    "同比 +8%"
+                  ]
+                },
+                {
+                  "id": "consumer_electronics",
+                  "label": "消费 电子",
+                  "notes": [
+                    "同比 +2%"
+                  ]
+                },
+                {
+                  "id": "appliances",
+                  "label": "家用电器",
+                  "notes": [
+                    "同比 (4%)"
+                  ]
+                },
+                {
+                  "id": "entertainment",
+                  "label": "娱乐",
+                  "notes": [
+                    "同比 +6%"
+                  ]
+                },
+                {
+                  "id": "services",
+                  "label": "服务",
+                  "notes": [
+                    "同比 +49%"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "international",
+              "label": "国际",
+              "notes": [
+                "同比 +3%"
+              ]
+            }
+          ]
+        },
+        "costs": {
+          "costOfRevenue": {
+            "id": "cost_of_sales",
+            "label": "销售成本"
+          },
+          "operatingExpenses": {
+            "items": [
+              {
+                "id": "operating_expenses",
+                "label": "运营费用 销售、一般及 行政费用"
+              }
+            ]
+          },
+          "tax": {
+            "id": "tax",
+            "label": "税费"
+          }
+        },
+        "profit": {
+          "gross": {
+            "id": "gross_profit",
+            "label": "毛利润",
+            "notes": [
+              "利润率 24%",
+              "同比 +1 个百分点"
+            ]
+          },
+          "operating": {
+            "id": "operating_profit",
+            "label": "营业利润",
+            "notes": [
+              "利润率 4%",
+              "同比 +2 个百分点"
+            ]
+          },
+          "net": {
+            "id": "net_profit",
+            "label": "净利润",
+            "notes": [
+              "利润率 3%",
+              "同比 +2 个百分点"
+            ]
+          }
+        }
+      }
+    }
   }
 ]);})(window);

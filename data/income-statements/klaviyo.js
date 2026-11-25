@@ -594,4 +594,304 @@
       }
     }
   }
-});})(window);
+});
+  global.INCOME_STATEMENT_SSOT.records.push({
+  "key": "klaviyo-q3-fy26",
+  "company": "Klaviyo",
+  "period": "Q3 FY26",
+  "currency": "$",
+  "unit": "M",
+  "decimals": 0,
+  "sourceImage": "input/processed/klaviyo-q3-fy26.png",
+  "roundingTolerance": 0.001,
+  "revenue": {
+    "notes": [
+      "+25% Y/Y"
+    ],
+    "items": [
+      {
+        "id": "americas",
+        "label": "Americas",
+        "value": 242.657,
+        "notes": [
+          "+21% Y/Y"
+        ],
+        "children": [
+          {
+            "id": "us",
+            "label": "United States",
+            "value": 224.385,
+            "notes": [
+              "+21% Y/Y"
+            ]
+          },
+          {
+            "id": "other_americas",
+            "label": "Other Americas",
+            "value": 18.272,
+            "notes": [
+              "+22% Y/Y"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "apac",
+        "label": "APAC",
+        "value": 40.425,
+        "notes": [
+          "+27% Y/Y"
+        ]
+      },
+      {
+        "id": "emea",
+        "label": "EMEA",
+        "value": 104.125,
+        "notes": [
+          "+33% Y/Y"
+        ]
+      }
+    ],
+    "total": 387.207
+  },
+  "costs": {
+    "costOfRevenue": {
+      "id": "cost_of_revenue",
+      "label": "Cost of revenue",
+      "value": 99.825,
+      "notes": []
+    },
+    "operatingExpenses": {
+      "items": [
+        {
+          "id": "sm",
+          "label": "S&M",
+          "value": 143.681,
+          "notes": [
+            "37% of revenue",
+            "(4pp) Y/Y"
+          ]
+        },
+        {
+          "id": "rd",
+          "label": "R&D",
+          "value": 97.522,
+          "notes": [
+            "25% of revenue",
+            "+2pp Y/Y"
+          ]
+        },
+        {
+          "id": "ga",
+          "label": "G&A",
+          "value": 50.668,
+          "notes": [
+            "13% of revenue",
+            "(1pp) Y/Y"
+          ]
+        }
+      ],
+      "total": 291.871
+    }
+  },
+  "profit": {
+    "gross": {
+      "id": "gross_profit",
+      "label": "Gross profit",
+      "value": 287.382,
+      "notes": [
+        "74% margin",
+        "(1pp) Y/Y"
+      ]
+    },
+    "operating": {
+      "id": "operating_loss",
+      "label": "Operating loss",
+      "value": -4.489,
+      "notes": [
+        "(1%) margin",
+        "+2pp Y/Y"
+      ]
+    },
+    "net": {
+      "availability": "not-reported",
+      "value": null,
+      "label": "Net result not reported",
+      "notes": [
+        "Source ends at operating loss."
+      ]
+    }
+  },
+  "operatingMetrics": [
+    {
+      "id": "dbnr",
+      "label": "DBNR",
+      "value": "108",
+      "unit": "%",
+      "currency": null,
+      "comparison": "eq",
+      "literal": "108%",
+      "basis": "unspecified",
+      "notes": [
+        "(1pp) Q/Q"
+      ],
+      "quote": "DBNR\n108%\n(1pp) Q/Q",
+      "anchor": {
+        "type": "image-box",
+        "box": [
+          72,
+          1150,
+          166,
+          166
+        ]
+      }
+    },
+    {
+      "id": "customers_gt_50k",
+      "label": "Customers > $50K",
+      "value": "4725",
+      "unit": "count",
+      "currency": null,
+      "comparison": "eq",
+      "literal": "4,725",
+      "basis": "unspecified",
+      "notes": [
+        "+33% Y/Y"
+      ],
+      "quote": "Customers > $50K\n4,725 (+33% Y/Y)",
+      "anchor": {
+        "type": "image-box",
+        "box": [
+          243,
+          1150,
+          326,
+          166
+        ]
+      }
+    }
+  ],
+  "i18n": {
+    "zh": {
+      "revenue": {
+        "notes": [
+          "同比 +25%"
+        ],
+        "items": [
+          {
+            "id": "americas",
+            "label": "美洲",
+            "notes": [
+              "同比 +21%"
+            ],
+            "children": [
+              {
+                "id": "us",
+                "label": "美国",
+                "notes": [
+                  "同比 +21%"
+                ]
+              },
+              {
+                "id": "other_americas",
+                "label": "美洲其他地区",
+                "notes": [
+                  "同比 +22%"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "apac",
+            "label": "亚太",
+            "notes": [
+              "同比 +27%"
+            ]
+          },
+          {
+            "id": "emea",
+            "label": "欧洲、中东和非洲",
+            "notes": [
+              "同比 +33%"
+            ]
+          }
+        ]
+      },
+      "costs": {
+        "costOfRevenue": {
+          "id": "cost_of_revenue",
+          "label": "收入成本",
+          "notes": []
+        },
+        "operatingExpenses": {
+          "items": [
+            {
+              "id": "sm",
+              "label": "销售与市场",
+              "notes": [
+                "占收入 37%",
+                "同比 (4 个百分点)"
+              ]
+            },
+            {
+              "id": "rd",
+              "label": "研发",
+              "notes": [
+                "占收入 25%",
+                "同比 +2 个百分点"
+              ]
+            },
+            {
+              "id": "ga",
+              "label": "管理费用",
+              "notes": [
+                "占收入 13%",
+                "同比 (1 个百分点)"
+              ]
+            }
+          ]
+        }
+      },
+      "profit": {
+        "gross": {
+          "id": "gross_profit",
+          "label": "毛利润",
+          "notes": [
+            "利润率 74%",
+            "同比 (1 个百分点)"
+          ]
+        },
+        "operating": {
+          "id": "operating_loss",
+          "label": "营业亏损",
+          "notes": [
+            "利润率 (1%)",
+            "同比 +2 个百分点"
+          ]
+        },
+        "net": {
+          "label": "原图未列示净损益",
+          "notes": [
+            "原图截至营业亏损。"
+          ]
+        }
+      },
+      "operatingMetrics": [
+        {
+          "id": "dbnr",
+          "label": "DBNR",
+          "notes": [
+            "环比 (1 个百分点)"
+          ]
+        },
+        {
+          "id": "customers_gt_50k",
+          "label": "超过 $50K 的客户",
+          "notes": [
+            "同比 +33%"
+          ]
+        }
+      ]
+    }
+  }
+});
+})(window);

@@ -1,0 +1,109 @@
+{
+  "source": "input/processed/grab-q3-fy26.png",
+  "outputDir": "data/assets/icon-references/grab-q3-fy26",
+  "runtimeOutputDir": "data/assets/raster-annotations/grab-q3-fy26",
+  "validationSheetDir": "data/assets/icon-references/grab-q3-fy26/validation-sheets",
+  "background": [
+    242,
+    242,
+    242
+  ],
+  "crops": [
+    {
+      "key": "logo",
+      "output": "crops/logo.png",
+      "runtimeOutput": "logo.png",
+      "searchBox": {
+        "x": 695,
+        "y": 247,
+        "width": 497,
+        "height": 188
+      },
+      "cropBox": {
+        "x": 695,
+        "y": 247,
+        "width": 497,
+        "height": 188
+      },
+      "threshold": 18,
+      "minComponentArea": 10,
+      "validation": {
+        "borderBand": 2,
+        "maxCenterOffset": 0.2,
+        "maxForbiddenForegroundPixels": 0
+      }
+    },
+    {
+      "key": "deliveries",
+      "output": "crops/deliveries.png",
+      "runtimeOutput": "deliveries.png",
+      "searchBox": {
+        "x": 142,
+        "y": 388,
+        "width": 219,
+        "height": 109
+      },
+      "cropBox": {
+        "x": 142,
+        "y": 388,
+        "width": 219,
+        "height": 109
+      },
+      "threshold": 18,
+      "minComponentArea": 10,
+      "validation": {
+        "borderBand": 2,
+        "maxCenterOffset": 0.2,
+        "maxForbiddenForegroundPixels": 0
+      }
+    },
+    {
+      "key": "mobility",
+      "output": "crops/mobility.png",
+      "runtimeOutput": "mobility.png",
+      "searchBox": {
+        "x": 133,
+        "y": 641,
+        "width": 227,
+        "height": 115
+      },
+      "cropBox": {
+        "x": 133,
+        "y": 641,
+        "width": 227,
+        "height": 115
+      },
+      "threshold": 18,
+      "minComponentArea": 10,
+      "validation": {
+        "borderBand": 2,
+        "maxCenterOffset": 0.2,
+        "maxForbiddenForegroundPixels": 0
+      }
+    },
+    {
+      "key": "financial_services",
+      "output": "crops/financial_services.png",
+      "runtimeOutput": "financial_services.png",
+      "searchBox": {
+        "x": 135,
+        "y": 887,
+        "width": 224,
+        "height": 109
+      },
+      "cropBox": {
+        "x": 135,
+        "y": 887,
+        "width": 224,
+        "height": 109
+      },
+      "threshold": 18,
+      "minComponentArea": 10,
+      "validation": {
+        "borderBand": 2,
+        "maxCenterOffset": 0.2,
+        "maxForbiddenForegroundPixels": 0
+      }
+    }
+  ]
+}

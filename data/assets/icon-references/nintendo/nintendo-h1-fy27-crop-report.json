@@ -1,0 +1,120 @@
+{
+  "source": "input/processed/nintendo-h1-fy27.png",
+  "spec": "input/icon-crop-specs/nintendo-h1-fy27.json",
+  "background": [
+    242,
+    242,
+    242
+  ],
+  "generatedAt": "2026-11-25T20:48:20.340302+00:00",
+  "compression": {
+    "enabled": true,
+    "paletteColors": [
+      256,
+      192,
+      128,
+      96,
+      64,
+      48,
+      32,
+      24,
+      16
+    ],
+    "limits": {
+      "maxMeanAbsoluteError": 1.2,
+      "maxRootMeanSquareError": 3.0,
+      "maxP99AbsoluteError": 12.0,
+      "maxMaxChannelDiff": 72
+    }
+  },
+  "backgroundRemoval": {
+    "enabled": true,
+    "mode": "edge-connected",
+    "tolerance": 6
+  },
+  "runtimeOutputDir": "data/assets/raster-annotations/nintendo",
+  "crops": [
+    {
+      "key": "mario-h1-fy27",
+      "output": "data/assets/icon-references/nintendo/crops/mario-h1-fy27.png",
+      "compression": {
+        "enabled": true,
+        "mode": "rgba-lossless",
+        "colors": null,
+        "bytes": 96155,
+        "losslessBytes": 96155,
+        "savingsVsLossless": 0.0
+      },
+      "backgroundRemoval": {
+        "enabled": true,
+        "mode": "edge-connected",
+        "tolerance": 6,
+        "background": [
+          242,
+          242,
+          242
+        ],
+        "transparentPixels": 41130,
+        "transparentPixelRatio": 0.4858
+      },
+      "searchBox": {
+        "x": 1757,
+        "y": 1021,
+        "width": 188,
+        "height": 393
+      },
+      "componentCount": 1,
+      "subjectBox": {
+        "x0": 1760,
+        "y0": 1024,
+        "x1": 1941,
+        "y1": 1414
+      },
+      "cropBox": {
+        "x0": 1749,
+        "y0": 1013,
+        "x1": 1954,
+        "y1": 1426
+      },
+      "validation": {
+        "width": 205,
+        "height": 413,
+        "foregroundPixels": 41868,
+        "edgeForegroundPixels": 0,
+        "forbiddenForegroundPixels": 0,
+        "sourceIsolationBands": [],
+        "margins": {
+          "left": 11,
+          "right": 13,
+          "top": 11,
+          "bottom": 12
+        },
+        "centerOffset": {
+          "x": -0.0049,
+          "y": -0.0012
+        },
+        "passes": true
+      },
+      "note": "Mario illustration, isolated from the publisher mark at the bottom right.",
+      "excludedPixels": 1880,
+      "runtimeOutput": "data/assets/raster-annotations/nintendo/mario-h1-fy27.png",
+      "runtimeCompression": {
+        "enabled": true,
+        "mode": "rgba-lossless",
+        "colors": null,
+        "bytes": 96155,
+        "losslessBytes": 96155,
+        "savingsVsLossless": 0.0
+      },
+      "validationSheet": "data/assets/icon-references/nintendo/validation-sheets/mario-h1-fy27.png",
+      "validationSheetCompression": {
+        "enabled": true,
+        "mode": "rgb-lossless",
+        "colors": null,
+        "bytes": 332316,
+        "losslessBytes": 332316,
+        "savingsVsLossless": 0.0
+      }
+    }
+  ]
+}

@@ -10,6 +10,235 @@
 
   ssot.records.push(
     {
+      "key": "nvidia-q3-fy27",
+      "company": "NVIDIA",
+      "period": "Q3 FY27",
+      "periodNote": "Ending Oct. 2026",
+      "currency": "$",
+      "unit": "B",
+      "decimals": 1,
+      "sourceImage": "input/processed/nvidia-q3-fy27.png",
+      "roundingTolerance": 0.15,
+      "revenue": {
+        "total": 115.8,
+        "notes": [
+          "+103% Y/Y"
+        ],
+        "items": [
+          {
+            "id": "data_center",
+            "label": "Data Center",
+            "value": 107.6,
+            "notes": [
+              "+110% Y/Y"
+            ],
+            "children": [
+              {
+                "id": "hyperscale",
+                "label": "Hyperscale",
+                "value": 60.1,
+                "notes": [
+                  "+71% Y/Y"
+                ]
+              },
+              {
+                "id": "ai_clouds",
+                "label": "AI Clouds, Industrial, & Enterprise",
+                "value": 47.5,
+                "notes": [
+                  "+195% Y/Y"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "edge",
+            "label": "Edge Computing",
+            "value": 8.2,
+            "notes": [
+              "+42% Y/Y"
+            ]
+          }
+        ]
+      },
+      "costs": {
+        "costOfRevenue": {
+          "id": "cost_of_revenue",
+          "label": "Cost of revenue",
+          "value": 29.2
+        },
+        "operatingExpenses": {
+          "total": 9.2,
+          "items": [
+            {
+              "id": "rnd",
+              "label": "Research & Development",
+              "value": 7.5,
+              "notes": [
+                "6% of revenue",
+                "(2pp) Y/Y"
+              ]
+            },
+            {
+              "id": "sga",
+              "label": "Sales, General & Admin",
+              "value": 1.7,
+              "notes": [
+                "1% of revenue",
+                "(1pp) Y/Y"
+              ]
+            }
+          ]
+        },
+        "tax": {
+          "id": "tax",
+          "label": "Tax",
+          "value": 13.7
+        }
+      },
+      "otherIncome": {
+        "total": 1.5,
+        "items": [
+          {
+            "id": "other",
+            "label": "Other",
+            "value": 1.5
+          }
+        ]
+      },
+      "profit": {
+        "gross": {
+          "id": "gross_profit",
+          "label": "Gross profit",
+          "value": 86.7,
+          "notes": [
+            "75% margin",
+            "+1pp Y/Y"
+          ]
+        },
+        "operating": {
+          "id": "operating_profit",
+          "label": "Operating profit",
+          "value": 77.5,
+          "notes": [
+            "67% margin",
+            "+4pp Y/Y"
+          ]
+        },
+        "net": {
+          "id": "net_profit",
+          "label": "Net profit",
+          "value": 65.3,
+          "notes": [
+            "56% margin",
+            "+0pp Y/Y"
+          ]
+        }
+      },
+      "i18n": {
+        "zh": {
+          "period": "2027 财年第三季度",
+          "periodNote": "截至 2026 年 10 月",
+          "revenue": {
+            "notes": [
+              "同比 +103%"
+            ],
+            "items": [
+              {
+                "id": "data_center",
+                "label": "数据中心",
+                "notes": [
+                  "同比 +110%"
+                ],
+                "children": [
+                  {
+                    "id": "hyperscale",
+                    "label": "超大规模",
+                    "notes": [
+                      "同比 +71%"
+                    ]
+                  },
+                  {
+                    "id": "ai_clouds",
+                    "label": "AI 云、工业与企业",
+                    "notes": [
+                      "同比 +195%"
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "edge",
+                "label": "边缘计算",
+                "notes": [
+                  "同比 +42%"
+                ]
+              }
+            ]
+          },
+          "costs": {
+            "costOfRevenue": {
+              "label": "收入成本"
+            },
+            "operatingExpenses": {
+              "items": [
+                {
+                  "id": "rnd",
+                  "label": "研发",
+                  "notes": [
+                    "占收入 6%",
+                    "同比 (2 个百分点)"
+                  ]
+                },
+                {
+                  "id": "sga",
+                  "label": "销售、一般及行政",
+                  "notes": [
+                    "占收入 1%",
+                    "同比 (1 个百分点)"
+                  ]
+                }
+              ]
+            },
+            "tax": {
+              "label": "税费"
+            }
+          },
+          "otherIncome": {
+            "items": [
+              {
+                "id": "other",
+                "label": "其他"
+              }
+            ]
+          },
+          "profit": {
+            "gross": {
+              "label": "毛利润",
+              "notes": [
+                "利润率 75%",
+                "同比 +1 个百分点"
+              ]
+            },
+            "operating": {
+              "label": "营业利润",
+              "notes": [
+                "利润率 67%",
+                "同比 +4 个百分点"
+              ]
+            },
+            "net": {
+              "label": "净利润",
+              "notes": [
+                "利润率 56%",
+                "同比 +0 个百分点"
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
       key: 'nvidia-q2-fy27',
       company: 'NVIDIA',
       period: 'Q2 FY27',

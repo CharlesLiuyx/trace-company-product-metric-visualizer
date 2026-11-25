@@ -3733,6 +3733,260 @@
         }
       }
     }
+  },
+{
+  "key": "netease-q3-fy26",
+  "company": "NetEase",
+  "period": "Q3 FY26",
+  "periodNote": "Ending Sep. 2026",
+  "currency": "$",
+  "unit": "B",
+  "decimals": 1,
+  "sourceImage": "input/processed/netease-q3-fy26.png",
+  "roundingTolerance": 0.15,
+  "revenue": {
+    "total": 4.154284,
+    "notes": [
+      "(2%) Y/Y"
+    ],
+    "items": [
+      {
+        "id": "games",
+        "label": "Games and related value-added services",
+        "value": 3.4,
+        "notes": [
+          "(2%) Y/Y",
+          "74% gross margin"
+        ]
+      },
+      {
+        "id": "cloud_music",
+        "label": "Cloud Music",
+        "value": 0.2903,
+        "notes": [
+          "(0%) Y/Y",
+          "32% gross margin"
+        ]
+      },
+      {
+        "id": "youdao",
+        "label": "Youdao",
+        "value": 0.2131,
+        "notes": [
+          "(12%) Y/Y",
+          "49% gross margin"
+        ]
+      },
+      {
+        "id": "innovative_businesses",
+        "label": "Innovative Businesses & Others",
+        "value": 0.2297,
+        "notes": [
+          "+7% Y/Y",
+          "44% gross margin"
+        ]
+      }
+    ]
+  },
+  "costs": {
+    "costOfRevenue": {
+      "id": "cost_of_revenue",
+      "label": "Cost of revenue",
+      "value": 1.313651
+    },
+    "operatingExpenses": {
+      "total": 1.434436,
+      "items": [
+        {
+          "id": "rnd",
+          "label": "R&D",
+          "value": 0.700158,
+          "notes": [
+            "17% of revenue",
+            "+1pp Y/Y"
+          ]
+        },
+        {
+          "id": "sm",
+          "label": "S&M",
+          "value": 0.610136,
+          "notes": [
+            "15% of revenue",
+            "(1pp) Y/Y"
+          ]
+        },
+        {
+          "id": "ga",
+          "label": "G&A",
+          "value": 0.124142,
+          "notes": [
+            "3% of revenue",
+            "(1pp) Y/Y"
+          ]
+        }
+      ]
+    },
+    "tax": {
+      "id": "tax",
+      "label": "Tax",
+      "value": 0.275934
+    }
+  },
+  "otherIncome": {
+    "total": 0.142798,
+    "items": [
+      {
+        "id": "other",
+        "label": "Other",
+        "value": 0.142798
+      }
+    ]
+  },
+  "profit": {
+    "gross": {
+      "id": "gross_profit",
+      "label": "Gross profit",
+      "value": 2.840633,
+      "notes": [
+        "68% margin",
+        "+4pp Y/Y"
+      ]
+    },
+    "operating": {
+      "id": "operating_profit",
+      "label": "Operating profit",
+      "value": 1.406197,
+      "notes": [
+        "34% margin",
+        "+6pp Y/Y"
+      ]
+    },
+    "net": {
+      "id": "net_profit",
+      "label": "Net profit",
+      "value": 1.273061,
+      "notes": [
+        "31% margin",
+        "(0pp) Y/Y"
+      ]
+    }
+  },
+  "i18n": {
+    "zh": {
+      "periodNote": "截至 2026 年 9 月",
+      "revenue": {
+        "notes": [
+          "同比 (2%)"
+        ],
+        "items": [
+          {
+            "id": "games",
+            "label": "游戏及相关增值服务",
+            "notes": [
+              "同比 (2%)",
+              "毛利率 74%"
+            ]
+          },
+          {
+            "id": "cloud_music",
+            "label": "云音乐",
+            "notes": [
+              "同比 (0%)",
+              "毛利率 32%"
+            ]
+          },
+          {
+            "id": "youdao",
+            "label": "有道",
+            "notes": [
+              "同比 (12%)",
+              "毛利率 49%"
+            ]
+          },
+          {
+            "id": "innovative_businesses",
+            "label": "创新业务及其他",
+            "notes": [
+              "同比 +7%",
+              "毛利率 44%"
+            ]
+          }
+        ]
+      },
+      "costs": {
+        "costOfRevenue": {
+          "id": "cost_of_revenue",
+          "label": "收入成本"
+        },
+        "operatingExpenses": {
+          "items": [
+            {
+              "id": "rnd",
+              "label": "研发",
+              "notes": [
+                "占收入 17%",
+                "同比 +1 个百分点"
+              ]
+            },
+            {
+              "id": "sm",
+              "label": "销售与营销",
+              "notes": [
+                "占收入 15%",
+                "同比 (1 个百分点)"
+              ]
+            },
+            {
+              "id": "ga",
+              "label": "管理费用",
+              "notes": [
+                "占收入 3%",
+                "同比 (1 个百分点)"
+              ]
+            }
+          ]
+        },
+        "tax": {
+          "id": "tax",
+          "label": "税费"
+        }
+      },
+      "otherIncome": {
+        "items": [
+          {
+            "id": "other",
+            "label": "其他"
+          }
+        ]
+      },
+      "profit": {
+        "gross": {
+          "id": "gross_profit",
+          "label": "毛利润",
+          "notes": [
+            "利润率 68%",
+            "同比 +4 个百分点"
+          ]
+        },
+        "operating": {
+          "id": "operating_profit",
+          "label": "营业利润",
+          "notes": [
+            "利润率 34%",
+            "同比 +6 个百分点"
+          ]
+        },
+        "net": {
+          "id": "net_profit",
+          "label": "净利润",
+          "notes": [
+            "利润率 31%",
+            "同比 (0 个百分点)"
+          ]
+        }
+      }
+    }
   }
+}
 ]);
 })(window);

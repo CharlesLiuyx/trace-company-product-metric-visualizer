@@ -971,5 +971,259 @@
         ]
       }
     }
+  },
+  {
+    "key": "twilio-q3-fy26",
+    "company": "Twilio",
+    "period": "Q3 FY26",
+    "currency": "$",
+    "unit": "M",
+    "decimals": 0,
+    "sourceImage": "input/processed/twilio-q3-fy26.png",
+    "roundingTolerance": 1.5,
+    "revenue": {
+      "total": 1560,
+      "notes": [
+        "+20% Y/Y"
+      ],
+      "items": [
+        {
+          "id": "united_states",
+          "label": "United States",
+          "value": 997,
+          "notes": [
+            "+20% Y/Y"
+          ]
+        },
+        {
+          "id": "international",
+          "label": "International",
+          "value": 562,
+          "notes": [
+            "+20% Y/Y"
+          ]
+        }
+      ]
+    },
+    "costs": {
+      "costOfRevenue": {
+        "id": "cost_of_revenue",
+        "label": "Cost of revenue",
+        "value": 799
+      },
+      "operatingExpenses": {
+        "total": 611,
+        "items": [
+          {
+            "id": "rnd",
+            "label": "R&D",
+            "value": 280,
+            "notes": [
+              "18% of revenue",
+              "(2pp) Y/Y"
+            ]
+          },
+          {
+            "id": "sm",
+            "label": "S&M",
+            "value": 217,
+            "notes": [
+              "14% of revenue",
+              "(3pp) Y/Y"
+            ]
+          },
+          {
+            "id": "ga",
+            "label": "G&A",
+            "value": 115,
+            "notes": [
+              "7% of revenue",
+              "(1pp) Y/Y"
+            ]
+          }
+        ]
+      }
+    },
+    "otherIncome": {
+      "total": 22,
+      "items": [
+        {
+          "id": "tax_benefit",
+          "label": "Tax benefit",
+          "value": 22
+        }
+      ]
+    },
+    "otherExpenses": {
+      "total": 10,
+      "items": [
+        {
+          "id": "other",
+          "label": "Other",
+          "value": 10
+        }
+      ]
+    },
+    "profit": {
+      "gross": {
+        "id": "gross_profit",
+        "label": "Gross profit",
+        "value": 761,
+        "notes": [
+          "49% margin",
+          "+1pp Y/Y"
+        ]
+      },
+      "operating": {
+        "id": "operating_profit",
+        "label": "Operating profit",
+        "value": 149,
+        "notes": [
+          "10% margin",
+          "+6pp Y/Y"
+        ]
+      },
+      "net": {
+        "id": "net_profit",
+        "label": "Net profit",
+        "value": 161,
+        "notes": [
+          "10% margin",
+          "+7pp Y/Y"
+        ]
+      }
+    },
+    "operatingMetrics": [
+      {
+        "id": "dbne",
+        "label": "DBNE",
+        "value": "116",
+        "unit": "%",
+        "currency": null,
+        "comparison": "eq",
+        "literal": "116%",
+        "basis": "unspecified",
+        "notes": [
+          "+8pp Y/Y"
+        ],
+        "quote": "DBNE\n116%\n+8pp Y/Y",
+        "anchor": {
+          "type": "image-box",
+          "box": [
+            187,
+            1156,
+            191,
+            159
+          ]
+        }
+      }
+    ],
+    "i18n": {
+      "zh": {
+        "period": "2026 财年第三季度",
+        "revenue": {
+          "notes": [
+            "同比 +20%"
+          ],
+          "items": [
+            {
+              "id": "united_states",
+              "label": "美国",
+              "notes": [
+                "同比 +20%"
+              ]
+            },
+            {
+              "id": "international",
+              "label": "国际",
+              "notes": [
+                "同比 +20%"
+              ]
+            }
+          ]
+        },
+        "costs": {
+          "costOfRevenue": {
+            "label": "收入成本"
+          },
+          "operatingExpenses": {
+            "items": [
+              {
+                "id": "rnd",
+                "label": "研发 (R&D)",
+                "notes": [
+                  "占收入 18%",
+                  "同比 (2 个百分点)"
+                ]
+              },
+              {
+                "id": "sm",
+                "label": "销售与市场 (S&M)",
+                "notes": [
+                  "占收入 14%",
+                  "同比 (3 个百分点)"
+                ]
+              },
+              {
+                "id": "ga",
+                "label": "管理费用 (G&A)",
+                "notes": [
+                  "占收入 7%",
+                  "同比 (1 个百分点)"
+                ]
+              }
+            ]
+          }
+        },
+        "otherIncome": {
+          "items": [
+            {
+              "id": "tax_benefit",
+              "label": "税项收益"
+            }
+          ]
+        },
+        "otherExpenses": {
+          "items": [
+            {
+              "id": "other",
+              "label": "其他"
+            }
+          ]
+        },
+        "profit": {
+          "gross": {
+            "label": "毛利润",
+            "notes": [
+              "利润率 49%",
+              "同比 +1 个百分点"
+            ]
+          },
+          "operating": {
+            "label": "营业利润",
+            "notes": [
+              "利润率 10%",
+              "同比 +6 个百分点"
+            ]
+          },
+          "net": {
+            "label": "净利润",
+            "notes": [
+              "利润率 10%",
+              "同比 +7 个百分点"
+            ]
+          }
+        },
+        "operatingMetrics": [
+          {
+            "id": "dbne",
+            "label": "DBNE",
+            "notes": [
+              "同比 +8 个百分点"
+            ]
+          }
+        ]
+      }
+    }
   }
 ]);})(window);

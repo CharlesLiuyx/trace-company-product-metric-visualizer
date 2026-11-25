@@ -1,0 +1,120 @@
+{
+  "source": "input/processing/klarna-q3-fy26.png",
+  "spec": "input/icon-crop-specs/klarna-q3-fy26-company-logo.json",
+  "background": [
+    242,
+    242,
+    242
+  ],
+  "generatedAt": "2026-11-25T21:13:06.624882+00:00",
+  "compression": {
+    "enabled": true,
+    "paletteColors": [
+      256,
+      192,
+      128,
+      96,
+      64,
+      48,
+      32,
+      24,
+      16
+    ],
+    "limits": {
+      "maxMeanAbsoluteError": 1.2,
+      "maxRootMeanSquareError": 3.0,
+      "maxP99AbsoluteError": 12.0,
+      "maxMaxChannelDiff": 72
+    }
+  },
+  "backgroundRemoval": {
+    "enabled": true,
+    "mode": "edge-connected",
+    "tolerance": 8
+  },
+  "runtimeOutputDir": "data/assets/raster-annotations/klarna",
+  "crops": [
+    {
+      "key": "klarna-q3-fy26-company-logo",
+      "output": "data/assets/icon-references/klarna/crops/company-logo-klarna-q3-fy26.png",
+      "compression": {
+        "enabled": true,
+        "mode": "rgba-lossless",
+        "colors": null,
+        "bytes": 27964,
+        "losslessBytes": 27964,
+        "savingsVsLossless": 0.0
+      },
+      "backgroundRemoval": {
+        "enabled": true,
+        "mode": "edge-connected",
+        "tolerance": 8,
+        "background": [
+          242,
+          242,
+          242
+        ],
+        "transparentPixels": 9310,
+        "transparentPixelRatio": 0.069
+      },
+      "searchBox": {
+        "x": 584,
+        "y": 242,
+        "width": 560,
+        "height": 241
+      },
+      "componentCount": 1,
+      "subjectBox": {
+        "x0": 587,
+        "y0": 245,
+        "x1": 1141,
+        "y1": 479
+      },
+      "cropBox": {
+        "x0": 584,
+        "y0": 242,
+        "x1": 1144,
+        "y1": 483
+      },
+      "validation": {
+        "width": 560,
+        "height": 241,
+        "foregroundPixels": 125382,
+        "edgeForegroundPixels": 0,
+        "forbiddenForegroundPixels": 0,
+        "sourceIsolationBands": [],
+        "margins": {
+          "left": 3,
+          "right": 3,
+          "top": 3,
+          "bottom": 4
+        },
+        "centerOffset": {
+          "x": 0.0,
+          "y": -0.0021
+        },
+        "passes": true
+      },
+      "note": "Only the company wordmark and its integral symbol; excludes financial values, labels, flows, and publisher content.",
+      "excludedPixels": 448,
+      "runtimeOutput": "data/assets/raster-annotations/klarna/company-logo-klarna-q3-fy26.png",
+      "runtimeCompression": {
+        "enabled": true,
+        "mode": "rgba-lossless",
+        "colors": null,
+        "bytes": 27964,
+        "losslessBytes": 27964,
+        "savingsVsLossless": 0.0
+      },
+      "validationSheet": "data/assets/icon-references/klarna/validation-sheets/klarna-q3-fy26/klarna-q3-fy26-company-logo.png",
+      "validationSheetCompression": {
+        "enabled": true,
+        "mode": "rgb-lossless",
+        "colors": null,
+        "bytes": 269703,
+        "losslessBytes": 269703,
+        "savingsVsLossless": 0.0
+      }
+    }
+  ]
+}

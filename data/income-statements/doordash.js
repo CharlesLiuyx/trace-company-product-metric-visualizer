@@ -795,5 +795,310 @@
         }
       }
     ]
+  },
+  {
+    "key": "doordash-q3-fy26",
+    "company": "DoorDash",
+    "period": "Q3 FY26",
+    "periodNote": "",
+    "currency": "$",
+    "unit": "B",
+    "decimals": 3,
+    "sourceImage": "input/processed/doordash-q3-fy26.png",
+    "roundingTolerance": 0.00101,
+    "revenue": {
+      "items": [
+        {
+          "id": "united_states",
+          "label": "United States",
+          "value": 3.619,
+          "notes": [
+            "+24% Y/Y",
+            "78% of revenue"
+          ]
+        },
+        {
+          "id": "international",
+          "label": "International",
+          "value": 0.997,
+          "notes": [
+            "+92% Y/Y",
+            "22% of revenue"
+          ]
+        }
+      ],
+      "total": 4.616,
+      "notes": [
+        "+34% Y/Y"
+      ]
+    },
+    "profit": {
+      "gross": {
+        "id": "gross_profit",
+        "label": "Gross profit",
+        "value": 2.445,
+        "notes": [
+          "53% margin",
+          "+2pp Y/Y"
+        ]
+      },
+      "operating": {
+        "id": "operating_profit",
+        "label": "Operating profit",
+        "value": 0.442,
+        "notes": [
+          "10% margin",
+          "+2pp Y/Y"
+        ]
+      },
+      "net": {
+        "id": "net_profit",
+        "label": "Net profit",
+        "value": 0.465,
+        "notes": [
+          "10% margin",
+          "+3pp Y/Y"
+        ]
+      }
+    },
+    "costs": {
+      "costOfRevenue": {
+        "id": "cost_of_revenue",
+        "label": "Cost of revenue",
+        "value": 2.171,
+        "notes": []
+      },
+      "operatingExpenses": {
+        "total": 2.003,
+        "items": [
+          {
+            "id": "sm",
+            "label": "S&M",
+            "value": 0.765,
+            "notes": [
+              "17% of revenue",
+              "(0pp) Y/Y"
+            ]
+          },
+          {
+            "id": "ga",
+            "label": "G&A",
+            "value": 0.426,
+            "notes": [
+              "9% of revenue",
+              "(2pp) Y/Y"
+            ]
+          },
+          {
+            "id": "rnd",
+            "label": "R&D",
+            "value": 0.499,
+            "notes": [
+              "11% of revenue",
+              "+1pp Y/Y"
+            ]
+          },
+          {
+            "id": "da",
+            "label": "D&A",
+            "value": 0.312,
+            "notes": [
+              "7% of revenue",
+              "+2pp Y/Y"
+            ]
+          }
+        ]
+      },
+      "tax": {
+        "id": "tax",
+        "label": "Tax",
+        "value": 0.019,
+        "notes": []
+      }
+    },
+    "otherIncome": {
+      "items": [
+        {
+          "id": "other_income",
+          "label": "Other",
+          "value": 0.042,
+          "notes": []
+        }
+      ],
+      "total": 0.042
+    },
+    "otherExpenses": {
+      "total": 0,
+      "items": []
+    },
+    "operatingMetrics": [
+      {
+        "id": "marketplace_gov",
+        "label": "Marketplace GOV",
+        "value": "33.9",
+        "unit": "B",
+        "currency": "USD",
+        "comparison": "eq",
+        "literal": "$33.9B",
+        "notes": [
+          "+36% Y/Y"
+        ],
+        "quote": "Marketplace GOV\n$33.9B\n+36% Y/Y",
+        "basis": "unspecified",
+        "anchor": {
+          "type": "image-box",
+          "box": [
+            105,
+            1182,
+            381,
+            149
+          ]
+        }
+      },
+      {
+        "id": "orders",
+        "label": "Orders",
+        "value": "993000000",
+        "unit": "count",
+        "currency": null,
+        "comparison": "eq",
+        "literal": "993M",
+        "notes": [
+          "+28% Y/Y"
+        ],
+        "quote": "Orders\n993M\n+28% Y/Y",
+        "basis": "unspecified",
+        "anchor": {
+          "type": "image-box",
+          "box": [
+            495,
+            1182,
+            160,
+            149
+          ]
+        }
+      }
+    ],
+    "i18n": {
+      "zh": {
+        "revenue": {
+          "items": [
+            {
+              "id": "united_states",
+              "label": "美国市场",
+              "notes": [
+                "同比 +24%",
+                "占收入 78%"
+              ]
+            },
+            {
+              "id": "international",
+              "label": "国际市场",
+              "notes": [
+                "同比 +92%",
+                "占收入 22%"
+              ]
+            }
+          ],
+          "notes": [
+            "同比 +34%"
+          ]
+        },
+        "profit": {
+          "gross": {
+            "label": "毛利润",
+            "notes": [
+              "利润率 53%",
+              "同比 +2 个百分点"
+            ]
+          },
+          "operating": {
+            "label": "营业利润",
+            "notes": [
+              "利润率 10%",
+              "同比 +2 个百分点"
+            ]
+          },
+          "net": {
+            "label": "净利润",
+            "notes": [
+              "利润率 10%",
+              "同比 +3 个百分点"
+            ]
+          }
+        },
+        "costs": {
+          "costOfRevenue": {
+            "label": "收入成本",
+            "notes": []
+          },
+          "operatingExpenses": {
+            "items": [
+              {
+                "id": "sm",
+                "label": "销售与市场",
+                "notes": [
+                  "占收入 17%",
+                  "同比 (0 个百分点)"
+                ]
+              },
+              {
+                "id": "ga",
+                "label": "一般及行政",
+                "notes": [
+                  "占收入 9%",
+                  "同比 (2 个百分点)"
+                ]
+              },
+              {
+                "id": "rnd",
+                "label": "研发",
+                "notes": [
+                  "占收入 11%",
+                  "同比 +1 个百分点"
+                ]
+              },
+              {
+                "id": "da",
+                "label": "折旧与摊销",
+                "notes": [
+                  "占收入 7%",
+                  "同比 +2 个百分点"
+                ]
+              }
+            ]
+          },
+          "tax": {
+            "label": "税费",
+            "notes": []
+          }
+        },
+        "otherIncome": {
+          "items": [
+            {
+              "id": "other_income",
+              "label": "其他收益",
+              "notes": []
+            }
+          ]
+        },
+        "operatingMetrics": [
+          {
+            "id": "marketplace_gov",
+            "label": "平台 GOV",
+            "notes": [
+              "同比 +36%"
+            ]
+          },
+          {
+            "id": "orders",
+            "label": "订单",
+            "notes": [
+              "同比 +28%"
+            ]
+          }
+        ]
+      }
+    }
   }
 ]);})(window);

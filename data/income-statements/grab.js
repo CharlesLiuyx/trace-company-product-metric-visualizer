@@ -593,5 +593,332 @@
       ]
     }
   }
-}  );
+},
+{
+  "key": "grab-q3-fy26",
+  "company": "Grab",
+  "period": "Q3 FY26",
+  "periodNote": "",
+  "currency": "$",
+  "unit": "M",
+  "decimals": 0,
+  "sourceImage": "input/processed/grab-q3-fy26.png",
+  "roundingTolerance": 1,
+  "revenue": {
+    "total": 1112,
+    "notes": [
+      "+27% Y/Y",
+      "Group revenue includes the separately reported Others segment, which is absent from the source chart."
+    ],
+    "items": [
+      {
+        "id": "deliveries",
+        "label": "Deliveries",
+        "value": 561,
+        "notes": [
+          "+21% Y/Y",
+          "22% adjusted margin",
+          "+5pp Y/Y"
+        ]
+      },
+      {
+        "id": "mobility",
+        "label": "Mobility",
+        "value": 349,
+        "notes": [
+          "+10% Y/Y",
+          "59% adjusted margin",
+          "+2pp Y/Y"
+        ]
+      },
+      {
+        "id": "financial_services",
+        "label": "Financial Services",
+        "value": 201,
+        "notes": [
+          "+124% Y/Y",
+          "6% adjusted margin",
+          "+37pp Y/Y"
+        ]
+      }
+    ]
+  },
+  "costs": {
+    "costOfRevenue": {
+      "id": "cost_of_revenue",
+      "label": "Cost of revenue",
+      "value": 595,
+      "notes": []
+    },
+    "tax": {
+      "id": "tax",
+      "label": "Tax",
+      "value": 26,
+      "notes": []
+    },
+    "operatingExpenses": {
+      "total": 409,
+      "items": [
+        {
+          "id": "ga",
+          "label": "G&A",
+          "value": 147,
+          "notes": [
+            "13% of revenue",
+            "(1pp) Y/Y"
+          ]
+        },
+        {
+          "id": "sm",
+          "label": "S&M",
+          "value": 107,
+          "notes": [
+            "10% of revenue",
+            "(1pp) Y/Y"
+          ]
+        },
+        {
+          "id": "rnd",
+          "label": "R&D",
+          "value": 98,
+          "notes": [
+            "9% of revenue",
+            "(3pp) Y/Y"
+          ]
+        },
+        {
+          "id": "other_opex",
+          "label": "Other",
+          "value": 57,
+          "notes": [
+            "5% of revenue",
+            "+1pp Y/Y"
+          ]
+        }
+      ]
+    }
+  },
+  "otherExpenses": {
+    "total": 64,
+    "items": [
+      {
+        "id": "other_expense",
+        "label": "Other",
+        "value": 64,
+        "notes": []
+      }
+    ]
+  },
+  "profit": {
+    "gross": {
+      "id": "gross_profit",
+      "label": "Gross profit",
+      "value": 517,
+      "notes": [
+        "46% margin",
+        "+3pp Y/Y"
+      ]
+    },
+    "operating": {
+      "id": "operating_profit",
+      "label": "Operating profit",
+      "value": 108,
+      "notes": [
+        "10% margin",
+        "+7pp Y/Y"
+      ]
+    },
+    "net": {
+      "id": "net_profit",
+      "label": "Net profit",
+      "value": 18,
+      "notes": []
+    }
+  },
+  "operatingMetrics": [
+    {
+      "id": "on_demand_gmv",
+      "label": "On-Demand GMV",
+      "value": "6.8",
+      "unit": "B",
+      "currency": "USD",
+      "comparison": "eq",
+      "literal": "$6.8B",
+      "basis": "unspecified",
+      "notes": [
+        "+18% Y/Y"
+      ],
+      "quote": "On-Demand GMV\n$6.8B\n+18% Y/Y",
+      "anchor": {
+        "type": "image-box",
+        "box": [
+          65,
+          1125,
+          380,
+          164
+        ]
+      }
+    },
+    {
+      "id": "group_mtus",
+      "label": "Group MTUs",
+      "value": "57000000",
+      "unit": "count",
+      "currency": null,
+      "comparison": "eq",
+      "literal": "57M",
+      "basis": "unspecified",
+      "notes": [
+        "+20% Y/Y"
+      ],
+      "quote": "Group MTUs\n57M\n+20% Y/Y",
+      "anchor": {
+        "type": "image-box",
+        "box": [
+          454,
+          1125,
+          333,
+          164
+        ]
+      }
+    }
+  ],
+  "i18n": {
+    "zh": {
+      "period": "2026 财年第三季度",
+      "revenue": {
+        "notes": [
+          "同比 +27%",
+          "集团收入还包含财报单列的其他分部收入，原图未画出该分部。"
+        ],
+        "items": [
+          {
+            "id": "deliveries",
+            "label": "配送",
+            "notes": [
+              "同比 +21%",
+              "经调整利润率 22%",
+              "同比 +5 个百分点"
+            ]
+          },
+          {
+            "id": "mobility",
+            "label": "出行",
+            "notes": [
+              "同比 +10%",
+              "经调整利润率 59%",
+              "同比 +2 个百分点"
+            ]
+          },
+          {
+            "id": "financial_services",
+            "label": "金融服务",
+            "notes": [
+              "同比 +124%",
+              "经调整利润率 6%",
+              "同比 +37 个百分点"
+            ]
+          }
+        ]
+      },
+      "costs": {
+        "costOfRevenue": {
+          "id": "cost_of_revenue",
+          "label": "收入成本",
+          "notes": []
+        },
+        "tax": {
+          "id": "tax",
+          "label": "所得税",
+          "notes": []
+        },
+        "operatingExpenses": {
+          "items": [
+            {
+              "id": "ga",
+              "label": "一般及行政",
+              "notes": [
+                "占收入 13%",
+                "同比 (1 个百分点)"
+              ]
+            },
+            {
+              "id": "sm",
+              "label": "销售与营销",
+              "notes": [
+                "占收入 10%",
+                "同比 (1 个百分点)"
+              ]
+            },
+            {
+              "id": "rnd",
+              "label": "研发",
+              "notes": [
+                "占收入 9%",
+                "同比 (3 个百分点)"
+              ]
+            },
+            {
+              "id": "other_opex",
+              "label": "其他",
+              "notes": [
+                "占收入 5%",
+                "同比 +1 个百分点"
+              ]
+            }
+          ]
+        }
+      },
+      "otherExpenses": {
+        "items": [
+          {
+            "id": "other_expense",
+            "label": "其他",
+            "notes": []
+          }
+        ]
+      },
+      "profit": {
+        "gross": {
+          "id": "gross_profit",
+          "label": "毛利润",
+          "notes": [
+            "毛利率 46%",
+            "同比 +3 个百分点"
+          ]
+        },
+        "operating": {
+          "id": "operating_profit",
+          "label": "营业利润",
+          "notes": [
+            "利润率 10%",
+            "同比 +7 个百分点"
+          ]
+        },
+        "net": {
+          "id": "net_profit",
+          "label": "净利润",
+          "notes": []
+        }
+      },
+      "operatingMetrics": [
+        {
+          "id": "on_demand_gmv",
+          "label": "按需 GMV",
+          "notes": [
+            "同比 +18%"
+          ]
+        },
+        {
+          "id": "group_mtus",
+          "label": "集团月交易用户数",
+          "notes": [
+            "同比 +20%"
+          ]
+        }
+      ]
+    }
+  }
+}
+  );
 })(window);

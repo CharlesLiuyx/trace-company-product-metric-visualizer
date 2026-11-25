@@ -1,0 +1,48 @@
+{
+  "source": "input/processing/anthropic-q3-fy26.png",
+  "outputDir": "data/assets/icon-references/anthropic",
+  "runtimeOutputDir": "data/assets/raster-annotations/anthropic",
+  "validationSheetDir": "data/assets/icon-references/anthropic/validation-sheets",
+  "report": "crop-report-q3-fy26.json",
+  "background": [
+    242,
+    242,
+    242
+  ],
+  "backgroundRemoval": {
+    "enabled": true,
+    "mode": "edge-connected",
+    "color": [
+      242,
+      242,
+      242
+    ],
+    "tolerance": 8
+  },
+  "crops": [
+    {
+      "key": "claude-logo-q3-fy26",
+      "output": "crops/claude-logo-q3-fy26.png",
+      "searchBox": {
+        "x": 944,
+        "y": 213,
+        "width": 206,
+        "height": 205
+      },
+      "cropBox": {
+        "x": 944,
+        "y": 213,
+        "width": 206,
+        "height": 205
+      },
+      "threshold": 18,
+      "minComponentArea": 15,
+      "validation": {
+        "borderBand": 0,
+        "maxCenterOffset": 0.2,
+        "maxForbiddenForegroundPixels": 0
+      },
+      "note": "Claude star above revenue; no chart text."
+    }
+  ]
+}

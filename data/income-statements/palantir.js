@@ -1126,6 +1126,283 @@
       },
     }
   );
+  ssot.records.push({
+  "key": "palantir-q3-fy26",
+  "company": "Palantir",
+  "period": "Q3 FY26",
+  "periodNote": "Ending Sep. 2026",
+  "currency": "$",
+  "unit": "B",
+  "decimals": 3,
+  "sourceImage": "input/processed/palantir-q3-fy26.png",
+  "roundingTolerance": 0.0641,
+  "revenue": {
+    "total": 2.3,
+    "items": [
+      {
+        "id": "commercial",
+        "label": "Commercial",
+        "value": 1.2,
+        "notes": [
+          "+113% Y/Y"
+        ]
+      },
+      {
+        "id": "government",
+        "label": "Government",
+        "value": 1.1,
+        "notes": [
+          "+81% Y/Y"
+        ]
+      }
+    ],
+    "notes": [
+      "+96% Y/Y"
+    ]
+  },
+  "costs": {
+    "costOfRevenue": {
+      "id": "cost_of_revenue",
+      "label": "Cost of revenue",
+      "value": 0.4
+    },
+    "operatingExpenses": {
+      "total": 0.8,
+      "items": [
+        {
+          "id": "sm",
+          "label": "S&M",
+          "value": 0.4,
+          "notes": [
+            "17% of revenue",
+            "(6pp) Y/Y"
+          ]
+        },
+        {
+          "id": "ga",
+          "label": "G&A",
+          "value": 0.2,
+          "notes": [
+            "10% of revenue",
+            "(4pp) Y/Y"
+          ]
+        },
+        {
+          "id": "rnd",
+          "label": "R&D",
+          "value": 0.2,
+          "notes": [
+            "9% of revenue",
+            "(3pp) Y/Y"
+          ]
+        }
+      ]
+    },
+    "tax": {
+      "id": "tax",
+      "label": "Tax",
+      "value": 0.014
+    }
+  },
+  "otherIncome": {
+    "total": 0.078,
+    "items": [
+      {
+        "id": "other",
+        "label": "Other",
+        "value": 0.078,
+        "notes": [
+          "Source shows a $78M inflow. Palantir’s Q3 2026 Form 10-Q reports $88.936M interest income and ($25.780M) other expense, net, for a combined $63.156M."
+        ]
+      }
+    ]
+  },
+  "otherExpenses": {
+    "total": 0,
+    "items": []
+  },
+  "profit": {
+    "gross": {
+      "id": "gross_profit",
+      "label": "Gross profit",
+      "value": 1.9,
+      "notes": [
+        "83% margin",
+        "+1pp Y/Y"
+      ]
+    },
+    "operating": {
+      "id": "operating_profit",
+      "label": "Operating profit",
+      "value": 1.1,
+      "notes": [
+        "47% margin",
+        "+14pp Y/Y"
+      ]
+    },
+    "net": {
+      "id": "net_profit",
+      "label": "Net profit",
+      "value": 1.1,
+      "notes": [
+        "50% margin",
+        "+9pp Y/Y",
+        "Source shows $1.1B and a 50% net margin. The printed inputs sum to $1.164B, within the combined rounding range. Palantir’s Q3 2026 Form 10-Q reports $1,134.441M and a 49% net margin."
+      ]
+    }
+  },
+  "operatingMetrics": [
+    {
+      "id": "dbnr",
+      "label": "DBNR",
+      "value": "165",
+      "unit": "%",
+      "currency": null,
+      "comparison": "eq",
+      "literal": "165%",
+      "basis": "unspecified",
+      "notes": [
+        "+8pp Q/Q"
+      ],
+      "quote": "DBNR\n165%\n+8pp Q/Q",
+      "anchor": {
+        "type": "image-box",
+        "box": [
+          87,
+          1120,
+          216,
+          164
+        ]
+      }
+    },
+    {
+      "id": "us_commercial_rdv",
+      "label": "US Commercial RDV",
+      "value": "6.5",
+      "unit": "B",
+      "currency": "USD",
+      "comparison": "eq",
+      "literal": "$6.5B",
+      "basis": "unspecified",
+      "notes": [
+        "+79% Y/Y & +4% Q/Q"
+      ],
+      "quote": "US Commercial RDV\n$6.5B\n+79% Y/Y & +4% Q/Q",
+      "anchor": {
+        "type": "image-box",
+        "box": [
+          311,
+          1123,
+          413,
+          160
+        ]
+      }
+    }
+  ],
+  "i18n": {
+    "zh": {
+      "period": "2026 财年第三季度",
+      "periodNote": "截至 2026 年 9 月",
+      "revenue": {
+        "notes": [
+          "同比 +96%"
+        ],
+        "items": [
+          {
+            "id": "commercial",
+            "label": "商业",
+            "notes": [
+              "同比 +113%"
+            ]
+          },
+          {
+            "id": "government",
+            "label": "政府",
+            "notes": [
+              "同比 +81%"
+            ]
+          }
+        ]
+      },
+      "costs": {
+        "costOfRevenue": {
+          "id": "cost_of_revenue",
+          "label": "收入成本"
+        },
+        "operatingExpenses": {
+          "items": [
+            {
+              "id": "sm",
+              "label": "销售与营销",
+              "notes": [
+                "占收入 17%",
+                "同比 (6 个百分点)"
+              ]
+            },
+            {
+              "id": "ga",
+              "label": "管理费用",
+              "notes": [
+                "占收入 10%",
+                "同比 (4 个百分点)"
+              ]
+            },
+            {
+              "id": "rnd",
+              "label": "研发",
+              "notes": [
+                "占收入 9%",
+                "同比 (3 个百分点)"
+              ]
+            }
+          ]
+        },
+        "tax": {
+          "id": "tax",
+          "label": "税费"
+        }
+      },
+      "otherIncome": {
+        "items": [
+          {
+            "id": "other",
+            "label": "其他",
+            "notes": [
+              "原图标注 $78M 正向流入。Palantir 的 Q3 2026 10-Q 披露利息收入 $88.936M、其他净支出 ($25.780M)，合计净流入 $63.156M。"
+            ]
+          }
+        ]
+      },
+      "profit": {
+        "gross": {
+          "id": "gross_profit",
+          "label": "毛利润",
+          "notes": [
+            "毛利率 83%",
+            "同比 +1 个百分点"
+          ]
+        },
+        "operating": {
+          "id": "operating_profit",
+          "label": "营业利润",
+          "notes": [
+            "利润率 47%",
+            "同比 +14 个百分点"
+          ]
+        },
+        "net": {
+          "id": "net_profit",
+          "label": "净利润",
+          "notes": [
+            "净利率 50%",
+            "同比 +9 个百分点",
+            "原图标注 $1.1B、净利率 50%。印刷值直接加总为 $1.164B，差异在各项合计的舍入范围内。Palantir 的 Q3 2026 10-Q 披露净利润 $1,134.441M、净利率 49%。"
+          ]
+        }
+      }
+    }
+  }
+});
 })(window);
 
 (function(global){global.INCOME_STATEMENT_SSOT.records.push({

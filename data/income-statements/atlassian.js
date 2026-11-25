@@ -4060,6 +4060,276 @@
         ]
       }
     }
+  },
+  {
+    "key": "atlassian-q1-fy27",
+    "company": "Atlassian",
+    "period": "Q1 FY27",
+    "periodNote": "Ending Sept. 2026",
+    "currency": "$",
+    "unit": "M",
+    "decimals": 0,
+    "sourceImage": "input/processed/atlassian-q1-fy27.png",
+    "roundingTolerance": 0.5,
+    "otherIncome": {
+      "total": 0,
+      "items": []
+    },
+    "revenue": {
+      "total": 1772,
+      "notes": [
+        "+24% Y/Y"
+      ],
+      "items": [
+        {
+          "id": "cloud",
+          "label": "Cloud",
+          "value": 1302,
+          "notes": [
+            "+31% Y/Y"
+          ]
+        },
+        {
+          "id": "data_center",
+          "label": "Data Center",
+          "value": 391,
+          "notes": [
+            "+5% Y/Y"
+          ]
+        },
+        {
+          "id": "marketplace_services",
+          "label": "Marketplace & Services",
+          "value": 79,
+          "notes": [
+            "+27% Y/Y"
+          ]
+        }
+      ]
+    },
+    "costs": {
+      "costOfRevenue": {
+        "id": "cost_of_revenue",
+        "label": "Cost of revenue",
+        "value": 262
+      },
+      "tax": {
+        "id": "tax",
+        "label": "Tax",
+        "value": 79
+      },
+      "operatingExpenses": {
+        "total": 1321,
+        "items": [
+          {
+            "id": "rnd",
+            "label": "R&D",
+            "value": 759,
+            "notes": [
+              "43% of revenue",
+              "(10pp) Y/Y"
+            ]
+          },
+          {
+            "id": "sm",
+            "label": "S&M",
+            "value": 390,
+            "notes": [
+              "22% of revenue",
+              "(1pp) Y/Y"
+            ]
+          },
+          {
+            "id": "ga",
+            "label": "G&A",
+            "value": 172,
+            "notes": [
+              "10% of revenue",
+              "(3pp) Y/Y"
+            ]
+          }
+        ]
+      }
+    },
+    "otherExpenses": {
+      "total": 19,
+      "items": [
+        {
+          "id": "other_expense",
+          "label": "Other",
+          "value": 19
+        }
+      ]
+    },
+    "profit": {
+      "gross": {
+        "id": "gross_profit",
+        "label": "Gross profit",
+        "value": 1510,
+        "notes": [
+          "85% margin",
+          "+3pp Y/Y"
+        ]
+      },
+      "operating": {
+        "id": "operating_profit",
+        "label": "Operating profit",
+        "value": 189,
+        "notes": [
+          "11% margin",
+          "+17pp Y/Y"
+        ]
+      },
+      "net": {
+        "id": "net_profit",
+        "label": "Net profit",
+        "value": 91,
+        "notes": [
+          "5% margin",
+          "+20pp Y/Y"
+        ]
+      }
+    },
+    "operatingMetrics": [
+      {
+        "id": "subscription_arr",
+        "label": "Subscription ARR",
+        "value": "6.8",
+        "unit": "B",
+        "currency": "USD",
+        "comparison": "eq",
+        "literal": "$6.8B",
+        "basis": "unspecified",
+        "notes": [
+          "+23% Y/Y"
+        ],
+        "quote": "Subscription ARR\n$6.8B\n+23% Y/Y",
+        "anchor": {
+          "type": "image-box",
+          "box": [
+            112,
+            1211,
+            379,
+            147
+          ]
+        }
+      }
+    ],
+    "i18n": {
+      "zh": {
+        "period": "2027 财年第一季度",
+        "periodNote": "截至 2026 年 9 月",
+        "revenue": {
+          "notes": [
+            "同比 +24%"
+          ],
+          "items": [
+            {
+              "id": "cloud",
+              "label": "云",
+              "notes": [
+                "同比 +31%"
+              ]
+            },
+            {
+              "id": "data_center",
+              "label": "数据中心",
+              "notes": [
+                "同比 +5%"
+              ]
+            },
+            {
+              "id": "marketplace_services",
+              "label": "市场与服务",
+              "notes": [
+                "同比 +27%"
+              ]
+            }
+          ]
+        },
+        "costs": {
+          "costOfRevenue": {
+            "id": "cost_of_revenue",
+            "label": "收入成本"
+          },
+          "tax": {
+            "id": "tax",
+            "label": "税费"
+          },
+          "operatingExpenses": {
+            "items": [
+              {
+                "id": "rnd",
+                "label": "研发",
+                "notes": [
+                  "占收入 43%",
+                  "同比 (10 个百分点)"
+                ]
+              },
+              {
+                "id": "sm",
+                "label": "销售与市场",
+                "notes": [
+                  "占收入 22%",
+                  "同比 (1 个百分点)"
+                ]
+              },
+              {
+                "id": "ga",
+                "label": "管理费用",
+                "notes": [
+                  "占收入 10%",
+                  "同比 (3 个百分点)"
+                ]
+              }
+            ]
+          }
+        },
+        "otherExpenses": {
+          "items": [
+            {
+              "id": "other_expense",
+              "label": "其他"
+            }
+          ]
+        },
+        "profit": {
+          "gross": {
+            "id": "gross_profit",
+            "label": "毛利润",
+            "notes": [
+              "利润率 85%",
+              "同比 +3 个百分点"
+            ]
+          },
+          "operating": {
+            "id": "operating_profit",
+            "label": "营业利润",
+            "notes": [
+              "利润率 11%",
+              "同比 +17 个百分点"
+            ]
+          },
+          "net": {
+            "id": "net_profit",
+            "label": "净利润",
+            "notes": [
+              "利润率 5%",
+              "同比 +20 个百分点"
+            ]
+          }
+        },
+        "operatingMetrics": [
+          {
+            "id": "subscription_arr",
+            "label": "订阅 ARR",
+            "notes": [
+              "同比 +23%"
+            ]
+          }
+        ]
+      }
+    }
   }
 ]);
 })(window);

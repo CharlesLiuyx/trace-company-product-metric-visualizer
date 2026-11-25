@@ -557,6 +557,372 @@
           },
         },
       },
-    }
+    },
+    {
+      "key": "nyt-q3-fy26",
+      "company": "The New York Times Company",
+      "period": "Q3 FY26",
+      "currency": "$",
+      "unit": "M",
+      "decimals": 0,
+      "sourceImage": "input/processed/nyt-q3-fy26.png",
+      "roundingTolerance": 1.1,
+      "revenue": {
+        "total": 769,
+        "notes": [
+          "+10% Y/Y"
+        ],
+        "items": [
+          {
+            "id": "subscription",
+            "label": "Subscription",
+            "value": 548,
+            "notes": [
+              "+11% Y/Y"
+            ],
+            "children": [
+              {
+                "id": "digital",
+                "label": "Digital",
+                "value": 421,
+                "notes": [
+                  "+15% Y/Y"
+                ]
+              },
+              {
+                "id": "print",
+                "label": "Print",
+                "value": 126,
+                "notes": [
+                  "(1%) Y/Y"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "advertising",
+            "label": "Advertising",
+            "value": 143,
+            "notes": [
+              "+8% Y/Y"
+            ]
+          },
+          {
+            "id": "other_revenue",
+            "label": "Other",
+            "value": 78,
+            "notes": [
+              "+6% Y/Y",
+              "Wirecutter"
+            ]
+          }
+        ]
+      },
+      "costs": {
+        "costOfRevenue": {
+          "id": "cost_of_revenue",
+          "label": "Cost of revenue",
+          "value": 373
+        },
+        "operatingExpenses": {
+          "total": 273,
+          "items": [
+            {
+              "id": "sm",
+              "label": "S&M",
+              "value": 90,
+              "notes": [
+                "12% of revenue",
+                "+0pp Y/Y"
+              ]
+            },
+            {
+              "id": "ga",
+              "label": "G&A",
+              "value": 86,
+              "notes": [
+                "11% of revenue",
+                "+0pp Y/Y"
+              ]
+            },
+            {
+              "id": "product",
+              "label": "Product",
+              "value": 72,
+              "notes": [
+                "9% of revenue",
+                "(0pp) Y/Y"
+              ]
+            },
+            {
+              "id": "da",
+              "label": "D&A",
+              "value": 21,
+              "notes": [
+                "3% of revenue",
+                "(0pp) Y/Y"
+              ]
+            },
+            {
+              "id": "other_expense",
+              "label": "Other",
+              "value": 4,
+              "notes": [
+                "0% of revenue"
+              ]
+            }
+          ]
+        },
+        "tax": {
+          "id": "tax_other",
+          "label": "Tax & other",
+          "value": 36
+        }
+      },
+      "otherIncome": {
+        "total": 12,
+        "items": [
+          {
+            "id": "interest",
+            "label": "Interest",
+            "value": 12
+          }
+        ]
+      },
+      "otherExpenses": {
+        "total": 0,
+        "items": []
+      },
+      "profit": {
+        "gross": {
+          "id": "gross_profit",
+          "label": "Gross profit",
+          "value": 395,
+          "notes": [
+            "51% margin",
+            "+1pp Y/Y"
+          ]
+        },
+        "operating": {
+          "id": "operating_profit",
+          "label": "Operating profit",
+          "value": 122,
+          "notes": [
+            "16% margin",
+            "+1pp Y/Y"
+          ]
+        },
+        "net": {
+          "id": "net_profit",
+          "label": "Net profit",
+          "value": 97,
+          "notes": [
+            "13% margin",
+            "+1pp Y/Y"
+          ]
+        }
+      },
+      "operatingMetrics": [
+        {
+          "id": "digital-subscribers",
+          "label": "Digital subscribers",
+          "value": "13200000",
+          "literal": "13.2M",
+          "unit": "count",
+          "currency": null,
+          "comparison": "eq",
+          "basis": "unspecified",
+          "quote": "Digital subscribers 13.2M +13% Y/Y",
+          "notes": [
+            "+13% Y/Y"
+          ],
+          "anchor": {
+            "type": "image-box",
+            "box": [
+              19,
+              1160,
+              380,
+              165
+            ]
+          }
+        },
+        {
+          "id": "digital-arpu",
+          "label": "Digital ARPU",
+          "value": "0.00993",
+          "literal": "$9.93",
+          "unit": "K",
+          "currency": "USD",
+          "comparison": "eq",
+          "basis": "unspecified",
+          "quote": "Digital ARPU $9.93 +1% Y/Y",
+          "notes": [
+            "+1% Y/Y"
+          ],
+          "anchor": {
+            "type": "image-box",
+            "box": [
+              410,
+              1160,
+              306,
+              165
+            ]
+          }
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "period": "2026 财年第三季度",
+          "revenue": {
+            "notes": [
+              "同比 +10%"
+            ],
+            "items": [
+              {
+                "id": "subscription",
+                "label": "订阅",
+                "notes": [
+                  "同比 +11%"
+                ],
+                "children": [
+                  {
+                    "id": "digital",
+                    "label": "数字",
+                    "notes": [
+                      "同比 +15%"
+                    ]
+                  },
+                  {
+                    "id": "print",
+                    "label": "印刷",
+                    "notes": [
+                      "同比 (1%)"
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "advertising",
+                "label": "广告",
+                "notes": [
+                  "同比 +8%"
+                ]
+              },
+              {
+                "id": "other_revenue",
+                "label": "其他",
+                "notes": [
+                  "同比 +6%",
+                  "Wirecutter"
+                ]
+              }
+            ]
+          },
+          "costs": {
+            "costOfRevenue": {
+              "id": "cost_of_revenue",
+              "label": "收入成本"
+            },
+            "operatingExpenses": {
+              "items": [
+                {
+                  "id": "sm",
+                  "label": "销售与市场",
+                  "notes": [
+                    "占收入 12%",
+                    "同比 +0 个百分点"
+                  ]
+                },
+                {
+                  "id": "ga",
+                  "label": "管理费用",
+                  "notes": [
+                    "占收入 11%",
+                    "同比 +0 个百分点"
+                  ]
+                },
+                {
+                  "id": "product",
+                  "label": "产品",
+                  "notes": [
+                    "占收入 9%",
+                    "同比 (0 个百分点)"
+                  ]
+                },
+                {
+                  "id": "da",
+                  "label": "折旧与摊销",
+                  "notes": [
+                    "占收入 3%",
+                    "同比 (0 个百分点)"
+                  ]
+                },
+                {
+                  "id": "other_expense",
+                  "label": "其他",
+                  "notes": [
+                    "占收入 0%"
+                  ]
+                }
+              ]
+            },
+            "tax": {
+              "id": "tax_other",
+              "label": "税费及其他"
+            }
+          },
+          "otherIncome": {
+            "items": [
+              {
+                "id": "interest",
+                "label": "利息"
+              }
+            ]
+          },
+          "profit": {
+            "gross": {
+              "id": "gross_profit",
+              "label": "毛利润",
+              "notes": [
+                "利润率 51%",
+                "同比 +1 个百分点"
+              ]
+            },
+            "operating": {
+              "id": "operating_profit",
+              "label": "营业利润",
+              "notes": [
+                "利润率 16%",
+                "同比 +1 个百分点"
+              ]
+            },
+            "net": {
+              "id": "net_profit",
+              "label": "净利润",
+              "notes": [
+                "利润率 13%",
+                "同比 +1 个百分点"
+              ]
+            }
+          },
+          "operatingMetrics": [
+            {
+              "id": "digital-subscribers",
+              "label": "数字订阅用户",
+              "notes": [
+                "同比 +13%"
+              ]
+            },
+            {
+              "id": "digital-arpu",
+              "label": "数字 ARPU",
+              "notes": [
+                "同比 +1%"
+              ]
+            }
+          ]
+        }
+      }
+    },
   );
 })(window);

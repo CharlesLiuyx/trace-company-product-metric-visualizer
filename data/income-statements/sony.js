@@ -1389,6 +1389,245 @@
       }
     }
   }
-}
+},
+    {
+      "key": "sony-q2-fy26",
+      "company": "Sony",
+      "period": "Q2 FY26",
+      "periodNote": "Ending Sep. 2026",
+      "currency": "¥",
+      "unit": "B",
+      "decimals": 0,
+      "sourceImage": "input/processed/sony-q2-fy26.png",
+      "roundingTolerance": 2,
+      "revenue": {
+        "total": 3429,
+        "notes": [
+          "+10% Y/Y"
+        ],
+        "items": [
+          {
+            "id": "game_network",
+            "label": "Game & Network",
+            "value": 1209,
+            "notes": [
+              "+9% Y/Y",
+              "18% operating margin"
+            ]
+          },
+          {
+            "id": "music",
+            "label": "Music",
+            "value": 598,
+            "notes": [
+              "+10% Y/Y",
+              "21% operating margin"
+            ]
+          },
+          {
+            "id": "pictures",
+            "label": "Pictures",
+            "value": 514,
+            "notes": [
+              "+48% Y/Y",
+              "18% operating margin"
+            ]
+          },
+          {
+            "id": "technology",
+            "label": "Technology",
+            "value": 568,
+            "notes": [
+              "(1%) Y/Y",
+              "11% operating margin"
+            ]
+          },
+          {
+            "id": "imaging_sensing",
+            "label": "Imaging & Sensing",
+            "value": 578,
+            "notes": [
+              "(6%) Y/Y",
+              "27% operating margin"
+            ]
+          },
+          {
+            "id": "other_revenue",
+            "label": "Other",
+            "value": 26,
+            "notes": [
+              "+8% Y/Y"
+            ]
+          },
+          {
+            "id": "eliminations",
+            "label": "Elimination",
+            "value": -62
+          }
+        ]
+      },
+      "costs": {
+        "costOfRevenue": {
+          "id": "cost_of_sales",
+          "label": "Cost of sales",
+          "value": 2162
+        },
+        "operatingExpenses": {
+          "total": 645,
+          "items": [
+            {
+              "id": "sga",
+              "label": "SG&A & Other",
+              "value": 645
+            }
+          ]
+        },
+        "tax": {
+          "id": "tax",
+          "label": "Tax & Other",
+          "value": 165
+        }
+      },
+      "otherIncome": {
+        "total": 0,
+        "items": []
+      },
+      "otherExpenses": {
+        "total": 0,
+        "items": []
+      },
+      "profit": {
+        "gross": {
+          "id": "gross_profit",
+          "label": "Gross profit",
+          "value": 1267,
+          "notes": [
+            "37% margin",
+            "+5pp Y/Y"
+          ]
+        },
+        "operating": {
+          "id": "operating_profit",
+          "label": "Operating profit",
+          "value": 622,
+          "notes": [
+            "18% margin",
+            "+4pp Y/Y"
+          ]
+        },
+        "net": {
+          "id": "net_profit",
+          "label": "Net profit",
+          "value": 457,
+          "notes": [
+            "13% margin",
+            "+3pp Y/Y"
+          ]
+        }
+      },
+      "i18n": {
+        "zh": {
+          "period": "2026 财年第二季度",
+          "periodNote": "截至 2026 年 9 月",
+          "revenue": {
+            "notes": [
+              "同比 +10%"
+            ],
+            "items": [
+              {
+                "id": "game_network",
+                "label": "游戏与网络",
+                "notes": [
+                  "同比 +9%",
+                  "营业利润率 18%"
+                ]
+              },
+              {
+                "id": "music",
+                "label": "音乐",
+                "notes": [
+                  "同比 +10%",
+                  "营业利润率 21%"
+                ]
+              },
+              {
+                "id": "pictures",
+                "label": "影视",
+                "notes": [
+                  "同比 +48%",
+                  "营业利润率 18%"
+                ]
+              },
+              {
+                "id": "technology",
+                "label": "技术",
+                "notes": [
+                  "同比 (1%)",
+                  "营业利润率 11%"
+                ]
+              },
+              {
+                "id": "imaging_sensing",
+                "label": "成像与传感",
+                "notes": [
+                  "同比 (6%)",
+                  "营业利润率 27%"
+                ]
+              },
+              {
+                "id": "other_revenue",
+                "label": "其他",
+                "notes": [
+                  "同比 +8%"
+                ]
+              },
+              {
+                "id": "eliminations",
+                "label": "抵销"
+              }
+            ]
+          },
+          "costs": {
+            "costOfRevenue": {
+              "label": "销售成本"
+            },
+            "operatingExpenses": {
+              "items": [
+                {
+                  "id": "sga",
+                  "label": "销管费用及其他"
+                }
+              ]
+            },
+            "tax": {
+              "label": "税费及其他"
+            }
+          },
+          "profit": {
+            "gross": {
+              "label": "毛利润",
+              "notes": [
+                "利润率 37%",
+                "同比 +5 个百分点"
+              ]
+            },
+            "operating": {
+              "label": "营业利润",
+              "notes": [
+                "利润率 18%",
+                "同比 +4 个百分点"
+              ]
+            },
+            "net": {
+              "label": "净利润",
+              "notes": [
+                "利润率 13%",
+                "同比 +3 个百分点"
+              ]
+            }
+          }
+        }
+      }
+    }
   );
 })(window);

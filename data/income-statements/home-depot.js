@@ -3289,6 +3289,320 @@
         }
       }
     }
+  },
+  {
+    "key": "home-depot-q3-fy26",
+    "company": "Home Depot",
+    "period": "Q3 FY26",
+    "periodNote": "Ending Oct. 2026",
+    "currency": "$",
+    "unit": "B",
+    "decimals": 1,
+    "sourceImage": "input/processed/home-depot-q3-fy26.png",
+    "revenue": {
+      "total": 43.398,
+      "notes": [
+        "+5% Y/Y"
+      ],
+      "items": [
+        {
+          "id": "building_materials",
+          "label": "Building Materials",
+          "value": 14.113,
+          "notes": [
+            "+3% Y/Y",
+            "Electrical/Lighting, Lumber,",
+            "Millwork, and Plumbing"
+          ]
+        },
+        {
+          "id": "decor",
+          "label": "Décor",
+          "value": 13.125,
+          "notes": [
+            "+2% Y/Y",
+            "Appliances, Storage, Flooring,",
+            "Kitchen and Bath, and Paint"
+          ]
+        },
+        {
+          "id": "hardlines",
+          "label": "Hardlines",
+          "value": 11.292,
+          "notes": [
+            "+3% Y/Y",
+            "Hardware, Indoor Garden,",
+            "Outdoor Garden, and Tools"
+          ]
+        },
+        {
+          "id": "other",
+          "label": "Other",
+          "value": 4.868,
+          "notes": [
+            "+25% Y/Y"
+          ]
+        }
+      ]
+    },
+    "costs": {
+      "costOfRevenue": {
+        "id": "cost_of_sales",
+        "label": "Cost of sales",
+        "value": 29.178
+      },
+      "operatingExpenses": {
+        "total": 8.741,
+        "items": [
+          {
+            "id": "sga",
+            "label": "SG&A",
+            "value": 7.892
+          },
+          {
+            "id": "da",
+            "label": "Depreciation & amortization",
+            "value": 0.849
+          }
+        ]
+      },
+      "tax": {
+        "id": "tax",
+        "label": "Tax",
+        "value": 1.238
+      }
+    },
+    "otherExpenses": {
+      "total": 0.528,
+      "items": [
+        {
+          "id": "interest",
+          "label": "Interest",
+          "value": 0.528
+        }
+      ]
+    },
+    "profit": {
+      "gross": {
+        "id": "gross_profit",
+        "label": "Gross profit",
+        "value": 14.22,
+        "notes": [
+          "33% margin",
+          "(1pp) Y/Y"
+        ]
+      },
+      "operating": {
+        "id": "operating_profit",
+        "label": "Operating profit",
+        "value": 5.479,
+        "notes": [
+          "13% margin",
+          "(0pp) Y/Y"
+        ]
+      },
+      "net": {
+        "id": "net_profit",
+        "label": "Net profit",
+        "value": 3.713,
+        "notes": [
+          "9% margin",
+          "(0pp) Y/Y"
+        ]
+      }
+    },
+    "operatingMetrics": [
+      {
+        "id": "comparable_sales",
+        "label": "Comparable sales",
+        "literal": "+2.2%",
+        "value": "2.2",
+        "unit": "%",
+        "currency": null,
+        "comparison": "eq",
+        "basis": "Y/Y",
+        "notes": [
+          "Y/Y"
+        ],
+        "quote": "Comparable sales\n+2.2% Y/Y",
+        "anchor": {
+          "type": "image-box",
+          "box": [
+            33,
+            1212,
+            275,
+            150
+          ]
+        }
+      },
+      {
+        "id": "customer_transactions",
+        "label": "Customer transactions",
+        "literal": "(0.2%)",
+        "value": "-0.2",
+        "unit": "%",
+        "currency": null,
+        "comparison": "eq",
+        "basis": "Y/Y",
+        "notes": [
+          "Y/Y"
+        ],
+        "quote": "Customer transactions\n(0.2%) Y/Y",
+        "anchor": {
+          "type": "image-box",
+          "box": [
+            319,
+            1212,
+            275,
+            150
+          ]
+        }
+      },
+      {
+        "id": "average_ticket",
+        "label": "Average ticket",
+        "literal": "+3.0%",
+        "value": "3.0",
+        "unit": "%",
+        "currency": null,
+        "comparison": "eq",
+        "basis": "Y/Y",
+        "notes": [
+          "Y/Y"
+        ],
+        "quote": "Average ticket\n+3.0% Y/Y",
+        "anchor": {
+          "type": "image-box",
+          "box": [
+            605,
+            1212,
+            275,
+            150
+          ]
+        }
+      }
+    ],
+    "i18n": {
+      "zh": {
+        "period": "2026 财年第三季度",
+        "periodNote": "截至 2026 年 10 月",
+        "revenue": {
+          "notes": [
+            "同比 +5%"
+          ],
+          "items": [
+            {
+              "id": "building_materials",
+              "label": "建筑材料",
+              "notes": [
+                "同比 +3%",
+                "电气／照明、木材、",
+                "木制品和管道"
+              ]
+            },
+            {
+              "id": "decor",
+              "label": "家居装饰",
+              "notes": [
+                "同比 +2%",
+                "电器、收纳、地板、",
+                "厨房与卫浴及涂料"
+              ]
+            },
+            {
+              "id": "hardlines",
+              "label": "五金硬货",
+              "notes": [
+                "同比 +3%",
+                "五金、室内园艺、",
+                "户外园艺和工具"
+              ]
+            },
+            {
+              "id": "other",
+              "label": "其他",
+              "notes": [
+                "同比 +25%"
+              ]
+            }
+          ]
+        },
+        "costs": {
+          "costOfRevenue": {
+            "label": "销售成本"
+          },
+          "operatingExpenses": {
+            "items": [
+              {
+                "id": "sga",
+                "label": "销售、一般及行政费用"
+              },
+              {
+                "id": "da",
+                "label": "折旧及摊销"
+              }
+            ]
+          },
+          "tax": {
+            "label": "税费"
+          }
+        },
+        "otherExpenses": {
+          "items": [
+            {
+              "id": "interest",
+              "label": "利息"
+            }
+          ]
+        },
+        "profit": {
+          "gross": {
+            "label": "毛利润",
+            "notes": [
+              "利润率 33%",
+              "同比 (1 个百分点)"
+            ]
+          },
+          "operating": {
+            "label": "营业利润",
+            "notes": [
+              "利润率 13%",
+              "同比 (0 个百分点)"
+            ]
+          },
+          "net": {
+            "label": "净利润",
+            "notes": [
+              "利润率 9%",
+              "同比 (0 个百分点)"
+            ]
+          }
+        },
+        "operatingMetrics": [
+          {
+            "id": "comparable_sales",
+            "label": "同店销售额",
+            "notes": [
+              "同比"
+            ]
+          },
+          {
+            "id": "customer_transactions",
+            "label": "客户交易次数",
+            "notes": [
+              "同比"
+            ]
+          },
+          {
+            "id": "average_ticket",
+            "label": "平均客单价",
+            "notes": [
+              "同比"
+            ]
+          }
+        ]
+      }
+    }
   }
 ]);
 })(window);

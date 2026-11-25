@@ -3907,6 +3907,251 @@
         }
       }
     }
+  },
+  {
+    "key": "jd-com-q3-fy26",
+    "company": "JD.com",
+    "period": "Q3 FY26",
+    "periodNote": "",
+    "currency": "$",
+    "unit": "B",
+    "decimals": 1,
+    "sourceImage": "input/processed/jd-com-q3-fy26.png",
+    "roundingTolerance": 0.005,
+    "revenue": {
+      "total": 46.177,
+      "notes": [
+        "+4% Y/Y"
+      ],
+      "items": [
+        {
+          "id": "jd_retail",
+          "label": "JD Retail",
+          "value": 38.477,
+          "notes": [
+            "+3% Y/Y",
+            "6% operating margin",
+            "(0pp) Y/Y"
+          ]
+        },
+        {
+          "id": "jd_logistics",
+          "label": "JD Logistics",
+          "value": 9.539,
+          "notes": [
+            "+16% Y/Y",
+            "3% operating margin",
+            "+1pp Y/Y"
+          ]
+        },
+        {
+          "id": "new_businesses",
+          "label": "New businesses",
+          "value": 1.168,
+          "notes": [
+            "(50%) Y/Y",
+            "(123%) operating margin",
+            "(22pp) Y/Y"
+          ]
+        },
+        {
+          "id": "intersegment_eliminations",
+          "label": "Intrasegment eliminations",
+          "value": -3.007
+        }
+      ]
+    },
+    "costs": {
+      "costOfRevenue": {
+        "id": "cost_of_revenue",
+        "label": "Cost of revenue",
+        "value": 37.83
+      },
+      "tax": {
+        "id": "tax",
+        "label": "Tax",
+        "value": 0.244
+      },
+      "operatingExpenses": {
+        "total": 7.578,
+        "items": [
+          {
+            "id": "fulfillment",
+            "label": "Fulfillment",
+            "value": 3.526
+          },
+          {
+            "id": "marketing",
+            "label": "Marketing",
+            "value": 2.317
+          },
+          {
+            "id": "rnd",
+            "label": "R&D",
+            "value": 1.153
+          },
+          {
+            "id": "ga",
+            "label": "General & admin",
+            "value": 0.499
+          },
+          {
+            "id": "other_operating",
+            "label": "Other",
+            "value": 0.083
+          }
+        ]
+      }
+    },
+    "otherIncome": {
+      "total": 0.568,
+      "items": [
+        {
+          "id": "other_income",
+          "label": "Other",
+          "value": 0.568
+        }
+      ]
+    },
+    "profit": {
+      "gross": {
+        "id": "gross_profit",
+        "label": "Gross profit",
+        "value": 8.347,
+        "notes": [
+          "18% margin",
+          "+1pp Y/Y"
+        ]
+      },
+      "operating": {
+        "id": "operating_profit",
+        "label": "Operating profit",
+        "value": 0.769,
+        "notes": [
+          "2% margin",
+          "+2pp Y/Y"
+        ]
+      },
+      "net": {
+        "id": "net_profit",
+        "label": "Net profit",
+        "value": 1.093,
+        "notes": [
+          "2% marginpp Y/Y"
+        ]
+      }
+    },
+    "i18n": {
+      "zh": {
+        "period": "2026 财年第三季度",
+        "periodNote": "",
+        "revenue": {
+          "notes": [
+            "同比 +4%"
+          ],
+          "items": [
+            {
+              "id": "jd_retail",
+              "label": "京东零售",
+              "notes": [
+                "同比 +3%",
+                "营业利润率 6%",
+                "同比 (0 个百分点)"
+              ]
+            },
+            {
+              "id": "jd_logistics",
+              "label": "京东物流",
+              "notes": [
+                "同比 +16%",
+                "营业利润率 3%",
+                "同比 +1 个百分点"
+              ]
+            },
+            {
+              "id": "new_businesses",
+              "label": "新业务",
+              "notes": [
+                "同比 (50%)",
+                "营业利润率 (123%)",
+                "同比 (22 个百分点)"
+              ]
+            },
+            {
+              "id": "intersegment_eliminations",
+              "label": "分部间抵销"
+            }
+          ]
+        },
+        "costs": {
+          "costOfRevenue": {
+            "id": "cost_of_revenue",
+            "label": "收入成本"
+          },
+          "tax": {
+            "id": "tax",
+            "label": "所得税"
+          },
+          "operatingExpenses": {
+            "items": [
+              {
+                "id": "fulfillment",
+                "label": "履约"
+              },
+              {
+                "id": "marketing",
+                "label": "营销"
+              },
+              {
+                "id": "rnd",
+                "label": "研发"
+              },
+              {
+                "id": "ga",
+                "label": "管理费用"
+              },
+              {
+                "id": "other_operating",
+                "label": "其他"
+              }
+            ]
+          }
+        },
+        "otherIncome": {
+          "items": [
+            {
+              "id": "other_income",
+              "label": "其他"
+            }
+          ]
+        },
+        "profit": {
+          "gross": {
+            "id": "gross_profit",
+            "label": "毛利润",
+            "notes": [
+              "利润率 18%",
+              "同比 +1 个百分点"
+            ]
+          },
+          "operating": {
+            "id": "operating_profit",
+            "label": "营业利润",
+            "notes": [
+              "利润率 2%",
+              "同比 +2 个百分点"
+            ]
+          },
+          "net": {
+            "id": "net_profit",
+            "label": "净利润",
+            "notes": [
+              "2%（净利率，同比缺数）"
+            ]
+          }
+        }
+      }
+    }
   }
 ]);
 })(window);
