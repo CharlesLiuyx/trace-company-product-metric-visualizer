@@ -266,7 +266,7 @@ async function verifyInBrowser(filePath) {
 
     await showDatasetByHash(page, 'apple-q2-fy26');
     const comparisonCount = await selectAllIncomeStatementPeriods(page, 'Apple');
-    assert(comparisonCount === 16, `standalone Apple fixture has ${comparisonCount} periods, expected 16`);
+    assert(comparisonCount === 17, `standalone Apple fixture has ${comparisonCount} periods, expected 17`);
     await waitForCalibratedComparison(page, comparisonCount);
     const comparisonSnapshot = await comparisonMoneyScaleSnapshot(page);
     assertComparisonMoneyScale(
