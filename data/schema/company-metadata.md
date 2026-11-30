@@ -47,7 +47,10 @@ non-empty `sourceUrls` array. Fill the other fields from reliable public
 sources; keep `founded`, `headquarters`, `fiscalYearEnd`, `website`, `ticker`,
 `exchange` and public-company `marketCap` current enough for the Company list
 sort modes ([README](../../README.md#company-list-sort-modes)) and Table display. `aliases`
-only match financial records to metadata. Never duplicate period financials
+only match financial records to metadata. `listing` records whether the company
+is still listed: `{ status: 'public' | 'acquired' | 'delisted', date, acquirer,
+sourceUrl }` (`date` and `acquirer` only when they apply); a company that left
+the market keeps its last `ticker` and `exchange` and has no `marketCap`. Never duplicate period financials
 here; latest revenue, currency, unit and net profit belong in
 [the Income Statement SSOT](income-statement.md).
 
