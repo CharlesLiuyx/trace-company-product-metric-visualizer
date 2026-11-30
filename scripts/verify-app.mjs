@@ -1066,7 +1066,7 @@ await scenario('comparison: Apple all periods preserve one monetary scale', asyn
     { timeout: 20000 }
   );
 
-  assert(expectedCount === 16, `Apple all-period regression fixture changed from 16 to ${expectedCount}`);
+  assert(expectedCount === 17, `Apple all-period regression fixture changed from 17 to ${expectedCount}`);
   assertComparisonMoneyScale(
     await comparisonMoneyScaleSnapshot(page),
     expectedCount,
