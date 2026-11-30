@@ -30,7 +30,7 @@ export async function refreshAssetWorkspace(buildId, root = rootDir) {
     const draft = await fileManifest(context.projectRoot);
     const before = new Map(oldBase.entries.map((entry) => [entry.path, entry.digest]));
     const after = new Map(current.entries.map((entry) => [entry.path, entry.digest]));
-    const generated = new Set(['index.html', 'data/dataset-manifest.js', 'data/metric-observations.js', 'data/dataset-file-metadata.js', 'data/render-baselines.json', 'data/assets/catalog.json']);
+    const generated = new Set(['index.html', 'data/dataset-manifest.js', 'data/metric-observations.js', 'data/metric-tables.js', 'data/dataset-file-metadata.js', 'data/render-baselines.json', 'data/assets/catalog.json']);
     const present = new Set(draft.entries.map((entry) => entry.path));
     for (const entry of oldBase.entries) if (!present.has(entry.path) && !generated.has(entry.path) && !isApplicationPath(entry.path)) throw new Error(`Draft deletion needs an explicit migration: ${entry.path}`);
     const owned = draft.entries.filter((entry) => before.get(entry.path) !== entry.digest && !generated.has(entry.path) && !isApplicationPath(entry.path));

@@ -11,6 +11,7 @@ import { prepareWorkspaceTools } from './workspace-tools.mjs';
 import { mergeSource, containsSsotRecords } from './workflow-merge.mjs';
 import { runWorkspace } from './asset-workflow.mjs';
 import { updateMetricCatalog } from './metric-catalog.mjs';
+import { updateMetricTables } from './metric-table.mjs';
 import { updateAssetCatalog } from './workflow-assets.mjs';
 import { verifySiteIdentity } from './site-release-identity.mjs';
 import { digestValue } from './dataset-build.mjs';
@@ -222,7 +223,7 @@ async function prepareCandidate(publishedDigest, root, options, baseHead, direct
   // `full` adds the aggregate gate and browser checks locally.
   const validation = options.full ? 'full' : 'standard';
   const validate = options.validate || (async () => {
-    await updateMetricCatalog(candidate); await updateAssetCatalog(candidate);
+    await updateMetricCatalog(candidate); await updateMetricTables(candidate); await updateAssetCatalog(candidate);
     runWorkspace(candidate, 'sync-index-datasets.mjs'); runWorkspace(candidate, 'update-dataset-file-metadata.mjs');
     if (validation === 'full') {
       runWorkspace(candidate, 'check.mjs');

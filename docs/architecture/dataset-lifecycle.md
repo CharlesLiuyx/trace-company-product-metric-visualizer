@@ -139,6 +139,7 @@ overlap, so a signal set matches at most one Adapter:
 | Income Statement | `income-statement-values`, `sankey-flow-topology` | `revenue-metric-definition`, `time-series-observations`, `metric-observations` |
 | Revenue Metric | `revenue-metric-definition`, `time-series-observations` | `income-statement-values`, `sankey-flow-topology`, `metric-observations`, `supplemental-operating-metrics` |
 | Metric Observation | `metric-observations` | every other signal |
+| Metric Table | `tabular-metric-observations` | every other signal |
 
 Income Statement optionally accepts `supplemental-operating-metrics` when the
 Source includes separate operating cards; this signal alone cannot select an
@@ -294,7 +295,7 @@ gate follows the feedback protocol in
 
 ## Input-type Adapter Seam
 
-Input type is the real extension Seam. There are already three Adapters, so
+Input type is the real extension Seam. There are already four Adapters, so
 the Seam is not hypothetical.
 
 | Adapter | authoring contribution | verification profile |
@@ -302,6 +303,7 @@ the Seam is not hypothetical.
 | Income Statement | company record, financial SSOT, Sankey View, i18n, optional icon/raster assets | data consistency, one evidence-ready render per required locale that passes the d3 gates, operator acceptance |
 | Revenue Metric | company record and revenue Metric observations with source, definition, conditions, confidence, and lineage | data/schema/source/i18n consistency and operator acceptance; no Sankey or d3 fidelity unless a later View requires it |
 | Metric Observation | company/product metric observations with exact decimal values, units/basis, and real Source anchors | data consistency and operator acceptance; no Sankey render |
+| Metric Table | one date of a many-company × many-metric table, compiled through its series definition | record, series, company and continuity checks and operator acceptance; no Sankey render |
 
 An Adapter owns classification signatures, the Source object classes and typed
 SSOT references it accepts, authored validation, its fixed Verification Plan
@@ -321,6 +323,9 @@ differs between Adapters: accepted Source media, Type Gate signature (required
 and optional signals; every other signal is forbidden), facts shape, fixed
 checklist, default review locales, rendered View, SSOT family and locations,
 index registration, authored artifacts, display-time key and review rows.
+Adapters whose facts are compiled rather than authored as objects (Metric
+Observation, Metric Table) also declare `compile(input, context)` → `{ record,
+objects }` and `afterCompile(root)`, which regenerates their viewer projection.
 Lifecycle, workflow, review and publication code read those declarations
 through the registry (`adapterFor`, `adapterRequiresRender`,
 `adapterHasSankeyView`, …) and never compare Adapter ids;
@@ -330,6 +335,14 @@ SSOT family an Adapter declares (`scripts/lib/source-objects.mjs`), so a new
 family needs its typed `ssotRef` form and reconciliation before the Adapter can
 register. Source media (extensions, classification protocol, reference role)
 are registered once in `scripts/lib/source-media.mjs`.
+
+The Metric Table history before its first screenshot Source (weekly comps
+2020-06 … 2026-05) was not read from a Source in this repository: a one-time
+seed (`scripts/import-metric-table-seed.mjs`) wrote two records from a reviewed,
+machine-local transcription, with every repaired cell listed under
+`corrections`. The seed records, the series definition and the company records
+they need entered the canonical tree as contributions of the first Metric Table
+Build; later weeks enter only through Builds.
 
 ## Hashes, time, and invalidation
 

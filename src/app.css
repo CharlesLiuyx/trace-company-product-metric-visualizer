@@ -1533,3 +1533,39 @@ button.period-year-name:focus-visible {
 .metric-library th { position: sticky; top: 0; background: var(--bg); }
 .metric-library td { min-width: 72px; overflow-wrap: anywhere; font-variant-numeric: tabular-nums; }
 .metric-library details p { white-space: pre-wrap; max-width: 320px; }
+
+/* Metric Table family (metric-table.js): trend axis pickers and the
+ * cross-section table of every company on one date. */
+.metric-table-controls {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px;
+  padding: 2px 2px 8px;
+  color: var(--muted);
+  font-size: 11px;
+}
+.metric-table-controls select {
+  margin-left: 4px;
+  max-width: 240px;
+  font: inherit;
+  color: var(--text-strong);
+}
+.metric-table-note {
+  margin: 6px 2px 0;
+  color: var(--muted);
+  font-size: 10.5px;
+  line-height: 1.4;
+}
+/* The cross-section is wider than the panel, and .table-view clips x overflow:
+ * the wrap scrolls both ways so the sticky header and company column stay put. */
+#metricTableSection:not([hidden]) { display: flex; flex-direction: column; height: 100%; }
+#metricTableSection .table-wrap { flex: 1 1 auto; min-height: 0; overflow: auto; overscroll-behavior: contain; }
+#metricTableGrid th:first-child, #metricTableGrid td:first-child { position: sticky; left: 0; z-index: 1; background: var(--table-bg); }
+#metricTableGrid thead th:first-child { z-index: 3; background: var(--table-head); }
+#metricTableGrid tbody tr.active-row td:first-child { background: var(--table-active); }
+#metricTableGrid { --table-row-height: auto; table-layout: auto; width: max-content; min-width: 100%; }
+#metricTableGrid th, #metricTableGrid td { white-space: nowrap; padding: 5px 8px; }
+#metricTableGrid tbody tr td { height: auto; max-height: none; }
+.metric-table-sort {
+  border: 0; padding: 0; background: none;
+  font: inherit; color: inherit; cursor: pointer; text-align: right;
+}
+.metric-table-noted { text-decoration: underline dotted var(--muted); }

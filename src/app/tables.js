@@ -318,6 +318,10 @@ function renderDataTable(table, columns, rows, emptyText, targetWidth = 0) {
 }
 function renderTables() {
   const kind = activeTableKind();
+  if (kind === 'metricTable') {
+    if (runtimeData.ready({ family: 'metricTables' })) renderMetricTableCrossSection();
+    return;
+  }
   if (!runtimeData.ready({ family: kind })) return;
   const companies = kind === 'company' ? companyRows() : [];
   const statements = kind === 'statement' ? statementRows() : [];
@@ -412,7 +416,7 @@ function fastScrollTo(top, duration = 90, scrollRoot = tableView) {
   requestAnimationFrame(tick);
 }
 function scrollActiveTableRow(kind = 'statement') {
-  if (state.viewMode !== 'table') return;
+  if (state.viewMode !== 'table' || kind === 'metricTable') return;
   requestAnimationFrame(() => {
     requestAnimationFrame(() => {
       const targetInfo = virtualTableTarget(kind);

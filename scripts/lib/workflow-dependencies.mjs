@@ -8,6 +8,7 @@ import vm from 'node:vm';
 import { bytesDigest, digestReadPath, filesUnder, inside } from './workflow-files.mjs';
 import { digestValue } from './dataset-build.mjs';
 import { PROJECT_FONT_FAMILIES, fontPackageRelativePath } from './local-fonts.mjs';
+import { readMetricTableRecords } from './metric-table.mjs';
 
 export const ARTIFACT_MANIFEST_PROTOCOL = 'artifact-manifest/v1';
 // Historical isolated Sankey Builds froze three stages with evidence-bound
@@ -23,7 +24,9 @@ export async function loadWorkspaceData(root) {
   const html = await readFile(readInside(root, 'index.html'), 'utf8');
   const scripts = ['src/icons.js', ...ssots.filter((file) => file.endsWith('.js')), 'data/revenue-metrics.js', 'data/metric-observations.js', 'data/dataset-file-metadata.js', ...Array.from(html.matchAll(/<script src="(data\/datasets\/[^"<>]+)"/g), (match) => match[1])];
   for (const script of scripts) if (existsSync(readInside(root, script))) vm.runInContext(await readFile(readInside(root, script), 'utf8'), context, { filename: script, timeout: 5000 });
-  return { context, records: context.INCOME_STATEMENT_SSOT?.records || [], companies: context.COMPANY_METADATA?.companies || [], revenueRecords: context.REVENUE_METRIC_SSOT?.records || [], metricRecords: context.METRIC_OBSERVATIONS || [], datasets: context.DATASETS || [] };
+  // Metric tables are plain JSON records; read them whole rather than through the viewer projection.
+  const metricTableRecords = await readMetricTableRecords(root);
+  return { context, records: context.INCOME_STATEMENT_SSOT?.records || [], companies: context.COMPANY_METADATA?.companies || [], revenueRecords: context.REVENUE_METRIC_SSOT?.records || [], metricRecords: context.METRIC_OBSERVATIONS || [], metricTableRecords, datasets: context.DATASETS || [] };
 }
 async function datasetAt(root, key, loaded) {
   const adapter = `data/datasets/${key}.js`;
@@ -98,7 +101,7 @@ export async function deriveArtifactManifest(build, root, { writeProjection = tr
     text: digestValue({ dataDigest, structure, labels: dataset?.layout?.labels, i18n: dataset?.i18n, tools: toolInputs }),
     'polish-l10n': digestValue({ contribution, artifacts }),
   };
-  const value = { protocol: ARTIFACT_MANIFEST_PROTOCOL, key: build.key, artifacts: artifacts.sort((a, b) => a.path.localeCompare(b.path)), scopes, globalProjections: ['index.html', 'data/dataset-manifest.js', 'data/metric-observations.js', 'data/dataset-file-metadata.js', 'data/render-baselines.json'] };
+  const value = { protocol: ARTIFACT_MANIFEST_PROTOCOL, key: build.key, artifacts: artifacts.sort((a, b) => a.path.localeCompare(b.path)), scopes, globalProjections: ['index.html', 'data/dataset-manifest.js', 'data/metric-observations.js', 'data/metric-tables.js', 'data/dataset-file-metadata.js', 'data/render-baselines.json'] };
   return { manifest: { ...value, digest: digestValue(value) }, loaded };
 }
 export function nextCheckpoint(manifest, checkpoints = []) {

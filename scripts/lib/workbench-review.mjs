@@ -10,7 +10,7 @@ import { mergeSource } from './workflow-merge.mjs';
 import { applicationManifest } from './workflow-application.mjs';
 import { readSemanticContribution } from './workflow-dependencies.mjs';
 
-const GENERATED = new Set(['data/dataset-manifest.js', 'data/metric-observations.js', 'data/dataset-file-metadata.js', 'data/render-baselines.json', 'data/assets/catalog.json']);
+const GENERATED = new Set(['data/dataset-manifest.js', 'data/metric-observations.js', 'data/metric-tables.js', 'data/dataset-file-metadata.js', 'data/render-baselines.json', 'data/assets/catalog.json']);
 // Asset-folder Markdown (README, model-validation records) documents crops but
 // is never loaded by the viewer, so another draft's note cannot change a render.
 const isAssetDocumentation = (file) => file.startsWith('data/assets/') && file.endsWith('.md');

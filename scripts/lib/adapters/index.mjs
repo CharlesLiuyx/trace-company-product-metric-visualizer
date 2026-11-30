@@ -11,7 +11,10 @@
 //   signature            Type Gate signals: `required` selects it, `optional` may
 //                        be added; every other signal is forbidden
 //   facts                how source-facts/v1 compile into source objects:
-//                        'flat-objects' (authored objects[]) or 'metric-observations'
+//                        'flat-objects' (authored objects[]), or a compiled shape
+//                        ('metric-observations', 'metric-table') with
+//   compile(input, ctx)  facts → { record, objects }; ctx = { key, source, text, root }
+//   afterCompile(root)   regenerates the Adapter's viewer projection
 //   checklist            fixed VerificationPlan check ids
 //   requiredLocales      default review locales
 //   view                 rendered View family that owns node faces and render
@@ -28,8 +31,9 @@
 import incomeStatement from './income-statement.mjs';
 import revenueMetric from './revenue-metric.mjs';
 import metricObservation from './metric-observation.mjs';
+import metricTable from './metric-table.mjs';
 
-const ADAPTER_MODULES = Object.freeze([incomeStatement, revenueMetric, metricObservation]);
+const ADAPTER_MODULES = Object.freeze([incomeStatement, revenueMetric, metricObservation, metricTable]);
 
 export const ADAPTER_REGISTRY = Object.freeze(Object.fromEntries(ADAPTER_MODULES.map((adapter) => [adapter.id, adapter])));
 export const DATASET_ADAPTERS = Object.freeze(ADAPTER_MODULES.map((adapter) => adapter.id));

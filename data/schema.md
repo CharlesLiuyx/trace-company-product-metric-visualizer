@@ -11,6 +11,7 @@ every Adapter shares. Each family's fields live in exactly one file under
 | [operating-metrics.md](schema/operating-metrics.md) | supplemental `operatingMetrics` cards on an Income Statement record and their View mirror |
 | [revenue-metric.md](schema/revenue-metric.md) | Revenue Metric SSOT `data/revenue-metrics.js` |
 | [metric-observation.md](schema/metric-observation.md) | `metric-observations/v1` records |
+| [metric-table.md](schema/metric-table.md) | Metric Table series definitions and `metric-table/v1` records in `data/metric-tables/` (many companies × many metrics on one date) |
 | [company-metadata.md](schema/company-metadata.md) | company metadata `data/company-metadata/<company-key>.js` and the `data/products.js` catalog |
 
 How a Source is modeled into these fields is owned by

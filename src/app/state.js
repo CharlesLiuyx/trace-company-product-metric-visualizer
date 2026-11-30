@@ -40,11 +40,12 @@ const SIDEBAR_MIN = 220;
 const SIDEBAR_MAX = 560;
 const SIDEBAR_DEFAULT = 282;
 const DESKTOP_BREAKPOINT = 900;
-const METRIC_MODES = ['companyInfo', 'incomeStatement', 'revenue'];
+const METRIC_MODES = ['companyInfo', 'incomeStatement', 'revenue', 'metricTable'];
 const METRIC_MODE_LABEL_KEYS = {
   companyInfo: 'metricCompanyInfo',
   incomeStatement: 'metricIncomeStatement',
   revenue: 'metricRevenue',
+  metricTable: 'metricMetricTable',
 };
 const VIEW_MODES = ['sankey', 'trend', 'table'];
 
@@ -139,6 +140,12 @@ const financialRecords = traceCatalog.financialRecords;
 const financialRecordByKey = traceCatalog.financialRecordByKey;
 const companyMetadata = traceCatalog.companyMetadata;
 const companyMetadataByName = traceCatalog.companyMetadataByName;
+// Companies with Metric Table rows, from the small index that ships with the
+// catalog (the rows themselves load with the metricTables family).
+const metricTableCompanies = new Set((window.METRIC_TABLE_INDEX || []).flatMap((series) => series.subjects)
+  .map((key) => companyMetadata.find((company) => company.key === key)?.name)
+  .filter(Boolean));
+const metricTableGroups = groups.filter((group) => metricTableCompanies.has(group.company));
 
 const defaultIndex = sets.findIndex((d) => d.key === 'salesforce-q1-fy27');
 function datasetKeyFromHash() {
@@ -170,6 +177,7 @@ function clearDatasetHash() {
 function companyGroupsForMetric(mode) {
   if (mode === 'incomeStatement') return statementGroups;
   if (mode === 'revenue') return revenueGroups;
+  if (mode === 'metricTable') return metricTableGroups;
   return groups;
 }
 function metricGroupForCompany(company, mode = state?.metricMode) {
@@ -178,6 +186,7 @@ function metricGroupForCompany(company, mode = state?.metricMode) {
 function hasCompanyMetricData(company, mode) {
   if (mode === 'incomeStatement') return Boolean(metricGroupForCompany(company, mode)?.records?.length);
   if (mode === 'revenue') return Boolean(metricGroupForCompany(company, mode)?.revenueRecords?.length);
+  if (mode === 'metricTable') return metricTableCompanies.has(company);
   return Boolean(groups.find((group) => group.company === company));
 }
 function uniqueCompanies(companies = []) {
@@ -222,16 +231,17 @@ function bestMetricModeForCompany(company, preferredMode = state?.metricMode) {
   if (preferredMode !== 'companyInfo' && hasCompanyMetricData(company, preferredMode)) return preferredMode;
   if (hasCompanyMetricData(company, 'incomeStatement')) return 'incomeStatement';
   if (hasCompanyMetricData(company, 'revenue')) return 'revenue';
+  if (hasCompanyMetricData(company, 'metricTable')) return 'metricTable';
   return 'companyInfo';
 }
 function defaultViewModeForMetric(mode) {
   if (mode === 'companyInfo') return 'table';
-  if (mode === 'revenue') return 'trend';
+  if (mode === 'revenue' || mode === 'metricTable') return 'trend';
   return 'sankey';
 }
 function allowedViewModesForMetric(mode) {
   if (mode === 'companyInfo') return ['table'];
-  if (mode === 'revenue') return ['trend', 'table'];
+  if (mode === 'revenue' || mode === 'metricTable') return ['trend', 'table'];
   return ['sankey', 'table'];
 }
 function normalizeViewModeForMetric(mode, viewModeValue) {
@@ -401,6 +411,7 @@ function viewDataRequirement() {
   // Single-company tables deliberately show every company, not just the
   // active row. Family chunks keep that global surface complete.
   if (isRevenueMetric()) return { family: 'revenue' };
+  if (isMetricTableMetric()) return { family: 'metricTables' };
   return state.viewMode === 'table'
     ? { family: activeTableKind() }
     : { companies: scopeCompanies() };

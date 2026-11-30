@@ -174,6 +174,7 @@ scripts, and a hand-rolled d3-sankey engine.
 | `src/app/company-panel.js` · `period-panel.js` | company list, sort menu, multi-select · period tree, timeline, multi-select |
 | `src/app/tables.js` · `trend.js` · `sankey.js` | virtualized tables · revenue trend charts · sankey single/comparison orchestration, fail-closed scale presentation + `draw()` |
 | `src/app/comparison-zoom.js` · `comparison-metric-trend.js` | comparison canvas zoom gestures with a connected SVG-free browser-geometry resolver · node/link metric trend panel |
+| `src/app/metric-table.js` | Metric Table family: company trend of series metrics and the cross-section table of one date |
 | `src/app/metric-library.js` | General observations, source inspection, search and exact JSON export |
 | `src/app/exports.js` · `main.js` | SVG/PNG/CSV downloads · global wiring + boot (loads last) |
 | `src/comparison-scale.js`   | Deep Comparison Visual Scale Module: validates renderer anchor geometry against Metric SSOT revenue lineage + money dimensions and produces one group-atomic USD normalization plan |

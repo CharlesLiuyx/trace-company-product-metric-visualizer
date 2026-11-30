@@ -57,10 +57,11 @@ Metric 是 Trace 最重要的关注点。一个有效 Metric 必须完整描述�
 - 来源：至少来自一个可追溯 Source，或来自可追溯观测的推理结果；
 - 置信度：说明当前系统对该值的可信程度。
 
-当前项目实现了三个 Adapter（Metric 家族）：Income Statement（收入、成本、毛利、
+当前项目实现了四个 Adapter（Metric 家族）：Income Statement（收入、成本、毛利、
 运营利润、税、净利润等结构化指标）、Revenue Metric（多期收入/ARR 观测、条件、
-事件、来源与置信度）与 Metric Observation（图片或文字中的通用公司/产品指标，
-见第 7 节）。
+事件、来源与置信度）、Metric Observation（图片或文字中的通用公司/产品指标，
+见第 7 节）与 Metric Table（同一日期多家公司 × 多个指标的表格，如每周 SaaS
+上市公司对标表，见第 7 节）。
 
 ### Source
 
@@ -199,6 +200,7 @@ InputFile {
 | Product | `data/products.js` 是一等实体 SSOT 占位；当前暂无 Product 记录，已有产品/业务线多以收入项、图标资产间接出现 |
 | Metric / Income Statement | `data/income-statements/<company-key>.js` 是纯财务 SSOT |
 | Metric / Revenue | `data/revenue-metrics.js` 是收入家族纯 Metric SSOT（多期观测），受 `verify:ssot`/`verify:i18n` 校验 |
+| Metric / Metric Table | `data/metric-tables/series/<id>.json` 定义系列的指标口径、表头与公司名；`data/metric-tables/<key>.json` 每个来源一条记录；`data/metric-tables.js` 为生成的查看器投影，受 `verify:metric-tables` 校验 |
 | Metric View Adapter | `data/datasets/<dataset-key>.js` 保存 Sankey 节点、链接与布局 |
 | Trace Domain Catalog | `src/trace-domain.js` 将现有 SSOT 和 View Adapter 规整成 UI 可消费的目录模型 |
 | View / Sankey | `src/sankey-engine.js` |

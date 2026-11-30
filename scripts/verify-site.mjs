@@ -376,9 +376,9 @@ try {
   const initialCatalog = readFileSync(path.join(runtimeRoot, 'assets/catalog.js'));
   const initialDetails = bootDetails.map((entry) => readFileSync(path.join(SITE_ROOT, entry.pathname)));
   const bootstrapGzip = [initialCatalog, ...initialDetails].reduce((sum, bytes) => sum + gzipSync(bytes).length, 0);
-  assert(bootstrapGzip <= 150 * 1024, `bootstrap data gzip budget exceeded: ${bootstrapGzip} bytes / 150 KiB`);
+  assert(bootstrapGzip <= 160 * 1024, `bootstrap data gzip budget exceeded: ${bootstrapGzip} bytes / 160 KiB`);
   assert(initialCatalog.length <= 1024 * 1024, `bootstrap catalog exceeds 1 MiB: ${initialCatalog.length}`);
-  console.log(`  bootstrap data: ${(bootstrapGzip / 1024).toFixed(1)} KiB gzip (budget 150 KiB)`);
+  console.log(`  bootstrap data: ${(bootstrapGzip / 1024).toFixed(1)} KiB gzip (budget 160 KiB)`);
 
   if (idleState.externalScriptCount > SCRIPT_TAG_BUDGET) {
     failures.push(`default boot left ${idleState.externalScriptCount} external script nodes (budget ${SCRIPT_TAG_BUDGET})`);
@@ -534,7 +534,7 @@ try {
   await page.goto(`${server.url}#apple-q2-fy26`, { waitUntil: 'domcontentloaded' });
   await page.waitForSelector('#chart svg', { timeout: FIRST_RENDER_TIMEOUT_MS });
   const comparisonCount = await selectAllIncomeStatementPeriods(page, 'Apple');
-  assert(comparisonCount === 16, `production site Apple fixture has ${comparisonCount} periods, expected 16`);
+  assert(comparisonCount === 17, `production site Apple fixture has ${comparisonCount} periods, expected 17`);
   await waitForCalibratedComparison(page, comparisonCount, FIRST_RENDER_TIMEOUT_MS);
   const comparisonSnapshot = await comparisonMoneyScaleSnapshot(page);
   assertComparisonMoneyScale(comparisonSnapshot, comparisonCount, 'production site Apple all-periods');

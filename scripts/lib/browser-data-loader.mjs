@@ -19,6 +19,7 @@ export function loadBrowserData({ runtime = [], datasetScripts = null } = {}) {
     ...listScripts(INCOME_STATEMENT_SCRIPT_DIR),
     'data/revenue-metrics.js',
     'data/metric-observations.js',
+    'data/metric-tables.js',
     ...listScripts(COMPANY_METADATA_SCRIPT_DIR),
     ...(datasetScripts ?? registeredDatasetScripts()),
   ]);
@@ -30,6 +31,7 @@ export function loadBrowserData({ runtime = [], datasetScripts = null } = {}) {
     datasets: context.DATASETS || [],
     records: context.INCOME_STATEMENT_SSOT?.records || [],
     metricRecords: context.METRIC_OBSERVATIONS || [],
+    metricTableRecords: context.METRIC_TABLES?.records || [],
     revenueRecords: context.REVENUE_METRIC_SSOT?.records || [],
     companies: context.COMPANY_METADATA?.companies || [],
   };

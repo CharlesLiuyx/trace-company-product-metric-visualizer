@@ -17,9 +17,13 @@ function isIncomeStatementMetric() {
 function isRevenueMetric() {
   return state.metricMode === 'revenue';
 }
+function isMetricTableMetric() {
+  return state.metricMode === 'metricTable';
+}
 function activeTableKind() {
   if (isCompanyInfoMetric()) return 'company';
   if (isRevenueMetric()) return 'revenue';
+  if (isMetricTableMetric()) return 'metricTable';
   return 'statement';
 }
 

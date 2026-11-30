@@ -5,6 +5,15 @@
 function renderActiveSummary() {
   const record = currentRecord();
   actionTitle.removeAttribute('title');
+  if (isMetricTableMetric()) {
+    const index = (window.METRIC_TABLE_INDEX || [])[0];
+    actionTitle.textContent = [
+      t('metricMetricTable'),
+      isMultiCompanyScope() ? t('comparisonScopeSummary', { count: scopeCompanies().length }) : displayCompanyName(state.company),
+      index?.dates?.length ? index.dates.join(' → ') : '',
+    ].filter(Boolean).join(' · ');
+    return;
+  }
   if (isMultiCompanyScope()) {
     const count = scopeCompanies().length;
     if (isCompanyInfoMetric()) {
@@ -122,13 +131,14 @@ function syncMetricModeControls() {
   app.classList.toggle('metric-company-info', isCompanyInfoMetric());
   app.classList.toggle('metric-income-statement', isIncomeStatementMetric());
   app.classList.toggle('metric-revenue', isRevenueMetric());
+  app.classList.toggle('metric-table', isMetricTableMetric());
   periodSection.hidden = !isIncomeStatementMetric();
   renderMetricModeButtons(metricModesForScope());
 }
 function syncViewModeControls() {
   state.viewMode = normalizeViewModeForMetric(state.metricMode, state.viewMode);
   const isSankey = isIncomeStatementMetric() && state.viewMode === 'sankey';
-  const isTrend = isRevenueMetric() && state.viewMode === 'trend';
+  const isTrend = (isRevenueMetric() || isMetricTableMetric()) && state.viewMode === 'trend';
   const isTable = state.viewMode === 'table';
   sankeyView.hidden = !isSankey;
   trendView.hidden = !isTrend;
@@ -136,6 +146,7 @@ function syncViewModeControls() {
   companiesTableSection.hidden = !(isTable && isCompanyInfoMetric());
   statementsTableSection.hidden = !(isTable && isIncomeStatementMetric());
   revenueTableSection.hidden = !(isTable && isRevenueMetric());
+  document.getElementById('metricTableSection').hidden = !(isTable && isMetricTableMetric());
   sankeyActions.hidden = !isSankey;
   tableActions.hidden = !isTable;
   companiesCsvBtn.hidden = !isTable || !isCompanyInfoMetric();

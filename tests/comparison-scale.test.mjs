@@ -771,6 +771,8 @@ test('Apple all-period regression proves raw layout.scale is not a comparison sc
   const financialByKey = new Map(records.map((record) => [record.key, record]));
   const appleEntries = datasets
     .filter((dataset) => financialByKey.get(dataset.key)?.company === 'Apple')
+    // The regression is about raw layout.scale; fixed-node Apple periods without one stay out.
+    .filter((dataset) => Number.isFinite(Number(dataset.layout?.scale)))
     .map((dataset) => ({ dataset, financial: financialByKey.get(dataset.key) }));
   assert.equal(appleEntries.length, 16);
 

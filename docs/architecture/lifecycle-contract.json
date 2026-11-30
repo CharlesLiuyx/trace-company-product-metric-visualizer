@@ -15,6 +15,7 @@
     "sourceFacts": "source-facts/v1",
     "textSourceClassification": "source-classification/v2",
     "metricObservations": "metric-observations/v1",
+    "metricTables": "metric-table/v1",
     "artifactManifest": "artifact-manifest/v1",
     "checkpoint": "fidelity-checkpoints/v1",
     "reviewCandidate": "review-candidate/v1",
@@ -113,7 +114,8 @@
   "adapters": [
     "income-statement",
     "revenue-metric",
-    "metric-observation"
+    "metric-observation",
+    "metric-table"
   ],
   "sourceClassification": {
     "reviewMethod": "full-source-type-gate",
@@ -123,6 +125,7 @@
       "revenue-metric-definition",
       "time-series-observations",
       "metric-observations",
+      "tabular-metric-observations",
       "supplemental-operating-metrics"
     ],
     "requiredBeforeFreshRecordIntake": true,

@@ -15,6 +15,7 @@ import { showAsset } from './asset-workflow.mjs';
 import { composeReviewData, bindReviewMembers, assertReviewMembersFresh, reviewTasks } from './workbench-review.mjs';
 import { createPreviewManifest } from './workbench-manifest.mjs';
 import { updateMetricCatalog } from './metric-catalog.mjs';
+import { updateMetricTables } from './metric-table.mjs';
 import { sweepStaleWorkbenchRecords } from './workbench-records.mjs';
 
 const exec = promisify(execFile);
@@ -181,6 +182,7 @@ export async function startWorkbench({ root = rootDir, port = 8000, build = run,
       await copyPhase(() => prepareWorkspaceTools(root, snapshot, { runtimeOnly: true }));
       if (members.length) {
         await updateMetricCatalog(snapshot);
+        await updateMetricTables(snapshot);
         await run(path.join(snapshot, 'scripts/sync-index-datasets.mjs'), [], snapshot);
       }
       await build(path.join(snapshot, 'scripts/build-site.mjs'), ['--root', snapshot, '--out', target, '--cache', path.join(path.dirname(target), 'cache')], snapshot);

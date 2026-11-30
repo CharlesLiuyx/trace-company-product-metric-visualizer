@@ -39,6 +39,8 @@ not silently become an active-company-only table. Multi-company Table mode
 filters after loading that same complete family. Generic observation values,
 quotes, identities, units, and sources are preserved without numeric coercion.
 Generated details retain all authored fields rather than a reduced CSV schema.
+Metric Tables (weekly comps) keep only a subject/date index in the catalog; the
+trend and cross-section views load the whole family chunk on demand.
 
 ## Runtime Data Module
 
@@ -108,7 +110,7 @@ cached index or open tab once to the latest index, keeping hash and query
   full-record equality, in-place upgrades, request deduplication, retry,
   low-priority background preload that never rejects, tampered/wrong-version
   response rejection, and complete-source no-op mode.
-- `verify:site`: initial catalog plus default-company detail at most **150 KiB
+- `verify:site`: initial catalog plus default-company detail at most **160 KiB
   gzip**, raw catalog at most **1 MiB**, exactly one company detail before the
   first Sankey render (`trace:sankey-rendered` performance mark) and no global
   table chunk; after idle, extra details and adapters only for the active

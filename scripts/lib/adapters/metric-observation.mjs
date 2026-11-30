@@ -13,6 +13,9 @@ export default Object.freeze({
     optional: Object.freeze([]),
   }),
   facts: 'metric-observations',
+  // Loaded on use: metric-source imports source-objects, which imports this registry.
+  compile: async (input, { key, source, text }) => (await import('../metric-source.mjs')).compileMetricFacts(input, { key, source, text }),
+  afterCompile: async (root) => (await import('../metric-catalog.mjs')).updateMetricCatalog(root),
   checklist: Object.freeze(['data-consistency', 'human-review']),
   requiredLocales: Object.freeze(['en']),
   view: null,

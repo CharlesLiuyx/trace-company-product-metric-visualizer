@@ -9,7 +9,9 @@
 文件名，含扩展名）。该任务只读 `docs/asset-workflow.md` §1–§4 与 §9（操作员推进到
 后续阶段时再读相应节）、`docs/dynamic-dataset-workflow.md`、该 Adapter 的 `data/schema/`
 文件（利润表：`income-statement.md` 与 `sankey-adapter.md`，facts 含
-`supplemental-operating-metrics` 时加 `operating-metrics.md`），以及一个同 Adapter 的已发布
+`supplemental-operating-metrics` 时加 `operating-metrics.md`；对标表：`metric-table.md`、
+`data/metric-tables/series/` 中的系列文件与
+`docs/examples/source-facts.metric-table.example.json`），以及一个同 Adapter 的已发布
 数据集。门槛失败时读 `docs/fidelity-loop-rules.md` §2；编写可 Hover 引导线时读
 `CONTEXT.md` 的 "Renderer-owned semantics" 节。不加载 `CONTEXT.md` 其余部分与
 `docs/architecture/`。每个步骤、检查边界、批准与交接都由 `docs/asset-workflow.md` 拥有；
@@ -82,6 +84,10 @@ workspace 中工作，携带 owner 与 generation（`docs/local-environments.md`
 - 领域规范化在 `src/trace-domain.js`；中文数据在 `src/i18n-dictionaries.js`。`src/app/`
   是共享同一作用域的有序经典脚本（顺序见 `index.html`，模块图见 `README.md`）；代码放入
   所属模块。`verify:app-globals` 强制加载顺序与重复声明检查。
+- 对标表（同一日期多家公司 × 多个指标，如每周 SaaS 对标表）存放在
+  `data/metric-tables/`：系列定义加每个来源一个 JSON 记录；生成的
+  `data/metric-tables.js` 是查看器投影（`pnpm update:metric-tables`，由
+  `verify:metric-tables` 检查）。
 - 输入类型 Adapter 是 `scripts/lib/adapters/` 下的模块；工作流代码只通过该注册表读取
   Adapter 行为，不比较 Adapter id（`tests/adapter-seam.test.mjs` 守卫）。来源媒介在
   `scripts/lib/source-media.mjs` 注册。

@@ -1,0 +1,175 @@
+{
+  "protocol": "source-facts/v1",
+  "signals": [
+    "tabular-metric-observations"
+  ],
+  "series": "us-saas-comps-weekly",
+  "date": "2026-06-05",
+  "table": {
+    "columns": [
+      [
+        "Valuation",
+        "Market Cap"
+      ],
+      [
+        "Valuation",
+        "EV"
+      ],
+      [
+        "Rev Multiple",
+        "LTM"
+      ],
+      [
+        "Rev Multiple",
+        "NTM"
+      ],
+      [
+        "Rev Multiple",
+        "2027"
+      ],
+      [
+        "FCF Multiple",
+        "LTM"
+      ],
+      [
+        "FCF Multiple",
+        "NTM"
+      ],
+      [
+        "Rev Growth",
+        "LTM"
+      ],
+      [
+        "Rev Growth",
+        "NTM"
+      ],
+      [
+        "LTM Revenue"
+      ],
+      [
+        "Gross Margin"
+      ],
+      [
+        "Operating Margin"
+      ],
+      [
+        "FCF Margin",
+        "LTM"
+      ],
+      [
+        "FCF Margin",
+        "NTM"
+      ],
+      [
+        "Rule of 40",
+        "LTM"
+      ],
+      [
+        "Rule of 40",
+        "NTM"
+      ],
+      [
+        "LTM Operating Expenses % Rev",
+        "S&M"
+      ],
+      [
+        "LTM Operating Expenses % Rev",
+        "R&D"
+      ],
+      [
+        "LTM Operating Expenses % Rev",
+        "G&A"
+      ],
+      [
+        "LTM Operating Expenses % Rev",
+        "SBC"
+      ],
+      [
+        "Net Expansion"
+      ],
+      [
+        "GM Adj. Payback"
+      ],
+      [
+        "Share Price Performance",
+        "Current"
+      ],
+      [
+        "Share Price Performance",
+        "% Week"
+      ],
+      [
+        "Share Price Performance",
+        "% 30 Days"
+      ],
+      [
+        "Share Price Performance",
+        "YTD"
+      ]
+    ],
+    "rows": [
+      [
+        "Palantir",
+        "$339,699",
+        "$331,991",
+        "63.5x",
+        "39.2x",
+        "29.9x",
+        "123x",
+        "71x",
+        "68%",
+        "62%",
+        "$5,224",
+        "84%",
+        "38%",
+        "51%",
+        "55%",
+        "119%",
+        "117%",
+        "22%",
+        "11%",
+        "13%",
+        "14%",
+        "NA",
+        "NA",
+        "$142",
+        "(1%)",
+        "4%",
+        "(20%)"
+      ],
+      [
+        "Cloudflare",
+        "$94,955",
+        "$94,316",
+        "40.5x",
+        "31.6x",
+        "26.4x",
+        "323x",
+        "245x",
+        "32%",
+        "28%",
+        "$2,329",
+        "73%",
+        "(9%)",
+        "13%",
+        "13%",
+        "44%",
+        "41%",
+        "42%",
+        "24%",
+        "17%",
+        "20%",
+        "118%",
+        "42 Months",
+        "$269",
+        "18%",
+        "10%",
+        "36%"
+      ]
+    ]
+  },
+  "questions": [],
+  "aggregateRows": [
+    "Overall Median"
+  ]
+}

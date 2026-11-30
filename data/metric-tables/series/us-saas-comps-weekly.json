@@ -1,0 +1,687 @@
+{
+  "protocol": "metric-table-series/v1",
+  "id": "us-saas-comps-weekly",
+  "name": "US public SaaS comps (weekly)",
+  "publisher": {
+    "name": "Clouded Judgement",
+    "author": "Jamin Ball",
+    "url": "https://cloudedjudgement.substack.com/"
+  },
+  "subjectType": "company",
+  "timeGrain": "week",
+  "basis": "Third-party weekly compilation of public SaaS companies; values as printed by the publisher (money rounded to USD millions, percents to whole points, multiples to 0.1x).",
+  "aggregateRows": [
+    "Overall Average",
+    "Overall Median",
+    "Hyper Growth Median",
+    "High Growth Median",
+    "Mid Growth Median",
+    "Low Growth Median",
+    "25th Percentile",
+    "75th Percentile",
+    "90th Percentile"
+  ],
+  "checks": {
+    "evRevenueIdentity": {
+      "ev": "enterprise_value",
+      "revenue": "ltm_revenue",
+      "multiple": "ev_ltm_revenue"
+    },
+    "ruleOf40": [
+      {
+        "total": "rule_of_40_ltm",
+        "parts": [
+          "revenue_growth_ltm",
+          "fcf_margin_ltm"
+        ],
+        "from": "2021-01-01"
+      },
+      {
+        "total": "rule_of_40_ntm",
+        "parts": [
+          "revenue_growth_ntm",
+          "fcf_margin_ntm"
+        ]
+      }
+    ],
+    "weekOverWeek": {
+      "marketCap": "market_cap",
+      "enterpriseValue": "enterprise_value",
+      "price": "share_price",
+      "priceChangeWeek": "price_change_week",
+      "revenue": "ltm_revenue"
+    }
+  },
+  "metrics": [
+    {
+      "id": "market_cap",
+      "name": "Market cap",
+      "header": [
+        "Valuation",
+        "Market Cap"
+      ],
+      "kind": "money",
+      "unit": "M",
+      "currency": "USD",
+      "definition": "Equity market capitalization on the snapshot date, USD millions.",
+      "i18n": {
+        "zh": {
+          "name": "市值",
+          "group": "估值",
+          "definition": "快照日的股权市值，单位百万美元。"
+        }
+      },
+      "group": "Valuation"
+    },
+    {
+      "id": "enterprise_value",
+      "name": "Enterprise value",
+      "header": [
+        "Valuation",
+        "EV"
+      ],
+      "kind": "money",
+      "unit": "M",
+      "currency": "USD",
+      "definition": "Market cap plus debt minus cash, USD millions.",
+      "i18n": {
+        "zh": {
+          "name": "企业价值",
+          "group": "估值",
+          "definition": "市值加债务减现金，单位百万美元。"
+        }
+      },
+      "group": "Valuation"
+    },
+    {
+      "id": "ev_ltm_revenue",
+      "name": "EV / LTM revenue",
+      "header": [
+        "Rev Multiple",
+        "LTM"
+      ],
+      "kind": "multiple",
+      "unit": "x",
+      "currency": null,
+      "definition": "Enterprise value divided by last-twelve-months revenue.",
+      "i18n": {
+        "zh": {
+          "name": "EV / 过去十二个月营收",
+          "group": "营收倍数",
+          "definition": "企业价值除以过去十二个月营收。"
+        }
+      },
+      "group": "Rev Multiple"
+    },
+    {
+      "id": "ev_ntm_revenue",
+      "name": "EV / NTM revenue",
+      "header": [
+        "Rev Multiple",
+        "NTM"
+      ],
+      "kind": "multiple",
+      "unit": "x",
+      "currency": null,
+      "definition": "Enterprise value divided by consensus next-twelve-months revenue.",
+      "i18n": {
+        "zh": {
+          "name": "EV / 未来十二个月营收",
+          "group": "营收倍数",
+          "definition": "企业价值除以一致预期的未来十二个月营收。"
+        }
+      },
+      "group": "Rev Multiple"
+    },
+    {
+      "id": "ev_next_fy_revenue",
+      "name": "EV / next fiscal year revenue",
+      "header": [
+        "Rev Multiple",
+        "<year>"
+      ],
+      "kind": "multiple",
+      "unit": "x",
+      "currency": null,
+      "definition": "Enterprise value divided by consensus revenue for the fiscal year printed in the column header.",
+      "i18n": {
+        "zh": {
+          "name": "EV / 下一财年营收",
+          "group": "营收倍数",
+          "definition": "企业价值除以表头所印财年的一致预期营收。"
+        }
+      },
+      "group": "Rev Multiple"
+    },
+    {
+      "id": "ev_ltm_fcf",
+      "name": "EV / LTM free cash flow",
+      "header": [
+        "FCF Multiple",
+        "LTM"
+      ],
+      "kind": "multiple",
+      "unit": "x",
+      "currency": null,
+      "definition": "Enterprise value divided by last-twelve-months free cash flow; NM when free cash flow is not positive.",
+      "i18n": {
+        "zh": {
+          "name": "EV / 过去十二个月自由现金流",
+          "group": "FCF 倍数",
+          "definition": "企业价值除以过去十二个月自由现金流；自由现金流不为正时记 NM。"
+        }
+      },
+      "group": "FCF Multiple"
+    },
+    {
+      "id": "ev_ntm_fcf",
+      "name": "EV / NTM free cash flow",
+      "header": [
+        "FCF Multiple",
+        "NTM"
+      ],
+      "kind": "multiple",
+      "unit": "x",
+      "currency": null,
+      "definition": "Enterprise value divided by consensus next-twelve-months free cash flow.",
+      "i18n": {
+        "zh": {
+          "name": "EV / 未来十二个月自由现金流",
+          "group": "FCF 倍数",
+          "definition": "企业价值除以一致预期的未来十二个月自由现金流。"
+        }
+      },
+      "group": "FCF Multiple"
+    },
+    {
+      "id": "revenue_growth_ltm",
+      "name": "LTM revenue growth",
+      "header": [
+        "Rev Growth",
+        "LTM"
+      ],
+      "kind": "percent",
+      "unit": "%",
+      "currency": null,
+      "definition": "Year-over-year growth of last-twelve-months revenue.",
+      "i18n": {
+        "zh": {
+          "name": "过去十二个月营收增长",
+          "group": "营收增长",
+          "definition": "过去十二个月营收的同比增长。"
+        }
+      },
+      "group": "Rev Growth"
+    },
+    {
+      "id": "revenue_growth_ntm",
+      "name": "NTM revenue growth",
+      "header": [
+        "Rev Growth",
+        "NTM"
+      ],
+      "kind": "percent",
+      "unit": "%",
+      "currency": null,
+      "definition": "Consensus growth of next-twelve-months revenue over last-twelve-months revenue.",
+      "i18n": {
+        "zh": {
+          "name": "未来十二个月营收增长",
+          "group": "营收增长",
+          "definition": "一致预期的未来十二个月营收相对过去十二个月营收的增长。"
+        }
+      },
+      "group": "Rev Growth"
+    },
+    {
+      "id": "ltm_revenue",
+      "name": "LTM revenue",
+      "header": [
+        "LTM Revenue"
+      ],
+      "kind": "money",
+      "unit": "M",
+      "currency": "USD",
+      "definition": "Last-twelve-months revenue, USD millions; updates after each earnings report.",
+      "i18n": {
+        "zh": {
+          "name": "过去十二个月营收",
+          "definition": "过去十二个月营收，单位百万美元；每次财报后更新。"
+        }
+      }
+    },
+    {
+      "id": "gross_margin",
+      "name": "Gross margin",
+      "header": [
+        "Gross Margin"
+      ],
+      "kind": "percent",
+      "unit": "%",
+      "currency": null,
+      "definition": "Last-twelve-months gross margin.",
+      "i18n": {
+        "zh": {
+          "name": "毛利率",
+          "definition": "过去十二个月毛利率。"
+        }
+      }
+    },
+    {
+      "id": "operating_margin",
+      "name": "Operating margin",
+      "header": [
+        "Operating Margin"
+      ],
+      "kind": "percent",
+      "unit": "%",
+      "currency": null,
+      "definition": "Last-twelve-months operating margin.",
+      "i18n": {
+        "zh": {
+          "name": "运营利润率",
+          "definition": "过去十二个月运营利润率。"
+        }
+      }
+    },
+    {
+      "id": "fcf_margin_ltm",
+      "name": "LTM FCF margin",
+      "header": [
+        "FCF Margin",
+        "LTM"
+      ],
+      "kind": "percent",
+      "unit": "%",
+      "currency": null,
+      "definition": "Last-twelve-months free cash flow divided by revenue.",
+      "i18n": {
+        "zh": {
+          "name": "过去十二个月自由现金流利润率",
+          "group": "FCF 利润率",
+          "definition": "过去十二个月自由现金流除以营收。"
+        }
+      },
+      "group": "FCF Margin"
+    },
+    {
+      "id": "fcf_margin_ntm",
+      "name": "NTM FCF margin",
+      "header": [
+        "FCF Margin",
+        "NTM"
+      ],
+      "kind": "percent",
+      "unit": "%",
+      "currency": null,
+      "definition": "Consensus next-twelve-months free cash flow divided by revenue.",
+      "i18n": {
+        "zh": {
+          "name": "未来十二个月自由现金流利润率",
+          "group": "FCF 利润率",
+          "definition": "一致预期的未来十二个月自由现金流除以营收。"
+        }
+      },
+      "group": "FCF Margin"
+    },
+    {
+      "id": "rule_of_40_ltm",
+      "name": "Rule of 40 (LTM)",
+      "header": [
+        "Rule of 40",
+        "LTM"
+      ],
+      "kind": "percent",
+      "unit": "%",
+      "currency": null,
+      "definition": "LTM revenue growth plus LTM FCF margin. Before 2021 some weeks used operating margin instead of FCF margin.",
+      "i18n": {
+        "zh": {
+          "name": "40 法则（LTM）",
+          "group": "40 法则",
+          "definition": "LTM 营收增长加 LTM 自由现金流利润率。2021 年以前部分周使用运营利润率代替自由现金流利润率。"
+        }
+      },
+      "group": "Rule of 40"
+    },
+    {
+      "id": "rule_of_40_ntm",
+      "name": "Rule of 40 (NTM)",
+      "header": [
+        "Rule of 40",
+        "NTM"
+      ],
+      "kind": "percent",
+      "unit": "%",
+      "currency": null,
+      "definition": "NTM revenue growth plus NTM FCF margin.",
+      "i18n": {
+        "zh": {
+          "name": "40 法则（NTM）",
+          "group": "40 法则",
+          "definition": "NTM 营收增长加 NTM 自由现金流利润率。"
+        }
+      },
+      "group": "Rule of 40"
+    },
+    {
+      "id": "sm_pct_revenue",
+      "name": "S&M % of revenue",
+      "header": [
+        "LTM Operating Expenses % Rev",
+        "S&M"
+      ],
+      "kind": "percent",
+      "unit": "%",
+      "currency": null,
+      "definition": "Last-twelve-months sales and marketing expense divided by revenue.",
+      "i18n": {
+        "zh": {
+          "name": "销售和营销费用占营收",
+          "group": "LTM 费用占营收",
+          "definition": "过去十二个月销售和营销费用除以营收。"
+        }
+      },
+      "group": "LTM Operating Expenses % Rev"
+    },
+    {
+      "id": "rd_pct_revenue",
+      "name": "R&D % of revenue",
+      "header": [
+        "LTM Operating Expenses % Rev",
+        "R&D"
+      ],
+      "kind": "percent",
+      "unit": "%",
+      "currency": null,
+      "definition": "Last-twelve-months research and development expense divided by revenue.",
+      "i18n": {
+        "zh": {
+          "name": "研发费用占营收",
+          "group": "LTM 费用占营收",
+          "definition": "过去十二个月研发费用除以营收。"
+        }
+      },
+      "group": "LTM Operating Expenses % Rev"
+    },
+    {
+      "id": "ga_pct_revenue",
+      "name": "G&A % of revenue",
+      "header": [
+        "LTM Operating Expenses % Rev",
+        "G&A"
+      ],
+      "kind": "percent",
+      "unit": "%",
+      "currency": null,
+      "definition": "Last-twelve-months general and administrative expense divided by revenue.",
+      "i18n": {
+        "zh": {
+          "name": "管理费用占营收",
+          "group": "LTM 费用占营收",
+          "definition": "过去十二个月管理费用除以营收。"
+        }
+      },
+      "group": "LTM Operating Expenses % Rev"
+    },
+    {
+      "id": "sbc_pct_revenue",
+      "name": "SBC % of revenue",
+      "header": [
+        "LTM Operating Expenses % Rev",
+        "SBC"
+      ],
+      "kind": "percent",
+      "unit": "%",
+      "currency": null,
+      "definition": "Last-twelve-months stock-based compensation divided by revenue.",
+      "i18n": {
+        "zh": {
+          "name": "股权激励费用占营收",
+          "group": "LTM 费用占营收",
+          "definition": "过去十二个月股权激励费用除以营收。"
+        }
+      },
+      "group": "LTM Operating Expenses % Rev"
+    },
+    {
+      "id": "net_expansion",
+      "name": "Net revenue retention",
+      "header": [
+        "Net Expansion"
+      ],
+      "kind": "percent",
+      "unit": "%",
+      "currency": null,
+      "definition": "Net revenue (dollar) retention as last disclosed by the company; NA when not disclosed.",
+      "i18n": {
+        "zh": {
+          "name": "净收入留存率",
+          "definition": "公司最近一次披露的净收入（美元）留存率；未披露时记 NA。"
+        }
+      }
+    },
+    {
+      "id": "gm_adj_payback",
+      "name": "GM-adjusted CAC payback",
+      "header": [
+        "GM Adj. Payback"
+      ],
+      "kind": "months",
+      "unit": "months",
+      "currency": null,
+      "definition": "Months of gross profit from net new revenue needed to repay prior-quarter sales and marketing spend.",
+      "i18n": {
+        "zh": {
+          "name": "毛利调整后获客回收期",
+          "definition": "用净新增营收产生的毛利收回上一季度销售和营销支出所需的月数。"
+        }
+      }
+    },
+    {
+      "id": "share_price",
+      "name": "Share price",
+      "header": [
+        "Share Price Performance",
+        "Current"
+      ],
+      "kind": "price",
+      "unit": "USD",
+      "currency": "USD",
+      "definition": "Closing share price on the snapshot date, rounded to whole dollars.",
+      "i18n": {
+        "zh": {
+          "name": "股价",
+          "group": "股价表现",
+          "definition": "快照日收盘股价，取整到美元。"
+        }
+      },
+      "group": "Share Price Performance"
+    },
+    {
+      "id": "price_change_week",
+      "name": "1-week share price change",
+      "header": [
+        "Share Price Performance",
+        "% Week"
+      ],
+      "kind": "percent",
+      "unit": "%",
+      "currency": null,
+      "definition": "Share price change over the prior week.",
+      "i18n": {
+        "zh": {
+          "name": "股价周涨跌幅",
+          "group": "股价表现",
+          "definition": "过去一周的股价涨跌幅。"
+        }
+      },
+      "group": "Share Price Performance"
+    },
+    {
+      "id": "price_change_30d",
+      "name": "30-day share price change",
+      "header": [
+        "Share Price Performance",
+        "% 30 Days"
+      ],
+      "kind": "percent",
+      "unit": "%",
+      "currency": null,
+      "definition": "Share price change over the prior 30 days.",
+      "i18n": {
+        "zh": {
+          "name": "股价 30 天涨跌幅",
+          "group": "股价表现",
+          "definition": "过去 30 天的股价涨跌幅。"
+        }
+      },
+      "group": "Share Price Performance"
+    },
+    {
+      "id": "price_change_ytd",
+      "name": "Year-to-date share price change",
+      "header": [
+        "Share Price Performance",
+        "YTD"
+      ],
+      "kind": "percent",
+      "unit": "%",
+      "currency": null,
+      "definition": "Share price change since the last close of the prior calendar year.",
+      "i18n": {
+        "zh": {
+          "name": "股价年初至今涨跌幅",
+          "group": "股价表现",
+          "definition": "自上一自然年最后一个收盘价以来的股价涨跌幅。"
+        }
+      },
+      "group": "Share Price Performance"
+    }
+  ],
+  "subjects": {
+    "2U": "2u",
+    "8X8": "8x8",
+    "8x8": "8x8",
+    "[Bill.com](http://Bill.com)": "bill-com",
+    "[Bill.com](http://bill.com/)": "bill-com",
+    "[Monday.com](http://Monday.com)": "monday-com",
+    "[Monday.com](http://monday.com/)": "monday-com",
+    "[Wix.com](http://Wix.com)": "wix-com",
+    "[Wix.com](http://wix.com/)": "wix-com",
+    "Adobe": "adobe",
+    "Agora": "agora",
+    "Alteryx": "alteryx",
+    "Amplitude": "amplitude",
+    "Anaplan": "anaplan",
+    "AppFolio": "appfolio",
+    "Appian": "appian",
+    "Asana": "asana",
+    "Atlassian": "atlassian",
+    "Autodesk": "autodesk",
+    "Avalara": "avalara",
+    "BenefitFocus": "benefitfocus",
+    "BigCommerce": "bigcommerce",
+    "Bill.com": "bill-com",
+    "BlackLine": "blackline",
+    "Box": "box",
+    "Braze": "braze",
+    "C3": "c3-ai",
+    "Cloudfare": "cloudflare",
+    "Cloudflare": "cloudflare",
+    "Confluent": "confluent",
+    "Cornerstone": "cornerstone",
+    "Couchbase": "couchbase",
+    "Coupa": "coupa",
+    "CrowdStrike": "crowdstrike",
+    "CS Disco": "cs-disco",
+    "Datadog": "datadog",
+    "Digital Ocean": "digital-ocean",
+    "DocuSign": "docusign",
+    "Domo": "domo",
+    "Dropbox": "dropbox",
+    "Dynatrace": "dynatrace",
+    "Elastic": "elastic",
+    "Fastly": "fastly",
+    "Figma": "figma",
+    "Five9": "five9",
+    "Freshworks": "freshworks",
+    "GitLab": "gitlab",
+    "Guidewire": "guidewire",
+    "Hashicorp": "hashicorp",
+    "HubSpot": "hubspot",
+    "Jamf": "jamf",
+    "JFrog": "jfrog",
+    "Kaltura": "kaltura",
+    "Klaviyo": "klaviyo",
+    "Medallia": "medallia",
+    "Momentive": "momentive",
+    "Monday.com": "monday-com",
+    "MongoDB": "mongodb",
+    "nCino": "ncino",
+    "New Relic": "new-relic",
+    "Oio": "olo",
+    "Okta": "okta",
+    "Olo": "olo",
+    "On24": "on24",
+    "OneStream": "onestream",
+    "PagerDuty": "pagerduty",
+    "Palantir": "palantir",
+    "Palo Alto": "palo-alto",
+    "Paycom": "paycom",
+    "Paylocity": "paylocity",
+    "Ping Identity": "ping-identity",
+    "Pluralsight": "pluralsight",
+    "Procore": "procore",
+    "Proofpoint": "proofpoint",
+    "Q2": "q2",
+    "Qualtrics": "qualtrics",
+    "Qualys": "qualys",
+    "RealPage": "realpage",
+    "RingCentral": "ringcentral",
+    "Riskified": "riskified",
+    "Riskxified": "riskified",
+    "Rubrik": "rubrik",
+    "SailPoint": "sailpoint",
+    "Salesforce": "salesforce",
+    "Samsara": "samsara",
+    "SentinelOne": "sentinelone",
+    "Service Titan": "servicetitan",
+    "ServiceNow": "servicenow",
+    "ServiceTitan": "servicetitan",
+    "Shopify": "shopify",
+    "Slack": "slack",
+    "Smartsheet": "smartsheet",
+    "Snowflake": "snowflake",
+    "Splunk": "splunk",
+    "Sprinkir": "sprinklr",
+    "Sprinklr": "sprinklr",
+    "Sprout Social": "sprout-social",
+    "Squarespace": "squarespace",
+    "Sumo Logic": "sumo-logic",
+    "SurveyMonkey": "momentive",
+    "Talend": "talend",
+    "Tenable": "tenable",
+    "Twilio": "twilio",
+    "UiPath": "uipath",
+    "Unity": "unity",
+    "Veeva": "veeva",
+    "WalkMe": "walkme",
+    "Wix.com": "wix-com",
+    "Workday": "workday",
+    "Workiva": "workiva",
+    "Yext": "yext",
+    "Zendesk": "zendesk",
+    "Zoom": "zoom",
+    "Zoominfo": "zoominfo",
+    "ZoomInfo": "zoominfo",
+    "Zscaler": "zscaler",
+    "Zuora": "zuora"
+  },
+  "i18n": {
+    "zh": {
+      "name": "美股 SaaS 上市公司周度指标",
+      "basis": "第三方每周汇编的 SaaS 上市公司指标；数值按发布方印刷的精度保存（金额取整到百万美元，百分比取整到个位，倍数保留一位小数）。"
+    }
+  }
+}

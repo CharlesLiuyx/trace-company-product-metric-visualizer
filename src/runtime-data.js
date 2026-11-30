@@ -68,6 +68,7 @@
     financial.forEach(([target, record]) => upgrade(target, record));
     metadata.forEach(([target, record]) => upgrade(target, record));
     if (chunk.metricObservations) global.METRIC_OBSERVATIONS = chunk.metricObservations;
+    if (chunk.metricTables) global.METRIC_TABLES = chunk.metricTables;
     listeners.forEach((listener) => listener({
       financialRecords: financial.map(([target]) => target),
       companyMetadata: metadata.map(([target]) => target),

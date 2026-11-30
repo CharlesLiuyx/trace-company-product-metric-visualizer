@@ -14,8 +14,7 @@ import { rootDir } from './project.mjs';
 import { recordIntake } from './source-intake.mjs';
 import { classifySourceSignals } from './source-objects.mjs';
 import { VERIFICATION_PLAN_PROTOCOL } from './verification-plan.mjs';
-import { compileMetricFacts, SOURCE_FACTS_PROTOCOL } from './metric-source.mjs';
-import { updateMetricCatalog } from './metric-catalog.mjs';
+import { SOURCE_FACTS_PROTOCOL } from './metric-source.mjs';
 import { recordDatasetBuildCommand, readDatasetBuild, recordBuildObject, inspectDatasetBuild, readBuildObject, readAuthoredObject } from './dataset-build-store.mjs';
 import { FIDELITY_RESULT_PROTOCOL } from './fidelity-result.mjs';
 import { prepareBuildReview, finishReviewedBuild, stageReviewedBaseline, sealReviewedBuild, evidenceFromManifest } from './dataset-build-closeout.mjs';
@@ -136,12 +135,12 @@ async function authoredFacts(build, root, input) {
   const descriptor = { locator: source.processedUri, digest: source.digest, availability: source.availability,
     ...(source.format === 'text' ? { format: 'text', charLength: source.charLength } : { width: source.width, height: source.height }) };
   const text = source.format === 'text' ? new TextDecoder('utf-8', { fatal: true }).decode(await readFile(inside(root, source.processingUri))) : null;
-  const compiled = compileMetricFacts(input, { key: build.key, source: descriptor, text });
+  const compiled = await adapter.compile(input, { key: build.key, source: descriptor, text, root });
   if (compiled.record.questions.length) throw new Error(`Please resolve these Source questions: ${compiled.record.questions.join('; ')}`);
   const destination = inside(root, adapter.ssot.recordPath(build.key));
   await mkdir(path.dirname(destination), { recursive: true });
   await atomicJson(destination, compiled.record);
-  await updateMetricCatalog(root);
+  await adapter.afterCompile(root);
   return { record: compiled.record, sourceObjects: { objects: compiled.objects } };
 }
 // The review workbench and publication merge drafts with the typed, non-executing
