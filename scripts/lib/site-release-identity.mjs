@@ -30,7 +30,9 @@ export async function verifySiteIdentity(site, expected = null) {
 }
 
 // HTTP-only production check: the deployed manifest names the expected commit
-// and each new dataset Adapter is served from that release. No browser.
+// and each new key is served from that release, either as a dataset Adapter or
+// as a record in the metric-tables chunk (Metric Tables have no Adapter file).
+// No browser.
 export async function verifyOnlineRelease({ commit, keys = [], baseUrl = PRODUCTION_URL, fetchImpl = fetch } = {}) {
   const response = await fetchImpl(new URL(`site-release.json?t=${Date.now()}`, baseUrl), { cache: 'no-store', signal: AbortSignal.timeout(15000) });
   if (!response.ok) throw new Error(`Production manifest returned HTTP ${response.status}`);
@@ -40,16 +42,19 @@ export async function verifyOnlineRelease({ commit, keys = [], baseUrl = PRODUCT
   for (const key of keys) if (!/^[a-z0-9-]+$/.test(key)) throw new Error(`Invalid dataset key: ${key}`);
   // Independent HEAD requests, eight at a time; a 90-key batch took ~30s one
   // at a time. This module stays dependency-free for the site build.
-  const missing = [];
+  const missing = new Map();
   let cursor = 0;
   await Promise.all(Array.from({ length: Math.min(8, keys.length) }, async () => {
     while (cursor < keys.length) {
       const key = keys[cursor++];
       const asset = await fetchImpl(new URL(`releases/${release.version}/data/datasets/${key}.js`, baseUrl), { method: 'HEAD', signal: AbortSignal.timeout(15000) });
-      if (!asset.ok) missing.push(`${key} (HTTP ${asset.status})`);
+      if (!asset.ok) missing.set(key, asset.status);
     }
   }));
-  missing.sort();
-  if (missing.length) throw new Error(`Production release ${release.version} lacks: ${missing.join(', ')}`);
+  if (missing.size) {
+    const tables = await fetchImpl(new URL(`releases/${release.version}/data/metric-tables.json`, baseUrl), { cache: 'no-store', signal: AbortSignal.timeout(30000) });
+    if (tables.ok) for (const record of (await tables.json()).metricTables?.records || []) missing.delete(record.key);
+  }
+  if (missing.size) throw new Error(`Production release ${release.version} lacks: ${[...missing].sort().map(([key, status]) => `${key} (HTTP ${status})`).join(', ')}`);
   return { version: release.version, sourceCommit: release.sourceCommit, keys };
 }
