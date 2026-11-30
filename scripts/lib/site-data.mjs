@@ -102,6 +102,9 @@ export function buildSiteData({ root, sources, version, assetPrefix }) {
   // observation/source search and avoiding an unnecessary extra request.
   manifest.families.revenue = null;
   manifest.families.metrics = chunk('family:metrics', 'metrics', { metricObservations: context.METRIC_OBSERVATIONS || [] });
+  // Metric tables (weekly comps) are large: the catalog keeps only the subject/date
+  // index; trend and cross-section views load the whole family on demand.
+  manifest.families.metricTables = chunk('family:metricTables', 'metric-tables', { metricTables: context.METRIC_TABLES || null });
   const globals = {
     // Round-trip first so absent summary values stay absent instead of
     // becoming null row cells.
@@ -114,6 +117,8 @@ export function buildSiteData({ root, sources, version, assetPrefix }) {
     },
     PRODUCT_CATALOG: context.PRODUCT_CATALOG || {},
     METRIC_OBSERVATIONS: [],
+    METRIC_TABLE_INDEX: context.METRIC_TABLE_INDEX || [],
+    METRIC_TABLES: null,
     __DATASET_MANIFEST__: columnarManifest(datasetManifest),
   };
   const source = [

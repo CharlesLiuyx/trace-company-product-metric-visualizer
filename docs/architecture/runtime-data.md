@@ -39,6 +39,8 @@ not silently become an active-company-only table. Multi-company Table mode
 filters after loading that same complete family. Generic observation values,
 quotes, identities, units, and sources are preserved without numeric coercion.
 Generated details retain all authored fields rather than a reduced CSV schema.
+Metric Tables (weekly comps) keep only a subject/date index in the catalog; the
+trend and cross-section views load the whole family chunk on demand.
 
 ## Runtime Data Module
 

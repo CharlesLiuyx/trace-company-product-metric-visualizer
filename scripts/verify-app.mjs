@@ -16,7 +16,7 @@ import {
   selectAllIncomeStatementPeriods,
 } from './lib/comparison-scale-browser.mjs';
 
-const APP_MODULE_COUNT = 21;
+const APP_MODULE_COUNT = 22;
 
 const { url, close } = await startStaticServer({ port: 0 });
 const browser = await chromium.launch();
@@ -1855,6 +1855,29 @@ await scenario('comparison: extreme company magnitudes preserve fractional calib
     `extreme comparison real painted monetary scale spread ${paintedSpread}x exceeds 0.2%`
   );
 }, { viewport: { width: 2048, height: 1024 } });
+
+await scenario('metric table: company trend and cross-section render', async (page) => {
+  await boot(page);
+  const result = await page.evaluate(async () => {
+    const company = metricTableGroups[0]?.company;
+    if (!company) return { skipped: true };
+    selectCompanyGroup(groups.find((group) => group.company === company));
+    setMetricMode('metricTable');
+    await new Promise((resolve) => setTimeout(resolve, 400));
+    const trend = { visible: !document.getElementById('trendView').hidden, canvas: Boolean(document.querySelector('#metricTableTrendCanvas')) };
+    setViewMode('table');
+    await new Promise((resolve) => setTimeout(resolve, 200));
+    const rows = document.querySelectorAll('#metricTableGrid tbody tr').length;
+    const date = document.getElementById('metricTableDate')?.value;
+    return { trend, rows, date, section: !document.getElementById('metricTableSection').hidden };
+  });
+  if (result.skipped) {
+    console.log('     (skipped: no metric table records registered)');
+    return;
+  }
+  assert(result.trend.visible && result.trend.canvas, 'metric table trend chart missing');
+  assert(result.section && result.rows > 0 && /^\d{4}-\d{2}-\d{2}$/.test(result.date || ''), `metric table cross-section missing (${JSON.stringify(result)})`);
+});
 
 await scenario('revenue: trend view renders', async (page) => {
   await boot(page);

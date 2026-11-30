@@ -424,7 +424,7 @@ function renderViewDataState(status, compare) {
     else renderSankeyLoadError(compare);
   } else {
     const host = state.viewMode === 'table'
-      ? (isCompanyInfoMetric() ? companiesTable : isRevenueMetric() ? revenueTable : statementsTable)
+      ? (isCompanyInfoMetric() ? companiesTable : isRevenueMetric() ? revenueTable : isMetricTableMetric() ? document.getElementById('metricTableGrid') : statementsTable)
       : trendView;
     if (state.viewMode === 'table') virtualTables.delete(host);
     if (state.viewMode === 'trend') {
@@ -518,7 +518,8 @@ function draw({ renderTable = true, syncView = true } = {}) {
       pngBtn.disabled = true;
       return;
     }
-    renderRevenueTrend();
+    if (isMetricTableMetric()) renderMetricTableTrend();
+    else renderRevenueTrend();
     svgBtn.disabled = true;
     pngBtn.disabled = true;
     return;

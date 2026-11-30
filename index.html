@@ -203,6 +203,16 @@
               <table id="statementsTable"></table>
             </div>
           </section>
+          <section class="table-section" id="metricTableSection" aria-labelledby="metricTableTitle" hidden>
+            <div class="table-heading">
+              <h2 id="metricTableTitle"></h2>
+              <span id="metricTableCount"></span>
+            </div>
+            <div class="metric-table-controls" id="metricTableControls"></div>
+            <div class="table-wrap">
+              <table id="metricTableGrid"></table>
+            </div>
+          </section>
           <section class="table-section" id="revenueTableSection" aria-labelledby="revenueTableTitle">
             <div class="table-heading">
               <h2 id="revenueTableTitle" data-i18n="revenueMetricsLabel">Revenue Metrics</h2>
@@ -238,6 +248,7 @@
     <!-- pure data SSOT (per-company files; see data/README.md) -->
     <script src="data/revenue-metrics.js"></script>
     <script src="data/metric-observations.js"></script>
+    <script src="data/metric-tables.js"></script>
     <script src="data/products.js"></script>
     <script src="data/dataset-file-metadata.js"></script>
     <!-- income-statement SSOT records by company -->
@@ -832,6 +843,7 @@
     <script src="src/app/period-panel.js"></script>
     <script src="src/app/tables.js"></script>
     <script src="src/app/trend.js"></script>
+    <script src="src/app/metric-table.js"></script>
     <script src="src/app/comparison-zoom.js"></script>
     <script src="src/app/comparison-metric-trend.js"></script>
     <script src="src/app/sankey.js"></script>
