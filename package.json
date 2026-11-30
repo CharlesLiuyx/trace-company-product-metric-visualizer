@@ -32,6 +32,8 @@
     "verify:i18n": "node scripts/verify-i18n.mjs",
     "update:metric-catalog": "node scripts/update-metric-catalog.mjs",
     "verify:metrics": "node scripts/verify-metrics.mjs",
+    "update:metric-tables": "node scripts/update-metric-tables.mjs",
+    "verify:metric-tables": "node scripts/verify-metric-tables.mjs",
     "record:workflow": "node scripts/record-workflow.mjs",
     "publish:datasets": "node scripts/publish-datasets.mjs",
     "view:published": "node scripts/dev-server.mjs --published --port 8001",

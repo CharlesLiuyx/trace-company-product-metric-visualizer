@@ -70,6 +70,7 @@ const steps = [
   ['verify:workflow-graph', () => runVerifier('update-workflow-graph.mjs', ['--check'])],
   ['verify:asset-catalog', () => runVerifier('update-asset-catalog.mjs', ['--check'])],
   ['verify:metrics', () => runVerifier('verify-metrics.mjs')],
+  ['verify:metric-tables', () => runVerifier('verify-metric-tables.mjs')],
   ['verify:ssot', () => runVerifier('verify-ssot.mjs')],
   ['verify:i18n', () => runVerifier('verify-i18n.mjs')],
   ['verify:dataset-file-metadata', () => runVerifier('update-dataset-file-metadata.mjs', ['--check'])],

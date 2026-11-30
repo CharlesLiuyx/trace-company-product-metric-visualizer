@@ -406,6 +406,18 @@ const SSOT_FAMILIES = Object.freeze({
     },
     reconcile: (...args) => reconcileMetricObservation(...args),
   }),
+  'metric-table': Object.freeze({
+    amounts: 'free-unit',
+    normalizeRef(raw, id) {
+      invariant(
+        raw.family === 'metric-table' && /^\d{4}-\d{2}-\d{2}$/.test(String(raw.date || '')) && STABLE_ID_RE.test(String(raw.subject || '')) && /^[a-z0-9]+(?:_[a-z0-9]+)*$/.test(String(raw.metric || '')),
+        'SOURCE_OBJECTS_SSOT_REF_INVALID',
+        `${id} ssotRef must target one metric-table cell (date, subject, metric)`
+      );
+      return { family: raw.family, date: raw.date, subject: raw.subject, metric: raw.metric };
+    },
+    reconcile: (...args) => reconcileMetricTable(...args),
+  }),
 });
 
 export const SSOT_FAMILY_IDS = Object.freeze(Object.keys(SSOT_FAMILIES));
@@ -1003,6 +1015,20 @@ function reconcileMetricObservation(sourceObjects, values, loaded) {
     const metric = record.metrics.find((item) => item.id === entry.ssotRef.id);
     if (!metric || metric.value !== entry.value || metric.unit !== entry.unit || metric.literal !== entry.literal) {
       throw sourceObjectsError('SOURCE_OBJECTS_SSOT_VALUE_MISMATCH', `${entry.id} differs from metric observation ${entry.ssotRef.id}`);
+    }
+  }
+  return { checked: values.length };
+}
+
+function reconcileMetricTable(sourceObjects, values, loaded) {
+  const record = (loaded.metricTableRecords || []).find((item) => item.key === sourceObjects.datasetKey);
+  if (!record) throw sourceObjectsError('SOURCE_OBJECTS_AUTHORED_RECORD_MISSING', 'Metric table record is missing');
+  const rows = new Map(record.rows.map((row) => [`${row[0]}|${row[1]}`, row]));
+  for (const entry of values) {
+    const row = rows.get(`${entry.ssotRef.date}|${entry.ssotRef.subject}`);
+    const column = record.metrics.indexOf(entry.ssotRef.metric);
+    if (!row || column < 0 || row[column + 2] !== Number(entry.value)) {
+      throw sourceObjectsError('SOURCE_OBJECTS_SSOT_VALUE_MISMATCH', `${entry.id} differs from metric table cell ${entry.ssotRef.subject} ${entry.ssotRef.metric}`);
     }
   }
   return { checked: values.length };

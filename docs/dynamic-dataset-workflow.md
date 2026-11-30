@@ -22,6 +22,17 @@ signature:
 | `income-statement` | `income-statement-values`, `sankey-flow-topology` | one-period financial values plus visible Sankey flow topology; standard, `-by-segment`, and `-by-bu` are variants |
 | `revenue-metric` | `revenue-metric-definition`, `time-series-observations` | one defined metric observed across dates in a table/chart, without authored Source Sankey topology |
 | `metric-observation` | `metric-observations` | company/product metrics in text or a plain image, compiled from `source-facts/v1` |
+| `metric-table` | `tabular-metric-observations` | a table of two or more companies × two or more metrics on one date (weekly comps screenshot) |
+
+A Metric Table's facts carry no objects: `series`, `date`, `table.columns` (every
+printed header left to right, group first) and `table.rows` (subject name plus
+every cell exactly as printed), and `aggregateRows` for publisher statistics
+rows ([example](examples/source-facts.metric-table.example.json)). Compilation
+parses each cell by the series kind; an unreadable cell, an unknown header or
+company name, or a check finding blocks review. Re-read the cell; only a value
+the image really prints goes into `confirmations`. Series and checks:
+`data/schema/metric-table.md`. A screenshot split across several images is one
+Source per image (`<series>-<date>-p1`, `-p2`).
 
 Write the signature as the facts file's top-level `signals` array; `start`
 derives the Adapter from it, and a missing array silently selects

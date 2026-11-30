@@ -27,9 +27,9 @@
 
 | # | 执行者做什么 | 命令 |
 | --- | --- | --- |
-| 1 | 完整读原材料，写 `source-facts/v1`：顶层 `signals` 数组按[分型门](dynamic-dataset-workflow.md#adapter-type-gate)选择 Adapter；桑基图与收入序列写扁平 `objects[]` 来源对象清单（[示例](examples/source-facts.sankey.example.json)）；读不清的写进 `questions` | — |
+| 1 | 完整读原材料，写 `source-facts/v1`：顶层 `signals` 数组按[分型门](dynamic-dataset-workflow.md#adapter-type-gate)选择 Adapter；桑基图与收入序列写扁平 `objects[]` 来源对象清单（[示例](examples/source-facts.sankey.example.json)）；对标表截图只写系列、日期与逐格原样转录的表格（[示例](examples/source-facts.metric-table.example.json)）；读不清的写进 `questions` | — |
 | 2 | 接收并认领来源，建立独立草稿 | `pnpm record:workflow -- start --source <pending> --key <key> --facts <facts.json> --session <owner>` |
-| 3 | 桑基图 / 收入序列：在返回的 workspace 中编写 SSOT、Adapter、i18n | — |
+| 3 | 桑基图 / 收入序列：在返回的 workspace 中编写 SSOT、Adapter、i18n（通用指标与对标表由 facts 自动编译，跳过此步） | — |
 | 4 | 连续跑完全部自动步骤：准备与对账 → 数据一致性 → 一次全语言渲染，停在待审阅 | `pnpm record:workflow -- continue <build> --session <owner> --generation <gen> --json` |
 | 5 | 交付审阅链接（§4），等待操作员 | — |
 | 6 | 操作员通过后：一次接受并封存 → 本机发布（无需再问） | `accept` / `publish:datasets plan` + `commit` |

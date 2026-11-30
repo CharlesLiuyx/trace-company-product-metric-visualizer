@@ -11,8 +11,10 @@ read only `docs/asset-workflow.md` §1–§4 and §9 (later sections when the
 operator moves on), `docs/dynamic-dataset-workflow.md`, the Adapter's
 `data/schema/` files (Income Statement: `income-statement.md` and
 `sankey-adapter.md`, plus `operating-metrics.md` when the facts carry
-`supplemental-operating-metrics`) and one published dataset of the same
-Adapter. When a gate fails, read `docs/fidelity-loop-rules.md` §2; for a
+`supplemental-operating-metrics`; Metric Table: `metric-table.md`, the series
+file in `data/metric-tables/series/` and
+`docs/examples/source-facts.metric-table.example.json`) and one published
+dataset of the same Adapter. When a gate fails, read `docs/fidelity-loop-rules.md` §2; for a
 hoverable leader, the "Renderer-owned semantics" section of `CONTEXT.md`. Load
 no other `CONTEXT.md` part and no `docs/architecture/`. `docs/asset-workflow.md`
 owns every step, check boundary, approval and hand-off; never follow a
@@ -96,6 +98,10 @@ Describe only what the code implements.
   `src/i18n-dictionaries.js`. `src/app/` is ordered classic scripts sharing
   one scope (order in `index.html`, module map in `README.md`); put code in the
   owning module. `verify:app-globals` enforces load order and duplicates.
+- Metric Tables (many companies × many metrics on one date, e.g. weekly comps)
+  live in `data/metric-tables/`: series definitions plus one JSON record per
+  Source; the generated `data/metric-tables.js` is the viewer projection
+  (`pnpm update:metric-tables`, checked by `verify:metric-tables`).
 - Input-type Adapters are modules in `scripts/lib/adapters/`; workflow code
   reads Adapter behaviour from that registry and never compares Adapter ids
   (`tests/adapter-seam.test.mjs`). Source media are registered in

@@ -14,10 +14,11 @@ import { inspectDatasetBuild } from './dataset-build-store.mjs';
 import { buildContext, canonicalSnapshot, runWorkspace } from './asset-workflow.mjs';
 import { fileManifest, filesUnder, TOOL_ROOTS, copyFiles, cloneFiles, syncTree, inside, atomicJson, readJson, withFileLock, bytesDigest, mapLimit } from './workflow-files.mjs';
 import { updateMetricCatalog } from './metric-catalog.mjs';
+import { updateMetricTables } from './metric-table.mjs';
 import { updateAssetCatalog } from './workflow-assets.mjs';
 
 export const PUBLICATION_PROTOCOL = 'dataset-publication/v2';
-const GENERATED = new Set(['index.html', 'data/dataset-manifest.js', 'data/metric-observations.js', 'data/dataset-file-metadata.js', 'data/render-baselines.json', 'data/assets/catalog.json']);
+const GENERATED = new Set(['index.html', 'data/dataset-manifest.js', 'data/metric-observations.js', 'data/metric-tables.js', 'data/dataset-file-metadata.js', 'data/render-baselines.json', 'data/assets/catalog.json']);
 const planDirectory = (root, digest) => {
   if (!/^sha256:[a-f0-9]{64}$/.test(digest || '')) throw new Error('Invalid publication digest');
   return inside(root, `output/publications/plans/${digest.slice(7)}`);
@@ -105,6 +106,7 @@ export async function planAssetPublication(buildIds, root = rootDir, options = {
       await atomicJson(baselinePath, ledger);
     }
     await updateMetricCatalog(temporary);
+    await updateMetricTables(temporary);
     // Carry the exact Build-scoped display times into projection, rather than
     // replacing a reviewed new dataset's time with this planning process's clock.
     const frozenMetadata = path.join(temporary, 'output/workflow/frozen-metadata.js');

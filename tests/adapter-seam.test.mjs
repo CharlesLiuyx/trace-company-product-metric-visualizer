@@ -62,7 +62,8 @@ test('every Adapter module declares the complete contract', () => {
     assert.equal(adapter.id, id);
     assert.ok(adapter.label, `${id} needs a label`);
     assert.ok(adapter.media.length > 0 && adapter.media.every((media) => SOURCE_MEDIA_IDS.includes(media)), `${id} media must be registered Source media`);
-    assert.ok(['flat-objects', 'metric-observations'].includes(adapter.facts), `${id} facts shape`);
+    assert.ok(['flat-objects', 'metric-observations', 'metric-table'].includes(adapter.facts), `${id} facts shape`);
+    if (adapter.facts !== 'flat-objects') for (const fn of ['compile', 'afterCompile']) assert.equal(typeof adapter[fn], 'function', `${id}.${fn} compiles its facts`);
     assert.deepEqual(ADAPTER_CHECKLISTS[id], adapter.checklist);
     assert.ok(adapter.checklist.includes('data-consistency') && adapter.checklist.includes('human-review'), `${id} keeps the shared checks`);
     assert.ok(adapter.requiredLocales.length > 0, `${id} needs review locales`);

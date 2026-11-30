@@ -70,7 +70,11 @@ function main() {
   const steps = [];
   const metricKeys = datasetKeys.filter((key) => existsSync(path.join(rootDir, 'data', 'metric-observations', `${key}.json`)));
   for (const key of metricKeys) runStep(steps, `verify:metrics ${key}`, process.execPath, [path.join(__dirname, 'verify-metrics.mjs'), key]);
-  const financialKeys = datasetKeys.filter((key) => !metricKeys.includes(key));
+  // Metric tables: record, series, company metadata and continuity checks; no render.
+  const tableKeys = datasetKeys.filter((key) => existsSync(path.join(rootDir, 'data', 'metric-tables', `${key}.json`)));
+  if (tableKeys.length) runStep(steps, 'verify:ssot', process.execPath, [path.join(__dirname, 'verify-ssot.mjs')]);
+  for (const key of tableKeys) runStep(steps, `verify:metric-tables ${key}`, process.execPath, [path.join(__dirname, 'verify-metric-tables.mjs'), key]);
+  const financialKeys = datasetKeys.filter((key) => !metricKeys.includes(key) && !tableKeys.includes(key));
   if (!financialKeys.length) { summarize(steps); return; }
   const registered = new Set(registeredDatasetScripts());
   const syntaxTargets = new Set(SUPPORT_DATA_FILES.filter((file) => existsSync(path.join(rootDir, file))));
