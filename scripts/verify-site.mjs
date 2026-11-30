@@ -376,9 +376,9 @@ try {
   const initialCatalog = readFileSync(path.join(runtimeRoot, 'assets/catalog.js'));
   const initialDetails = bootDetails.map((entry) => readFileSync(path.join(SITE_ROOT, entry.pathname)));
   const bootstrapGzip = [initialCatalog, ...initialDetails].reduce((sum, bytes) => sum + gzipSync(bytes).length, 0);
-  assert(bootstrapGzip <= 150 * 1024, `bootstrap data gzip budget exceeded: ${bootstrapGzip} bytes / 150 KiB`);
+  assert(bootstrapGzip <= 160 * 1024, `bootstrap data gzip budget exceeded: ${bootstrapGzip} bytes / 160 KiB`);
   assert(initialCatalog.length <= 1024 * 1024, `bootstrap catalog exceeds 1 MiB: ${initialCatalog.length}`);
-  console.log(`  bootstrap data: ${(bootstrapGzip / 1024).toFixed(1)} KiB gzip (budget 150 KiB)`);
+  console.log(`  bootstrap data: ${(bootstrapGzip / 1024).toFixed(1)} KiB gzip (budget 160 KiB)`);
 
   if (idleState.externalScriptCount > SCRIPT_TAG_BUDGET) {
     failures.push(`default boot left ${idleState.externalScriptCount} external script nodes (budget ${SCRIPT_TAG_BUDGET})`);

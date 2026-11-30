@@ -110,7 +110,7 @@ cached index or open tab once to the latest index, keeping hash and query
   full-record equality, in-place upgrades, request deduplication, retry,
   low-priority background preload that never rejects, tampered/wrong-version
   response rejection, and complete-source no-op mode.
-- `verify:site`: initial catalog plus default-company detail at most **150 KiB
+- `verify:site`: initial catalog plus default-company detail at most **160 KiB
   gzip**, raw catalog at most **1 MiB**, exactly one company detail before the
   first Sankey render (`trace:sankey-rendered` performance mark) and no global
   table chunk; after idle, extra details and adapters only for the active
