@@ -1,5 +1,5 @@
 // Metric Table: many companies × many metrics on one date, printed as a table
-// (a weekly comps screenshot). The series definition owns metric definitions,
+// (a weekly comps screenshot, or a UTF-8 text reconstruction of one). The series definition owns metric definitions,
 // printed headers and company names, so facts carry only the date and the rows
 // as printed; compile parses every cell and writes one per-key JSON record. No
 // index registration: the generated data/metric-tables.js is the viewer projection.
@@ -22,7 +22,7 @@ function reviewRows(record) {
 export default Object.freeze({
   id: 'metric-table',
   label: 'Metric Table',
-  media: Object.freeze(['image']),
+  media: Object.freeze(['image', 'text']),
   signature: Object.freeze({
     required: Object.freeze(['tabular-metric-observations']),
     optional: Object.freeze([]),
@@ -30,7 +30,7 @@ export default Object.freeze({
   facts: 'metric-table',
   async compile(input, { key, source, root }) {
     const series = (await readSeries(root)).find((item) => item.id === input.series);
-    return compileTableFacts(input, { key, source: { medium: 'image', ...source }, series });
+    return compileTableFacts(input, { key, source: { medium: source?.format === 'text' ? 'text' : 'image', ...source }, series });
   },
   afterCompile: (root) => updateMetricTables(root),
   checklist: Object.freeze(['data-consistency', 'human-review']),

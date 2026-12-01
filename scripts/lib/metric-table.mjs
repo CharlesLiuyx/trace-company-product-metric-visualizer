@@ -111,7 +111,12 @@ export function metricForHeader(series, header) {
  * metric-table/v1 record and its flat source-objects/v1 list (one value object per
  * printed number). Facts:
  *   { series, date, table: { columns: [<printed header>...], rows: [[<subject>, <cell>...]] },
- *     aggregateRows: [<label>...], confirmations: [{ subject, metric, reason }], questions: [] }
+ *     aggregateRows: [<label>...], confirmations: [{ subject, metric, reason }],
+ *     corrections: [{ row, metric, literal, subject | value, rule, confidence, evidence }],
+ *     lineage?: <text>, questions: [] }
+ * A correction targets one facts row (0-based index into table.rows): metric "(row)"
+ * assigns the printed row name to another subject, a metric id replaces the printed
+ * cell with `value`. `literal` repeats the printed text it overrides.
  */
 export function compileTableFacts(input, { key, source, series }) {
   requireThat(KEY.test(key), 'Dataset key must be lowercase kebab-case');
@@ -127,6 +132,21 @@ export function compileTableFacts(input, { key, source, series }) {
   requireThat(new Set(columns.map((metric) => metric.id)).size === columns.length, 'A metric column appears twice');
   requireThat(Array.isArray(table.rows) && table.rows.length > 0, 'table.rows must list every printed subject row');
   const aggregates = new Set(series.aggregateRows || []);
+  const corrections = Array.isArray(input.corrections) ? input.corrections : [];
+  for (const item of corrections) {
+    const printed = table.rows[item?.row];
+    requireThat(Number.isInteger(item?.row) && Array.isArray(printed), `Correction row ${item?.row} is not a table row`, 'METRIC_TABLE_CORRECTION_INVALID');
+    requireThat(item.rule && item.confidence && item.evidence, `Correction for row ${item.row} needs rule, confidence and evidence`, 'METRIC_TABLE_CORRECTION_INVALID');
+    if (item.metric === '(row)') {
+      requireThat(KEY.test(item.subject || '') && item.literal === String(printed[0]).trim(), `Row correction ${item.row} needs the printed name as literal and a subject key`, 'METRIC_TABLE_CORRECTION_INVALID');
+    } else {
+      const column = columns.findIndex((metric) => metric.id === item.metric);
+      requireThat(column >= 0 && item.literal === String(printed[column + 1] ?? '').trim(), `Cell correction ${item.row}/${item.metric} needs a table metric and the printed cell as literal`, 'METRIC_TABLE_CORRECTION_INVALID');
+      requireThat(item.value === null || Number.isFinite(item.value), `Cell correction ${item.row}/${item.metric} needs a numeric value or null`, 'METRIC_TABLE_CORRECTION_INVALID');
+    }
+  }
+  const correctionFor = (row, metric) => corrections.find((item) => item.row === row && item.metric === metric);
+  const recordCorrections = [];
   const rows = [], objects = [], nullReasons = {}, excluded = [];
   const seen = new Set();
   const unknown = [];
@@ -134,17 +154,21 @@ export function compileTableFacts(input, { key, source, series }) {
     requireThat(Array.isArray(printed) && printed.length === columns.length + 1, `Row ${index + 1} needs the subject name plus ${columns.length} cells`, 'METRIC_TABLE_ROW_WIDTH');
     const name = String(printed[0]).trim();
     if (aggregates.has(name)) { excluded.push({ label: name, reason: 'aggregate row computed by the publisher' }); continue; }
-    const subject = series.subjects[name];
+    const relabel = correctionFor(index, '(row)');
+    const subject = relabel ? relabel.subject : series.subjects[name];
     if (!subject) { unknown.push(name); continue; }
+    if (relabel) recordCorrections.push({ ...relabel, row: rows.length });
     requireThat(!seen.has(subject), `Subject ${name} appears twice`);
     seen.add(subject);
     const values = columns.map((metric, column) => {
       const cell = printed[column + 1];
+      const fix = correctionFor(index, metric.id);
       let parsed;
-      try { parsed = parseCell(cell, metric.kind); } catch (error) { throw metricTableError(`${name} / ${metric.header.join(' ')}: ${error.message}`, error.code); }
+      if (fix) { parsed = { value: fix.value, reason: null }; recordCorrections.push({ ...fix, row: rows.length }); }
+      else try { parsed = parseCell(cell, metric.kind); } catch (error) { throw metricTableError(`${name} / ${metric.header.join(' ')}: ${error.message}`, error.code); }
       if (parsed.reason === 'NM') (nullReasons.NM ||= []).push([rows.length, metric.id]);
       if (parsed.value !== null) {
-        objects.push({ id: `${subject}.${metric.id.replace(/_/g, '-')}`, class: 'value', label: `${name} ${metric.name}`, literal: String(cell).trim(),
+        objects.push({ id: `${subject}.${metric.id.replace(/_/g, '-')}`, class: 'value', label: `${relabel ? `${name} (${subject})` : name} ${metric.name}`, literal: String(cell).trim() || '(unreadable)',
           value: String(parsed.value), unit: metric.unit, ssotRef: { family: 'metric-table', date: input.date, subject, metric: metric.id } });
       }
       return parsed.value;
@@ -159,11 +183,12 @@ export function compileTableFacts(input, { key, source, series }) {
     series: series.id,
     period: { from: input.date, to: input.date },
     source: { ...source, publisher: series.publisher.name },
-    lineage: `Transcribed from the Source image with columns mapped by series ${series.id}; cells parsed by scripts/lib/metric-table.mjs.`,
+    lineage: input.lineage || `Transcribed from the Source image with columns mapped by series ${series.id}; cells parsed by scripts/lib/metric-table.mjs.`,
     metrics: columns.map((metric) => metric.id),
     rows,
     ...(Object.keys(nullReasons).length ? { nullReasons } : {}),
     ...(excluded.length ? { excluded } : {}),
+    ...(recordCorrections.length ? { corrections: recordCorrections } : {}),
     ...(input.confirmations?.length ? { confirmations: input.confirmations } : {}),
     questions: Array.isArray(input.questions) ? input.questions : [],
   };

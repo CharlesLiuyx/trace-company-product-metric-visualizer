@@ -86,7 +86,17 @@ projection, not another editable SSOT. `pnpm verify:metric-tables` (part of
 - `corrections` are the only way a stored value differs from the Source text.
   Each names the rule and evidence (same row, neighbouring weeks, a stated
   identity) and a confidence. The reviewed 2020-06 … 2026-05 seed carries its
-  context repairs here; a screenshot Source normally has none.
+  context repairs here; a screenshot Source normally has none. When the operator
+  directs one, the facts carry it as
+  `corrections: [{ row, metric, literal, subject | value, rule, confidence, evidence }]`
+  (`row` indexes `table.rows`; `literal` repeats the printed text): metric
+  `"(row)"` assigns a misprinted row name to `subject`, a metric id replaces an
+  unreadable or wrong cell with `value`. Compile copies them to the record with
+  the record row index.
+- A Source may also be UTF-8 text (a table reconstructed from other material).
+  Its facts map each column to the series' printed header and normalize cells
+  to the printed formats; an optional facts `lineage` replaces the default
+  lineage sentence and says how the table was built.
 - `flags` mark values kept as printed although a check disagrees (for example a
   publisher multiple on a different revenue base). Viewers leave flagged points
   out of trend lines.

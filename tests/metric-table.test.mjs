@@ -52,6 +52,22 @@ test('compile writes one row per subject, skips aggregates and emits one value o
   assert.throws(() => compileTableFacts(facts([PALANTIR.slice(0, 20)]), { key: 'k', source: SOURCE, series }), { code: 'METRIC_TABLE_ROW_WIDTH' });
 });
 
+test('facts corrections relabel a misprinted row and fill an unreadable cell', () => {
+  const misprinted = ['Palantir', ...CLOUDFLARE.slice(1, -1), ''];
+  const ytd = series.metrics.at(-1).id;
+  const corrections = [
+    { row: 1, metric: '(row)', literal: 'Palantir', subject: 'cloudflare', rule: 'publisher_label_error', confidence: 'high', evidence: 'values continue Cloudflare' },
+    { row: 1, metric: ytd, literal: '', value: 36, rule: 'occluded_cell_recomputed', confidence: 'high', evidence: 'close / prior year-end close' },
+  ];
+  const { record, objects } = compileTableFacts(facts([PALANTIR, misprinted], { corrections }), { key: 'k', source: SOURCE, series });
+  assert.deepEqual(record.rows.map((row) => row[1]), ['palantir', 'cloudflare']);
+  assert.equal(record.rows[1].at(-1), 36);
+  assert.deepEqual(record.corrections.map(({ row, metric }) => [row, metric]), [[1, '(row)'], [1, ytd]]);
+  assert.equal(objects.find((item) => item.ssotRef.subject === 'cloudflare' && item.ssotRef.metric === ytd).literal, '(unreadable)');
+  assert.throws(() => compileTableFacts(facts([PALANTIR, misprinted]), { key: 'k', source: SOURCE, series }), { code: 'METRIC_TABLE_INVALID' });
+  assert.throws(() => compileTableFacts(facts([PALANTIR, misprinted], { corrections: [{ ...corrections[0], literal: 'HubSpot' }] }), { key: 'k', source: SOURCE, series }), { code: 'METRIC_TABLE_CORRECTION_INVALID' });
+});
+
 test('identity and week-over-week findings block until confirmed', () => {
   const companyKeys = new Set(['palantir', 'cloudflare']);
   const broken = [...PALANTIR]; broken[2] = '$33,991'; // dropped digit in EV
