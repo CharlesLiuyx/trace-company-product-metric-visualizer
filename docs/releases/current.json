@@ -1,80 +1,529 @@
 {
   "schema": "reviewed-git-release/v1",
-  "id": "transport-07753631-c5aa-42a4-ab3c-497222142568",
-  "baseHead": "a0af27c111bde6d5ed1fc06d8efdddc47b76ac27",
-  "planDigest": "sha256:0840928c9939304d09235eaabd31c3f22bf9f194fc28ebed70944974fb2f6a24",
-  "publishedDigest": "sha256:96d6b91fc97540b54f580d44fc3fb9f0e2983b4b82950b854e4c9075bc4917f3",
+  "id": "transport-d6082e0c-4b94-4207-a516-e8d776221d65",
+  "baseHead": "d6a943cd923a033e0d0f35848d98189e2552ba36",
+  "planDigest": "sha256:973a27db37d085531c82ad602294d13a9d0f2f4b4b33e69820a4908b89f67e36",
+  "publishedDigest": "sha256:7fdc4e95bbe50228dc3c54c7e4811405d384e4bccf1cfb2a3f96db2896bd2ed5",
   "builds": [
     {
-      "buildId": "build-244e29d4-74b0-49e9-843b-84e911a63253",
-      "key": "us-saas-comps-weekly-2026-06-05-p1",
-      "sealDigest": "sha256:93e0358584fe4e42f7740d10b27461d5bf6476ac2b8c972587d60be14a6e2c61"
+      "buildId": "build-0695e428-e788-4927-b78b-d61e37708e92",
+      "key": "us-saas-comps-weekly-2026-06-19",
+      "sealDigest": "sha256:38533fe12ca7219f3171d3cabbb75c4d8392f339a59009dc841e7b6b55406386"
     },
     {
-      "buildId": "build-dcadb0ab-204a-4299-bd50-57a16831bb0c",
-      "key": "us-saas-comps-weekly-2026-06-05-p2",
-      "sealDigest": "sha256:b7784fcc727ab88f84f7031ada538a011d2b2d828f0af51610046f874ca8ac9b"
+      "buildId": "build-0ac977a1-50fd-4b09-9d07-739fbd40eeaf",
+      "key": "us-saas-comps-weekly-2026-06-26-p1",
+      "sealDigest": "sha256:ecabe15933f6abb9ca8062342d54a1cab68bf519e32e72a0dedb71759b9c894e"
     },
     {
-      "buildId": "build-2e12b034-b78b-41cf-8972-32fe1a345dea",
-      "key": "us-saas-comps-weekly-2026-06-12-p1",
-      "sealDigest": "sha256:9a5dc1dde5709fd80c6555cca91b8e9777cb3e40991a64d6fa59e64edd38bcc4"
+      "buildId": "build-3bc5b8b4-8009-443e-b79e-13070f79bcd1",
+      "key": "us-saas-comps-weekly-2026-06-26-p2",
+      "sealDigest": "sha256:910d120b81bdf544418307ac45a0e27f3f803ac0a117952e55d5a056b0887e59"
     },
     {
-      "buildId": "build-40f321c3-c746-4f43-8340-5e64750ac35f",
-      "key": "us-saas-comps-weekly-2026-06-12-p2",
-      "sealDigest": "sha256:247af3391acb4d1bc9585019615aa312bdc8fb6f34b60798cd4c3ed86ff16f0a"
+      "buildId": "build-7cbf8d01-d5ba-477d-982c-6e11762ce84b",
+      "key": "us-saas-comps-weekly-2026-07-03-p1",
+      "sealDigest": "sha256:1e355cbaf4263b9fd0575cb6d34d74cf04674c30f1b635af1ec3c24ccd9d7074"
     },
     {
-      "buildId": "build-b9f71d19-2e28-4eb2-86b5-05a027f83751",
-      "key": "us-saas-comps-weekly-2026-06-12-p3",
-      "sealDigest": "sha256:d1ced6749e7b332e0819f740bdb7d6bf88c33dbfc9946ea512dfe4b87c76bba2"
+      "buildId": "build-9a516b09-4ffa-42a8-ade2-8815312557e7",
+      "key": "us-saas-comps-weekly-2026-07-03-p2",
+      "sealDigest": "sha256:f49f183a0b832430bd69c768ca6d38b1829be273b8326fb8f7763ec22078eca8"
+    },
+    {
+      "buildId": "build-c2b40605-1838-46e5-a05b-9ab1f6d1df88",
+      "key": "us-saas-comps-weekly-2026-07-03-p3",
+      "sealDigest": "sha256:3cfc62fbf96e59a8580cda9cf6f40185ef30f3f512f83c2eb0a6de76599deaa2"
+    },
+    {
+      "buildId": "build-f2733c7b-eb21-4788-832e-6406115122c6",
+      "key": "us-saas-comps-weekly-2026-07-10-p1",
+      "sealDigest": "sha256:aa4970c8d4d2114717a24aef6effc1a8bc636621de36e769602c9b286f37a10e"
+    },
+    {
+      "buildId": "build-165c4abf-bce2-434c-9254-cf079ac804be",
+      "key": "us-saas-comps-weekly-2026-07-10-p2",
+      "sealDigest": "sha256:838875a7f0ed409fbe183a26afd38dedbc7a6f4af10d5af1d2db04339e48689c"
+    },
+    {
+      "buildId": "build-16d2f947-984e-4b78-8f19-70a62a5aaee2",
+      "key": "us-saas-comps-weekly-2026-07-17-p1",
+      "sealDigest": "sha256:0c7146fb57f9274ef68a049439849c81af2d914b4cef97ea5c24b2fe8223defa"
+    },
+    {
+      "buildId": "build-1234f620-16f7-4549-9dfe-00b8f238ecad",
+      "key": "us-saas-comps-weekly-2026-07-17-p2",
+      "sealDigest": "sha256:78bd4a8c8f2292e1d8f1c6d1bf1bed51fa2575ea9b10e4f1f7ca1ee2cdc4a89c"
+    },
+    {
+      "buildId": "build-f53af17f-b2f0-4c2d-b44a-a9beebea25da",
+      "key": "us-saas-comps-weekly-2026-07-17-p3",
+      "sealDigest": "sha256:16d9a115a6be98526446305fd7dd58175c1ed5118aba57cbe846393a6f2bda7e"
+    },
+    {
+      "buildId": "build-1b824ed7-20ab-4465-b380-d151f862c844",
+      "key": "us-saas-comps-weekly-2026-07-24-p1",
+      "sealDigest": "sha256:37e68d7dfc7ff2ac58aa811b80702fd66d3bf71c1d427f6439e668c917b63309"
+    },
+    {
+      "buildId": "build-1bb2f941-e18b-405f-abeb-a63b84f675ea",
+      "key": "us-saas-comps-weekly-2026-07-24-p2",
+      "sealDigest": "sha256:b4c0c822676818d399a9d487cc98026df299e859e5de34178ef9b2417eb93884"
+    },
+    {
+      "buildId": "build-9e2f4406-ddd0-49d1-b4e8-d0eb00aee7d2",
+      "key": "us-saas-comps-weekly-2026-07-31-p1",
+      "sealDigest": "sha256:ddff93aced90f6d41a7c034bdc40a168c58e1c4f77d48724cdab90d30d2f301a"
+    },
+    {
+      "buildId": "build-062f9b8b-e294-471f-b9d8-e13f7207807e",
+      "key": "us-saas-comps-weekly-2026-07-31-p2",
+      "sealDigest": "sha256:ea78e57606d80adbe70dc0bf3a031b249f94017de172891e47948970d9dd492a"
+    },
+    {
+      "buildId": "build-16fbf933-0fa6-4616-a818-798deda54ecb",
+      "key": "us-saas-comps-weekly-2026-08-07-p1",
+      "sealDigest": "sha256:07381520b3aaaef32b276cddde6bdf5e5a84948a7e8efd349e3bb678efa1f5d0"
+    },
+    {
+      "buildId": "build-4a993832-94ac-43a5-948a-c3e6e0ebdc2b",
+      "key": "us-saas-comps-weekly-2026-08-07-p2",
+      "sealDigest": "sha256:7ae7f4e251130fbee5f482c50462f6d4268eeaad803b356ad1c47a6308342732"
+    },
+    {
+      "buildId": "build-0b717f0e-6b72-4867-b340-f884e20fbb25",
+      "key": "us-saas-comps-weekly-2026-08-14-p1",
+      "sealDigest": "sha256:d426ff6ad3c60ecb3243493f492ce0c6dacc68eff4c47445b87efc8da6d31d93"
+    },
+    {
+      "buildId": "build-bda24906-53e9-4204-be69-99af08adff38",
+      "key": "us-saas-comps-weekly-2026-08-14-p2",
+      "sealDigest": "sha256:af0239a0eec988b19cee6ced7451974f01b5764adfab2b318d020692ab0daa7b"
+    },
+    {
+      "buildId": "build-aecfe76b-0785-491c-affe-8bd9e3cf89fd",
+      "key": "us-saas-comps-weekly-2026-08-21-p1",
+      "sealDigest": "sha256:9ed073576b736ac9ea46fa7ea722f50fe34498390e4c4c9bf1a750389e77f073"
+    },
+    {
+      "buildId": "build-fe08f206-3d21-4134-b4ab-ef12aef6597a",
+      "key": "us-saas-comps-weekly-2026-08-21-p2",
+      "sealDigest": "sha256:3f03714d5fce1850c99f41f4a8182d613881f65aa4b7216b00a9be6efb0e1af8"
+    },
+    {
+      "buildId": "build-5ca28fd9-e1b7-4f42-af17-10e7fed91c00",
+      "key": "us-saas-comps-weekly-2026-08-28-p1",
+      "sealDigest": "sha256:e6c59354d45c49599bcbeddb51c7d4fa260b6941e6ec7729c0b441ca4e46ed60"
+    },
+    {
+      "buildId": "build-86d2f436-e2b3-4964-91d6-37c9c93faa22",
+      "key": "us-saas-comps-weekly-2026-08-28-p2",
+      "sealDigest": "sha256:8f69041da6da82b580b8ec4cf82495c48091332e7dd7f5b821fa7a41d6bc11f1"
+    },
+    {
+      "buildId": "build-fcd6b335-55fb-4eea-a9f8-7306945aec03",
+      "key": "us-saas-comps-weekly-2026-09-04-p1",
+      "sealDigest": "sha256:586493dfdfbe0ca1e16081e7f550f6424675cc70dcfc0ca303f0cbe043552b1c"
+    },
+    {
+      "buildId": "build-2ab303da-d5a8-4ca6-b368-ce77b7fb5af6",
+      "key": "us-saas-comps-weekly-2026-09-04-p2",
+      "sealDigest": "sha256:3bcf34399d42385fbabf233bfdfab08c0191782483f5083a3dafe4b7993cc32f"
+    },
+    {
+      "buildId": "build-a271165f-67bd-428e-a3d0-b11093255d42",
+      "key": "us-saas-comps-weekly-2026-09-11-p1",
+      "sealDigest": "sha256:d160e066b2f6d7c78190befa19b6ac2906d209c1695319eccd4b21e85987fe12"
+    },
+    {
+      "buildId": "build-e664e146-d5fb-4404-953d-ba51800f3f20",
+      "key": "us-saas-comps-weekly-2026-09-11-p2",
+      "sealDigest": "sha256:56606e1cb63813b81e6d185092c1cb66f825251325df9762171878659c07dea8"
+    },
+    {
+      "buildId": "build-8f1f94cb-4cec-487c-b2bd-6793459d7a31",
+      "key": "us-saas-comps-weekly-2026-09-18-p1",
+      "sealDigest": "sha256:ed6ab4d7f4827118116eadedb155313f61c29f46e343dfa5d64043b64225d523"
+    },
+    {
+      "buildId": "build-a054c429-37e5-4a08-94ed-da92f4a4f3e4",
+      "key": "us-saas-comps-weekly-2026-09-18-p2",
+      "sealDigest": "sha256:06498aa9d310dd82e3d5e31d91c99f3697a2d1d92e8ddc440c7fe244c20e485c"
+    },
+    {
+      "buildId": "build-2cf8dfb3-3603-44aa-9b31-bc91795e83c6",
+      "key": "us-saas-comps-weekly-2026-09-25-p1",
+      "sealDigest": "sha256:f0f7c78ccba23f375f3de3cb81bb5408b36879f53f890d9f3ea2da9ca04ef86d"
+    },
+    {
+      "buildId": "build-5e246ef6-5b89-4fb8-ad56-8f9ff20f1bd9",
+      "key": "us-saas-comps-weekly-2026-09-25-p2",
+      "sealDigest": "sha256:8c885c9a51a8e9038b842f1557f70dd3a8b65ac1f86aa75cd0d3201b59b7a456"
+    },
+    {
+      "buildId": "build-cc423d16-d12d-4d83-9c9b-40e95dcb700f",
+      "key": "us-saas-comps-weekly-2026-10-02-p1",
+      "sealDigest": "sha256:37814c5c5f474919671561ccd45859a8ddc52dcfbe85a7c1086d07a3f9061e0d"
+    },
+    {
+      "buildId": "build-14c1dea2-27af-48ff-80b1-49a011ce988f",
+      "key": "us-saas-comps-weekly-2026-10-02-p2",
+      "sealDigest": "sha256:995d3797ed312af6b438f6d443ff195162f68afb561fbd5af96c62d71028f553"
+    },
+    {
+      "buildId": "build-7d76a21e-2369-4f02-8167-558199485218",
+      "key": "us-saas-comps-weekly-2026-10-09-p1",
+      "sealDigest": "sha256:8f4c72d21a8c2af7ff2bafbfacb69f13c048765ea3ccfce3c2abf2e4553737c0"
+    },
+    {
+      "buildId": "build-49728ede-992a-4bb3-9b3e-afa5a4814474",
+      "key": "us-saas-comps-weekly-2026-10-09-p2",
+      "sealDigest": "sha256:4b338da0fd4a83fbfaf266b5d82aef5ec32d6cc3cf528b3319ab903838f65c45"
+    },
+    {
+      "buildId": "build-42300654-75cd-4fd3-a5c3-7f3f21b67393",
+      "key": "us-saas-comps-weekly-2026-10-16-p1",
+      "sealDigest": "sha256:da1efce6ee75f5c7f0689911005837eca7a2177f3d8b0514c0bf4229f2f13f0d"
+    },
+    {
+      "buildId": "build-11b83e4a-2f8e-40db-99fc-3b3b47d6552a",
+      "key": "us-saas-comps-weekly-2026-10-16-p2",
+      "sealDigest": "sha256:79e362d5f09d6e3bbf6d352f257d27320336bb5b91fb58f825b019ebf302c3ab"
+    },
+    {
+      "buildId": "build-ccb815ef-dc17-4867-a46d-10dc4f3fd232",
+      "key": "us-saas-comps-weekly-2026-10-23-p1",
+      "sealDigest": "sha256:cf1e19568a4acf17959e3cc2dd9f5f900170a0409f046c81124fe78164637322"
+    },
+    {
+      "buildId": "build-4df5e97b-9f55-4791-b72f-36dc46578d13",
+      "key": "us-saas-comps-weekly-2026-10-23-p2",
+      "sealDigest": "sha256:8a65e44eb9dc60b35a1cab555040e2c9dd50fc4afd30c0d801e5da90082cf327"
+    },
+    {
+      "buildId": "build-add90c0f-fd23-4c97-8c94-e04e79d0cc4d",
+      "key": "us-saas-comps-weekly-2026-10-30-p1",
+      "sealDigest": "sha256:5a30dd12f3a11411b8f8100069f7a5f8ab913aa76c0943a66fb08ad537cfca86"
+    },
+    {
+      "buildId": "build-28a45816-dc84-48f7-98f5-109bedb0b744",
+      "key": "us-saas-comps-weekly-2026-10-30-p2",
+      "sealDigest": "sha256:c00702266649fa98f00f14d0456658593caf46aff9b185fa67b782f97a6c1171"
+    },
+    {
+      "buildId": "build-8a99a8eb-d73d-4af7-8a56-1ff4afae8aee",
+      "key": "us-saas-comps-weekly-2026-11-06-p1",
+      "sealDigest": "sha256:30da5d16d84c2ebf3441642112fcb630e24b255dd2c11289780272dc1f58b28e"
+    },
+    {
+      "buildId": "build-e1cf667e-c85c-4684-a5c8-aa5c19677ba4",
+      "key": "us-saas-comps-weekly-2026-11-06-p2",
+      "sealDigest": "sha256:c8a6c0093c6fa9e1c5998dcb208ba7a843a86f976f664bb0d5dcedd667494afc"
+    },
+    {
+      "buildId": "build-5f6c5aa2-83dd-4ec3-8b60-17bc59c88086",
+      "key": "us-saas-comps-weekly-2026-11-13-p1",
+      "sealDigest": "sha256:135940615bc6af920a55852e24641f3d80d919e2c923ae5f1e2b49c210f6c1c5"
+    },
+    {
+      "buildId": "build-8c8276f9-b37e-488d-9592-a45cd98cb038",
+      "key": "us-saas-comps-weekly-2026-11-13-p2",
+      "sealDigest": "sha256:58c99d52947c5ee6a2098a905a6a29c07f02bf6b9e32e2f90f49bbda7a249ef3"
+    },
+    {
+      "buildId": "build-e69378b4-ccdb-40d4-9702-65810864efbf",
+      "key": "us-saas-comps-weekly-2026-11-19-p1",
+      "sealDigest": "sha256:05cf76df47dbe39d7fb763e37316885713541e4b15c0c3f248c0c85991e07a24"
+    },
+    {
+      "buildId": "build-1ae64496-5f87-49c9-8a0f-6af75dfbb838",
+      "key": "us-saas-comps-weekly-2026-11-19-p2",
+      "sealDigest": "sha256:8c0d2e6f289d475d80db44944e48c0267f945e563fd62d46267e6eb5e95af320"
+    },
+    {
+      "buildId": "build-a3704e36-4a3b-4125-8a82-3059029adccb",
+      "key": "us-saas-comps-weekly-2026-11-27-p1",
+      "sealDigest": "sha256:6782454696db38bc9125e7d0eec6773b73473a499f424168f4a79511f9474a0a"
+    },
+    {
+      "buildId": "build-b0c5f44e-df5a-4352-8eb4-0478c77c32cb",
+      "key": "us-saas-comps-weekly-2026-11-27-p2",
+      "sealDigest": "sha256:dc04772521428b1ef2a7febbed3635472a45ec619908ecdf83e41693b231fceb"
+    },
+    {
+      "buildId": "build-429b4409-6559-45a6-bc72-1fdc3560dd6a",
+      "key": "us-saas-comps-weekly-2026-11-27-p3",
+      "sealDigest": "sha256:ce625219b00e526f4d4c8bac5f2ecb68ad690ff8fd5ccf9155e37002a3644cab"
     }
   ],
-  "candidateDigest": "sha256:f437c1e9a453d708ce9c330d4571086f926d64e72c293964bb7ae143a071b462",
+  "candidateDigest": "sha256:65196c35c70f140deb2380ffc9d956b127d865e309ec48986d219d44329649ee",
   "paths": [
     {
       "path": "data/metric-tables.js",
-      "digest": "sha256:90c6f08cc5cf5402fcde97915d4190b28631f404b5514ec90d2ed22b6e1cf9a5",
-      "before": "sha256:2d1aa16d84609689a3e19b6406b00c162b6871274b2414fe4434a136a1cbf21b"
+      "digest": "sha256:82b83a949258d8760f64dc4433773d5944c9e49da27a92ab41de32c4600b85f8",
+      "before": "sha256:90c6f08cc5cf5402fcde97915d4190b28631f404b5514ec90d2ed22b6e1cf9a5"
     },
     {
-      "path": "data/metric-tables/us-saas-comps-weekly-2026-06-05-p1.json",
-      "digest": "sha256:36bb6042d2becf754178761025e50a48f43b5e63b82a43fc19a7766edc6f1787",
+      "path": "data/metric-tables/us-saas-comps-weekly-2026-06-19.json",
+      "digest": "sha256:9536253c0dc76755d4b33402a4a5447368911a4606202dc5bdd249e7cb76aa6c",
       "before": null
     },
     {
-      "path": "data/metric-tables/us-saas-comps-weekly-2026-06-05-p2.json",
-      "digest": "sha256:a932523ee7d7ebba8e2bcc88e186ca2a633179a1e60dd890a8fb6d413cd875c3",
+      "path": "data/metric-tables/us-saas-comps-weekly-2026-06-26-p1.json",
+      "digest": "sha256:e1bef21b79b563bf8d852031bd754b91030708dde3f8c58a814ec705679dbd6e",
       "before": null
     },
     {
-      "path": "data/metric-tables/us-saas-comps-weekly-2026-06-12-p1.json",
-      "digest": "sha256:72c89e8f4f3943f13d42f9dc1acac7f734b0fc874c7eeffc10930f32ec110ce4",
+      "path": "data/metric-tables/us-saas-comps-weekly-2026-06-26-p2.json",
+      "digest": "sha256:c70c817380aae9e6bd3a4951a307529ddf4ab8b4af9f4e43e4c861d72dfb9d6f",
       "before": null
     },
     {
-      "path": "data/metric-tables/us-saas-comps-weekly-2026-06-12-p2.json",
-      "digest": "sha256:60278474f1988e625b3aab86ffd92f84255d223fb020903e51017a7761e413fa",
+      "path": "data/metric-tables/us-saas-comps-weekly-2026-07-03-p1.json",
+      "digest": "sha256:028c07388bb30b7d664b1ce50b8647ee15b1b87ed32176714cc120dc65253a1d",
       "before": null
     },
     {
-      "path": "data/metric-tables/us-saas-comps-weekly-2026-06-12-p3.json",
-      "digest": "sha256:bc68257d224a3f5d842a62432da14db622e65c56996146884c68c8c4f47447c4",
+      "path": "data/metric-tables/us-saas-comps-weekly-2026-07-03-p2.json",
+      "digest": "sha256:c3ff6f077573d1122dc8fd8a5892715668ef0f79f9434d9bb2df8d4497d9dddd",
+      "before": null
+    },
+    {
+      "path": "data/metric-tables/us-saas-comps-weekly-2026-07-03-p3.json",
+      "digest": "sha256:cb5e90474a47bf91fac672085342c89081eecf750a19fe235a4b0cf9961c1b4a",
+      "before": null
+    },
+    {
+      "path": "data/metric-tables/us-saas-comps-weekly-2026-07-10-p1.json",
+      "digest": "sha256:f6187aef615abad029814985fba8ead5a353a66200270f04ed9b9720dd68ed5e",
+      "before": null
+    },
+    {
+      "path": "data/metric-tables/us-saas-comps-weekly-2026-07-10-p2.json",
+      "digest": "sha256:3a76a38b4da0f82c34ca49186ea83d410d58bb94ff0c2b8745c29b8221744d81",
+      "before": null
+    },
+    {
+      "path": "data/metric-tables/us-saas-comps-weekly-2026-07-17-p1.json",
+      "digest": "sha256:6cde922954ac0e50a577ab71f61c7b46ac8fa1036a09ddaf917bb7ca690f52bd",
+      "before": null
+    },
+    {
+      "path": "data/metric-tables/us-saas-comps-weekly-2026-07-17-p2.json",
+      "digest": "sha256:704841850fbfa44252f83090c67c973d2ac2f8c8329b519f334f84c5cbc52b8b",
+      "before": null
+    },
+    {
+      "path": "data/metric-tables/us-saas-comps-weekly-2026-07-17-p3.json",
+      "digest": "sha256:f948e258f6b3de9bbb4439bedf728eb4b51ea2b43ac1797a9b87fd1c644ad25e",
+      "before": null
+    },
+    {
+      "path": "data/metric-tables/us-saas-comps-weekly-2026-07-24-p1.json",
+      "digest": "sha256:e36da1b01b856a7a27033a2603c15ebc8c345c18931b5e0a61239f7736b28948",
+      "before": null
+    },
+    {
+      "path": "data/metric-tables/us-saas-comps-weekly-2026-07-24-p2.json",
+      "digest": "sha256:dd77041833b0ba4a16b3a9cf7686da1eb26d56d6ecb7f871f7a6cb92371778b1",
+      "before": null
+    },
+    {
+      "path": "data/metric-tables/us-saas-comps-weekly-2026-07-31-p1.json",
+      "digest": "sha256:ac9cb01faf1e3bb4286c310f3bca1c0429438cca398487589dfa10ec9f2d71b4",
+      "before": null
+    },
+    {
+      "path": "data/metric-tables/us-saas-comps-weekly-2026-07-31-p2.json",
+      "digest": "sha256:434646447ec309d8a59bcb3766ec828ded7463f7a387d498436a7dcbc0cbbdb5",
+      "before": null
+    },
+    {
+      "path": "data/metric-tables/us-saas-comps-weekly-2026-08-07-p1.json",
+      "digest": "sha256:0fadcd882c2f4ecf76e7f8c5c74fb140a27f2bd928ac8ea52d1d1695ee002be0",
+      "before": null
+    },
+    {
+      "path": "data/metric-tables/us-saas-comps-weekly-2026-08-07-p2.json",
+      "digest": "sha256:64735739791b20df9b9f2c9816608495e12b873aacc648e5d6c6cf96f173a061",
+      "before": null
+    },
+    {
+      "path": "data/metric-tables/us-saas-comps-weekly-2026-08-14-p1.json",
+      "digest": "sha256:03650962acf09f3ca460fa3d9cf4d789393ad0e7da051ba794d148cef408e3b6",
+      "before": null
+    },
+    {
+      "path": "data/metric-tables/us-saas-comps-weekly-2026-08-14-p2.json",
+      "digest": "sha256:4150272a5273525882b24a18ab7a1ce4b69a8bd709506081bdb9c896f0ffcd09",
+      "before": null
+    },
+    {
+      "path": "data/metric-tables/us-saas-comps-weekly-2026-08-21-p1.json",
+      "digest": "sha256:c0fe351578776af182310393758b99c1ec040bfb4f639b34f75652ed4474f9ab",
+      "before": null
+    },
+    {
+      "path": "data/metric-tables/us-saas-comps-weekly-2026-08-21-p2.json",
+      "digest": "sha256:9719f5cfd80692d5da3fe6eed2c0e65807f8a2c3dbef4c674af7ba307ae94fb1",
+      "before": null
+    },
+    {
+      "path": "data/metric-tables/us-saas-comps-weekly-2026-08-28-p1.json",
+      "digest": "sha256:16b629cc0f393c0c8a6d178471a207c0b39e35f940a40b7681e4160a1db08008",
+      "before": null
+    },
+    {
+      "path": "data/metric-tables/us-saas-comps-weekly-2026-08-28-p2.json",
+      "digest": "sha256:8b501a92303077c7fdd2dc40563b537463cdb8ec88b6f2821d4411c9b72b787c",
+      "before": null
+    },
+    {
+      "path": "data/metric-tables/us-saas-comps-weekly-2026-09-04-p1.json",
+      "digest": "sha256:abd2a99aceb959826e75c3820734686d7bbc14a4879c6d89725ad673a2538b32",
+      "before": null
+    },
+    {
+      "path": "data/metric-tables/us-saas-comps-weekly-2026-09-04-p2.json",
+      "digest": "sha256:e185dfc1be3cf0b653b0eb614dad3bbb67472e6b60e4b48d96600dc14ecf67b1",
+      "before": null
+    },
+    {
+      "path": "data/metric-tables/us-saas-comps-weekly-2026-09-11-p1.json",
+      "digest": "sha256:a44d7e653a9281f7d261bb72a202661b94adfcc0a993b025741456be3a3f76ae",
+      "before": null
+    },
+    {
+      "path": "data/metric-tables/us-saas-comps-weekly-2026-09-11-p2.json",
+      "digest": "sha256:25d46c7acde4ffcdcdf32a06eb7bac5bd3768d548ec7b25ffb9a6153ec36d099",
+      "before": null
+    },
+    {
+      "path": "data/metric-tables/us-saas-comps-weekly-2026-09-18-p1.json",
+      "digest": "sha256:6797ef11908ee17454dc702fde08d481ad004fe254a0ec4a5c415f255881187d",
+      "before": null
+    },
+    {
+      "path": "data/metric-tables/us-saas-comps-weekly-2026-09-18-p2.json",
+      "digest": "sha256:7c6f6b4f53820950896dc923aac419bcb63f1738fb8cbd677e902db8289b1794",
+      "before": null
+    },
+    {
+      "path": "data/metric-tables/us-saas-comps-weekly-2026-09-25-p1.json",
+      "digest": "sha256:d2e5f45ecb5a70470b8c8336b1cf27c362a8ef4f8ae4abcde871725713a2941b",
+      "before": null
+    },
+    {
+      "path": "data/metric-tables/us-saas-comps-weekly-2026-09-25-p2.json",
+      "digest": "sha256:50e9a7f7df72f873bc5321c73a3a9dcfc568f45ed00a6e795cf6f54737eb957a",
+      "before": null
+    },
+    {
+      "path": "data/metric-tables/us-saas-comps-weekly-2026-10-02-p1.json",
+      "digest": "sha256:355f1f11b5fd2e72c67b28aab97e9822646cee7fb8073b43d84d2a0f67ea8fa4",
+      "before": null
+    },
+    {
+      "path": "data/metric-tables/us-saas-comps-weekly-2026-10-02-p2.json",
+      "digest": "sha256:a91623d197d019add149c598e44c46a36192fa280891a3012ab69b2770297d16",
+      "before": null
+    },
+    {
+      "path": "data/metric-tables/us-saas-comps-weekly-2026-10-09-p1.json",
+      "digest": "sha256:d76388cb1cd6db8027ad05458bd9672922b3688fba52152ae8748e2e57008bd2",
+      "before": null
+    },
+    {
+      "path": "data/metric-tables/us-saas-comps-weekly-2026-10-09-p2.json",
+      "digest": "sha256:d0af7b34638789f8844112ba279ba5ef03065d02cde476fba124d40d6cd9ef35",
+      "before": null
+    },
+    {
+      "path": "data/metric-tables/us-saas-comps-weekly-2026-10-16-p1.json",
+      "digest": "sha256:dbd11b3a5df82a5b5ec1b913d90193cb93e8af93a957b8b1aa1b4071eb0e6908",
+      "before": null
+    },
+    {
+      "path": "data/metric-tables/us-saas-comps-weekly-2026-10-16-p2.json",
+      "digest": "sha256:7c9b43d7d0fea4180779120899b38e61822b961e8b510aeab328295450ccac39",
+      "before": null
+    },
+    {
+      "path": "data/metric-tables/us-saas-comps-weekly-2026-10-23-p1.json",
+      "digest": "sha256:2916a188671144fb5d9965ada8ec1c37b77a1c2b2c764af586025f76628892d6",
+      "before": null
+    },
+    {
+      "path": "data/metric-tables/us-saas-comps-weekly-2026-10-23-p2.json",
+      "digest": "sha256:de8378e773295dfcc8098a6a5e5d885a9bf5c2e0e3f4435fd344f3c6a34f87bc",
+      "before": null
+    },
+    {
+      "path": "data/metric-tables/us-saas-comps-weekly-2026-10-30-p1.json",
+      "digest": "sha256:f8c1011385603b94f4e92cdc8abf5c0e18793609bb9990009c91c7a4b9fcf172",
+      "before": null
+    },
+    {
+      "path": "data/metric-tables/us-saas-comps-weekly-2026-10-30-p2.json",
+      "digest": "sha256:2d738466d3d2203017ba0a4581cb6fecbec1e0400848c9c684c522e1d2db6be3",
+      "before": null
+    },
+    {
+      "path": "data/metric-tables/us-saas-comps-weekly-2026-11-06-p1.json",
+      "digest": "sha256:84e6f37de8e866eb28a3e537d1c01baf7b753092086e97a5c6bcf787453d619e",
+      "before": null
+    },
+    {
+      "path": "data/metric-tables/us-saas-comps-weekly-2026-11-06-p2.json",
+      "digest": "sha256:d656626b7abeaab5886ca5521e4b40a3581454539a42f95860cb6b6584cf6b82",
+      "before": null
+    },
+    {
+      "path": "data/metric-tables/us-saas-comps-weekly-2026-11-13-p1.json",
+      "digest": "sha256:281dd057a6c445f5950205ddaa86f4b68ff2c968ac2de3114c26ceb19186f4d5",
+      "before": null
+    },
+    {
+      "path": "data/metric-tables/us-saas-comps-weekly-2026-11-13-p2.json",
+      "digest": "sha256:1139418c2ea0f2f2c89c1af777d4684d8c2dc78503e631dec5cb12b4f22fb1b9",
+      "before": null
+    },
+    {
+      "path": "data/metric-tables/us-saas-comps-weekly-2026-11-19-p1.json",
+      "digest": "sha256:81b3aeaa1589020332587d238f5466fc5089748547334d36683ddd0780bf91c3",
+      "before": null
+    },
+    {
+      "path": "data/metric-tables/us-saas-comps-weekly-2026-11-19-p2.json",
+      "digest": "sha256:3ed76bafdc99da9933f0efeeece16f3820de809714c24ec5e13b80faa390d024",
+      "before": null
+    },
+    {
+      "path": "data/metric-tables/us-saas-comps-weekly-2026-11-27-p1.json",
+      "digest": "sha256:e4da144f9f2a97a75cabb3abfc27bb5942ae83d569a73b7dae26411f69e775b3",
+      "before": null
+    },
+    {
+      "path": "data/metric-tables/us-saas-comps-weekly-2026-11-27-p2.json",
+      "digest": "sha256:64b0d9739f5be3e852f30c8742ff41f8ecb37c1411901250e87c046f55356e28",
+      "before": null
+    },
+    {
+      "path": "data/metric-tables/us-saas-comps-weekly-2026-11-27-p3.json",
+      "digest": "sha256:1a430e1cf37305b17984c0e515017b0d6ee74edc7e8478023da54e28fc69e103",
       "before": null
     }
   ],
   "release": {
-    "version": "0c2bb73218689f5e236b8e49a6f118d8d19a3910ff076e6fc4d4711de99f209d",
-    "contentDigest": "sha256:ddeb1bc1117f112d42031b320f4df54c6821528065b104eaaa068b202cfda497"
+    "version": "4397c0fdbec370116e3e7ed2715fb72ce36a1720457b36a1d01d586ced5c7d4d",
+    "contentDigest": "sha256:e0439adb3d1c2fc03a6f396c65ffded8aaa340a05b7ef9b977865a5e384366ab"
   },
   "approval": {
-    "operator": "Charles Liu",
+    "operator": "operator",
     "accepted": true,
-    "candidateDigest": "sha256:f437c1e9a453d708ce9c330d4571086f926d64e72c293964bb7ae143a071b462",
-    "basis": "displayed-candidate",
-    "note": "确认推送 (2026-12-01)",
-    "planDigest": "sha256:0840928c9939304d09235eaabd31c3f22bf9f194fc28ebed70944974fb2f6a24",
-    "recordedAt": "2026-11-30T21:57:37.209Z"
+    "candidateDigest": "sha256:65196c35c70f140deb2380ffc9d956b127d865e309ec48986d219d44329649ee",
+    "basis": "inherited-build-acceptance",
+    "planDigest": "sha256:973a27db37d085531c82ad602294d13a9d0f2f4b4b33e69820a4908b89f67e36",
+    "recordedAt": "2026-12-01T03:51:49.744Z"
   }
 }
